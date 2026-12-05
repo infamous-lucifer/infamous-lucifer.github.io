@@ -1,0 +1,67 @@
+---
+layout: base.njk
+title: Home
+description: Curated long-form SEO writing samples across Technology, Legal Compliance, Healthcare, Home Services, and Lifestyle by Akshat Singh.
+---
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">SEO Content Writer &bull; Portfolio</span>
+    <h1>Search-first writing built for humans, not filler.</h1>
+    <p class="hero-sub">
+      I write research-backed, conversion-ready articles and guides across SaaS, IT careers, legal compliance, healthcare credentials, and home services. Every piece below is a real deliverable—anonymized to respect client NDAs.
+    </p>
+    <div class="cta-row">
+      <a href="/samples/" class="btn primary">Browse All {{ collections.samples.length }} Writing Samples &rarr;</a>
+      <a href="/about/" class="btn">My Writing Process</a>
+    </div>
+
+    <div class="stats-strip">
+      <div>
+        <span class="stat-num">104,000+</span>
+        <span class="stat-label">Logged agency words shipped</span>
+      </div>
+      <div>
+        <span class="stat-num">75+</span>
+        <span class="stat-label">Client brands &amp; domains served</span>
+      </div>
+      <div>
+        <span class="stat-num">{{ collections.samples.length }}</span>
+        <span class="stat-label">Curated flagship samples here</span>
+      </div>
+      <div>
+        <span class="stat-num">5</span>
+        <span class="stat-label">Core industry verticals</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Featured Writing Samples</h2>
+      <a href="/samples/">View all {{ collections.samples.length }} samples &rarr;</a>
+    </div>
+
+    <div class="sample-grid">
+      {% for sample in collections.samples %}
+        {% if sample.data.featured %}
+        <article class="sample-card">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">{{ sample.data.niche }}</span>
+              <span class="pill">{{ sample.data.format or 'SEO Guide' }}</span>
+            </div>
+            <h3><a href="{{ sample.url }}">{{ sample.data.title }}</a></h3>
+            <p>{{ sample.data.description }}</p>
+          </div>
+          <div class="card-meta">
+            <span>{{ sample.data.clientSector }}</span>
+            <span>{{ sample.data.wordCount | formatWords }}</span>
+          </div>
+        </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

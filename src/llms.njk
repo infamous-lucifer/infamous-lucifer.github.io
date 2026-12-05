@@ -1,0 +1,21 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }} — Writing Portfolio
+
+> {{ site.description }}
+
+All writing samples are anonymized for client confidentiality while preserving editorial structure, research depth, and authoritative external citations.
+
+## Core Pages
+
+- [Overview]({{ site.url }}/)
+- [Writing Samples Archive]({{ site.url }}/samples/)
+- [Process & Contact]({{ site.url }}/about/)
+
+## Curated Writing Samples ({{ collections.samples.length }})
+
+{% for sample in collections.samples -%}
+- [{{ sample.data.title }}]({{ site.url }}{{ sample.url }}): {{ sample.data.description }} ({{ sample.data.niche }}{% if sample.data.wordCount %}, {{ sample.data.wordCount | formatWords }}{% endif %})
+{% endfor %}

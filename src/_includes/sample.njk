@@ -1,0 +1,52 @@
+---
+layout: base.njk
+---
+<article class="sample-article">
+  <div class="container narrow">
+    <a href="/samples/" class="back-link">&larr; All Writing Samples</a>
+
+    <header class="article-header">
+      <div class="pill-row">
+        <span class="pill accent">{{ niche }}</span>
+        <span class="pill">{{ format or 'Long-Form SEO Guide' }}</span>
+        <span class="pill">{{ content | readingTime }}</span>
+      </div>
+      <h1>{{ title }}</h1>
+      {% if description %}
+      <p class="article-lead">{{ description }}</p>
+      {% endif %}
+
+      <aside class="brief-card" aria-label="Project Brief">
+        <div class="brief-grid">
+          <div>
+            <span class="brief-label">Client Sector (Anonymized)</span>
+            <strong>{{ clientSector }}</strong>
+          </div>
+          <div>
+            <span class="brief-label">Target Keyword</span>
+            <strong>{{ targetKeyword }}</strong>
+          </div>
+          <div>
+            <span class="brief-label">Deliverable Length</span>
+            <strong>{{ wordCount | formatWords }}</strong>
+          </div>
+          <div>
+            <span class="brief-label">Search Intent</span>
+            <strong>{{ intent or 'Informational / Commercial' }}</strong>
+          </div>
+        </div>
+        {% if metaTitle or metaDescription %}
+        <div class="seo-preview">
+          <span class="brief-label">Delivered SERP Metadata</span>
+          {% if metaTitle %}<div class="serp-title">{{ metaTitle }}</div>{% endif %}
+          {% if metaDescription %}<div class="serp-desc">{{ metaDescription }}</div>{% endif %}
+        </div>
+        {% endif %}
+      </aside>
+    </header>
+
+    <div class="prose">
+      {{ content | safe }}
+    </div>
+  </div>
+</article>

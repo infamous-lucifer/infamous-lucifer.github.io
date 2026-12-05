@@ -1,0 +1,71 @@
+---
+layout: base.njk
+title: Writing Samples
+description: Filterable archive of long-form SEO articles, guides, and commercial content samples by Akshat Singh.
+---
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Curated Archive</span>
+    <h1 style="font-family: var(--serif); font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 400; margin: 0 0 0.75rem;">Writing Samples</h1>
+    <p class="hero-sub" style="margin-bottom: 1.75rem;">
+      Selected long-form guides and pillar articles across five verticals. Client names and URLs are anonymized for confidentiality; SERP metadata and target keywords are preserved so you can inspect the SEO structure.
+    </p>
+
+    <input id="sample-search" class="search-input" type="search" placeholder="Search by topic, keyword, or niche..." aria-label="Search writing samples">
+
+    <div class="filter-bar" role="group" aria-label="Filter by niche">
+      <button class="filter-btn active" data-niche="all" type="button">All ({{ collections.samples.length }})</button>
+      <button class="filter-btn" data-niche="Tech & Careers" type="button">Tech &amp; Careers</button>
+      <button class="filter-btn" data-niche="Legal & Compliance" type="button">Legal &amp; Compliance</button>
+      <button class="filter-btn" data-niche="Healthcare" type="button">Healthcare</button>
+      <button class="filter-btn" data-niche="Home Services" type="button">Home Services</button>
+      <button class="filter-btn" data-niche="Lifestyle & Travel" type="button">Lifestyle &amp; Travel</button>
+    </div>
+
+    <div class="sample-grid" id="samples-grid">
+      {% for sample in collections.samples %}
+      <article class="sample-card" data-niche="{{ sample.data.niche }}" data-search="{{ (sample.data.title + ' ' + sample.data.description + ' ' + sample.data.targetKeyword + ' ' + sample.data.niche) | lower }}">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">{{ sample.data.niche }}</span>
+            <span class="pill">{{ sample.data.format or 'SEO Guide' }}</span>
+          </div>
+          <h3><a href="{{ sample.url }}">{{ sample.data.title }}</a></h3>
+          <p>{{ sample.data.description }}</p>
+        </div>
+        <div class="card-meta">
+          <span>{{ sample.data.clientSector }}</span>
+          <span>{{ sample.data.wordCount | formatWords }}</span>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<script>
+  const buttons = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('#samples-grid .sample-card');
+  const searchInput = document.getElementById('sample-search');
+  let activeNiche = 'all';
+
+  function applyFilters() {
+    const q = (searchInput.value || '').trim().toLowerCase();
+    cards.forEach(card => {
+      const matchesNiche = activeNiche === 'all' || card.dataset.niche === activeNiche;
+      const matchesQuery = !q || card.dataset.search.includes(q);
+      card.style.display = (matchesNiche && matchesQuery) ? 'flex' : 'none';
+    });
+  }
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeNiche = btn.dataset.niche;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+</script>

@@ -1,7 +1,7 @@
 ---
 layout: sample.njk
 title: "Will AI Replace Pharmacy Technicians? The Data, The Risks, and The Reality"
-description: "Why AI is replacing pill counting rather than pharmacy technicians—covering BLS growth projections, SynMed automation speed, liability shields, and sterile compounding."
+description: "Why AI is replacing pill counting rather than pharmacy technicians, covering BLS growth projections, SynMed automation speed, liability shields, and sterile compounding."
 niche: "Healthcare"
 format: "Data-Driven Industry Analysis"
 clientSector: "US Healthcare Career Institute"
@@ -24,7 +24,7 @@ featured: false
     <li><strong>Pills vs. People:</strong> AI will replace the "pill counter," not the technician. Your role is shifting from manual labor to technical oversight.</li>
     <li><strong>The Dexterity Gap:</strong> Robots are fast but clumsy. They cannot handle complex inventory, fragile packaging, or the chaotic reality of a physical pharmacy.</li>
     <li><strong>The Human Firewall:</strong> Legally and ethically, a machine cannot be held liable. You are the essential human license required to verify accuracy and prevent lawsuits.</li>
-    <li><strong>Specialize to Earn:</strong> Retail wages have a ceiling. To increase your pay, move into Sterile Compounding (IV) or Hospital Automation where the risk—and the reward—is higher.</li>
+    <li><strong>Specialize to Earn:</strong> Retail wages have a ceiling. To increase your pay, move into Sterile Compounding (IV) or Hospital Automation where the risk, and the reward, is higher.</li>
     <li><strong>Protect the Profit:</strong> A robot fills bottles, but a human ensures patient adherence. Solving insurance issues and medication anxiety makes you a revenue generator, not an expense.</li>
   </ul>
 </div>
@@ -105,7 +105,7 @@ Even [WillRobotsTakeMyJob](https://willrobotstakemyjob.com/pharmacy-technicians#
 
 AI can "hallucinate" (lie). It can invent drug interactions that don't exist or miss ones that do. The law requires a **licensed human** to verify the final dispense.
 
-If a robot makes a mistake, you cannot sue a robot—you sue the pharmacy. The pharmacy needs a human license on the line to act as the insurance policy. You are the "Human Firewall" that prevents the lawsuit.
+If a robot makes a mistake, you cannot sue a robot, you sue the pharmacy. The pharmacy needs a human license on the line to act as the insurance policy. You are the "Human Firewall" that prevents the lawsuit.
 
 #### The Empathy Necessity
 
@@ -156,14 +156,14 @@ To understand your value, you have to understand how your boss gets paid.
 In the modern pharmacy business model, filling a script is only half the battle. If the patient doesn’t pick it up, or if they don’t take it consistently (Adherence), the pharmacy gets punished.
 
 * **The Robot's Limit:** A robot can fill 1,000 prescriptions perfectly. But if those bottles sit in the "Will Call" bin for 14 days and get put back on the shelf, the pharmacy makes **$0**. In fact, they lose money on labor and inventory holding costs.
-* **The "Clawback" Threat:** Pharmacy Benefit Managers (PBMs) use something called **DIR Fees**. If a pharmacy’s adherence scores (Star Ratings) drop below a certain percentage, the PBM "claws back" a massive chunk of the pharmacy's profit—sometimes months later.
+* **The "Clawback" Threat:** Pharmacy Benefit Managers (PBMs) use something called **DIR Fees**. If a pharmacy’s adherence scores (Star Ratings) drop below a certain percentage, the PBM "claws back" a massive chunk of the pharmacy's profit, sometimes months later.
 
 **This is where you save the business.** An AI can send a generic text message: *"Your prescription is ready."* A Human Technician can solve the problem: *"Hey, Mrs. Jones, I saw you haven't picked up your heart meds. Is the copay too high? I can look for a discount card for you."*
 
 * **The Robot** fills the bottle (Commodity Task).
 * **The Technician** ensures the sale happens and protects the Star Rating (Revenue Generation).
 
-If you can master **Adherence Outreach**—knowing how to talk a patient out of medication anxiety or financial struggle—you are no longer an expense. You are the reason the pharmacy remains profitable.
+If you can master **Adherence Outreach**, knowing how to talk a patient out of medication anxiety or financial struggle, you are no longer an expense. You are the reason the pharmacy remains profitable.
 
 ## How to Future-Proof Your Career (Actionable Steps)
 
@@ -209,7 +209,7 @@ The industry is moving to a "Human-in-the-Loop" model. The robot does the work; 
   <details class="faq-item">
     <summary><h3>Does knowing AI/Automation mean a higher salary?</h3></summary>
     <div class="faq-answer">
-      <p>Not automatically in retail. To break the wage ceiling, you must move to High-Risk/High-Complexity environments. Technicians managing IV robots or sterile compounding—where a machine error is fatal—command a "risk premium" that standard retail roles don't offer.</p>
+      <p>Not automatically in retail. To break the wage ceiling, you must move to High-Risk/High-Complexity environments. Technicians managing IV robots or sterile compounding, where a machine error is fatal, command a "risk premium" that standard retail roles don't offer.</p>
     </div>
   </details>
   <details class="faq-item">

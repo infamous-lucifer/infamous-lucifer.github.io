@@ -124,13 +124,13 @@ Your IIMA essay is a reflection of your leadership trajectory, ambition, and pot
 * Read the prompt carefully and take time to understand its underlying intent.
 * Use structured frameworks such as the **4WH rule** (Who, What, When, Where, and How) or **PAS** (Problem, Agitate, and Solution) to frame your narrative.
 * Share genuine experiences that highlight strengths, measurable achievements, and challenges overcome.
-* Reflect alignment with IIMA values—growth mindset, empathy, and clarity of ambition.
+* Reflect alignment with IIMA values, growth mindset, empathy, and clarity of ambition.
 * Respect word limits strictly and proofread thoroughly before submission.
 
 ### Tips for a Strong Application & Interview
 
 * **Align resume and story:** Highlight academic achievements, leadership values, and behavioral strengths consistently across your resume and essays so there are no contradictions.
-* **Present your true self:** Never embellish claims in your application—interview panels probe deeply and quickly spot inconsistencies.
+* **Present your true self:** Never embellish claims in your application, interview panels probe deeply and quickly spot inconsistencies.
 * **Use the SOAR framework:** Practice **SOAR (Situation, Obstacles, Actions, Results)** to answer ethical dilemmas and stress-based behavioral questions concisely.
 * **Master non-verbal presence:** Practice posture, steady eye contact, and calm pacing in front of a mirror, and run timed simulation interviews to eliminate nervousness before campus day.
 

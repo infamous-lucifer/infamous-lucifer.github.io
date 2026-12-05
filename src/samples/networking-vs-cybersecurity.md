@@ -25,11 +25,11 @@ featured: false
     <li><strong>Work environment:</strong> Networking offers a more structured, predictable day, while cybersecurity is an investigative field characterized by high-stakes, reactive situations.</li>
     <li><strong>Salary &amp; growth:</strong> Cybersecurity has a significantly higher starting salary and a much higher long-term earning potential.</li>
     <li><strong>Learning pace:</strong> Networking involves planned learning "sprints" for certifications; cybersecurity requires constant, daily learning to keep up with new threats.</li>
-    <li><strong>Career path:</strong> Networking is a linear "ladder" (e.g., Engineer to Architect), while cybersecurity is a "web" of specializations (e.g., Pen Tester, Analyst).</li>
+    <li><strong>Career path:</strong> Networking is a linear "ladder" (e.g. Engineer to Architect), while cybersecurity is a "web" of specializations (e.g. Pen Tester, Analyst).</li>
   </ul>
 </div>
 
-By 2030, a projected [**39 billion devices**](https://iot-analytics.com/number-connected-iot-devices/) are expected to be connected to the internet—ranging from smartwatches and streaming cameras to cars and even entire factory floors.
+By 2030, a projected [**39 billion devices**](https://iot-analytics.com/number-connected-iot-devices/) are expected to be connected to the internet, ranging from smartwatches and streaming cameras to cars and even entire factory floors.
 
 Behind every single one of those connections, two things are happening: someone is making sure it *works*, and someone is making sure it doesn't *break*.
 
@@ -37,7 +37,7 @@ It's a complex web of technology managed by two critical groups: **networking pr
 
 Both fields are crucial, offer competitive salaries, and feature strong job markets. But which one is actually for you?
 
-While there is no single 'right answer' for everyone, this guide will help you understand where you might fit best—because the choice comes down to personality, pace, and your long-term career interests.
+While there is no single 'right answer' for everyone, this guide will help you understand where you might fit best, because the choice comes down to personality, pace, and your long-term career interests.
 
 ## At a Glance
 
@@ -61,12 +61,12 @@ It's 8:45 AM. You arrive at the office and check the network status. All systems
 
 Your morning:
 
-* You're planning a network upgrade for a new office branch. You're designing the topology—figuring out how many VLANs you need, what bandwidth each department requires, and where to place the core switches.   
+* You're planning a network upgrade for a new office branch. You're designing the topology, figuring out how many VLANs you need, what bandwidth each department requires, and where to place the core switches.   
 * You're configuring redundancy. If one link fails, traffic needs an alternate path. This is *proactive* work. Its structure, logic, and planning.
 
 Inevitably, an issue will arise.
 
-* For example, a user might submit a ticket stating the Wi-Fi is down on the third floor. You pull up your monitoring tools (likely Wireshark or your vendor's dashboard) and start asking questions: Is it the access point? The switch? The router? You trace the problem methodically—checking cables, checking configurations, checking logs.  
+* For example, a user might submit a ticket stating the Wi-Fi is down on the third floor. You pull up your monitoring tools (likely Wireshark or your vendor's dashboard) and start asking questions: Is it the access point? The switch? The router? You trace the problem methodically, checking cables, checking configurations, checking logs.  
 * You find it: Someone accidentally unplugged a network cable. You plug it back in, and the issue is resolved.
 
 You spend the rest of the day optimizing performance metrics, planning next quarter's hardware refresh, and documenting your changes (because good network engineers document *everything*).
@@ -75,12 +75,12 @@ The work environment is generally calm. Structured. Logical. A few surprises, bu
 
 ### A Day as a Cybersecurity Analyst
 
-It's 8:45 AM. You're settling in at your desk facing three monitors. One is your SIEM (Security Information and Event Management)—a comprehensive dashboard that collects alerts from across the company's network.
+It's 8:45 AM. You're settling in at your desk facing three monitors. One is your SIEM (Security Information and Event Management), a comprehensive dashboard that collects alerts from across the company's network.
 
 Your morning:
 
-* You're reviewing overnight logs. Thousands of events. Your job is to separate signal from noise—which alerts are real threats, and which are false alarms? This is *threat hunting*. It's detective work. You're looking for patterns that don't belong.  
-* You run a vulnerability scan on the company's servers. You're looking for weaknesses—outdated software, missing patches, misconfigurations. If attackers can see it, they'll try to exploit it.  
+* You're reviewing overnight logs. Thousands of events. Your job is to separate signal from noise, which alerts are real threats, and which are false alarms? This is *threat hunting*. It's detective work. You're looking for patterns that don't belong.  
+* You run a vulnerability scan on the company's servers. You're looking for weaknesses, outdated software, missing patches, misconfigurations. If attackers can see it, they'll try to exploit it.  
 * You write a report for leadership about last week's phishing campaign. You're educating people on what to watch for.
 
 At any point, the SIEM can signal a critical alert.
@@ -102,16 +102,16 @@ Certifications and skills are how you prove yourself in IT. Both paths have sign
 This path is a ladder. You master one concept, then move to the next rung.
 
 * **Core Skills:**   
-  1. **Routing** — how data finds the best path, using protocols like BGP or OSPF)  
-  2. **VLANS and Switching** — organizing traffic by department or function  
-  3. **Subnetting** — how to organize and divide a network  
-  4. **Cloud networking** — AWS VPCs, Azure Virtual Networks  
-  5. **Network monitoring and troubleshooting** — keeping things running  
+  1. **Routing**, how data finds the best path, using protocols like BGP or OSPF)  
+  2. **VLANS and Switching**, organizing traffic by department or function  
+  3. **Subnetting**, how to organize and divide a network  
+  4. **Cloud networking**, AWS VPCs, Azure Virtual Networks  
+  5. **Network monitoring and troubleshooting**, keeping things running  
 * **The Certification Ladder:** The path is well-defined.  
-  1. **CompTIA Network+ (6–12 months)** — This is the foundational certification for the field.  
-  2. **Cisco CCNA (3–6 months after Network+) —** The most-recognized and respected entry-level cert  
-  3. **CCNP (1–2 years) —** Professional/Advanced  
-  4. **CCIE (2–4 years) —** Expert/Architect level
+  1. **CompTIA Network+ (6–12 months)**, This is the foundational certification for the field.  
+  2. **Cisco CCNA (3–6 months after Network+) , ** The most-recognized and respected entry-level cert  
+  3. **CCNP (1–2 years) , ** Professional/Advanced  
+  4. **CCIE (2–4 years) , ** Expert/Architect level
 
 As you can see, each rung is clearly defined, and you can see the path ahead. Your company may even cover the costs of these certifications.
 
@@ -125,22 +125,22 @@ As you can see, each rung is clearly defined, and you can see the path ahead. Yo
 This path is a web of specializations. After the first step, you have to choose what you want to be.
 
 * **Core Skills:**   
-  1. **Risk analysis** — What's our biggest weakness?  
-  2. **Threat hunting and detection** — spotting anomalies  
-  3. **Incident response** — handling breaches when they happen  
-  4. **Log analysis** — reading the "story" of what happened on the network  
-  5. **Vulnerability assessment** — finding weak spots  
-  6. **Scripting (Python, Bash)** — automating repetitive tasks  
-  7. **Operating system knowledge** — both Linux and Windows, deep  
+  1. **Risk analysis**, What's our biggest weakness?  
+  2. **Threat hunting and detection**, spotting anomalies  
+  3. **Incident response**, handling breaches when they happen  
+  4. **Log analysis**, reading the "story" of what happened on the network  
+  5. **Vulnerability assessment**, finding weak spots  
+  6. **Scripting (Python, Bash)**, automating repetitive tasks  
+  7. **Operating system knowledge**, both Linux and Windows, deep  
 * **The Certifications:**  
-  1. **CompTIA Security+** (3–6 months) — The universal starting point  
+  1. **CompTIA Security+** (3–6 months), The universal starting point  
   2. **From there, professionals typically branch into a specialty:**  
-     * **CySA+ (Certified Security Analyst)** — Defensive focus, threat detection  
-     * **OSCP (Offensive Security Certified Professional)** — Penetration testing, ethical hacking  
-     * **CISSP** — Management and strategy (but requires experience first)  
-     * **CEH (Certified Ethical Hacker)** — Broad hacking knowledge
+     * **CySA+ (Certified Security Analyst)**, Defensive focus, threat detection  
+     * **OSCP (Offensive Security Certified Professional)**, Penetration testing, ethical hacking  
+     * **CISSP**, Management and strategy (but requires experience first)  
+     * **CEH (Certified Ethical Hacker)**, Broad hacking knowledge
 
-The paths diverge based on your interests. There's no single "ladder"— it's more like a career tree.
+The paths diverge based on your interests. There's no single "ladder",  it's more like a career tree.
 
 * **Tools You'll Use:**  
   1. SIEMs: Splunk, QRadar, Microsoft Sentinel  
@@ -158,7 +158,7 @@ Your career progression is very clear if you choose this profession:
 
 #### Help Desk / Desktop Support (0–1 year)
 
-* You're solving user problems—password resets, printer issues, basic connectivity.
+* You're solving user problems, password resets, printer issues, basic connectivity.
 
 #### Network Support Technician (1–2 years)
 
@@ -184,7 +184,7 @@ You climb higher by going deeper. More experience \= more responsibility \= high
 
 ### Cybersecurity
 
-Your path branches. You don't just climb—you specialize.
+Your path branches. You don't just climb, you specialize.
 
 #### Starting Point:
 
@@ -219,9 +219,9 @@ This role is responsible for building and implementing security infrastructure.
 
 #### The Peak:
 
-* If you reach the top of any path, you might become a CISO (Chief Information Security Officer)—the executive responsible for the company's entire security posture.
+* If you reach the top of any path, you might become a CISO (Chief Information Security Officer), the executive responsible for the company's entire security posture.
 
-Advancement here isn't just about going up—it's about going sideways. You're rewarded for finding a specialty that fits your strengths, whether it's technical or managerial. 
+Advancement here isn't just about going up, it's about going sideways. You're rewarded for finding a specialty that fits your strengths, whether it's technical or managerial. 
 
 ## The Market & Money: Job Security and Salary
 
@@ -256,7 +256,7 @@ What this means:
 
 ## The Learning Curve: Continuous or Sprint?
 
-This is where the two paths diverge significantly. It's not just about salary—it's about lifestyle.
+This is where the two paths diverge significantly. It's not just about salary, it's about lifestyle.
 
 ### Networking: Stable, Predictable Learning
 
@@ -357,7 +357,7 @@ There's no "better" path. Only the path that's better *for you*.
 
 The first step is the same for both: Get your CompTIA Network+ or Security+ certification. This takes 3–6 months of focused study. You don't need prior experience. These certifications will give you enough knowledge to see which field actually excites you.
 
-After that, take an entry-level role—help desk, junior SOC analyst, or network support tech—and let your interests guide you.
+After that, take an entry-level role, help desk, junior SOC analyst, or network support tech, and let your interests guide you.
 
 ## Frequently Asked Questions
 

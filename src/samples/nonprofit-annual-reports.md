@@ -21,7 +21,7 @@ featured: true
 <div class="takeaways-box">
   <h3>Key Takeaways</h3>
   <ul>
-    <li><strong>What it is:</strong> A state filing that updates your nonprofit's officers, directors, and addresses—completely separate from IRS Form 990.</li>
+    <li><strong>What it is:</strong> A state filing that updates your nonprofit's officers, directors, and addresses, completely separate from IRS Form 990.</li>
     <li><strong>Rules vary by state:</strong> Due dates, fees, and filing frequency differ across states; some states don't require a regular corporate report at all.</li>
     <li><strong>Consequences of missing it:</strong> Late fees, loss of good standing, and eventually administrative dissolution.</li>
     <li><strong>Nonprofit fee tiers:</strong> Nonprofit fees are often lower than for-profit fees, so always check the nonprofit rules for your state rather than general business figures.</li>

@@ -1,7 +1,7 @@
 ---
 layout: sample.njk
 title: "2026 Guide to Prevent Brute Force Attacks"
-description: "How automated brute force, password spraying, and credential stuffing work—and how MFA, rate limiting, passphrases, and salted hashing stop them."
+description: "How automated brute force, password spraying, and credential stuffing work, and how MFA, rate limiting, passphrases, and salted hashing stop them."
 niche: "Tech & Careers"
 format: "Cybersecurity Guide"
 clientSector: "US Career & Technical Training Institute"
@@ -21,7 +21,7 @@ featured: false
 <div class="takeaways-box">
   <h3>Key Takeaways: The 2026 Threat Landscape</h3>
   <ul>
-    <li><strong>What a brute force attack is:</strong> Not sophisticated hacking, but automated math—software tests millions of combinations per second until the door opens.</li>
+    <li><strong>What a brute force attack is:</strong> Not sophisticated hacking, but automated math, software tests millions of combinations per second until the door opens.</li>
     <li><strong>Why it persists:</strong> Cheap cloud GPUs allow billions of guesses for pennies, driving 37% of basic web application attacks.</li>
     <li><strong>The tactics:</strong> Attackers have shifted to <em>Password Spraying</em> (one password vs. many accounts) and <em>Credential Stuffing</em> (reusing stolen data).</li>
     <li><strong>The #1 defense:</strong> MFA blocks 99%+ of automated attempts. Even if credentials are compromised, the attack fails without the second factor.</li>
@@ -29,7 +29,7 @@ featured: false
   </ul>
 </div>
 
-If someone wanted to get into your house, they could spend weeks picking the lock—or they could just kick the door down.
+If someone wanted to get into your house, they could spend weeks picking the lock, or they could just kick the door down.
 
 In cybersecurity, a **brute force attack** is that kick. It’s a relentless, automated process where software tries millions of password combinations until your "door" gives way.
 
@@ -39,7 +39,7 @@ This isn't a rare occurrence; brute force is the weapon of choice in [37%](https
 
 A brute force attack isn't a hacker typing furiously on a keyboard; it is a mathematical engine running on autopilot.
 
-Attackers use automated scripts that cycle through billions of combinations—starting from `a`, moving to `aa`, and eventually testing `P@ssword1`—at speeds that no human could match. While a human might guess three passwords a minute, modern brute force tools, powered by Graphics Processing Units (GPUs), can test **millions of combinations per second**.
+Attackers use automated scripts that cycle through billions of combinations, starting from `a`, moving to `aa`, and eventually testing `P@ssword1`, at speeds that no human could match. While a human might guess three passwords a minute, modern brute force tools, powered by Graphics Processing Units (GPUs), can test **millions of combinations per second**.
 
 They don't need to be smart; they just need to be fast. They eventually succeed not by outsmarting your encryption, but by exhausting the math until the only option left is your password.
 
@@ -63,7 +63,7 @@ In an age of AI defense and biometrics, brute force should be obsolete. Yet it r
 | **"Smart" Automation** | Old bots just spammed guesses until they were blocked. Modern bots use **AI logic** to pause attacks when they detect a firewall, staying just below the "lockout" radar. |
 | **The MFA Gap** | Multi-Factor Authentication stops [**99.9% of these attacks**](https://www.microsoft.com/en-us/security/blog/2019/08/20/one-simple-action-you-can-take-to-prevent-99-9-percent-of-account-attacks/), yet adoption remains low for small businesses and RDP ports. As long as these "unlocked doors" exist, attackers will keep kicking them. |
 
-These factors prove that the old advice—"just make your password longer"—is fighting a losing battle against modern computing power. To stop these attacks, we need to move beyond complexity and look at architecture.
+These factors prove that the old advice, "just make your password longer", is fighting a losing battle against modern computing power. To stop these attacks, we need to move beyond complexity and look at architecture.
 
 ## Defending Against Brute-Force Password Attacks
 
@@ -73,7 +73,7 @@ Since we cannot slow down the attackers' computers, we must slow down their prog
 
 These controls prevent the attacker from making thousands of guesses in the first place.
 
-* **Rate Limiting & Throttling:** Configure your server to reject requests after a certain threshold (e.g., 5 attempts per minute). This forces the attacker to slow down so much that a brute force attack becomes mathematically impossible to finish.
+* **Rate Limiting & Throttling:** Configure your server to reject requests after a certain threshold (e.g. 5 attempts per minute). This forces the attacker to slow down so much that a brute force attack becomes mathematically impossible to finish.
 * **Account Lockout Policies:** Temporarily lock an account after 3–5 failed attempts. *Note: Be careful with this, as attackers can use it to "Denial of Service" your actual users by intentionally locking them out.*
 * **MFA:** As noted earlier, Multi-Factor Authentication renders 99.9% of password guesses useless. Even if they guess the word, they don't have the second factor.
 * **CAPTCHA Challenges:** If the system detects high-speed guessing, trigger a CAPTCHA. Bots struggle to solve automated challenges, acting as a speed bump that breaks the loop.
@@ -84,17 +84,17 @@ These ensure that if an attacker does get one guess, it doesn't work.
 
 * **Length > Complexity:** Modern GPUs crack short, complex passwords (`P@ss1`) instantly. They struggle with long, simple phrases (`CorrectHorseBatteryStaple`). Encourage passphrases over passwords.
 * **Kill the Rotation Policy:** **Stop forcing users to change passwords every 90 days.** This outdated practice leads to users choosing predictable patterns (`Winter2025`, `Spring2025`). Only force a reset if a breach is suspected.
-* **The Password Manager Mandate:** No human can remember 100 unique, strong passwords. A password manager is no longer a "nice to have"—it is a security requirement.
+* **The Password Manager Mandate:** No human can remember 100 unique, strong passwords. A password manager is no longer a "nice to have", it is a security requirement.
 
 ### 3. Advanced Defense Protocols
 
 While password policies and lockouts operate at the user interface level, effective security requires robust backend controls to identify and neutralize threats that bypass initial screenings.
 
-* **Behavioral Analytics and Anomaly Detection:** Modern security systems utilize machine learning to establish a baseline of normal user behavior—including typing cadence, geolocation, and access times. This allows the system to flag and block login attempts that match technical credentials but deviate from established human patterns.
+* **Behavioral Analytics and Anomaly Detection:** Modern security systems utilize machine learning to establish a baseline of normal user behavior, including typing cadence, geolocation, and access times. This allows the system to flag and block login attempts that match technical credentials but deviate from established human patterns.
 * **Cryptographic Protection: Hashing and Salting:** To mitigate the impact of a potential database breach, passwords should never be stored in plain text.
   * **Hashing:** Converts the password into a fixed-length string of characters that cannot be easily reversed.
   * **Salting:** Appends random data to the input before hashing, ensuring that identical passwords produce unique hashes.
-* **Honeypots (The Trap):** Create a fake admin account (e.g., `admin_root`) with a weak password. Real users know not to touch it, but bots will swarm it. Any IP address that tries to log into this "honeypot" is instantly flagged as malicious and blocked from the entire network.
+* **Honeypots (The Trap):** Create a fake admin account (e.g. `admin_root`) with a weak password. Real users know not to touch it, but bots will swarm it. Any IP address that tries to log into this "honeypot" is instantly flagged as malicious and blocked from the entire network.
 
 <div class="takeaways-box">
   <h3>Common Brute Force Automation Tools</h3>
@@ -107,12 +107,12 @@ While password policies and lockouts operate at the user interface level, effect
 
 ### Real-World Case Studies: The Cost of Weak Credentials
 
-Statistical trends paint a worrying picture: U.S. federal agencies reported 32,211 cybersecurity incidents in 2023 alone—a [**9.9%**](https://www.theregister.com/2024/06/12/white_house_report/) jump from the previous year.
+Statistical trends paint a worrying picture: U.S. federal agencies reported 32,211 cybersecurity incidents in 2023 alone, a [**9.9%**](https://www.theregister.com/2024/06/12/white_house_report/) jump from the previous year.
 
 While these numbers show the *scale* of the problem, the *impact* is best understood through specific incidents where a simple brute force or credential attack caused systemic failure:
 
 * **The RDP Surge (COVID-19 Pandemic Era):** As the world shifted to remote work, attackers launched a massive wave of brute force campaigns targeting Microsoft’s [Remote Desktop Protocol (RDP)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9755115/). By scanning for open ports and hammering weak employee passwords, criminals gained access to corporate networks, establishing RDP as a top vector for ransomware deployment.
-* **State-Sponsored Campaigns (CISA Advisory AA24-290A):** In late 2024, [CISA](https://www.cisa.gov/) and the [FBI](https://www.fbi.gov/investigate) issued a joint warning regarding [Iranian cyber actors targeting U.S. critical infrastructure](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-290a) (including Energy and Healthcare). Their **primary tactic was password spraying**—a targeted form of brute force. Once these actors guessed valid credentials, they sold the access to other criminals, proving that a single weak password can turn an organization into a commodity.
+* **State-Sponsored Campaigns (CISA Advisory AA24-290A):** In late 2024, [CISA](https://www.cisa.gov/) and the [FBI](https://www.fbi.gov/investigate) issued a joint warning regarding [Iranian cyber actors targeting U.S. critical infrastructure](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-290a) (including Energy and Healthcare). Their **primary tactic was password spraying**, a targeted form of brute force. Once these actors guessed valid credentials, they sold the access to other criminals, proving that a single weak password can turn an organization into a commodity.
 * **Dell (The "Rate Limiting" Failure, 2024):** In May 2024, attackers accessed [**49 million customer records**](https://salt.security/blog/dell-breach-review) (including names and physical addresses) not by stealing a password, but by brute-forcing the "Service Tags" on Dell's online portal. The attacker sent **5,000 requests per minute** for three weeks. Because the portal lacked proper rate limiting (a speed limit for guesses), the attack went completely undetected until the data was already gone.
 
 ## Conclusion: The Stakes Have Changed

@@ -17,7 +17,7 @@ featured: true
 <div class="takeaways-box">
   <h3>Key Takeaways</h3>
   <ul>
-    <li><strong>Seals roof joints:</strong> Flashing waterproofs every break in the roofline—including chimneys, valleys, and walls—where shingles cannot lay flat.</li>
+    <li><strong>Seals roof joints:</strong> Flashing waterproofs every break in the roofline, including chimneys, valleys, and walls, where shingles cannot lay flat.</li>
     <li><strong>Does not prevent ice dams:</strong> Attic heat loss causes ice dams; properly layered flashing and membranes simply prevent backed-up water from leaking inside.</li>
     <li><strong>Chimneys need three-part protection:</strong> Wide chimneys require step flashing, masonry counterflashing, and a peaked cricket to divert uphill snow piles.</li>
     <li><strong>Exceeds code on Utah benches:</strong> Utah code mandates a 24-inch ice barrier past the wall line, but heavy bench snowpacks often require wider coverage.</li>
@@ -112,7 +112,7 @@ This is also why an insurer or a roofer usually treats ice damming and flashing 
 
 Utah has adopted the International Residential Code (IRC), which mandates specific protections against winter water backup:
 
-* **Mandatory ice barrier:** Requires an ice barrier—a self-adhering, waterproof membrane commonly called ice-and-water shield—at the eaves of homes in areas with a history of ice damming.  
+* **Mandatory ice barrier:** Requires an ice barrier, a self-adhering, waterproof membrane commonly called ice-and-water shield, at the eaves of homes in areas with a history of ice damming.  
 * **Minimum run requirement:** The [International Residential Code](https://codes.iccsafe.org/s/IRC2021P2/part-iii-building-planning-and-construction/IRC2021P2-Pt03-Ch09-SecR905.1.2) specifies that the membrane must run from the edge of the roof to at least 24 inches inside the exterior wall line.
 
 In practice, that 24-inch minimum is often not enough on a bench home that holds snow for weeks at a time.

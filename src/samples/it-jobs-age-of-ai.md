@@ -1,7 +1,7 @@
 ---
 layout: sample.njk
 title: "Future-Proof Entry-Level IT Jobs in the Age of AI: What’s Real, What’s Not"
-description: "Why 'future-proof' is shifting to 'future-resilient' in entry-level IT—and which cybersecurity, cloud, and support paths hold up."
+description: "Why 'future-proof' is shifting to 'future-resilient' in entry-level IT, and which cybersecurity, cloud, and support paths hold up."
 niche: "Tech & Careers"
 format: "Long-Form Pillar Blog"
 clientSector: "US Career & Technical Training Institute"
@@ -21,7 +21,7 @@ featured: true
 <div class="takeaways-box">
   <h3>Key Takeaways</h3>
   <ul>
-    <li><strong>"Future-Proof" is a myth:</strong> No job is 100% safe from AI. The new goal is to be "future-resilient"—finding a role where a human using AI is more valuable than the AI alone.</li>
+    <li><strong>"Future-Proof" is a myth:</strong> No job is 100% safe from AI. The new goal is to be "future-resilient", finding a role where a human using AI is more valuable than the AI alone.</li>
     <li><strong>The IT market is splitting:</strong> AI is "culling" simple, repetitive jobs (like basic coding and user support) while causing an "explosion" in demand for complex, strategic jobs (like cybersecurity and cloud).</li>
     <li><strong>Your best bets are the "explosion" fields:</strong> Cybersecurity and Cloud Engineering are the most resilient entry-level paths because they directly support or manage the new AI-driven world.</li>
     <li><strong>Other jobs are now high-risk:</strong> IT Support is a "gateway," not a career (plan to pivot after 1–2 years), and Software Developer is now a "gauntlet" where you must master AI tools just to compete.</li>
@@ -34,7 +34,7 @@ Any job that involves a computer, data, language, or strategy will be affected. 
 
 But this universal impact isn't automatically bad news. In many roles, AI is becoming a powerful tool that can augment your abilities, changing *how* the job is done rather than eliminating it entirely.
 
-The reality is that AI is getting great at automating the boring, repetitive parts of IT—basic coding, simple troubleshooting, sorting junk data. This is bad news for people who only want to do those simple tasks, but it's *fantastic* news for beginners who are willing to learn. It means you get to skip the grunt work and focus on the more interesting parts of the job—strategy, problem-solving, and security—much faster.
+The reality is that AI is getting great at automating the boring, repetitive parts of IT, basic coding, simple troubleshooting, sorting junk data. This is bad news for people who only want to do those simple tasks, but it's *fantastic* news for beginners who are willing to learn. It means you get to skip the grunt work and focus on the more interesting parts of the job, strategy, problem-solving, and security, much faster.
 
 The real question isn't "Will AI affect this job?" but "How will AI affect this job, and can I use it to my advantage?"
 
@@ -178,7 +178,7 @@ Pick a path, start learning the fundamentals *and* the AI tools relevant to that
     <summary><h3>I'm overwhelmed. What is the one single thing I should do first?</h3></summary>
     <div class="faq-answer">
       <p>Pick <em>one</em> path and get the foundational certification for it.</p>
-      <p>If you are totally lost and don't know which path to pick, start with the <strong>AWS Certified Cloud Practitioner</strong>. It's the most general-purpose certification—the entire modern tech world (including AI and security systems) is built on the cloud, and studying for this cert gives you a clear overview of the whole landscape.</p>
+      <p>If you are totally lost and don't know which path to pick, start with the <strong>AWS Certified Cloud Practitioner</strong>. It's the most general-purpose certification, the entire modern tech world (including AI and security systems) is built on the cloud, and studying for this cert gives you a clear overview of the whole landscape.</p>
     </div>
   </details>
   <details class="faq-item">

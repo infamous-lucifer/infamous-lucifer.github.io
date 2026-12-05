@@ -19,7 +19,7 @@ featured: false
   <ul>
     <li><strong>Start with room mood, not bottle style:</strong> Match bright citrus and botanicals to kitchens and home offices, soft florals to bedrooms, and warm amber or woods to living rooms.</li>
     <li><strong>Size the diffuser to the floor area:</strong> A 100–200 ml vessel suits 5–10 m² cloakrooms, while 1,000–2,200 ml diffusers or dual setups are needed for 25–50+ m² open-plan spaces.</li>
-    <li><strong>Layer with an anchor scent:</strong> Use one gentle, adaptable note—such as white amber, cashmere, or fresh linen—in hallways to connect distinct room fragrances without clashing.</li>
+    <li><strong>Layer with an anchor scent:</strong> Use one gentle, adaptable note, such as white amber, cashmere, or fresh linen, in hallways to connect distinct room fragrances without clashing.</li>
     <li><strong>Protect throw and longevity:</strong> Keep diffusers away from radiators, direct sunlight, and strong draughts, and flip reeds over a paper towel every one to two weeks.</li>
   </ul>
 </div>
@@ -129,7 +129,7 @@ Placing a diffuser next to an open window or air vent may cause the fragrance to
 
 #### Style your diffuser with your décor
 
-A diffuser should look at home in its surroundings. Place it alongside a tray, vase, books or other decorative accessories to create a considered display—for example, a sculptural ceramic or stone-collared vessel on a marble countertop or console table.
+A diffuser should look at home in its surroundings. Place it alongside a tray, vase, books or other decorative accessories to create a considered display, for example, a sculptural ceramic or stone-collared vessel on a marble countertop or console table.
 
 ## Step 5: Use Different Scents Around Your Home
 

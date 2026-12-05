@@ -23,7 +23,7 @@ featured: false
   <ul>
     <li><strong>It’s not just dryness:</strong> That dull, rough texture is usually a buildup of dead cells and sebum, not just a lack of moisture.</li>
     <li><strong>Chemical &gt; physical:</strong> For most skin types, chemical exfoliants (AHAs like Glycolic or BHAs like Salicylic) are safer and more effective than harsh walnut scrubs.</li>
-    <li><strong>The golden rule:</strong> Exfoliating reveals fresh, delicate skin—if you skip Sunscreen (SPF 50) afterward, you can cause more damage than you fixed.</li>
+    <li><strong>The golden rule:</strong> Exfoliating reveals fresh, delicate skin, if you skip Sunscreen (SPF 50) afterward, you can cause more damage than you fixed.</li>
     <li><strong>Consistency wins:</strong> You cannot scrub your way to glass skin in one day; real results appear after one full skin cycle (~28 days).</li>
     <li><strong>Traditional remedies work:</strong> Gentle, evidence-backed kitchen combinations like Besan + Curd offer mild physical texture plus natural lactic acid.</li>
   </ul>
@@ -35,21 +35,21 @@ We have news for you: That isn't just "dry skin." That is **dead skin**.
 
 It is the number one culprit behind dullness, clogged pores, and that frustrating uneven texture. But here is the good news: beneath that tired, rough layer is fresh, "glass skin" waiting to be revealed. You just need to help it surface safely.
 
-In this guide, we aren't just going to tell you to "scrub your face." We are going to teach you the science of shedding that layer, the street-smart ways to avoid ruining your skin barrier (backed by real community wisdom), and the best methods—from high-tech acids to grandma’s kitchen secrets—to get your glow back.
+In this guide, we aren't just going to tell you to "scrub your face." We are going to teach you the science of shedding that layer, the street-smart ways to avoid ruining your skin barrier (backed by real community wisdom), and the best methods, from high-tech acids to grandma’s kitchen secrets, to get your glow back.
 
 Let’s hit the refresh button on your face.
 
 ## 1. What Are Dead Skin Cells? (And Why Do We Have Them?)
 Before we start scrubbing, we need to understand what we are dealing with. Your skin is a self-renewing machine. The scientific term for this natural exfoliation process is **desquamation**.
 
-Deep in the lower layers of your epidermis, new skin cells are born. Over a cycle of about 28 to 30 days, these cells travel up to the surface. By the time they reach the top, they are dead, flattened, and hardened. They are supposed to fall off naturally—like dust in the wind.
+Deep in the lower layers of your epidermis, new skin cells are born. Over a cycle of about 28 to 30 days, these cells travel up to the surface. By the time they reach the top, they are dead, flattened, and hardened. They are supposed to fall off naturally, like dust in the wind.
 
 According to [dermatological research](https://www.skincancer.org/blog/10-surprising-things-about-your-skin/#:~:text=2.%20Your%20skin%20sheds%2030%2C000%20skin%20cells%20a%20minute), your body sheds nearly **30,000 to 40,000 skin cells every minute**. That is almost 50 million cells a day! Usually, you don't notice this happening. It’s invisible. But when this process hits a roadblock, that invisible dust turns into a visible problem.
 
 ## 2. Why Does Dead Skin Accumulate?
 If our skin sheds naturally, why do we need to intervene? Why doesn't it just fall off?
 
-Ideally, it should. But in the real world—and especially in our Indian environment—several factors act like "glue," sticking those dead cells to your face.
+Ideally, it should. But in the real world, and especially in our Indian environment, several factors act like "glue," sticking those dead cells to your face.
 
 * **The Ageing Factor:** Babies have soft, glowing skin because their [cell turnover rate](https://www.westlakedermatology.com/blog/skin-cell-turnover/) is incredibly fast (around 14 days). As we age, this cycle slows down. By your 20s and 30s, it can take 28-40 days. By your 50s, it can take up to 80 days. The longer those dead cells sit there, the duller you look.
 
@@ -103,7 +103,7 @@ Don't let the word "chemical" scare you. These are often safer than scrubs becau
 **Best for:** Very sensitive skin. Enzymes (like Papain from papaya or Bromelain from pineapple) work like Pac-Man, eating only the dead cells and leaving the live ones alone. They are much gentler than acids.
 
 ## 6. Method 2: Physical Exfoliation (The Manual Way)
-This is what most of us grew up with—the satisfying "scrub." But you need to be careful.
+This is what most of us grew up with, the satisfying "scrub." But you need to be careful.
 
 ### The "Walnut Scrub" Danger
 For years, jagged [walnut shell scrubs](https://indianexpress.com/article/lifestyle/life-style/walnut-face-scrub-skin-care-kylie-skin-controversy-6191240/) were popular. **Avoid these.** Under a microscope, walnut shells look like broken glass. They cause "micro-tears" in your skin, which lets bacteria in and moisture out.
@@ -119,7 +119,7 @@ For years, jagged [walnut shell scrubs](https://indianexpress.com/article/lifest
 
 > *"I've tried using a korean wash towel but it barely works and my hand does a better job."* 
 
-> **The Lesson:** You don't need to scour your face. Gentle friction often works better—and is much safer—than harsh tools.
+> **The Lesson:** You don't need to scour your face. Gentle friction often works better, and is much safer, than harsh tools.
 
 ## 7. Method 3: Indian Home Remedies (DIY)
 If you aren't ready to buy a bottle of acid, look in your kitchen. Indian heritage is full of "Ubtan" wisdom that actually has scientific backing.
@@ -204,7 +204,7 @@ When you exfoliate, you are thinning the *Stratum Corneum* (the outermost protec
 ## Conclusion: Consistency Over Intensity
 Getting rid of dead skin isn't about scrubbing your face raw once a month. It's about a gentle, consistent routine that respects your skin's natural rhythm.
 
-Start slow. Listen to your skin. If it stings, stop. If it glows, keep going. By incorporating these methods into your weekly routine, you won't just be removing dead cells—you'll be revealing the confident, radiant you that’s been hiding underneath all along.
+Start slow. Listen to your skin. If it stings, stop. If it glows, keep going. By incorporating these methods into your weekly routine, you won't just be removing dead cells, you'll be revealing the confident, radiant you that’s been hiding underneath all along.
 
 ## Frequently Asked Questions
 
@@ -218,7 +218,7 @@ Start slow. Listen to your skin. If it stings, stop. If it glows, keep going. By
   <details class="faq-item">
     <summary><h3>How can I remove dead skin from my face naturally?</h3></summary>
     <div class="faq-answer">
-      <p>Besan (Gram Flour) mixed with Curd is one of the best natural methods—it combines fine physical texture with natural lactic acid.</p>
+      <p>Besan (Gram Flour) mixed with Curd is one of the best natural methods, it combines fine physical texture with natural lactic acid.</p>
     </div>
   </details>
   <details class="faq-item">
@@ -230,7 +230,7 @@ Start slow. Listen to your skin. If it stings, stop. If it glows, keep going. By
   <details class="faq-item">
     <summary><h3>How to get 100% clear skin in 5 days?</h3></summary>
     <div class="faq-answer">
-      <p>You can't rush a full skin cycle. Skin renews over roughly 28 days—while exfoliation gives an instant brightness boost, lasting clarity comes from consistent care over 4–6 weeks.</p>
+      <p>You can't rush a full skin cycle. Skin renews over roughly 28 days, while exfoliation gives an instant brightness boost, lasting clarity comes from consistent care over 4–6 weeks.</p>
     </div>
   </details>
   <details class="faq-item">

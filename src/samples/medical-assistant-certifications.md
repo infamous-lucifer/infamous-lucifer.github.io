@@ -30,7 +30,7 @@ featured: true
 
 If you are looking to enter the healthcare field quickly, becoming a Medical Assistant (MA) is one of the most strategic moves you can make. As the backbone of the modern clinic, MAs bridge the vital gap between hands-on patient care and administrative efficiency.
 
-But as you research this path, you’ll likely encounter an alphabet soup of acronyms: **CMA, RMA, CCMA, PMAC, and COA.** Which one do you actually need—and is certification even necessary?
+But as you research this path, you’ll likely encounter an alphabet soup of acronyms: **CMA, RMA, CCMA, PMAC, and COA.** Which one do you actually need, and is certification even necessary?
 
 The short answer is **yes**. While not legally required in every state, certification is effectively your golden ticket to the industry. In fact, the [National Healthcareer Association's 2025 Industry Outlook reports](https://info.nhanow.com/learning-leading-blog/nhas-industry-outlook-2025-the-latest-trends-in-allied-health-professions) that **70% of employers** require candidates to have a nationally recognized credential over those without one.
 
@@ -181,13 +181,13 @@ But what does that actually mean for your bank account?
   <figcaption>Certified MAs (CMA, RMA, CCMA) earn an average $2,500+ annual pay bump over uncertified peers.</figcaption>
 </figure>
 
-As a baseline, the BLS reports that the median annual wage for a medical assistant is currently \$45,690. However, this number fluctuates wildly depending on your location, your specialty, and—most importantly—your certification status.
+As a baseline, the BLS reports that the median annual wage for a medical assistant is currently \$45,690. However, this number fluctuates wildly depending on your location, your specialty, and, most importantly, your certification status.
 
-Employers are willing to pay a premium for a turnkey employee. According to the [AAMA’s 2025 Compensation Report](https://www.aama-ntl.org/docs/default-source/about/2025-c-b-report-final.pdf?sfvrsn=dfd917e7_1), medical assistants with an active CMA, RMA, or CCMA credential earn more—a built-in pay bump of nearly **\$2,500** over their uncertified counterparts.
+Employers are willing to pay a premium for a turnkey employee. According to the [AAMA’s 2025 Compensation Report](https://www.aama-ntl.org/docs/default-source/about/2025-c-b-report-final.pdf?sfvrsn=dfd917e7_1), medical assistants with an active CMA, RMA, or CCMA credential earn more, a built-in pay bump of nearly **\$2,500** over their uncertified counterparts.
 
 ### **Career Advancement (MA to LPN, Healthcare Administration)**
 
-For most ambitious professionals, medical assisting is not the final stop—it is the launchpad. Once you have a few years of clinical or administrative experience under your belt, your certification acts as a prerequisite for higher-paying, specialized roles.
+For most ambitious professionals, medical assisting is not the final stop, it is the launchpad. Once you have a few years of clinical or administrative experience under your belt, your certification acts as a prerequisite for higher-paying, specialized roles.
 
 Here are the most common ways a certified MA scales their career:
 
@@ -238,7 +238,7 @@ By earning the credential you qualify for now, you move from studying to actuall
   <details class="faq-item">
     <summary><h3>Are there union or labor protections for certified medical assistants?</h3></summary>
     <div class="faq-answer">
-      <p>Depends on the employer and state. While small private clinics are rarely unionized, MAs in large hospitals or state facilities may be covered by healthcare unions (e.g., SEIU Healthcare) for better pay, ratios, and safer conditions.</p>
+      <p>Depends on the employer and state. While small private clinics are rarely unionized, MAs in large hospitals or state facilities may be covered by healthcare unions (e.g. SEIU Healthcare) for better pay, ratios, and safer conditions.</p>
     </div>
   </details>
   <details class="faq-item">

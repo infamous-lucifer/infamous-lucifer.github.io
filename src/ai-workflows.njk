@@ -149,14 +149,15 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
       <h2>2. Make.com No-Code Automation Pipelines</h2>
     </div>
     <p class="section-desc">
-      Production Make.com scenarios built to automate SEO/GEO content ops and inbound lead qualification using webhooks, conditional filters, structured JSON outputs, routers, and Google Workspace write-backs. Click any canvas to view full size.
+      Production Make.com scenarios built to automate SEO/GEO content ops, live webpage auditing, and inbound lead qualification using webhooks, HTTP scraping, conditional filters, structured JSON outputs, routers, and Google Workspace write-backs.
     </p>
 
-    <div class="video-grid">
+    <div class="make-grid">
       <article class="sample-card video-card">
-        <a href="/images/make-seo-brief-pipeline.png" target="_blank" rel="noopener" class="workflow-shot-link" aria-label="Open full-size Make.com SEO Brief Pipeline screenshot">
+        <div class="workflow-shot-wrap" data-preview-src="/images/make-seo-brief-pipeline.png" data-preview-title="Make Build 01: Automated SEO &amp; GEO Brief Pipeline">
           <img src="/images/make-seo-brief-pipeline.png" alt="Make.com 4-module SEO and GEO brief automation connecting Google Sheets, an Only Pending filter, Google Gemini AI, Google Docs, and status write-back" class="workflow-shot">
-        </a>
+          <button type="button" class="preview-btn" data-preview-src="/images/make-seo-brief-pipeline.png" data-preview-title="Make Build 01: Automated SEO &amp; GEO Brief Pipeline" aria-label="Full screen preview of Automated SEO and GEO Brief Pipeline">Full Screen</button>
+        </div>
         <div class="video-body">
           <div>
             <div class="pill-row">
@@ -174,9 +175,10 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
       </article>
 
       <article class="sample-card video-card">
-        <a href="/images/make-lead-router-pipeline.png" target="_blank" rel="noopener" class="workflow-shot-link" aria-label="Open full-size Make.com Lead Qualification Router screenshot">
+        <div class="workflow-shot-wrap" data-preview-src="/images/make-lead-router-pipeline.png" data-preview-title="Make Build 02: AI Lead Qualification &amp; Routing Mini-CRM">
           <img src="/images/make-lead-router-pipeline.png" alt="Make.com Lead Qualification Router connecting Custom Webhook, Google Gemini AI JSON mode, Parse JSON, Router with Hot Leads Only filter to Gmail draft and Google Sheets, plus Warm or Cold fallback route" class="workflow-shot">
-        </a>
+          <button type="button" class="preview-btn" data-preview-src="/images/make-lead-router-pipeline.png" data-preview-title="Make Build 02: AI Lead Qualification &amp; Routing Mini-CRM" aria-label="Full screen preview of AI Lead Qualification and Routing Mini-CRM">Full Screen</button>
+        </div>
         <div class="video-body">
           <div>
             <div class="pill-row">
@@ -192,9 +194,85 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
           </div>
         </div>
       </article>
+
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/make-live-seo-auditor.png" data-preview-title="Make Build 03: Live Webpage On-Page SEO &amp; GEO Auditor">
+          <img src="/images/make-live-seo-auditor.png" alt="Make.com 7-module Live Webpage SEO and GEO Auditor connecting Google Sheets, Only Pending filter, HTTP GET request, Text parser HTML to text, Google Gemini AI JSON audit, Parse JSON, Google Docs report, and Sheets score write-back" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/make-live-seo-auditor.png" data-preview-title="Make Build 03: Live Webpage On-Page SEO &amp; GEO Auditor" aria-label="Full screen preview of Live Webpage On-Page SEO and GEO Auditor">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Make Build 03</span>
+              <span class="pill">HTTP + Parser + Audit</span>
+            </div>
+            <h3>Live Webpage On-Page SEO &amp; GEO Auditor</h3>
+            <p>Fetches live HTML via HTTP GET from a queued URL, strips markup with Text Parser, runs a structured JSON SEO &amp; GEO audit through Gemini, publishes a formatted Google Doc report, and writes the numeric score and Doc URL back to Google Sheets.</p>
+          </div>
+          <div class="card-meta">
+            <span>7-Module Pipeline</span>
+            <span>Live HTML Scraping</span>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
+
+<div class="lightbox-overlay" id="workflow-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+  <div class="lightbox-shell">
+    <div class="lightbox-bar">
+      <span id="lightbox-title">Workflow Preview</span>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close full screen preview">Close &times;</button>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const overlay = document.getElementById('workflow-lightbox');
+    const imgEl = document.getElementById('lightbox-img');
+    const titleEl = document.getElementById('lightbox-title');
+    const closeBtn = document.getElementById('lightbox-close');
+    if (!overlay || !imgEl || !titleEl || !closeBtn) return;
+
+    function openLightbox(src, title, alt) {
+      imgEl.src = src;
+      imgEl.alt = alt || title;
+      titleEl.textContent = title || 'Workflow Preview';
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+
+    function closeLightbox() {
+      overlay.classList.remove('open');
+      imgEl.src = '';
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-preview-src]').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const src = el.getAttribute('data-preview-src');
+        const title = el.getAttribute('data-preview-title');
+        const img = el.tagName === 'BUTTON' ? el.parentElement.querySelector('img') : el.querySelector('img');
+        openLightbox(src, title, img ? img.alt : title);
+      });
+    });
+
+    closeBtn.addEventListener('click', closeLightbox);
+    overlay.addEventListener('click', function (e) {
+      if (e.target === overlay) closeLightbox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && overlay.classList.contains('open')) closeLightbox();
+    });
+  })();
+</script>
 
 <section class="section" id="video-demos">
   <div class="container">

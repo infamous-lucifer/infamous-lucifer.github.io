@@ -143,10 +143,57 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
   </div>
 </section>
 
+<section class="section" id="make-automation">
+  <div class="container">
+    <div class="section-head">
+      <h2>2. Make.com No-Code SEO &amp; GEO Brief Pipeline</h2>
+    </div>
+    <p class="section-desc">
+      A 4-module Make.com scenario that watches a Google Sheets content queue, filters for pending topics, generates a reader-first HTML brief via the Gemini API, creates a formatted Google Doc, and writes the live link and timestamp back to the sheet.
+    </p>
+
+    <div class="diagram-box">
+      <img src="/images/make-seo-brief-pipeline.png" alt="Make.com 4-module SEO and GEO brief automation connecting Google Sheets, an Only Pending filter, Google Gemini AI, Google Docs, and status write-back" style="width:100%; height:auto; border-radius:10px; display:block;">
+    </div>
+
+    <div class="sample-grid">
+      <article class="sample-card">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">Architecture</span>
+            <span class="pill">Make.com + Filter</span>
+          </div>
+          <h3>4-Module Flow with Duplicate Protection</h3>
+          <p>Google Sheets (Watch New Rows) passes through a case-insensitive <code>Only Pending Rows</code> filter into Google Gemini AI (Generate a response), then Google Docs (Create a Document) and Google Sheets (Update a Row) to log the Doc URL, <code>Brief Created</code> status, and formatted timestamp.</p>
+        </div>
+        <div class="card-meta">
+          <span>No-Code Orchestration</span>
+          <span>Sheets + Gemini API + Docs</span>
+        </div>
+      </article>
+
+      <article class="sample-card">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">Prompt Iteration</span>
+            <span class="pill">V1 to V2 QA</span>
+          </div>
+          <h3>Editorial Guardrails Over Raw AI Output</h3>
+          <p>Audited V1 output (flat H2 headings, generic internal link hubs, and unverified tool mentions) and rebuilt V2 with strict system instructions: H1-H3 nesting, Poppins-styled HTML, explicit "What to Skip" fluff guardrails, reader-first flow, and zero fake URLs or em-dashes.</p>
+        </div>
+        <div class="card-meta">
+          <span>Human-in-the-Loop QA</span>
+          <span>Tested on Live Queue</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="video-demos">
   <div class="container">
     <div class="section-head">
-      <h2>2. AI-Directed Video &amp; Product Demos</h2>
+      <h2>3. AI-Directed Video &amp; Product Demos</h2>
     </div>
     <p class="section-desc">
       Faceless demos and animated technical explainers produced by directing Antigravity and Claude with open-source GitHub skill workflows, iterating on pacing, script hooks, and visuals until render-ready.
@@ -191,7 +238,7 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
 <section class="section" id="stack">
   <div class="container">
     <div class="section-head">
-      <h2>3. Tools &amp; Workflow Stack</h2>
+      <h2>4. Tools &amp; Workflow Stack</h2>
     </div>
     <p class="section-desc">
       Daily stack used across agency content operations, automation builds, and creative projects.
@@ -205,10 +252,11 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
           </div>
           <h3>AI Agents &amp; Pipelines</h3>
           <ul class="stack-list">
+            <li>Make.com (Scenarios, Filters &amp; API Workflows)</li>
             <li>Claude (Custom Skills, MCP Connectors, API)</li>
             <li>Antigravity &amp; Open-Source GitHub Skills</li>
             <li>Google Apps Script (Sheets to API to Docs)</li>
-            <li>Gemini &amp; Imagen Asset Workflows</li>
+            <li>Gemini API &amp; Imagen Asset Workflows</li>
           </ul>
         </div>
       </article>

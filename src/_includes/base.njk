@@ -33,6 +33,28 @@
       "jobTitle": {{ site.author.jobTitle | dump | safe }}
     },
     "mainEntityOfPage": {{ (site.url + page.url) | dump | safe }}
+  }{% elif page.url == '/' %}{
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": {{ site.title | dump | safe }},
+    "description": {{ (description or site.description) | dump | safe }},
+    "url": {{ site.url | dump | safe }},
+    "mainEntity": {
+      "@type": "Person",
+      "name": {{ site.author.name | dump | safe }},
+      "jobTitle": {{ site.author.jobTitle | dump | safe }},
+      "url": {{ site.url | dump | safe }},
+      "knowsAbout": [
+        "SEO Content Strategy",
+        "Generative Engine Optimization (GEO)",
+        "Make.com No-Code Automation",
+        "AI Content Operations",
+        "Claude MCP Workflows",
+        "Google Apps Script",
+        "Google Search Console",
+        "Semrush"
+      ]
+    }
   }{% else %}{
     "@context": "https://schema.org",
     "@type": "WebSite",

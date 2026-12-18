@@ -146,10 +146,10 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
 <section class="section" id="make-automation">
   <div class="container">
     <div class="section-head">
-      <h2>2. Make.com No-Code SEO &amp; GEO Brief Pipeline</h2>
+      <h2>2. Make.com No-Code Automation Pipelines</h2>
     </div>
     <p class="section-desc">
-      A 4-module Make.com scenario that watches a Google Sheets content queue, filters for pending topics, generates a reader-first HTML brief via the Gemini API, creates a formatted Google Doc, and writes the live link and timestamp back to the sheet.
+      Production Make.com scenarios built to automate SEO/GEO content ops and inbound lead qualification using webhooks, conditional filters, structured JSON outputs, routers, and Google Workspace write-backs.
     </p>
 
     <div class="diagram-box">
@@ -160,32 +160,36 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
       <article class="sample-card">
         <div>
           <div class="pill-row">
-            <span class="pill accent">Architecture</span>
-            <span class="pill">Make.com + Filter</span>
+            <span class="pill accent">Make Build 01</span>
+            <span class="pill">Sheets + Filter + Docs</span>
           </div>
-          <h3>4-Module Flow with Duplicate Protection</h3>
-          <p>Google Sheets (Watch New Rows) passes through a case-insensitive <code>Only Pending Rows</code> filter into Google Gemini AI (Generate a response), then Google Docs (Create a Document) and Google Sheets (Update a Row) to log the Doc URL, <code>Brief Created</code> status, and formatted timestamp.</p>
+          <h3>Automated SEO &amp; GEO Brief Pipeline</h3>
+          <p>Google Sheets (Watch New Rows) passes through a case-insensitive <code>Only Pending Rows</code> filter into Google Gemini AI (Generate a response), then Google Docs (Create a Document) and Google Sheets (Update a Row) to log the Doc URL, <code>Brief Created</code> status, and timestamp.</p>
         </div>
         <div class="card-meta">
-          <span>No-Code Orchestration</span>
-          <span>Sheets + Gemini API + Docs</span>
+          <span>V1 to V2 Prompt QA</span>
+          <span>H1-H3 + Poppins HTML</span>
         </div>
       </article>
 
       <article class="sample-card">
         <div>
           <div class="pill-row">
-            <span class="pill accent">Prompt Iteration</span>
-            <span class="pill">V1 to V2 QA</span>
+            <span class="pill accent">Make Build 02</span>
+            <span class="pill">Webhook + JSON + Router</span>
           </div>
-          <h3>Editorial Guardrails Over Raw AI Output</h3>
-          <p>Audited V1 output (flat H2 headings, generic internal link hubs, and unverified tool mentions) and rebuilt V2 with strict system instructions: H1-H3 nesting, Poppins-styled HTML, explicit "What to Skip" fluff guardrails, reader-first flow, and zero fake URLs or em-dashes.</p>
+          <h3>AI Lead Qualification &amp; Routing Mini-CRM</h3>
+          <p>An instant Custom Webhook captures inbound leads, sends them to Gemini in strict <code>application/json</code> mode, parses structured fields (<code>tier</code>, <code>score</code>, <code>reason</code>, <code>reply_draft</code>) via Parse JSON, and splits through a Router: Hot leads create a Gmail draft + CRM row, while Warm/Cold leads route to a Fallback nurture queue.</p>
         </div>
         <div class="card-meta">
-          <span>Human-in-the-Loop QA</span>
-          <span>Tested on Live Queue</span>
+          <span>Instant Event Trigger</span>
+          <span>Human-in-the-Loop Drafts</span>
         </div>
       </article>
+    </div>
+
+    <div class="diagram-box" style="margin-top: 24px;">
+      <img src="/images/make-lead-router-pipeline.png" alt="Make.com Lead Qualification Router connecting Custom Webhook, Google Gemini AI JSON mode, Parse JSON, Router with Hot Leads Only filter to Gmail draft and Google Sheets, plus Warm or Cold fallback route" style="width:100%; height:auto; border-radius:10px; display:block;">
     </div>
   </div>
 </section>

@@ -236,6 +236,27 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
           </div>
         </div>
       </article>
+
+      <article class="sample-card video-card make-card-wide">
+        <div class="workflow-shot-wrap" data-preview-src="/images/make-editorial-qa-pipeline.png" data-preview-title="Make Build 05: Two-Pass AI Writer &amp; Editorial QA Loop (with Error Handler)">
+          <img src="/images/make-editorial-qa-pipeline.png" alt="Make.com Two-Pass AI Writer and Editorial QA Loop with dotted Error Handler branch to Google Sheets, two chained Gemini AI calls, Parse JSON, Router splitting QA Passed drafts to Google Docs and Ready to Publish status vs Fallback Needs Revision" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/make-editorial-qa-pipeline.png" data-preview-title="Make Build 05: Two-Pass AI Writer &amp; Editorial QA Loop (with Error Handler)" aria-label="Full screen preview of Two-Pass AI Writer and Editorial QA Loop">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Make Build 05</span>
+              <span class="pill">Two-Pass AI + Error Handler + Router</span>
+            </div>
+            <h3>Two-Pass AI Writer &amp; Editorial QA Loop (with Error Handler)</h3>
+            <p>Chains a Writer Agent (Pass 1) into a strict Managing Editor QA Agent (Pass 2) in JSON mode to strip em-dashes and AI filler, score drafts out of 100, and route passing articles (80+) to Google Docs and <code>Ready to Publish</code> while sending lower-scoring drafts to a Fallback revision queue. Includes a dedicated Error Handler branch that catches API rate-limit errors (429) and logs retry status directly back to Google Sheets.</p>
+          </div>
+          <div class="card-meta">
+            <span>Multi-Pass Editorial QA</span>
+            <span>429 Error Handling + Fallback Routing</span>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>

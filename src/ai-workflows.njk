@@ -149,47 +149,49 @@ description: AI-assisted SEO research pipelines, Google Apps Script automation, 
       <h2>2. Make.com No-Code Automation Pipelines</h2>
     </div>
     <p class="section-desc">
-      Production Make.com scenarios built to automate SEO/GEO content ops and inbound lead qualification using webhooks, conditional filters, structured JSON outputs, routers, and Google Workspace write-backs.
+      Production Make.com scenarios built to automate SEO/GEO content ops and inbound lead qualification using webhooks, conditional filters, structured JSON outputs, routers, and Google Workspace write-backs. Click any canvas to view full size.
     </p>
 
-    <div class="diagram-box">
-      <img src="/images/make-seo-brief-pipeline.png" alt="Make.com 4-module SEO and GEO brief automation connecting Google Sheets, an Only Pending filter, Google Gemini AI, Google Docs, and status write-back" style="width:100%; height:auto; border-radius:10px; display:block;">
-    </div>
-
-    <div class="sample-grid">
-      <article class="sample-card">
-        <div>
-          <div class="pill-row">
-            <span class="pill accent">Make Build 01</span>
-            <span class="pill">Sheets + Filter + Docs</span>
+    <div class="video-grid">
+      <article class="sample-card video-card">
+        <a href="/images/make-seo-brief-pipeline.png" target="_blank" rel="noopener" class="workflow-shot-link" aria-label="Open full-size Make.com SEO Brief Pipeline screenshot">
+          <img src="/images/make-seo-brief-pipeline.png" alt="Make.com 4-module SEO and GEO brief automation connecting Google Sheets, an Only Pending filter, Google Gemini AI, Google Docs, and status write-back" class="workflow-shot">
+        </a>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Make Build 01</span>
+              <span class="pill">Sheets + Filter + Docs</span>
+            </div>
+            <h3>Automated SEO &amp; GEO Brief Pipeline</h3>
+            <p>Google Sheets watches new rows, filters for <code>Pending</code> status, generates a reader-first Poppins HTML brief via the Gemini API, creates a Google Doc, and writes the live link and timestamp back to the sheet.</p>
           </div>
-          <h3>Automated SEO &amp; GEO Brief Pipeline</h3>
-          <p>Google Sheets (Watch New Rows) passes through a case-insensitive <code>Only Pending Rows</code> filter into Google Gemini AI (Generate a response), then Google Docs (Create a Document) and Google Sheets (Update a Row) to log the Doc URL, <code>Brief Created</code> status, and timestamp.</p>
-        </div>
-        <div class="card-meta">
-          <span>V1 to V2 Prompt QA</span>
-          <span>H1-H3 + Poppins HTML</span>
+          <div class="card-meta">
+            <span>V1 to V2 Prompt QA</span>
+            <span>H1-H3 + Anti-AI Rules</span>
+          </div>
         </div>
       </article>
 
-      <article class="sample-card">
-        <div>
-          <div class="pill-row">
-            <span class="pill accent">Make Build 02</span>
-            <span class="pill">Webhook + JSON + Router</span>
+      <article class="sample-card video-card">
+        <a href="/images/make-lead-router-pipeline.png" target="_blank" rel="noopener" class="workflow-shot-link" aria-label="Open full-size Make.com Lead Qualification Router screenshot">
+          <img src="/images/make-lead-router-pipeline.png" alt="Make.com Lead Qualification Router connecting Custom Webhook, Google Gemini AI JSON mode, Parse JSON, Router with Hot Leads Only filter to Gmail draft and Google Sheets, plus Warm or Cold fallback route" class="workflow-shot">
+        </a>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Make Build 02</span>
+              <span class="pill">Webhook + JSON + Router</span>
+            </div>
+            <h3>AI Lead Qualification &amp; Routing Mini-CRM</h3>
+            <p>An instant Custom Webhook captures inbound leads, scores them via Gemini in strict <code>application/json</code> mode, parses fields with Parse JSON, and splits via a Router: Hot leads create a Gmail draft + CRM row, while Warm/Cold leads route to a Fallback nurture queue.</p>
           </div>
-          <h3>AI Lead Qualification &amp; Routing Mini-CRM</h3>
-          <p>An instant Custom Webhook captures inbound leads, sends them to Gemini in strict <code>application/json</code> mode, parses structured fields (<code>tier</code>, <code>score</code>, <code>reason</code>, <code>reply_draft</code>) via Parse JSON, and splits through a Router: Hot leads create a Gmail draft + CRM row, while Warm/Cold leads route to a Fallback nurture queue.</p>
-        </div>
-        <div class="card-meta">
-          <span>Instant Event Trigger</span>
-          <span>Human-in-the-Loop Drafts</span>
+          <div class="card-meta">
+            <span>Instant Event Trigger</span>
+            <span>Human-in-the-Loop Drafts</span>
+          </div>
         </div>
       </article>
-    </div>
-
-    <div class="diagram-box" style="margin-top: 24px;">
-      <img src="/images/make-lead-router-pipeline.png" alt="Make.com Lead Qualification Router connecting Custom Webhook, Google Gemini AI JSON mode, Parse JSON, Router with Hot Leads Only filter to Gmail draft and Google Sheets, plus Warm or Cold fallback route" style="width:100%; height:auto; border-radius:10px; display:block;">
     </div>
   </div>
 </section>

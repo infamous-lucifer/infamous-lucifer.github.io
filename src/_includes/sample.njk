@@ -46,7 +46,7 @@ layout: base.njk
     </header>
 
     <div class="prose">
-      {{ content | safe }}
+      {{ content | stripH1 | safe }}
     </div>
   </div>
 </article>

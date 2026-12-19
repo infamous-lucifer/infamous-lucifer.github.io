@@ -27,6 +27,12 @@ module.exports = function (eleventyConfig) {
     return Number(count).toLocaleString("en-US") + " words";
   });
 
+  // Strip duplicate H1 from sample Markdown body (layout renders the single page H1)
+  eleventyConfig.addFilter("stripH1", function (content) {
+    if (!content) return "";
+    return String(content).replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, "");
+  });
+
   return {
     dir: {
       input: "src",

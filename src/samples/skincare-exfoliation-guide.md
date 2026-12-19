@@ -6,7 +6,7 @@ niche: "Lifestyle & Travel"
 format: "Long-Form Editorial Guide"
 clientSector: "APAC Skincare & Dermatology E-Commerce Brand"
 targetKeyword: "best ways to get rid of dead skin on face"
-metaTitle: "How to Safely Remove Dead Skin on Your Face | Skincare Guide"
+metaTitle: "How to Safely Exfoliate Dead Skin on Face | Guide"
 metaDescription: "Compare chemical exfoliants (AHA, BHA, PHA) and gentle routines to smooth skin texture without damaging your moisture barrier."
 wordCount: 2573
 featured: false

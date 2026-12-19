@@ -6,7 +6,7 @@ niche: "Home Services"
 format: "Technical Homeowner Guide"
 clientSector: "Utah Residential Roofing Contractor"
 targetKeyword: "roof flashing"
-metaTitle: "Stop Roof Flashing, Ice Dam & Chimney Leaks | Homeowner Guide"
+metaTitle: "Roof Flashing, Ice Dams & Chimney Leaks Guide"
 metaDescription: "Learn how roof flashing works, where chimney and valley joints fail, and how ice-and-water barriers prevent winter leak damage."
 wordCount: 2261
 featured: true

@@ -6,7 +6,7 @@ niche: "Education & Career"
 format: "Admissions & Career Guide"
 clientSector: "Executive MBA Admissions Consulting Platform"
 targetKeyword: "IIMA PGPX admission preparation"
-metaTitle: "IIMA PGPX Admission Preparation Guide | Application, Essay & PI"
+metaTitle: "IIMA PGPX Admission Guide | Essay & Interview Prep"
 metaDescription: "Prepare for the IIM Ahmedabad PGPX admission process with eligibility criteria, Round 1 & 2 timelines, essay strategies, and common interview questions."
 wordCount: 1120
 featured: true

@@ -6,7 +6,7 @@ niche: "Healthcare"
 format: "Career & Credential Guide"
 clientSector: "US Healthcare Career Institute"
 targetKeyword: "medical assistant certifications"
-metaTitle: "Medical Assistant Certification Guide: CMA, RMA, CCMA & Growth"
+metaTitle: "Medical Assistant Certifications: CMA, RMA & CCMA"
 metaDescription: "Explore CMA, RMA, and CCMA credentials, specialized add-ons, salary increases, and career advancement paths in healthcare."
 wordCount: 2931
 featured: true

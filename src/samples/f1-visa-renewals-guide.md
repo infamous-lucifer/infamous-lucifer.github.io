@@ -6,7 +6,7 @@ niche: "Legal & Compliance"
 format: "Pillar Immigration Guide"
 clientSector: "SEVP-Certified International Language School"
 targetKeyword: "F-1 visa renewal guide"
-metaTitle: "F-1 Visa Renewal Guide (2026): Visa vs Status, Travel Rules & Interviews"
+metaTitle: "F-1 Visa Renewal Guide (2026): Travel, Status & OPT"
 metaDescription: "F-1 visa renewals in 2026: learn the difference between visa and status, when renewal is required, interview expectations, OPT travel cautions, and AVR rules."
 wordCount: 4945
 featured: false
@@ -496,7 +496,9 @@ For many students, remaining in the U.S. and completing their studies without in
   </details>
 </div>
 
-# SEVP & Immigration Disclaimer** **Information on this page is provided for general educational purposes only and does not constitute legal advice.
+## SEVP & Immigration Disclaimer
+
+**Information on this page is provided for general educational purposes only and does not constitute legal advice.**
 
 F-1 visa issuance and renewal decisions are made solely by the U.S. Department of State at U.S. embassies and consulates. Admission decisions at the port of entry are made by U.S. Customs and Border Protection (CBP).
 

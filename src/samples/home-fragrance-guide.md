@@ -6,7 +6,7 @@ niche: "Lifestyle & Travel"
 format: "Long-Form Editorial Guide"
 clientSector: "UK Luxury Home Fragrance Brand"
 targetKeyword: "how to choose home fragrance"
-metaTitle: "How to Choose the Perfect Luxury Home Fragrance | Complete Guide"
+metaTitle: "How to Choose a Luxury Home Fragrance | Guide"
 metaDescription: "Learn how to match fragrance families to every room, select the right reed diffuser capacity, layer anchor scents, and care for reeds and candles."
 wordCount: 1580
 featured: false

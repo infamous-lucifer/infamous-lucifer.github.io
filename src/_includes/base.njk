@@ -27,10 +27,12 @@
     "@type": "Article",
     "headline": {{ title | dump | safe }},
     "description": {{ (description or site.description) | dump | safe }},
+    "image": {{ (site.url + (image or site.image)) | dump | safe }},
     "author": {
       "@type": "Person",
       "name": {{ site.author.name | dump | safe }},
-      "jobTitle": {{ site.author.jobTitle | dump | safe }}
+      "jobTitle": {{ site.author.jobTitle | dump | safe }},
+      "url": {{ site.url | dump | safe }}
     },
     "mainEntityOfPage": {{ (site.url + page.url) | dump | safe }}
   }{% elif page.url == '/' %}{

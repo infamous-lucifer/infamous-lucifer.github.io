@@ -12,6 +12,13 @@ module.exports = function (eleventyConfig) {
     });
   });
 
+  // Collection of verified live published agency & client work
+  eleventyConfig.addCollection("work", function (collectionApi) {
+    return collectionApi.getFilteredByGlob("src/work/*.md").sort((a, b) => {
+      return (a.data.order || 99) - (b.data.order || 99);
+    });
+  });
+
   // Reading time filter (~220 wpm)
   eleventyConfig.addFilter("readingTime", function (content) {
     if (!content) return "3 min read";

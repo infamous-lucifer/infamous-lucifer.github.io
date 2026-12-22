@@ -12,7 +12,7 @@
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:site_name" content="{{ site.name }}">
-  <meta property="og:type" content="{% if niche %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if niche or liveUrl %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{% if title %}{{ title }} | {{ site.name }}{% else %}{{ site.title }}{% endif %}">
   <meta property="og:description" content="{{ description or site.description }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
@@ -22,7 +22,7 @@
   <meta name="twitter:description" content="{{ description or site.description }}">
   <meta name="twitter:image" content="{{ site.url }}{{ site.image }}">
   <script type="application/ld+json">
-  {% if niche %}{
+  {% if niche or liveUrl %}{
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": {{ title | dump | safe }},
@@ -73,7 +73,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261218c">
+  <link rel="stylesheet" href="/css/style.css?v=20261222a">
   <script>
     (function() {
       const saved = localStorage.getItem('theme');
@@ -87,6 +87,7 @@
       <a href="/" class="brand">Akshat Singh</a>
       <nav class="nav-links" aria-label="Primary">
         <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Overview</a>
+        <a href="/work/" {% if '/work' in page.url %}aria-current="page"{% endif %}>Published Work</a>
         <a href="/samples/" {% if '/samples' in page.url %}aria-current="page"{% endif %}>Writing Samples</a>
         <a href="/ai-workflows/" {% if '/ai-workflows' in page.url %}aria-current="page"{% endif %}>AI Workflows</a>
         <a href="/about/" {% if page.url == '/about/' %}aria-current="page"{% endif %}>Process &amp; Contact</a>
@@ -101,8 +102,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong>Akshat Singh</strong> | SEO Content &amp; AI Workflows. All client names anonymized for confidentiality.</p>
+      <p><strong>Akshat Singh</strong> | SEO Content, GEO &amp; AI Workflows. Published agency and client work plus curated writing samples.</p>
       <div class="footer-links">
+        <a href="/work/">Published Work</a>
         <a href="/samples/">Samples</a>
         <a href="/ai-workflows/">AI Workflows</a>
         <a href="/about/">Contact</a>

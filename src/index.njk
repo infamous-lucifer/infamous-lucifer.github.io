@@ -1,17 +1,18 @@
 ---
 layout: base.njk
 title: SEO Content & AI Workflow Portfolio
-description: SEO content and AI workflow portfolio of Akshat Singh featuring 12 B2B/SaaS writing samples, 5 Make.com automation pipelines, Claude MCP systems, and AI video demos.
+description: SEO content, GEO case studies, and AI workflow portfolio of Akshat Singh featuring verified live client work, 12 writing samples, 5 Make.com automation pipelines, and technical SEO audits.
 ---
 <section class="hero">
   <div class="container">
     <span class="eyebrow">Akshat Singh &bull; SEO Content &amp; AI Operations</span>
     <h1>SEO Content, Research Systems &amp; AI Workflow Portfolio.</h1>
     <p class="hero-sub">
-      I build SEO/GEO content and AI automation pipelines for B2B, SaaS, legal, healthcare, and home-service brands using Make.com, Claude, Google Search Console, Semrush, Google Apps Script, and Antigravity. Across 75+ anonymized client domains, I pair primary-source research with automated briefs, live page audits, and editorial QA workflows.
+      I build SEO/GEO content, product case studies, and AI automation pipelines for B2B, SaaS, legal, healthcare, and home-service brands using Make.com, Claude, Google Search Console, Semrush, Google Apps Script, and Antigravity. Across 75+ client domains, I pair primary-source research with automated briefs, live page audits, and editorial QA workflows.
     </p>
     <div class="cta-row">
-      <a href="/samples/" class="btn primary">Browse All {{ collections.samples.length }} Writing Samples &rarr;</a>
+      <a href="/work/" class="btn primary">Published Client Work ({{ collections.work.length }}) &rarr;</a>
+      <a href="/samples/" class="btn">Writing Samples ({{ collections.samples.length }})</a>
       <a href="/ai-workflows/" class="btn">AI Workflows &amp; Demos</a>
       <a href="/about/" class="btn">Process &amp; Contact</a>
     </div>
@@ -26,18 +27,55 @@ description: SEO content and AI workflow portfolio of Akshat Singh featuring 12 
         <span class="stat-label">Client brands &amp; domains served</span>
       </div>
       <div>
-        <span class="stat-num">{{ collections.samples.length }}</span>
-        <span class="stat-label">Curated flagship samples here</span>
+        <span class="stat-num">{{ collections.work.length }}</span>
+        <span class="stat-label">Verified live client showcases</span>
       </div>
       <div>
-        <span class="stat-num">5</span>
-        <span class="stat-label">Core industry verticals</span>
+        <span class="stat-num">{{ collections.samples.length }}</span>
+        <span class="stat-label">Curated full-text samples</span>
       </div>
     </div>
   </div>
 </section>
 
 <section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Published Agency &amp; Client Work</h2>
+      <a href="/work/">View all {{ collections.work.length }} live pages &rarr;</a>
+    </div>
+
+    <div class="work-grid">
+      {% for item in collections.work %}
+      <article class="sample-card work-card">
+        <div>
+          <a href="{{ item.url }}" class="work-card-thumb" aria-label="Inspect {{ item.data.title }}">
+            <div class="work-thumb-top">
+              <span class="work-thumb-domain">{{ item.data.liveDomain }}</span>
+              <span class="work-thumb-badge">{{ item.data.highlightStat }}</span>
+            </div>
+            <div class="work-thumb-headline">{{ item.data.cardHeadline }}</div>
+          </a>
+          <div class="work-card-body">
+            <div class="pill-row">
+              <span class="pill accent">{{ item.data.format }}</span>
+              <span class="pill">{{ item.data.client }}</span>
+            </div>
+            <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
+            <p>{{ item.data.description }}</p>
+          </div>
+        </div>
+        <div class="card-meta work-card-footer">
+          <a href="{{ item.url }}">Read Breakdown &rarr;</a>
+          <a href="{{ item.data.liveUrl }}" target="_blank" rel="noopener noreferrer">Live Page &nearr;</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 0.5rem;">
   <div class="container">
     <div class="section-head">
       <h2>Featured Writing Samples</h2>

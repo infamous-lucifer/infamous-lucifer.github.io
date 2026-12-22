@@ -1,0 +1,86 @@
+---
+layout: base.njk
+---
+<article class="sample-article work-article">
+  <div class="container narrow">
+    <a href="/work/" class="back-link">&larr; All Published Client Work</a>
+
+    <header class="article-header">
+      <div class="pill-row">
+        <span class="pill accent">{{ format }}</span>
+        <span class="pill">{{ client }}</span>
+        <span class="pill">{{ industry }}</span>
+      </div>
+      <h1>{{ title }}</h1>
+      {% if description %}
+      <p class="article-lead">{{ description }}</p>
+      {% endif %}
+
+      <div class="live-cta-bar">
+        <a href="{{ liveUrl }}" class="btn primary" target="_blank" rel="noopener noreferrer">Read Live Published Page &nearr;</a>
+        <span class="live-domain-badge">{{ liveDomain }}</span>
+      </div>
+
+      {% if visualSvg %}
+      <figure class="work-visual-frame">
+        <div class="work-visual-browser">
+          <span class="browser-dot"></span>
+          <span class="browser-dot"></span>
+          <span class="browser-dot"></span>
+          <span class="browser-url">{{ liveUrl }}</span>
+        </div>
+        <div class="work-visual-canvas">
+          {{ visualSvg | safe }}
+        </div>
+        {% if visualCaption %}
+        <figcaption>{{ visualCaption }}</figcaption>
+        {% endif %}
+      </figure>
+      {% endif %}
+
+      {% if metrics and metrics.length %}
+      <div class="work-metrics-grid" aria-label="Key Results and Deliverable Scope">
+        {% for m in metrics %}
+        <div class="work-metric-card">
+          <span class="work-metric-val">{{ m.value }}</span>
+          <span class="work-metric-label">{{ m.label }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <aside class="brief-card" aria-label="Project Brief">
+        <div class="brief-grid">
+          <div>
+            <span class="brief-label">Client / Publisher</span>
+            <strong>{{ client }}</strong>
+          </div>
+          <div>
+            <span class="brief-label">Content Format</span>
+            <strong>{{ format }}</strong>
+          </div>
+          <div>
+            <span class="brief-label">Vertical</span>
+            <strong>{{ industry }}</strong>
+          </div>
+          <div>
+            <span class="brief-label">Primary Objective</span>
+            <strong>{{ objective }}</strong>
+          </div>
+        </div>
+      </aside>
+    </header>
+
+    <div class="prose">
+      {{ content | stripH1 | safe }}
+    </div>
+
+    <div class="work-footer-cta">
+      <div>
+        <strong>Inspect the live page directly</strong>
+        <p>Full published copy lives on {{ liveDomain }} to avoid duplicate-content overlap with the client's canonical URL.</p>
+      </div>
+      <a href="{{ liveUrl }}" class="btn primary" target="_blank" rel="noopener noreferrer">Open Live URL &nearr;</a>
+    </div>
+  </div>
+</article>

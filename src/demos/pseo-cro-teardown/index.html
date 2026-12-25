@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programmatic SEO &amp; CRO Teardown — Interactive Demo</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#f8fafc;color:#0f172a;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;line-height:1.5;padding-bottom:64px}
+  .top{background:#fff;border-bottom:1px solid #e2e8f0;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:20}
+  .back{color:#1d4ed8;font-size:13px;font-weight:600;text-decoration:none}
+  .chip{font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:#fef3c7;color:#b45309;border:1px solid #fde68a}
+  .wrap{max-width:1020px;margin:0 auto;padding:34px 22px}
+  h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;line-height:1.12;margin-bottom:10px}
+  h2{font-size:21px;letter-spacing:-.02em;margin:34px 0 10px}
+  p.lead{font-size:16px;color:#475569;max-width:66ch;margin-bottom:18px}
+  .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px;box-shadow:0 6px 20px rgba(15,23,42,.04);margin-bottom:18px}
+  .wf-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .wf-label{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+  .bad{color:#dc2626}.good{color:#059669}
+  svg{width:100%;height:auto;display:block}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th{background:#f1f5f9;padding:10px 12px;text-align:left;border-bottom:1px solid #cbd5e1;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#475569;cursor:pointer;user-select:none}
+  th:hover{background:#e2e8f0}
+  td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top}
+  .score{display:inline-block;padding:3px 9px;border-radius:999px;font-weight:800;font-size:12px;font-variant-numeric:tabular-nums}
+  .s-hi{background:#dcfce7;color:#15803d}.s-md{background:#fef3c7;color:#b45309}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#f1f5f9;padding:2px 5px;border-radius:4px}
+  .tpl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .tpl{border:1px solid #e2e8f0;border-radius:10px;padding:14px;background:#fafcff}
+  .tpl strong{display:block;font-size:13.5px;margin-bottom:4px;color:#0f172a}
+  .tpl span{font-size:12.5px;color:#475569}
+  @media(max-width:760px){.wf-grid,.tpl-grid{grid-template-columns:1fr}.tbl-wrap{overflow-x:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="/writing/">&larr; Back to Writing</a>
+  <span class="chip">Illustrative Teardown &bull; opportunity-scoring + programmatic-seo + CRO</span>
+</header>
+
+<main class="wrap">
+  <h1>Programmatic SEO &amp; CRO Landing-Page Teardown</h1>
+  <p class="lead">Combines three skills—<code>programmatic-seo</code>, <code>opportunity-scoring</code>, and <code>cro</code>—on a fictional B2B industrial catalog (Northstar Valve Co.) to show how templated spec pages convert organic search traffic without creating thin spam.</p>
+
+  <h2>1. Above-the-Fold CRO Wireframe (Before vs. After)</h2>
+  <div class="wf-grid">
+    <div class="card">
+      <div class="wf-label bad">Before &mdash; High Bounce / Buried Proof</div>
+      <svg viewBox="0 0 380 260" role="img" aria-label="Before wireframe showing vague headline and buried spec table">
+        <rect x="4" y="4" width="372" height="252" rx="10" fill="#fff5f5" stroke="#fecaca"/>
+        <rect x="20" y="20" width="120" height="10" rx="3" fill="#cbd5e1"/>
+        <rect x="20" y="48" width="290" height="20" rx="4" fill="#94a3b8"/>
+        <text x="24" y="62" font-size="10" fill="#fff" font-weight="700">Industry-Leading Valve Solutions</text>
+        <rect x="20" y="80" width="320" height="10" rx="3" fill="#e2e8f0"/>
+        <rect x="20" y="96" width="300" height="10" rx="3" fill="#e2e8f0"/>
+        <rect x="20" y="112" width="280" height="10" rx="3" fill="#e2e8f0"/>
+        <rect x="20" y="138" width="110" height="28" rx="6" fill="#94a3b8"/>
+        <text x="34" y="156" font-size="10" fill="#fff" font-weight="700">Contact Sales</text>
+        <rect x="20" y="182" width="340" height="58" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-dasharray="4 3"/>
+        <text x="86" y="215" font-size="11" fill="#b91c1c" font-weight="700">Specs &amp; Limits Buried Below Fold</text>
+      </svg>
+    </div>
+    <div class="card">
+      <div class="wf-label good">After &mdash; Answer-First + Frictionless RFQ</div>
+      <svg viewBox="0 0 380 260" role="img" aria-label="After wireframe with spec headline, matrix, and dual CTAs">
+        <rect x="4" y="4" width="372" height="252" rx="10" fill="#f0fdf4" stroke="#bbf7d0"/>
+        <rect x="20" y="18" width="150" height="10" rx="3" fill="#10b981"/>
+        <rect x="20" y="38" width="330" height="22" rx="4" fill="#0f172a"/>
+        <text x="26" y="53" font-size="9.5" fill="#fff" font-weight="700">ASME B16.34 Class 600 Steam Valve (600°F)</text>
+        <rect x="20" y="70" width="340" height="62" rx="6" fill="#fff" stroke="#86efac"/>
+        <text x="30" y="88" font-size="9" fill="#0f172a" font-weight="700">Max Temp: 650°F  |  Trim: API Trim 8  |  Packing: Graphite</text>
+        <line x1="30" y1="96" x2="350" y2="96" stroke="#dcfce7"/>
+        <text x="30" y="114" font-size="9" fill="#334155">Direct answer in 40 words + downloadable submittal PDF</text>
+        <rect x="20" y="146" width="136" height="30" rx="6" fill="#059669"/>
+        <text x="36" y="165" font-size="10" fill="#fff" font-weight="700">Request RFQ Quote</text>
+        <rect x="166" y="146" width="144" height="30" rx="6" fill="#fff" stroke="#059669"/>
+        <text x="180" y="165" font-size="10" fill="#065f46" font-weight="700">Download PDF Spec</text>
+        <rect x="20" y="190" width="340" height="48" rx="6" fill="#dcfce7"/>
+        <text x="32" y="218" font-size="10" fill="#14532d" font-weight="700">Lead-time band • MTR certs • Compatible ANSI flanges</text>
+      </svg>
+    </div>
+  </div>
+
+  <h2>2. Interactive Opportunity Scoring Matrix (Click Headers to Sort)</h2>
+  <div class="card tbl-wrap">
+    <table id="oppTbl">
+      <thead><tr>
+        <th data-k="page">Page / Template</th>
+        <th data-k="intent">Intent</th>
+        <th data-k="ease">Ease</th>
+        <th data-k="gap">AI Gap</th>
+        <th data-k="score">Score &#8597;</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <h2>3. Programmatic Page Template Architecture (Anti-Thin-Content Rules)</h2>
+  <div class="tpl-grid">
+    <div class="tpl"><strong>URL Pattern</strong><span><code>/specs/{standard}-{class}-{size}/</code> — generated only where real SKUs &amp; verified rating data exist.</span></div>
+    <div class="tpl"><strong>Unique Data Slot</strong><span>Every URL pulls distinct Cv value, pressure-temp derating, face-to-face dimension, and compatible gasket specs.</span></div>
+    <div class="tpl"><strong>Internal Link Mesh</strong><span>Auto-links up to pillar hub, sideways to adjacent pressure class, and straight to un-gated RFQ form.</span></div>
+  </div>
+</main>
+
+<script>
+const ROWS = [
+  { page: "API 600 vs. API 602 Comparison", intent: "High", ease: "High", gap: "FORMAT", score: 92 },
+  { page: "ASME B16.34 Class 600 Matrix", intent: "High", ease: "High", gap: "THIN", score: 88 },
+  { page: "600°F Steam Packing Selector", intent: "High", ease: "Med", gap: "NO-PAGE", score: 84 },
+  { page: "API Trim 8 vs. Trim 5 Guide", intent: "Med", ease: "High", gap: "FORMAT", score: 79 },
+  { page: "Class 600 Lead-Time & Stocking", intent: "High", ease: "Med", gap: "NO-PAGE", score: 75 },
+  { page: "Engineering Glossary (Cv, Trim)", intent: "Low", ease: "High", gap: "THIN", score: 49 }
+];
+let sortKey = "score", desc = true;
+const tb = document.querySelector("#oppTbl tbody");
+function draw(){
+  const sorted = [...ROWS].sort((a,b)=>{
+    const av = a[sortKey], bv = b[sortKey];
+    if(typeof av === "number") return desc ? bv - av : av - bv;
+    return desc ? String(bv).localeCompare(String(av)) : String(av).localeCompare(String(bv));
+  });
+  tb.innerHTML = sorted.map(r => `<tr>
+    <td><strong>${r.page}</strong></td>
+    <td>${r.intent}</td>
+    <td>${r.ease}</td>
+    <td><code>${r.gap}</code></td>
+    <td><span class="score ${r.score>=75?'s-hi':'s-md'}">${r.score} / 100</span></td>
+  </tr>`).join("");
+}
+document.querySelectorAll("#oppTbl th").forEach(th => {
+  th.addEventListener("click", () => {
+    const k = th.dataset.k;
+    if (sortKey === k) desc = !desc; else { sortKey = k; desc = true; }
+    draw();
+  });
+});
+draw();
+</script>
+</body>
+</html>

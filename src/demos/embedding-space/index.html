@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive 3D Vector Embedding Explorer — Demo</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:100%;height:100%;overflow:hidden;background:#070b14;color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+  canvas{display:block;width:100%;height:100%;cursor:grab}
+  canvas:active{cursor:grabbing}
+  .top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;background:rgba(7,11,20,.84);backdrop-filter:blur(10px);border-bottom:1px solid rgba(148,163,184,.18);flex-wrap:wrap}
+  .top-l{display:flex;align-items:center;gap:14px}
+  .back{color:#38bdf8;font-size:13px;font-weight:600;text-decoration:none}
+  .back:hover{text-decoration:underline}
+  .top h1{font-size:14.5px;font-weight:800;color:#f8fafc}
+  .top small{color:#94a3b8;font-size:11.5px;display:block}
+  .badge{font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(52,211,153,.14);color:#34d399;border:1px solid rgba(52,211,153,.35)}
+  .panel{position:fixed;left:18px;bottom:18px;z-index:20;width:320px;max-width:calc(100vw - 36px);background:rgba(15,23,42,.88);backdrop-filter:blur(12px);border:1px solid rgba(148,163,184,.22);border-radius:14px;padding:15px 16px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .panel h2{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#38bdf8;margin-bottom:8px}
+  .score-row{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px}
+  .score{font-size:32px;font-weight:800;font-variant-numeric:tabular-nums;color:#34d399}
+  .deg{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:#cbd5e1}
+  input[type=range]{width:100%;accent-color:#38bdf8;margin:4px 0 10px;cursor:pointer}
+  .status{font-size:12px;color:#94a3b8;margin-bottom:10px;line-height:1.4}
+  .toggles{display:flex;flex-wrap:wrap;gap:6px}
+  .tgl{font-size:11px;font-weight:600;padding:5px 10px;border-radius:999px;border:1px solid rgba(148,163,184,.3);background:rgba(30,41,59,.8);color:#e2e8f0;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+  .tgl.off{opacity:.4}
+  .dot{width:8px;height:8px;border-radius:50%}
+  .hint{position:fixed;right:18px;bottom:18px;z-index:20;font-size:11.5px;color:#94a3b8;background:rgba(15,23,42,.78);border:1px solid rgba(148,163,184,.18);padding:7px 12px;border-radius:999px}
+  .labels{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}
+  .lbl{position:absolute;transform:translate(-50%,-50%);padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;background:rgba(7,11,20,.82);border:1px solid rgba(148,163,184,.35);color:#f8fafc;white-space:nowrap}
+  .lbl.spec{border-color:rgba(52,211,153,.6);color:#6ee7b7}
+  .lbl.q{border-color:rgba(56,189,248,.75);color:#7dd3fc}
+  .lbl.drift{color:#94a3b8}
+  @media(max-width:680px){.hint{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-l">
+    <a class="back" href="/creative/">&larr; Back to Creative</a>
+    <div>
+      <h1>3D Vector Embedding Explorer</h1>
+      <small>Extracted from Flagship Video #4 (Stage 02) &bull; Bundled local Three.js r160</small>
+    </div>
+  </div>
+  <span class="badge">Drag to Orbit &bull; WebGL</span>
+</header>
+
+<div class="labels" id="labels"></div>
+
+<aside class="panel">
+  <h2>Cosine Similarity Angle (&theta;)</h2>
+  <div class="score-row">
+    <span class="score" id="cosVal">0.94</span>
+    <span class="deg" id="degVal">&theta; = 20&deg;</span>
+  </div>
+  <input type="range" id="angleSlider" min="0" max="90" value="20" aria-label="Angle between query vector and winning spec document">
+  <p class="status" id="statusTxt">High semantic alignment: candidate enters the top-3 re-rank pool and earns the [1] citation.</p>
+  <div class="toggles">
+    <button class="tgl" data-grp="specs" type="button"><span class="dot" style="background:#34d399"></span>Spec Docs</button>
+    <button class="tgl" data-grp="forums" type="button"><span class="dot" style="background:#fbbf24"></span>Forum Noise</button>
+    <button class="tgl" data-grp="drift" type="button"><span class="dot" style="background:#64748b"></span>Generic Drift</button>
+    <button class="tgl" id="resetCam" type="button">Reset View</button>
+  </div>
+</aside>
+
+<div class="hint">Drag to rotate &bull; Scroll to zoom</div>
+
+<script src="./three.min.js"></script>
+<script>
+(function(){
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.FogExp2(0x070b14, 0.042);
+
+  const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 100);
+  let yaw = 0.55, pitch = 0.34, dist = 12.2;
+  let dragging = false, lx = 0, ly = 0;
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+  renderer.setSize(innerWidth, innerHeight);
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setClearColor(0x070b14, 1);
+  document.body.insertBefore(renderer.domElement, document.body.firstChild);
+
+  const grid = new THREE.GridHelper(32, 32, 0x1e293b, 0x0f172a);
+  grid.position.y = -3.8;
+  scene.add(grid);
+
+  // Subtle starfield
+  const starGeo = new THREE.BufferGeometry();
+  const starPos = new Float32Array(360 * 3);
+  for (let i = 0; i < 360; i++) {
+    starPos[i*3] = (Math.random() - 0.5) * 44;
+    starPos[i*3+1] = (Math.random() - 0.5) * 26;
+    starPos[i*3+2] = (Math.random() - 0.5) * 44;
+  }
+  starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+  scene.add(new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0x94a3b8, size: 0.09, transparent: true, opacity: 0.55 })));
+
+  // Lights
+  scene.add(new THREE.AmbientLight(0xffffff, 0.8));
+  const pl = new THREE.PointLight(0x38bdf8, 2.6, 25);
+  pl.position.set(0, 2, 0);
+  scene.add(pl);
+
+  // Query orb at origin
+  const qGeo = new THREE.SphereGeometry(0.62, 32, 32);
+  const qMesh = new THREE.Mesh(qGeo, new THREE.MeshBasicMaterial({ color: 0x38bdf8 }));
+  scene.add(qMesh);
+
+  const ring = new THREE.Mesh(
+    new THREE.TorusGeometry(1.55, 0.032, 16, 80),
+    new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.7 })
+  );
+  ring.rotation.x = Math.PI / 2.2;
+  scene.add(ring);
+
+  const ring2 = new THREE.Mesh(
+    new THREE.TorusGeometry(1.9, 0.02, 12, 80),
+    new THREE.MeshBasicMaterial({ color: 0x34d399, transparent: true, opacity: 0.4 })
+  );
+  ring2.rotation.y = Math.PI / 3;
+  scene.add(ring2);
+
+  // Deterministic pseudo-random helper
+  let seed = 42;
+  function rand(){ seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+
+  const groups = { specs: new THREE.Group(), forums: new THREE.Group(), drift: new THREE.Group() };
+  Object.values(groups).forEach(g => scene.add(g));
+
+  // Cluster 1: technical spec docs
+  for (let i = 0; i < 42; i++) {
+    const r = 1.4 + rand() * 2.7;
+    const th = rand() * Math.PI * 2;
+    const ph = (rand() - 0.5) * 1.4;
+    const m = new THREE.Mesh(
+      new THREE.SphereGeometry(i < 5 ? 0.24 : 0.11 + rand() * 0.07, 16, 16),
+      new THREE.MeshBasicMaterial({ color: 0x34d399, transparent: true, opacity: i < 5 ? 0.96 : 0.65 })
+    );
+    m.position.set(Math.cos(th)*Math.cos(ph)*r, Math.sin(ph)*r*0.8, Math.sin(th)*Math.cos(ph)*r);
+    groups.specs.add(m);
+  }
+  // Cluster 2: forum noise
+  for (let i = 0; i < 48; i++) {
+    const m = new THREE.Mesh(
+      new THREE.SphereGeometry(0.11 + rand() * 0.06, 12, 12),
+      new THREE.MeshBasicMaterial({ color: 0xfbbf24, transparent: true, opacity: 0.62 })
+    );
+    m.position.set(4.5 + (rand()-0.5)*5.5, (rand()-0.5)*4.5, 2.2 + (rand()-0.5)*5.5);
+    groups.forums.add(m);
+  }
+  // Cluster 3: generic blog drift
+  for (let i = 0; i < 54; i++) {
+    const m = new THREE.Mesh(
+      new THREE.SphereGeometry(0.09 + rand() * 0.06, 10, 10),
+      new THREE.MeshBasicMaterial({ color: 0x64748b, transparent: true, opacity: 0.45 })
+    );
+    m.position.set(-5.2 + (rand()-0.5)*6.2, (rand()-0.5)*5.0, -3.5 + (rand()-0.5)*5.5);
+    groups.drift.add(m);
+  }
+
+  // Interactive angle beam: Query q (fixed +X) vs Source d (rotates by slider)
+  const qVecGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,0,0), new THREE.Vector3(3.4,0,0)]);
+  scene.add(new THREE.Line(qVecGeo, new THREE.LineBasicMaterial({ color: 0x38bdf8 })));
+
+  const dTip = new THREE.Mesh(new THREE.SphereGeometry(0.28, 20, 20), new THREE.MeshBasicMaterial({ color: 0x34d399 }));
+  scene.add(dTip);
+  const dLineGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,0,0), new THREE.Vector3(3.2,1.1,0)]);
+  const dLine = new THREE.Line(dLineGeo, new THREE.LineBasicMaterial({ color: 0x34d399 }));
+  scene.add(dLine);
+
+  const labelDefs = [
+    { text: "Query q", cls: "q", pos: () => new THREE.Vector3(0, -0.95, 0) },
+    { text: "ASME B16.34 Spec ★", cls: "spec", pos: () => dTip.position.clone().add(new THREE.Vector3(0, 0.55, 0)) },
+    { text: "Forum Noise", cls: "", pos: () => new THREE.Vector3(4.8, 1.2, 2.2), grp: "forums" },
+    { text: "Generic Blog Drift", cls: "drift", pos: () => new THREE.Vector3(-4.8, 1.5, -3.2), grp: "drift" }
+  ];
+  const labelsHost = document.getElementById("labels");
+  const labelEls = labelDefs.map(ld => {
+    const el = document.createElement("div");
+    el.className = "lbl " + ld.cls;
+    el.textContent = ld.text;
+    labelsHost.appendChild(el);
+    return { ...ld, el };
+  });
+
+  const slider = document.getElementById("angleSlider");
+  const cosVal = document.getElementById("cosVal");
+  const degVal = document.getElementById("degVal");
+  const statusTxt = document.getElementById("statusTxt");
+
+  function updateAngle() {
+    const deg = Number(slider.value);
+    const rad = deg * Math.PI / 180;
+    const c = Math.cos(rad);
+    dTip.position.set(Math.cos(rad) * 3.4, Math.sin(rad) * 3.4, 0);
+    dLineGeo.setFromPoints([new THREE.Vector3(0,0,0), dTip.position.clone()]);
+    const color = c >= 0.78 ? 0x34d399 : (c >= 0.45 ? 0xfbbf24 : 0x64748b);
+    dTip.material.color.setHex(color);
+    dLine.material.color.setHex(color);
+    cosVal.textContent = c.toFixed(2);
+    cosVal.style.color = c >= 0.78 ? "#34d399" : (c >= 0.45 ? "#fbbf24" : "#94a3b8");
+    degVal.textContent = "θ = " + deg + "°";
+    if (c >= 0.78) statusTxt.textContent = "Strong semantic match (cos ≥ 0.78): passes vector cutoff into the final re-rank funnel.";
+    else if (c >= 0.45) statusTxt.textContent = "Partial match: retrieved in top-100 pool, likely outranked by tighter spec sheets.";
+    else statusTxt.textContent = "Low alignment: drifts into background noise before re-ranking even runs.";
+  }
+  slider.addEventListener("input", updateAngle);
+  updateAngle();
+
+  document.querySelectorAll(".tgl[data-grp]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const k = btn.dataset.grp;
+      groups[k].visible = !groups[k].visible;
+      btn.classList.toggle("off", !groups[k].visible);
+    });
+  });
+  document.getElementById("resetCam").addEventListener("click", () => { yaw = 0.55; pitch = 0.34; dist = 12.2; });
+
+  renderer.domElement.addEventListener("pointerdown", e => { dragging = true; lx = e.clientX; ly = e.clientY; });
+  addEventListener("pointerup", () => { dragging = false; });
+  addEventListener("pointermove", e => {
+    if (!dragging) return;
+    yaw -= (e.clientX - lx) * 0.006;
+    pitch = Math.max(-0.9, Math.min(1.1, pitch + (e.clientY - ly) * 0.005));
+    lx = e.clientX; ly = e.clientY;
+  });
+  renderer.domElement.addEventListener("wheel", e => {
+    e.preventDefault();
+    dist = Math.max(6, Math.min(22, dist + e.deltaY * 0.01));
+  }, { passive: false });
+
+  addEventListener("resize", () => {
+    camera.aspect = innerWidth / innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(innerWidth, innerHeight);
+  });
+
+  function tick() {
+    requestAnimationFrame(tick);
+    if (!dragging) yaw += 0.0015;
+    ring.rotation.z += 0.003;
+    ring2.rotation.x += 0.002;
+    camera.position.set(
+      Math.cos(pitch) * Math.sin(yaw) * dist,
+      Math.sin(pitch) * dist,
+      Math.cos(pitch) * Math.cos(yaw) * dist
+    );
+    camera.lookAt(0, 0, 0);
+    renderer.render(scene, camera);
+
+    labelEls.forEach(l => {
+      if (l.grp && !groups[l.grp].visible) { l.el.style.display = "none"; return; }
+      const v = l.pos().project(camera);
+      if (v.z > 1) { l.el.style.display = "none"; return; }
+      l.el.style.display = "block";
+      l.el.style.left = ((v.x * 0.5 + 0.5) * innerWidth) + "px";
+      l.el.style.top = ((-v.y * 0.5 + 0.5) * innerHeight) + "px";
+    });
+  }
+  tick();
+})();
+</script>
+</body>
+</html>

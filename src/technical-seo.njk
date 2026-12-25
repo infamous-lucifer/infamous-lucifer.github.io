@@ -254,3 +254,65 @@ description: Screaming Frog crawls, Core Web Vitals fixes, Schema.org validation
   </div>
 </section>
 
+<section class="section" id="ai-crawler-audit">
+  <div class="container">
+    <div class="section-head">
+      <h2>4. Live AI Crawler &amp; Readiness Self-Audit</h2>
+      <a href="/demos/geo-audit-deck/">Open 8-Slide GEO Deck &rarr;</a>
+    </div>
+    <p class="section-desc">
+      Real checks run directly against <code>infamous-lucifer.github.io</code> on December 25, 2026 (<code>robots.txt</code>, raw HTML with JS off, JSON-LD, and HTTP headers). Search bots and training bots are listed on separate lines per <code>ai-visibility-audit</code> rules.
+    </p>
+
+    <div class="make-grid">
+      <article class="sample-card">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">robots.txt</span>
+            <span class="pill">Verified Live</span>
+          </div>
+          <h3>Search Bots vs. Training Bots Matrix</h3>
+          <div class="audit-table-wrap">
+            <table class="audit-table">
+              <thead><tr><th>Bot</th><th>Role</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td><code>OAI-SearchBot</code></td><td>ChatGPT live search</td><td class="ok-cell">Allowed</td></tr>
+                <tr><td><code>Claude-SearchBot</code></td><td>Claude web citations</td><td class="ok-cell">Allowed</td></tr>
+                <tr><td><code>PerplexityBot</code></td><td>Perplexity index</td><td class="ok-cell">Allowed</td></tr>
+                <tr><td><code>Googlebot</code></td><td>AI Overviews / Mode</td><td class="ok-cell">Allowed</td></tr>
+                <tr><td><code>GPTBot</code> / <code>ClaudeBot</code></td><td>Model training</td><td>Allowed (default)</td></tr>
+                <tr><td><code>Google-Extended</code> / <code>CCBot</code></td><td>Training / corpus</td><td>Allowed (default)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card-meta">
+          <span>HTTP/2 200 &bull; HSTS Enabled</span>
+          <span>25+ URLs in sitemap.xml</span>
+        </div>
+      </article>
+
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap dark-frame" data-preview-src="/images/demos/geo-deck-preview.webp" data-preview-title="GEO &amp; AI Search Visibility Strategy Deck (8-Slide HTML Presentation)" data-preview-theme="dark">
+          <img src="/images/demos/geo-deck-preview.webp" alt="GEO and AI Search Strategy Deck dark slide preview" width="1280" height="720" loading="lazy" decoding="async" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/demos/geo-deck-preview.webp" data-preview-title="GEO &amp; AI Search Visibility Strategy Deck (8-Slide HTML Presentation)" data-preview-theme="dark" aria-label="Preview GEO strategy slide deck">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Raw HTML Verified</span>
+              <span class="pill">Strategy Deck</span>
+            </div>
+            <h3>Raw HTML Readability &amp; GEO Pitch Deck</h3>
+            <p>All 7 core routes return <code>408&ndash;985</code> readable words, <code>1</code> H1, and <code>1</code> JSON-LD block with JavaScript disabled—zero <code>BLOCKED</code> failures. Live multi-surface AI prompt visibility % requires clean logged-out runs and is intentionally left unestimated until measured.</p>
+          </div>
+          <div class="card-meta">
+            <span>No Unmeasured Claims</span>
+            <a href="/demos/geo-audit-deck/">Launch Interactive Deck &rarr;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+

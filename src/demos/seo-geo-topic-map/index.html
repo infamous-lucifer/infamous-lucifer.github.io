@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>SEO &amp; GEO Topic Cluster Mind Map — Interactive Demo</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:100%;height:100%;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;background:#f8fafc;color:#0f172a;touch-action:none;user-select:none;-webkit-user-select:none}
+  #bg{position:fixed;inset:0;z-index:0;background-image:radial-gradient(#cbd5e1 1px,transparent 1px);background-size:28px 28px}
+  #vp{position:fixed;inset:0;z-index:1;overflow:hidden;cursor:grab}
+  #vp:active{cursor:grabbing}
+  #world{position:absolute;left:0;top:0;transform-origin:0 0}
+  #svg{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;z-index:1}
+
+  .topbar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e2e8f0;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .topbar-l{display:flex;align-items:center;gap:14px;min-width:0}
+  .back{color:#1d4ed8;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+  .back:hover{text-decoration:underline}
+  .topbar h1{font-size:15px;font-weight:800;letter-spacing:-.02em;color:#0f172a}
+  .topbar p{font-size:12px;color:#64748b}
+  .chip{font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;white-space:nowrap}
+
+  .nd{position:absolute;z-index:5;cursor:pointer;transition:filter .15s,box-shadow .15s}
+  .nd:hover{z-index:50;filter:brightness(1.02)}
+  .nd-root{width:176px;height:78px;border-radius:20px;background:linear-gradient(135deg,#0f172a,#1e293b);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 12px 34px rgba(15,23,42,.26),0 0 0 3px #e2e8f0;z-index:20;text-align:center}
+  .nd-root h2{font-size:15px;font-weight:800;color:#fff;letter-spacing:-.02em}
+  .nd-root span{font-size:9px;color:#93c5fd;letter-spacing:.12em;margin-top:3px;font-weight:700}
+
+  .nd-silo{height:50px;min-width:130px;border-radius:25px;padding:0 18px;display:flex;align-items:center;justify-content:center;gap:8px;z-index:15;white-space:nowrap}
+  .nd-silo b{font-size:13.5px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.2)}
+  .nd-silo em{font-style:normal;font-size:10px;color:rgba(255,255,255,.92);background:rgba(0,0,0,.22);border-radius:10px;padding:2px 7px;font-weight:700}
+
+  .nd-pillar{width:176px;padding:10px 14px;background:#fff;border-radius:12px;text-align:center;z-index:12;box-shadow:0 4px 18px rgba(15,23,42,.08)}
+  .nd-pillar .tag{font-size:8.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+  .nd-pillar .nm{font-size:12px;font-weight:700;color:#0f172a;margin-top:3px;line-height:1.28}
+
+  .nd-hub{width:154px;padding:10px 12px;background:#fff;border-radius:12px;text-align:left;z-index:10;box-shadow:0 4px 14px rgba(15,23,42,.07)}
+  .nd-hub .nm{font-size:12px;font-weight:800;line-height:1.25}
+  .nd-hub .ct{font-size:10px;color:#64748b;margin-top:3px}
+  .nd-hub .lk{font-size:9.5px;font-weight:700;margin-top:5px;padding:2px 6px;border-radius:6px;display:inline-block}
+  .gaps-badge{display:inline-block;margin-left:5px;margin-top:5px;font-size:9.5px;font-weight:700;color:#047857;background:#d1fae5;padding:2px 6px;border-radius:6px}
+
+  .nd-post{width:178px;padding:9px 11px;background:#fff;border-radius:10px;z-index:8;box-shadow:0 3px 10px rgba(15,23,42,.06)}
+  .nd-post .row{display:flex;align-items:flex-start;gap:6px}
+  .nd-post .dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;margin-top:4px}
+  .nd-post .nm{font-size:11px;font-weight:700;color:#1e293b;line-height:1.28}
+  .nd-post .wrn{font-size:9.5px;color:#b45309;margin-top:4px;font-weight:600}
+  .link-pills{display:flex;flex-wrap:wrap;gap:3px;margin-top:5px}
+  .lp{font-size:9px;background:#eff6ff;color:#1d4ed8;padding:1px 5px;border-radius:4px;font-weight:600}
+
+  .nd-gap{width:178px;padding:9px 11px;background:#f0fdf4;border:1.5px dashed #16a34a;border-radius:10px;z-index:8}
+  .nd-gap .row{display:flex;align-items:flex-start;gap:6px}
+  .nd-gap .plus{width:16px;height:16px;border-radius:50%;background:#16a34a;color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;line-height:1}
+  .nd-gap .nm{font-size:11px;font-weight:700;color:#14532d;line-height:1.28}
+  .nd-gap .kw{display:block;font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#15803d;margin-top:5px}
+  .pri{display:inline-block;margin-top:4px;font-size:8.5px;font-weight:800;text-transform:uppercase;padding:1px 6px;border-radius:999px}
+  .pri-high{background:#fee2e2;color:#b91c1c}
+  .pri-med{background:#fef3c7;color:#b45309}
+  .pri-low{background:#dcfce7;color:#15803d}
+
+  .ctrls{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+  .btn-row{display:flex;gap:8px}
+  .ctrl{width:42px;height:42px;border-radius:12px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;font-size:18px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(15,23,42,.08)}
+  .ctrl:hover{background:#f1f5f9}
+  #gapToggle{height:38px;padding:0 14px;border-radius:999px;border:1px solid #16a34a;background:#16a34a;color:#fff;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(22,163,74,.25)}
+  #gapToggle.off{background:#fff;color:#15803d}
+  #zLbl{position:fixed;left:18px;bottom:18px;z-index:90;background:rgba(255,255,255,.92);border:1px solid #cbd5e1;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:700;color:#475569;font-variant-numeric:tabular-nums}
+  #info{position:fixed;left:18px;bottom:60px;z-index:90;max-width:290px;background:rgba(255,255,255,.96);border:1px solid #cbd5e1;border-radius:12px;padding:12px 14px;box-shadow:0 10px 26px rgba(15,23,42,.1);display:none;font-size:12px;line-height:1.45}
+  #info strong{display:block;color:#0f172a;font-size:13px;margin-bottom:4px}
+  #info code{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;background:#f1f5f9;padding:1px 4px;border-radius:4px}
+  @media(max-width:680px){.topbar p{display:none}}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<header class="topbar">
+  <div class="topbar-l">
+    <a class="back" href="/skills/">&larr; Back to Portfolio</a>
+    <div>
+      <h1>Northstar Valve Co. — SEO &amp; GEO Topic Cluster Mind Map</h1>
+      <p>Click silos/hubs to expand &bull; Drag nodes or background to pan &bull; Toggle Gaps ON/OFF</p>
+    </div>
+  </div>
+  <span class="chip">Illustrative Sample &bull; Built with mindmap skill</span>
+</header>
+
+<div id="vp">
+  <div id="world">
+    <svg id="svg"></svg>
+  </div>
+</div>
+
+<div id="info"></div>
+<div id="zLbl">58%</div>
+<div class="ctrls">
+  <button id="gapToggle" onclick="toggleGaps()">&#10022; Gaps ON</button>
+  <div class="btn-row">
+    <button class="ctrl" onclick="Z(1)" aria-label="Zoom in">+</button>
+    <button class="ctrl" onclick="Z(-1)" aria-label="Zoom out">&minus;</button>
+    <button class="ctrl" onclick="RESET()" aria-label="Reset view">&#8634;</button>
+  </div>
+</div>
+
+<script>
+const SL = [
+  {
+    id:"steam", n:"Steam Valves", c:"#0284c7",
+    p:{t:"600°F Steam Valve Selection Guide", u:"/steam-valves/"},
+    b:[
+      {h:"High-Temp Specs", lk:"→ RFQ Page", ps:[
+        {t:"ASME B16.34 Class 600 Chart", u:"/asme-b16-34/", ln:["Pillar","RFQ"]},
+        {t:"PTFE vs. Graphite Max Temp", u:"/ptfe-vs-graphite/", ln:["Pillar","Trim Hub"]}
+      ], gaps:[
+        {t:"Thermal Cycling Failure Modes", kw:"steam valve thermal cycling failure", pri:"high"}
+      ]},
+      {h:"Standards", lk:"→ Submittals", ps:[
+        {t:"API 600 vs. API 602 Gate", u:"/api-600-vs-602/", ln:["Pillar","Standards"]}
+      ], gaps:[
+        {t:"ASME B16.10 Face-to-Face Matrix", kw:"asme b16.10 valve dimensions", pri:"med"}
+      ]}
+    ]
+  },
+  {
+    id:"trim", n:"Trim & Packing", c:"#16a34a",
+    p:{t:"API Valve Trim Selection Guide", u:"/valve-trim/"},
+    b:[
+      {h:"Erosion Control", lk:"→ Steam Pillar", ps:[
+        {t:"API Trim 8 vs. Trim 5", u:"/trim-8-vs-5/", ln:["Pillar","Steam Valves"]},
+        {t:"Stellite-Faced Disc Guide", u:"/stellite-disc/", ln:["Pillar","RFQ"]}
+      ], gaps:[
+        {t:"Wet Steam Wire-Drawing Fixes", kw:"wire drawing erosion steam valve", pri:"high"}
+      ]}
+    ]
+  },
+  {
+    id:"geo", n:"Standards & GEO", c:"#7c3aed",
+    p:{t:"⚠ Missing Engineering Spec Hub", u:""},
+    b:[
+      {h:"AI-Cited Tables", lk:"→ Product Pages", ps:[
+        {t:"Pressure-Temp Lookup Table", u:"/pt-table/", ln:["Pillar","Class 600"]}
+      ], gaps:[
+        {t:"Copy-Ready CSI Spec Clauses", kw:"csi section 23 05 23 steam valves", pri:"high"},
+        {t:"Valve Glossary + Schema FAQ", kw:"globe valve Cv value meaning", pri:"low"}
+      ]}
+    ]
+  },
+  {
+    id:"maint", n:"Maintenance SOPs", c:"#ea580c",
+    p:{t:"Plant Valve Reliability Hub", u:"/maintenance/"},
+    b:[
+      {h:"Field Repacking", lk:"→ Spare Kits", ps:[
+        {t:"Steam Repacking Checklist", u:"/repacking-sop/", ln:["Pillar","Spare Kits"], w:"No video embed yet"}
+      ], gaps:[
+        {t:"Seat Lapping Procedure", kw:"globe valve seat lapping steps", pri:"med"}
+      ]}
+    ]
+  },
+  {
+    id:"comm", n:"Buying & TCO", c:"#db2777",
+    p:{t:"Industrial Valve Buying Guide", u:"/buying-guide/"},
+    b:[
+      {h:"Cost & Lead Time", lk:"→ RFQ Page", ps:[
+        {t:"3-Year Steam Valve TCO", u:"/valve-tco/", ln:["Pillar","RFQ"]},
+        {t:"MTR Certs & Warranty Terms", u:"/mtr-warranty/", ln:["Pillar","Specs"]}
+      ], gaps:[
+        {t:"Class 600 Lead-Time Guide", kw:"class 600 forged valve lead time", pri:"high"}
+      ]}
+    ]
+  },
+  {
+    id:"comp", n:"Comparisons", c:"#0d9488",
+    p:{t:"Gate vs. Globe vs. Ball Matrix", u:"/comparisons/"},
+    b:[
+      {h:"Selection Guides", lk:"→ Both Pillars", ps:[
+        {t:"Throttling: Globe vs. Gate", u:"/throttle-globe-gate/", ln:["Steam Pillar","Trim Hub"]}
+      ], gaps:[
+        {t:"Bolted vs. Pressure-Seal Bonnet", kw:"pressure seal vs bolted bonnet", pri:"med"}
+      ]}
+    ]
+  }
+];
+
+const OFF={root:[-88,-39],silo:[-72,-25],pillar:[-88,-30],hub:[-77,-34],post:[-89,-32],gap:[-89,-36]};
+const world=document.getElementById('world'), svgEl=document.getElementById('svg'), info=document.getElementById('info');
+let nPos={}, edgeArr=[], chMap={}, pan={x:0,y:36}, zm=0.50, showGaps=true;
+let exS=new Set(['steam','trim']), exH=new Set(['trim-0']);
+let drag=null, moved=0, pinchD=0, pinchZ=1;
+
+function allItems(h){
+  const a=h.ps.map(p=>({...p,isGap:false}));
+  if(showGaps&&h.gaps) h.gaps.forEach(g=>a.push({...g,isGap:true}));
+  return a;
+}
+function layout(){
+  const p={root:{x:0,y:0}}, e=[], ch={root:[]};
+  const N=SL.length, R1=300, R2=245, R3=215;
+  SL.forEach((s,si)=>{
+    const ang=(2*Math.PI/N)*si - Math.PI/2;
+    const sx=Math.cos(ang)*R1, sy=Math.sin(ang)*R1;
+    p[s.id]={x:sx,y:sy}; ch.root.push(s.id); ch[s.id]=[];
+    e.push({f:'root',t:s.id,c:s.c,w:5});
+    if(!exS.has(s.id)) return;
+    const span=(2*Math.PI/N)*0.95;
+    const pid=s.id+'_p';
+    const pa=ang - span*0.78;
+    p[pid]={x:sx+Math.cos(pa)*(R2*0.92),y:sy+Math.sin(pa)*(R2*0.92)};
+    ch[s.id].push(pid); e.push({f:s.id,t:pid,c:s.c,w:3});
+    s.b.forEach((h,hi)=>{
+      const hid=s.id+'-'+hi;
+      const frac=s.b.length===1?0.55:(0.15+hi*(0.75/(s.b.length-1)));
+      const ha=ang + span*(frac-0.06);
+      const hx=sx+Math.cos(ha)*R2, hy=sy+Math.sin(ha)*R2;
+      p[hid]={x:hx,y:hy}; ch[s.id].push(hid); ch[hid]=[];
+      e.push({f:s.id,t:hid,c:s.c,w:3.5});
+      if(!exH.has(hid)) return;
+      const items=allItems(h);
+      const lspan=0.96;
+      items.forEach((it,ji)=>{
+        const lid=hid+'-'+ji;
+        const la=items.length===1?ha:(ha-lspan/2+ji*(lspan/(items.length-1)));
+        p[lid]={x:hx+Math.cos(la)*(R3+45),y:hy+Math.sin(la)*(R3+25)};
+        ch[hid].push(lid);
+        e.push({f:hid,t:lid,c:it.isGap?'#16a34a':s.c,w:2,d:it.isGap});
+      });
+    });
+  });
+  nPos=p; edgeArr=e; chMap=ch;
+}
+function desc(id){const r=[],k=chMap[id]||[];k.forEach(c=>{r.push(c);r.push(...desc(c));});return r;}
+function meta(id){
+  if(id==='root') return {tp:'root'};
+  for(const s of SL){
+    if(s.id===id) return {tp:'silo',s};
+    if(id===s.id+'_p') return {tp:'pillar',s};
+    for(let i=0;i<s.b.length;i++){
+      const hid=s.id+'-'+i;
+      if(id===hid) return {tp:'hub',s,h:s.b[i]};
+      const items=allItems(s.b[i]);
+      for(let j=0;j<items.length;j++){
+        if(id===hid+'-'+j) return items[j].isGap?{tp:'gap',s,g:items[j]}:{tp:'post',s,p:items[j]};
+      }
+    }
+  }
+  return null;
+}
+function bz(x1,y1,x2,y2){const dx=x2-x1;return `M${x1} ${y1}C${x1+dx*.45} ${y1} ${x2-dx*.45} ${y2} ${x2} ${y2}`;}
+function drawRopes(){
+  let h='';
+  edgeArr.forEach(e=>{
+    const a=nPos[e.f], b=nPos[e.t]; if(!a||!b) return;
+    const d=bz(a.x,a.y,b.x,b.y);
+    h+=`<path d="${d}" stroke="${e.c}" stroke-width="${e.w+8}" fill="none" stroke-linecap="round" opacity=".08"/>`;
+    h+=`<path d="${d}" stroke="${e.c}" stroke-width="${e.w}" fill="none" stroke-linecap="round" opacity="${e.d?.42:.58}"${e.d?' stroke-dasharray="7 5"':''}/>`;
+    h+=`<circle cx="${a.x}" cy="${a.y}" r="${Math.min(e.w*.6,3)}" fill="${e.c}" opacity=".35"/>`;
+    h+=`<circle cx="${b.x}" cy="${b.y}" r="${Math.min(e.w*.6,3)}" fill="${e.c}" opacity=".35"/>`;
+  });
+  svgEl.innerHTML=h;
+}
+function drawNodes(){
+  world.querySelectorAll('.nd').forEach(x=>x.remove());
+  Object.keys(nPos).forEach(id=>{
+    const pos=nPos[id], m=meta(id); if(!m) return;
+    const d=document.createElement('div'); d.className='nd'; d.dataset.nid=id;
+    const o=OFF[m.tp]||[-60,-20];
+    if(m.tp==='root'){
+      d.className+=' nd-root';
+      d.innerHTML='<h2>Northstar Valve</h2><span>SEO / GEO CLUSTER MAP</span>';
+    } else if(m.tp==='silo'){
+      d.className+=' nd-silo';
+      const ct=m.s.b.reduce((a,b)=>a+b.ps.length,0);
+      const gc=m.s.b.reduce((a,b)=>a+(b.gaps?b.gaps.length:0),0);
+      d.style.background=m.s.c;
+      d.style.boxShadow='0 6px 20px '+m.s.c+'44'+(exS.has(id)?',0 0 0 4px '+m.s.c+'38':'');
+      d.innerHTML=`<b>${m.s.n}</b><em>${ct}${showGaps&&gc?' +'+gc:''}</em>`;
+    } else if(m.tp==='pillar'){
+      d.className+=' nd-pillar';
+      const miss=m.s.p.t.startsWith('⚠');
+      d.style.border='2.5px solid '+(miss?'#f59e0b':m.s.c);
+      if(miss) d.style.background='#fffbeb';
+      d.innerHTML=`<div class="tag" style="color:${miss?'#b45309':m.s.c}">${miss?'MISSING PILLAR':'★ PILLAR PAGE'}</div><div class="nm">${m.s.p.t.replace('⚠ ','')}</div>`;
+    } else if(m.tp==='hub'){
+      d.className+=' nd-hub';
+      const gc=m.h.gaps?m.h.gaps.length:0;
+      d.style.borderLeft='5px solid '+m.s.c;
+      d.innerHTML=`<div class="nm" style="color:${m.s.c}">${m.h.h}</div><div class="ct">${m.h.ps.length} pages</div>${m.h.lk?`<div class="lk" style="background:${m.s.c}16;color:${m.s.c}">${m.h.lk}</div>`:''}${showGaps&&gc?`<span class="gaps-badge">+${gc} gap${gc>1?'s':''}</span>`:''}`;
+    } else if(m.tp==='post'){
+      d.className+=' nd-post';
+      d.style.border='1.5px solid '+(m.p.w?'#fbbf24':m.s.c+'44');
+      if(m.p.w) d.style.background='#fffbeb';
+      const lp=(m.p.ln||[]).map(l=>`<span class="lp">→${l}</span>`).join('');
+      d.innerHTML=`<div class="row"><span class="dot" style="background:${m.s.c}"></span><span class="nm">${m.p.t}</span></div>${m.p.w?`<div class="wrn">⚠ ${m.p.w}</div>`:''}${lp?`<div class="link-pills">${lp}</div>`:''}`;
+    } else if(m.tp==='gap'){
+      d.className+=' nd-gap';
+      const pc=m.g.pri==='high'?'pri-high':m.g.pri==='med'?'pri-med':'pri-low';
+      d.innerHTML=`<div class="row"><span class="plus">+</span><span class="nm">${m.g.t}</span></div><span class="kw">${m.g.kw}</span><span class="pri ${pc}">${m.g.pri} priority</span>`;
+    }
+    d.style.left=(pos.x+o[0])+'px'; d.style.top=(pos.y+o[1])+'px';
+    world.appendChild(d);
+  });
+}
+function updateTransform(){
+  world.style.transform=`translate(${innerWidth/2+pan.x}px,${innerHeight/2+24+pan.y}px) scale(${zm})`;
+  document.getElementById('zLbl').textContent=Math.round(zm*100)+'%';
+}
+function render(){layout();drawRopes();drawNodes();updateTransform();}
+function gp(e){const t=e.touches?e.touches[0]:e;return{x:t.clientX,y:t.clientY};}
+function showNodeInfo(title, body){info.innerHTML=`<strong>${title}</strong>${body}`;info.style.display='block';}
+
+document.getElementById('vp').addEventListener('pointerdown',e=>{
+  const nd=e.target.closest('.nd'), pp=gp(e); moved=0;
+  if(nd){const snap={};for(const k in nPos)snap[k]={...nPos[k]};drag={tp:'node',id:nd.dataset.nid,sx:pp.x,sy:pp.y,snap};}
+  else{drag={tp:'pan',sx:pp.x-pan.x,sy:pp.y-pan.y};info.style.display='none';}
+});
+document.addEventListener('pointermove',e=>{
+  if(!drag) return; const pp=gp(e);
+  if(drag.tp==='pan'){const nx=pp.x-drag.sx,ny=pp.y-drag.sy;moved+=Math.abs(nx-pan.x)+Math.abs(ny-pan.y);pan.x=nx;pan.y=ny;updateTransform();}
+  else{
+    const dx=(pp.x-drag.sx)/zm,dy=(pp.y-drag.sy)/zm;moved+=Math.abs(dx)+Math.abs(dy);
+    const ids=[drag.id,...desc(drag.id)];
+    ids.forEach(nid=>{if(drag.snap[nid])nPos[nid]={x:drag.snap[nid].x+dx,y:drag.snap[nid].y+dy};});
+    drawRopes();
+    ids.forEach(nid=>{const el=world.querySelector(`[data-nid="${nid}"]`),pos=nPos[nid],m=meta(nid),o=OFF[m.tp]||[-60,-20];if(el&&pos){el.style.left=(pos.x+o[0])+'px';el.style.top=(pos.y+o[1])+'px';}});
+  }
+});
+document.addEventListener('pointerup',()=>{
+  if(!drag) return; const d=drag; drag=null;
+  if(moved<10){
+    const m=meta(d.id); if(!m) return;
+    if(m.tp==='silo'){if(exS.has(d.id)){exS.delete(d.id);m.s.b.forEach((_,i)=>exH.delete(d.id+'-'+i));}else exS.add(d.id);render();}
+    else if(m.tp==='hub'){exH.has(d.id)?exH.delete(d.id):exH.add(d.id);render();}
+    else if(m.tp==='post'){showNodeInfo(m.p.t,`Simulated URL: <code>${m.p.u}</code><br>Links to: ${(m.p.ln||[]).join(', ')}${m.p.w?'<br>Note: '+m.p.w:''}`);}
+    else if(m.tp==='gap'){showNodeInfo('Content Gap: '+m.g.t,`Target query: <code>${m.g.kw}</code><br>Priority: <b>${m.g.pri}</b> (illustrative SEO plan)`);}
+    else if(m.tp==='pillar'){showNodeInfo(m.s.p.t,m.s.p.u?`Pillar URL: <code>${m.s.p.u}</code>`:'Missing pillar page — recommended highest-priority hub.');}
+  }
+});
+document.getElementById('vp').addEventListener('wheel',e=>{e.preventDefault();zm=Math.max(.25,Math.min(2.0,zm+(e.deltaY<0?.08:-.08)));updateTransform();},{passive:false});
+document.getElementById('vp').addEventListener('touchstart',e=>{if(e.touches.length===2){e.preventDefault();pinchD=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);pinchZ=zm;}},{passive:false});
+document.getElementById('vp').addEventListener('touchmove',e=>{if(e.touches.length===2&&pinchD){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);zm=Math.max(.25,Math.min(2.0,pinchZ*(d/pinchD)));updateTransform();}},{passive:false});
+document.getElementById('vp').addEventListener('touchend',()=>{pinchD=0;});
+
+function Z(dir){zm=Math.max(.25,Math.min(2.0,zm+dir*.1));updateTransform();}
+function RESET(){pan={x:0,y:36};zm=innerWidth<700?0.36:0.50;exS=new Set(['steam','trim']);exH=new Set(['trim-0']);info.style.display='none';render();}
+function toggleGaps(){showGaps=!showGaps;const b=document.getElementById('gapToggle');b.innerHTML=showGaps?'&#10022; Gaps ON':'&#10022; Gaps OFF';b.className=showGaps?'':'off';render();}
+
+if(innerWidth<700) zm=0.36;
+render();
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 permalink: /llms.txt
 eleventyExcludeFromCollections: true
 ---
-# {{ site.name }} — Writing Portfolio
+# {{ site.name }} — SEO Content, AI Systems & Technical SEO Portfolio
 
 > {{ site.description }}
 
@@ -11,8 +11,20 @@ All writing samples are anonymized for client confidentiality while preserving e
 ## Core Pages
 
 - [Overview]({{ site.url }}/)
-- [Writing Samples Archive]({{ site.url }}/samples/)
+- [Writing Archive — Published Work & Samples]({{ site.url }}/writing/)
+- [Systems — Coded AI Agents, Make.com Pipelines & Demos]({{ site.url }}/systems/)
+- [Technical SEO, GA4 & Looker Studio]({{ site.url }}/technical-seo/)
 - [Process & Contact]({{ site.url }}/about/)
+
+## Coded Projects
+
+- [IntentScout](https://github.com/infamous-lucifer/intent-scout): Serverless buying-intent monitor built on Cloudflare Workers, D1, Gemini 2.5 Flash structured JSON, Resend REST API, and a zero-build dashboard ([Live Dashboard](https://intent-scout.bikshat062.workers.dev)).
+
+## Published Agency & Client Work ({{ collections.work.length }})
+
+{% for item in collections.work -%}
+- [{{ item.data.title }}]({{ site.url }}{{ item.url }}): {{ item.data.description }} ({{ item.data.format }})
+{% endfor %}
 
 ## Curated Writing Samples ({{ collections.samples.length }})
 

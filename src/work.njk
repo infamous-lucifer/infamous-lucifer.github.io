@@ -1,69 +1,16 @@
 ---
-layout: base.njk
-title: Published Client Work
-metaTitle: Published Agency & Client Work | Akshat Singh
-description: Six verified live client pages written by Akshat Singh across GEO case studies, product case studies, BOFU legal filing guides, local service SEO, and YMYL legal refreshes.
+permalink: /work/index.html
+eleventyExcludeFromCollections: true
 ---
-<section class="section">
-  <div class="container">
-    <span class="eyebrow">Verified Live Portfolio</span>
-    <h1 style="font-family: var(--serif); font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 400; margin: 0 0 0.75rem;">Published Agency &amp; Client Work</h1>
-    <p class="hero-sub" style="margin-bottom: 1.75rem;">
-      Live pages shipped for agency and client domains across six formats: GEO case studies, software and mobile app case studies, BOFU legal filing guides, local home-service documentation, and YMYL legal refreshes. Each entry includes a strategy breakdown and a direct link to the live canonical URL.
-    </p>
-
-    <div class="filter-bar" role="group" aria-label="Filter by format">
-      <button class="filter-btn active" data-format="all" type="button">All ({{ collections.work.length }})</button>
-      <button class="filter-btn" data-format="GEO Case Study" type="button">GEO Case Study</button>
-      <button class="filter-btn" data-format="Product Case Study" type="button">Product Case Study</button>
-      <button class="filter-btn" data-format="BOFU Legal Guide" type="button">BOFU Legal Guide</button>
-      <button class="filter-btn" data-format="Service & Local SEO" type="button">Service &amp; Local SEO</button>
-      <button class="filter-btn" data-format="Legal Reference" type="button">Legal Reference</button>
-    </div>
-
-    <div class="work-grid" id="work-grid">
-      {% for item in collections.work %}
-      <article class="sample-card work-card" data-format="{{ item.data.format }}">
-        <div>
-          <a href="{{ item.url }}" class="work-card-thumb" aria-label="Inspect {{ item.data.title }}">
-            <div class="work-thumb-top">
-              <span class="work-thumb-domain">{{ item.data.liveDomain }}</span>
-              <span class="work-thumb-badge">{{ item.data.highlightStat }}</span>
-            </div>
-            <div class="work-thumb-headline">{{ item.data.cardHeadline }}</div>
-          </a>
-          <div class="work-card-body">
-            <div class="pill-row">
-              <span class="pill accent">{{ item.data.format }}</span>
-              <span class="pill">{{ item.data.client }}</span>
-            </div>
-            <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
-            <p>{{ item.data.description }}</p>
-          </div>
-        </div>
-        <div class="card-meta work-card-footer">
-          <a href="{{ item.url }}">Read Breakdown &rarr;</a>
-          <a href="{{ item.data.liveUrl }}" target="_blank" rel="noopener noreferrer">Live Page &nearr;</a>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('#work-grid .work-card');
-    buttons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const fmt = btn.dataset.format;
-        cards.forEach(card => {
-          card.style.display = (fmt === 'all' || card.dataset.format === fmt) ? 'flex' : 'none';
-        });
-      });
-    });
-  });
-</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting to Writing Archive...</title>
+  <link rel="canonical" href="https://infamous-lucifer.github.io/writing/#live-work">
+  <meta http-equiv="refresh" content="0; url=/writing/#live-work">
+</head>
+<body>
+  <p>Moved to <a href="/writing/#live-work">Writing Archive &rarr; Live Client Work</a>.</p>
+</body>
+</html>

@@ -93,7 +93,8 @@
       <nav class="nav-links" aria-label="Primary">
         <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Overview</a>
         <a href="/writing/" {% if '/writing' in page.url or '/work' in page.url or '/samples' in page.url %}aria-current="page"{% endif %}>Writing</a>
-        <a href="/systems/" {% if '/systems' in page.url or '/ai-workflows' in page.url or '/projects' in page.url or '/technical-seo' in page.url %}aria-current="page"{% endif %}>Systems</a>
+        <a href="/systems/" {% if '/systems' in page.url or '/ai-workflows' in page.url or '/projects' in page.url %}aria-current="page"{% endif %}>Systems</a>
+        <a href="/technical-seo/" {% if '/technical-seo' in page.url %}aria-current="page"{% endif %}>Tech SEO</a>
         <a href="/about/" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode">◐</button>
       </nav>
@@ -110,6 +111,7 @@
       <div class="footer-links">
         <a href="/writing/">Writing</a>
         <a href="/systems/">Systems</a>
+        <a href="/technical-seo/">Tech SEO</a>
         <a href="/about/">About</a>
       </div>
     </div>

@@ -19,20 +19,20 @@ description: SEO content, GEO case studies, and AI workflow portfolio of Akshat 
 
     <div class="stats-strip">
       <div>
-        <span class="stat-num">104,000+</span>
-        <span class="stat-label">Logged agency words shipped</span>
+        <span class="stat-num">150+</span>
+        <span class="stat-label">Confirmed live pages shipped</span>
       </div>
       <div>
         <span class="stat-num">75+</span>
         <span class="stat-label">Client brands &amp; domains served</span>
       </div>
       <div>
-        <span class="stat-num">{{ collections.work.length }}</span>
-        <span class="stat-label">Verified live client showcases</span>
+        <span class="stat-num">104k+</span>
+        <span class="stat-label">Logged agency words shipped</span>
       </div>
       <div>
-        <span class="stat-num">{{ collections.samples.length }}</span>
-        <span class="stat-label">Curated full-text samples</span>
+        <span class="stat-num">{{ collections.work.length + collections.samples.length }}</span>
+        <span class="stat-label">Curated showcases &amp; samples</span>
       </div>
     </div>
   </div>
@@ -101,6 +101,57 @@ description: SEO content, GEO case studies, and AI workflow portfolio of Akshat 
         </article>
         {% endif %}
       {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="featured-systems" style="padding-top: 0.5rem;">
+  <div class="container">
+    <div class="section-head">
+      <h2>Featured Systems &amp; Builds</h2>
+      <a href="/systems/">Explore all systems &rarr;</a>
+    </div>
+
+    <div class="make-grid">
+      <article class="sample-card video-card">
+        <a href="/systems/#projects" class="workflow-shot-wrap" aria-label="View IntentScout project details">
+          <img src="/images/projects/intent-scout-dashboard.jpg" alt="IntentScout serverless buying-intent monitor dashboard" width="1600" height="900" loading="lazy" class="workflow-shot">
+        </a>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Live Agent</span>
+              <span class="pill">Cloudflare Workers + D1</span>
+            </div>
+            <h3><a href="/systems/#projects">IntentScout &mdash; Buying-Intent Monitor</a></h3>
+            <p>Cron-driven TypeScript agent that monitors communities, batches up to 15 posts per Gemini JSON call, deduplicates in D1, and sends a daily Resend digest.</p>
+          </div>
+          <div class="card-meta">
+            <a href="https://github.com/infamous-lucifer/intent-scout" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+            <a href="https://intent-scout.bikshat062.workers.dev" target="_blank" rel="noopener noreferrer">Live Dashboard &nearr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="sample-card video-card">
+        <a href="/systems/#make-automation" class="workflow-shot-wrap" aria-label="View Make.com automation pipelines">
+          <img src="/images/workflows/make-editorial-qa-pipeline.png" alt="Make.com two-pass AI writer and editorial QA pipeline" width="1600" height="762" loading="lazy" class="workflow-shot">
+        </a>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">No-Code Ops</span>
+              <span class="pill">5 Make.com Scenarios</span>
+            </div>
+            <h3><a href="/systems/#make-automation">Make.com SEO &amp; Editorial QA Pipelines</a></h3>
+            <p>Production scenarios covering SEO/GEO briefs, live HTML auditing, competitor content gap analysis, webhook lead routing, and two-pass AI QA with 429 error handling.</p>
+          </div>
+          <div class="card-meta">
+            <a href="/systems/#make-automation">Inspect Scenarios &rarr;</a>
+            <span>Google Workspace + Gemini</span>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>

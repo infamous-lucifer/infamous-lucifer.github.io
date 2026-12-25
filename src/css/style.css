@@ -1492,20 +1492,6 @@ body {
   font-size: 1.3rem;
   margin: 0.15rem 0 0.6rem;
 }
-.creative-note {
-  margin-top: 1.25rem;
-  padding: 0.95rem 1.15rem;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  background: var(--surface);
-  font-family: var(--sans);
-  font-size: 0.86rem;
-  color: var(--muted);
-}
-.creative-note strong {
-  color: var(--text);
-}
 .creative-teaser-card {
   padding: 0;
   overflow: hidden;

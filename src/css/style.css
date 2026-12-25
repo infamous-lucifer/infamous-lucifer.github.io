@@ -192,7 +192,8 @@ a:hover { text-decoration: underline; }
   font-weight: 700;
   letter-spacing: -0.03em;
   margin: 0 0 1.25rem;
-  max-width: 22ch;
+  max-width: 24ch;
+  text-wrap: balance;
 }
 
 .hero-sub {
@@ -1492,46 +1493,36 @@ body {
   font-size: 1.3rem;
   margin: 0.15rem 0 0.6rem;
 }
-/* Skills Library */
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
+.card-meta-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
   padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+  margin: 0;
+  color: var(--accent);
+  font-family: var(--sans);
+  font-size: inherit;
+  font-weight: 600;
+  cursor: pointer;
 }
-.filter-controls {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.85rem 1.25rem;
-  margin-bottom: 1.5rem;
+.card-meta-btn:hover {
+  text-decoration: underline;
 }
-.filter-controls .filter-bar {
-  margin-bottom: 0;
+.work-card[hidden],
+.sample-card[hidden] {
+  display: none;
 }
-.search-wrap {
-  flex: 1 1 320px;
-  max-width: 380px;
-  min-width: 240px;
-}
-.search-wrap .search-input {
-  width: 100%;
-  min-width: 0;
-}
+
+/* Skills Library */
 .install-bar {
   display: inline-flex;
   align-items: center;
+  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 0.5rem 0.75rem;
+  gap: 0.5rem 0.9rem;
   max-width: 100%;
-  margin: 0 0 1.75rem;
-  padding: 0.65rem 0.9rem;
+  margin: -0.5rem 0 1.5rem;
+  padding: 0.65rem 0.95rem;
   border-radius: 10px;
   border: 1px solid var(--border);
   background: var(--surface);
@@ -1550,9 +1541,6 @@ body {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.76rem;
   color: var(--muted);
-}
-.skill-card[hidden] {
-  display: none;
 }
 
 .creative-teaser-card {

@@ -7,9 +7,9 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
 <section class="hero">
   <div class="container">
     <span class="eyebrow">Writing Archive &bull; Live Work &amp; Editorial Samples</span>
-    <h1>Published client work &amp; full-text SEO/GEO samples.</h1>
+    <h1>Published client work &amp; SEO/GEO writing samples.</h1>
     <p class="hero-sub">
-      Everything written across agency and client domains in one place: verified live pages with workflow breakdowns (like the <a href="/work/rooval-roofing-storm-damage-guide/">Rooval Roofing guide</a>), plus anonymized long-form samples built on my open-source <a href="https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/seo-evidence-rules/SKILL.md" target="_blank" rel="noopener noreferrer">SEO Evidence Rules</a> and <a href="https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/client-blog-pipeline/SKILL.md" target="_blank" rel="noopener noreferrer">Content Pipeline</a>.
+      Verified live client pages (including the <a href="/work/rooval-roofing-storm-damage-guide/">Rooval Roofing guide</a>) plus anonymized samples built on my open-source <a href="https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/seo-evidence-rules/SKILL.md" target="_blank" rel="noopener noreferrer">SEO Evidence Rules</a> and <a href="https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/client-blog-pipeline/SKILL.md" target="_blank" rel="noopener noreferrer">Content Pipeline</a>.
     </p>
 
     <div class="stats-strip">
@@ -131,7 +131,7 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
         btn.setAttribute('aria-pressed', 'true');
         const fmt = btn.dataset.format;
         workCards.forEach(card => {
-          card.style.display = (fmt === 'all' || card.dataset.format === fmt) ? 'flex' : 'none';
+          card.hidden = !(fmt === 'all' || card.dataset.format === fmt);
         });
       });
     });
@@ -149,7 +149,7 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
         const matchesNiche = activeNiche === 'all' || card.dataset.niche === activeNiche;
         const matchesQuery = !q || card.dataset.search.includes(q);
         const show = matchesNiche && matchesQuery;
-        card.style.display = show ? 'flex' : 'none';
+        card.hidden = !show;
         if (show) visible += 1;
       });
       if (emptyState) emptyState.hidden = visible > 0;

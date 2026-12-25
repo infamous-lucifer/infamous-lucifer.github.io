@@ -2,7 +2,7 @@
   "repoUrl": "https://github.com/infamous-lucifer/seo-geo-agent-skills",
   "cloneCmd": "git clone https://github.com/infamous-lucifer/seo-geo-agent-skills.git",
   "categories": [
-    { "id": "all", "label": "All Skills" },
+    { "id": "all", "label": "All" },
     { "id": "seo-and-geo-audits", "label": "SEO & GEO Audits" },
     { "id": "content-writing", "label": "Content Writing" },
     { "id": "reporting", "label": "Reporting" },

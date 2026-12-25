@@ -1,25 +1,16 @@
 ---
 layout: base.njk
 title: Open-Source AI Agent Skills
-metaTitle: 24 Open-Source SEO, GEO & Content Agent Skills | Akshat Singh
-description: Browse and install 24 MIT-licensed markdown AI agent skills for SEO, GEO (AI search visibility), content writing pipelines, technical audits, reporting, and research.
+metaTitle: Open-Source SEO & GEO Agent Skills | Akshat Singh
+description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, content pipelines, audits, and reporting. Browse every SKILL.md on GitHub.
 ---
 <section class="hero">
   <div class="container">
     <span class="eyebrow">Open Source &bull; MIT Licensed &bull; 24 Portable Skills</span>
     <h1>SEO, GEO &amp; Content Ops Agent Skills.</h1>
     <p class="hero-sub">
-      A browsable library of 24 markdown-driven agent skills built for Claude Code, Antigravity, Cursor, and Gemini CLI—covering AI search visibility (GEO), technical audits, content production pipelines, executive reporting, and research radars. Every card links directly to its live <code>SKILL.md</code> on GitHub.
+      24 MIT-licensed markdown skills for Claude Code, Antigravity, Cursor, and Gemini CLI—covering GEO audits, content pipelines, reporting, and research radars.
     </p>
-    <div class="cta-row">
-      <a href="{{ agentSkills.repoUrl }}" class="btn primary" target="_blank" rel="noopener noreferrer">Star on GitHub &nearr;</a>
-    </div>
-
-    <div class="install-bar">
-      <code id="skills-clone-cmd">{{ agentSkills.cloneCmd }}</code>
-      <button type="button" id="copy-clone-btn" class="copy-email-btn" data-copy="{{ agentSkills.cloneCmd }}" aria-label="Copy git clone command">Copy</button>
-      <span id="copy-clone-status" class="copy-status" role="status" aria-live="polite"></span>
-    </div>
 
     <div class="stats-strip">
       <div>
@@ -42,24 +33,32 @@ description: Browse and install 24 MIT-licensed markdown AI agent skills for SEO
   <div class="container">
     <div class="section-head">
       <h2>Skills Catalog</h2>
-      <a href="{{ agentSkills.repoUrl }}/tree/main/skills" target="_blank" rel="noopener noreferrer">Open repo tree &nearr;</a>
+      <a href="{{ agentSkills.repoUrl }}" target="_blank" rel="noopener noreferrer">Star on GitHub &nearr;</a>
     </div>
     <p class="section-desc">
-      Filter by workflow category or search by skill name, deliverable, or use case. Every skill is readable directly on GitHub with no setup required.
+      Filter by workflow category or search by name and use case. Every card opens its readable <code>SKILL.md</code> directly on GitHub.
     </p>
 
-    <div class="filter-controls">
-      <div class="filter-bar" role="group" aria-label="Filter agent skills by category">
-        {% for cat in agentSkills.categories %}
-        <button class="filter-btn skill-filter{% if loop.first %} active{% endif %}" data-category="{{ cat.id }}" type="button" aria-pressed="{{ 'true' if loop.first else 'false' }}">
-          {{ cat.label }}
-        </button>
+    <div class="install-bar">
+      <code id="skills-clone-cmd">{{ agentSkills.cloneCmd }}</code>
+      <button type="button" id="copy-clone-btn" class="copy-email-btn" data-copy="{{ agentSkills.cloneCmd }}" aria-label="Copy git clone command">Copy</button>
+      <span id="copy-clone-status" class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+
+    <input type="search" id="skill-search" class="search-input" placeholder="Search skills (e.g. GEO, schema, brief, GSC)..." aria-label="Search agent skills" autocomplete="off">
+
+    <div class="filter-bar" role="group" aria-label="Filter agent skills by category">
+      {% for cat in agentSkills.categories %}
+      {% set catCount = 0 %}
+      {% if cat.id == 'all' %}
+        {% set catCount = agentSkills.items.length %}
+      {% else %}
+        {% for s in agentSkills.items %}
+          {% if s.category == cat.id %}{% set catCount = catCount + 1 %}{% endif %}
         {% endfor %}
-      </div>
-      <div class="search-wrap">
-        <label for="skill-search" class="sr-only">Search agent skills</label>
-        <input type="search" id="skill-search" class="search-input" placeholder="Search skills (e.g. GEO, schema, brief, GSC)..." autocomplete="off">
-      </div>
+      {% endif %}
+      <button class="filter-btn skill-filter{% if loop.first %} active{% endif %}" data-category="{{ cat.id }}" type="button" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ cat.label }} ({{ catCount }})</button>
+      {% endfor %}
     </div>
 
     <div class="sample-grid" id="skills-grid">
@@ -81,7 +80,7 @@ description: Browse and install 24 MIT-licensed markdown AI agent skills for SEO
       {% endfor %}
     </div>
 
-    <p id="skills-empty" class="empty-state" hidden>No skills match your current filter. Try clearing the search or choosing <strong>All Skills</strong>.</p>
+    <p id="skills-empty" class="empty-state" role="status" aria-live="polite" hidden>No skills match your current filter and search.</p>
   </div>
 </section>
 
@@ -107,13 +106,6 @@ description: Browse and install 24 MIT-licensed markdown AI agent skills for SEO
     const cards = Array.from(document.querySelectorAll('.skill-card'));
     const emptyEl = document.getElementById('skills-empty');
     let activeCat = 'all';
-
-    // Show live counts inside filter buttons
-    filterBtns.forEach(btn => {
-      const cat = btn.getAttribute('data-category');
-      const count = cat === 'all' ? cards.length : cards.filter(c => c.getAttribute('data-category') === cat).length;
-      btn.textContent = `${btn.textContent.trim()} (${count})`;
-    });
 
     function applyFilters() {
       const q = (searchInput ? searchInput.value : '').trim().toLowerCase();

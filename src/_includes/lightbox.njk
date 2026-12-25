@@ -1,0 +1,54 @@
+<div class="lightbox-overlay" id="workflow-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+  <div class="lightbox-shell">
+    <div class="lightbox-bar">
+      <span id="lightbox-title">Preview</span>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close full screen preview">Close &times;</button>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const overlay = document.getElementById('workflow-lightbox');
+    const imgEl = document.getElementById('lightbox-img');
+    const titleEl = document.getElementById('lightbox-title');
+    const closeBtn = document.getElementById('lightbox-close');
+    if (!overlay || !imgEl || !titleEl || !closeBtn) return;
+
+    function openLightbox(src, title, alt) {
+      imgEl.src = src;
+      imgEl.alt = alt || title;
+      titleEl.textContent = title || 'Preview';
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+
+    function closeLightbox() {
+      overlay.classList.remove('open');
+      imgEl.src = '';
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-preview-src]').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const src = el.getAttribute('data-preview-src');
+        const title = el.getAttribute('data-preview-title');
+        const img = el.tagName === 'BUTTON' ? el.parentElement.querySelector('img') : el.querySelector('img');
+        openLightbox(src, title, img ? img.alt : title);
+      });
+    });
+
+    closeBtn.addEventListener('click', closeLightbox);
+    overlay.addEventListener('click', function (e) {
+      if (e.target === overlay) closeLightbox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && overlay.classList.contains('open')) closeLightbox();
+    });
+  });
+</script>

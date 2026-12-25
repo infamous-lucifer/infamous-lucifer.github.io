@@ -15,7 +15,7 @@ featured: false
 # The Complete Guide to F-1 Visa Renewals (2026)
 
 <figure>
-  <img src="/images/f1-visa-renewals/hero.jpg" alt="U.S. passport, Form I-20, boarding pass, and travel calendar">
+  <img src="/images/f1-visa-renewals/hero.jpg" alt="U.S. passport, Form I-20, boarding pass, and travel calendar" width="1280" height="720">
 </figure>
 
 <div class="takeaways-box">
@@ -123,7 +123,7 @@ In some cases, reinstatement or other remedies may be available, but timing and 
 ## The Rules of F-1 Status and Visa Validity
 
 <figure>
-  <img src="/images/f1-visa-renewals/visa-vs-status.jpg" alt="Illustration comparing the F-1 visa stamp as an entry document and the Form I-20/I-94 as proof of lawful student status.">
+  <img src="/images/f1-visa-renewals/visa-vs-status.jpg" alt="Illustration comparing the F-1 visa stamp as an entry document and the Form I-20/I-94 as proof of lawful student status." width="1280" height="720">
   <figcaption>Illustration comparing the F-1 visa stamp as an entry document and the Form I-20/I-94 as proof of lawful student status.</figcaption>
 </figure>
 
@@ -248,7 +248,7 @@ Options vary by situation and should be reviewed with a DSO or qualified immigra
 ## Overview: F-1 Visa Renewal Process
 
 <figure>
-  <img src="/images/f1-visa-renewals/renewal-workflow.jpg" alt="Step-by-step F-1 visa renewal workflow showing DS-160, fee payment, biometrics (if required), interview or document drop-off, and passport return.">
+  <img src="/images/f1-visa-renewals/renewal-workflow.jpg" alt="Step-by-step F-1 visa renewal workflow showing DS-160, fee payment, biometrics (if required), interview or document drop-off, and passport return." width="1280" height="720">
   <figcaption>Step-by-step F-1 visa renewal workflow showing DS-160, fee payment, biometrics (if required), interview or document drop-off, and passport return.</figcaption>
 </figure>
 
@@ -378,7 +378,7 @@ When the officer finishes your interview, you will generally receive one of thre
 
 Automatic visa revalidation is applied at the discretion of CBP at the port of entry and eligibility is fact-specific.  
 <figure>
-  <img src="/images/f1-visa-renewals/avr-north-america.jpg" alt="Map of North America illustrating Automatic Visa Revalidation for Canada and Mexico">
+  <img src="/images/f1-visa-renewals/avr-north-america.jpg" alt="Map of North America illustrating Automatic Visa Revalidation for Canada and Mexico" width="1280" height="720">
   <figcaption>Automatic Visa Revalidation applies to short trips (30 days or less) to Canada, Mexico, and eligible adjacent islands.</figcaption>
 </figure>
 

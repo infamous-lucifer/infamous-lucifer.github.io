@@ -15,7 +15,7 @@ featured: true
 # IIMA PGPX Admission Preparation: Application, Interview & Extempore Guide
 
 <figure>
-  <img src="/images/iima-pgpx-admission-guide/mentorship-hero.png" alt="Isometric illustration of candidates climbing stacked books toward an executive MBA graduation cap">
+  <img src="/images/iima-pgpx-admission-guide/mentorship-hero.png" alt="Isometric illustration of candidates climbing stacked books toward an executive MBA graduation cap" width="355" height="355">
 </figure>
 
 <div class="takeaways-box">

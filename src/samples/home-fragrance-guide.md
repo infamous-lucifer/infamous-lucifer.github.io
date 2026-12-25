@@ -50,7 +50,7 @@ Here are some simple fragrance ideas for different areas of your home:
 ## Step 2: Choose a Scent Family
 
 <figure>
-  <img src="/images/home-fragrance-guide/citrus-scent.png" alt="Fresh sliced lemons in clear water illustrating crisp citrus botanical notes">
+  <img src="/images/home-fragrance-guide/citrus-scent.png" alt="Fresh sliced lemons in clear water illustrating crisp citrus botanical notes" width="624" height="312">
   <figcaption>Crisp citrus and botanical notes bring natural brightness and energy to morning living spaces.</figcaption>
 </figure>
 

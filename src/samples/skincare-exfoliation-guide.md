@@ -15,7 +15,7 @@ featured: false
 # Best Ways to Get Rid of Dead Skin on Face for Smooth, Glowing Skin
 
 <figure>
-  <img src="/images/skincare-exfoliation-guide/hero.png" alt="Close-up editorial portrait illustrating healthy, smooth, glowing skin">
+  <img src="/images/skincare-exfoliation-guide/hero.png" alt="Close-up editorial portrait illustrating healthy, smooth, glowing skin" width="1024" height="559">
 </figure>
 
 <div class="takeaways-box">

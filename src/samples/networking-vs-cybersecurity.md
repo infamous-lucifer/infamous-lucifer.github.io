@@ -15,7 +15,7 @@ featured: false
 # Networking vs. Cybersecurity: Which IT Career Is Right for You?
 
 <figure>
-  <img src="/images/networking-vs-cybersecurity/hero.png" alt="Network engineer at a server rack and cybersecurity analyst at a multi-monitor workstation">
+  <img src="/images/networking-vs-cybersecurity/hero.png" alt="Network engineer at a server rack and cybersecurity analyst at a multi-monitor workstation" width="1280" height="720">
 </figure>
 
 <div class="takeaways-box">

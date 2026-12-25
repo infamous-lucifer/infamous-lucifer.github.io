@@ -1,0 +1,168 @@
+---
+layout: base.njk
+title: Writing Archive
+metaTitle: Published Client Work & Writing Samples | Akshat Singh
+description: Unified writing portfolio of Akshat Singh featuring 6 verified live client pages and 12 curated full-text SEO/GEO guides across B2B, SaaS, legal, healthcare, and home services.
+---
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Writing Archive &bull; Live Work &amp; Editorial Samples</span>
+    <h1>Published client work &amp; full-text SEO/GEO samples.</h1>
+    <p class="hero-sub">
+      Everything written across agency and client domains in one place: verified live pages with strategy breakdowns, plus anonymized long-form guides with target keywords and SERP metadata preserved.
+    </p>
+    <div class="cta-row">
+      <a href="#live-work" class="btn primary">Live Client Work ({{ collections.work.length }}) &darr;</a>
+      <a href="#samples" class="btn">Writing Samples ({{ collections.samples.length }}) &darr;</a>
+      <a href="/systems/" class="btn">Systems &amp; Builds</a>
+    </div>
+
+    <div class="stats-strip">
+      <div>
+        <span class="stat-num">{{ collections.work.length }}</span>
+        <span class="stat-label">Verified live client showcases</span>
+      </div>
+      <div>
+        <span class="stat-num">{{ collections.samples.length }}</span>
+        <span class="stat-label">Full-text SEO/GEO samples</span>
+      </div>
+      <div>
+        <span class="stat-num">150+</span>
+        <span class="stat-label">Confirmed live pages shipped</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="live-work">
+  <div class="container">
+    <div class="section-head">
+      <h2>1. Published Agency &amp; Client Work</h2>
+    </div>
+    <p class="section-desc">
+      Live pages shipped across GEO case studies, product and mobile app case studies, BOFU legal filing guides, local service SEO, and YMYL legal refreshes.
+    </p>
+
+    <div class="filter-bar" role="group" aria-label="Filter live work by format">
+      <button class="filter-btn work-filter active" data-format="all" type="button">All ({{ collections.work.length }})</button>
+      <button class="filter-btn work-filter" data-format="GEO Case Study" type="button">GEO Case Study</button>
+      <button class="filter-btn work-filter" data-format="Product Case Study" type="button">Product Case Study</button>
+      <button class="filter-btn work-filter" data-format="BOFU Legal Guide" type="button">BOFU Legal Guide</button>
+      <button class="filter-btn work-filter" data-format="Service & Local SEO" type="button">Service &amp; Local SEO</button>
+      <button class="filter-btn work-filter" data-format="Legal Reference" type="button">Legal Reference</button>
+    </div>
+
+    <div class="work-grid" id="work-grid">
+      {% for item in collections.work %}
+      <article class="sample-card work-card" data-format="{{ item.data.format }}">
+        <div>
+          <a href="{{ item.url }}" class="work-card-thumb" aria-label="Inspect {{ item.data.title }}">
+            <div class="work-thumb-top">
+              <span class="work-thumb-domain">{{ item.data.liveDomain }}</span>
+              <span class="work-thumb-badge">{{ item.data.highlightStat }}</span>
+            </div>
+            <div class="work-thumb-headline">{{ item.data.cardHeadline }}</div>
+          </a>
+          <div class="work-card-body">
+            <div class="pill-row">
+              <span class="pill accent">{{ item.data.format }}</span>
+              <span class="pill">{{ item.data.client }}</span>
+            </div>
+            <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
+            <p>{{ item.data.description }}</p>
+          </div>
+        </div>
+        <div class="card-meta work-card-footer">
+          <a href="{{ item.url }}">Read Breakdown &rarr;</a>
+          <a href="{{ item.data.liveUrl }}" target="_blank" rel="noopener noreferrer">Live Page &nearr;</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="samples">
+  <div class="container">
+    <div class="section-head">
+      <h2>2. Curated Writing Samples</h2>
+    </div>
+    <p class="section-desc">
+      Anonymized long-form guides and pillar articles across five verticals. Search by topic, keyword, or niche to inspect structure and metadata.
+    </p>
+
+    <input id="sample-search" class="search-input" type="search" placeholder="Search by topic, keyword, or niche..." aria-label="Search writing samples">
+
+    <div class="filter-bar" role="group" aria-label="Filter writing samples by niche">
+      <button class="filter-btn sample-filter active" data-niche="all" type="button">All ({{ collections.samples.length }})</button>
+      <button class="filter-btn sample-filter" data-niche="Tech & Careers" type="button">Tech &amp; Careers</button>
+      <button class="filter-btn sample-filter" data-niche="Legal & Compliance" type="button">Legal &amp; Compliance</button>
+      <button class="filter-btn sample-filter" data-niche="Healthcare" type="button">Healthcare</button>
+      <button class="filter-btn sample-filter" data-niche="Home Services" type="button">Home Services</button>
+      <button class="filter-btn sample-filter" data-niche="Lifestyle & Travel" type="button">Lifestyle &amp; Travel</button>
+    </div>
+
+    <div class="sample-grid" id="samples-grid">
+      {% for sample in collections.samples %}
+      <article class="sample-card" data-niche="{{ sample.data.niche }}" data-search="{{ (sample.data.title + ' ' + sample.data.description + ' ' + sample.data.targetKeyword + ' ' + sample.data.niche) | lower }}">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">{{ sample.data.niche }}</span>
+            <span class="pill">{{ sample.data.format or 'SEO Guide' }}</span>
+          </div>
+          <h3><a href="{{ sample.url }}">{{ sample.data.title }}</a></h3>
+          <p>{{ sample.data.description }}</p>
+        </div>
+        <div class="card-meta">
+          <span>{{ sample.data.clientSector }}</span>
+          <span>{{ sample.data.wordCount | formatWords }}</span>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const workButtons = document.querySelectorAll('.work-filter');
+    const workCards = document.querySelectorAll('#work-grid .work-card');
+    workButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        workButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const fmt = btn.dataset.format;
+        workCards.forEach(card => {
+          card.style.display = (fmt === 'all' || card.dataset.format === fmt) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    const sampleButtons = document.querySelectorAll('.sample-filter');
+    const sampleCards = document.querySelectorAll('#samples-grid .sample-card');
+    const searchInput = document.getElementById('sample-search');
+    let activeNiche = 'all';
+
+    function applySampleFilters() {
+      const q = (searchInput.value || '').trim().toLowerCase();
+      sampleCards.forEach(card => {
+        const matchesNiche = activeNiche === 'all' || card.dataset.niche === activeNiche;
+        const matchesQuery = !q || card.dataset.search.includes(q);
+        card.style.display = (matchesNiche && matchesQuery) ? 'flex' : 'none';
+      });
+    }
+
+    sampleButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        sampleButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeNiche = btn.dataset.niche;
+        applySampleFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applySampleFilters);
+    }
+  });
+</script>

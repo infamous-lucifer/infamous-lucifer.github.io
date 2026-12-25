@@ -15,7 +15,7 @@ featured: true
 # Nonprofit Annual Report Requirements by State: Deadlines, Fees and Penalties
 
 <figure>
-  <img src="/images/nonprofit-annual-reports/hero-overview.png" alt="Nonprofit Annual Report Requirements by State: 16-state benchmark overview">
+  <img src="/images/nonprofit-annual-reports/hero-overview.png" alt="Nonprofit Annual Report Requirements by State: 16-state benchmark overview" width="1600" height="900">
 </figure>
 
 <div class="takeaways-box">
@@ -57,7 +57,7 @@ No. The state report isn't the only filing your nonprofit may need. State report
 The deadlines don't necessarily line up, so track each one separately.
 
 <figure>
-  <img src="/images/nonprofit-annual-reports/three-separate-filings.png" alt="3 separate filings every nonprofit must track: State Annual Report, IRS Form 990 Series, and Charitable Renewal">
+  <img src="/images/nonprofit-annual-reports/three-separate-filings.png" alt="3 separate filings every nonprofit must track: State Annual Report, IRS Form 990 Series, and Charitable Renewal" width="1200" height="600">
 </figure>
 
 ## Which States Require a Nonprofit Annual Report?
@@ -86,7 +86,7 @@ The requirements below cover nonprofits incorporated in each state shown, based 
 Fees and rules change, so check your state's filing office before you file. For example, the [California Secretary of State (Form SI-100)](https://bpd.cdn.sos.ca.gov/corp/pdf/so/corp_so100.pdf) explains its Statement of Information, and the [Texas Secretary of State](https://www.sos.state.tx.us/corp/nonprofitfaqs.shtml) nonprofit FAQs explain the periodic report.
 
 <figure>
-  <img src="/images/nonprofit-annual-reports/16-state-breakdown.png" alt="Nonprofit filing schedules and fees across 16 states">
+  <img src="/images/nonprofit-annual-reports/16-state-breakdown.png" alt="Nonprofit filing schedules and fees across 16 states" width="1200" height="600">
 </figure>
 
 Note for New York: While New York requires no periodic report with the Department of State, soliciting charities must file an annual [Form CHAR500](https://ag.ny.gov/resources/government-organizations/charities-nonprofits-fundraisers/charities-annual-filing-char500) with the New York Attorney General Charities Bureau.
@@ -107,7 +107,7 @@ State filing problems and federal tax-exempt status are two separate issues.
 The IRS has its own rule: a nonprofit that doesn't file a required [Form 990-series return](https://www.irs.gov/forms-pubs/about-form-990) or notice for three years in a row automatically loses its tax-exempt status.
 
 <figure>
-  <img src="/images/nonprofit-annual-reports/missed-filing-risks.png" alt="What happens when a nonprofit misses its filings: State Annual Report vs IRS Form 990">
+  <img src="/images/nonprofit-annual-reports/missed-filing-risks.png" alt="What happens when a nonprofit misses its filings: State Annual Report vs IRS Form 990" width="1200" height="580">
 </figure>
 
 ## How Do You File a Nonprofit Annual Report?
@@ -134,7 +134,7 @@ A simple filing checklist can help you keep everything organized:
 </ul>
 
 <figure>
-  <img src="/images/nonprofit-annual-reports/filing-checklist.png" alt="Nonprofit annual report filing and board checklist: 6 essential steps">
+  <img src="/images/nonprofit-annual-reports/filing-checklist.png" alt="Nonprofit annual report filing and board checklist: 6 essential steps" width="1200" height="680">
 </figure>
 
 ## Frequently Asked Questions

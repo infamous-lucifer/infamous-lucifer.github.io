@@ -11,11 +11,11 @@ description: Make.com automation pipelines, AI-assisted SEO research workflows, 
       I build AI-assisted research, content production, and automation pipelines connecting Make.com, Claude, Gemini API, Google Search Console, Semrush, Basecamp, Google Apps Script, and Antigravity skill workflows. All agency client names and domains are anonymized.
     </p>
     <div class="cta-row">
-      <a href="#serverless-agents" class="btn primary">Serverless AI Agents &darr;</a>
-      <a href="#make-automation" class="btn">Make.com Pipelines</a>
-      <a href="#technical-seo" class="btn">Tech SEO &amp; Looker Studio</a>
+      <a href="#make-automation" class="btn primary">Make.com Pipelines &darr;</a>
       <a href="#pipeline" class="btn">SEO Research System</a>
       <a href="#video-demos" class="btn">Watch Video Demos</a>
+      <a href="/projects/" class="btn">Coded Projects &rarr;</a>
+      <a href="/technical-seo/" class="btn">Tech SEO Audits &rarr;</a>
     </div>
 
     <div class="stats-strip">
@@ -146,68 +146,10 @@ description: Make.com automation pipelines, AI-assisted SEO research workflows, 
   </div>
 </section>
 
-<section class="section" id="serverless-agents">
-  <div class="container">
-    <div class="section-head">
-      <h2>2. Coded Serverless AI Agents &amp; Tools</h2>
-      <a href="https://github.com/infamous-lucifer/intent-scout" target="_blank" rel="noopener noreferrer">View Source on GitHub &rarr;</a>
-    </div>
-    <p class="section-desc">
-      Custom-coded TypeScript systems deployed on free-tier edge infrastructure—separate from my no-code Make.com pipelines. Built around real operational constraints like serverless subrequest caps, deduplication before inference, and fault isolation.
-    </p>
-
-    <div class="make-grid">
-      <article class="sample-card video-card">
-        <div class="workflow-shot-wrap" data-preview-src="/images/intent-scout-dashboard.jpg" data-preview-title="IntentScout: Zero-Build Web Dashboard (Cloudflare Workers + D1)">
-          <img src="/images/intent-scout-dashboard.jpg" alt="IntentScout dark-themed web dashboard displaying scored Hacker News buying-intent leads and copy-ready replies" width="1600" height="900" loading="lazy" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/intent-scout-dashboard.jpg" data-preview-title="IntentScout: Zero-Build Web Dashboard (Cloudflare Workers + D1)" aria-label="Full screen preview of IntentScout Dashboard">Full Screen</button>
-        </div>
-        <div class="video-body">
-          <div>
-            <div class="pill-row">
-              <span class="pill accent">Live Project</span>
-              <span class="pill">Cloudflare Workers + D1</span>
-              <span class="pill">Gemini 2.5 Flash</span>
-            </div>
-            <h3>IntentScout &mdash; Serverless Buying-Intent Monitor</h3>
-            <p>Autonomous background agent running on Cloudflare Cron Triggers (every 4 hours + daily digest). Deduplicates unseen posts in D1 via indexed <code>external_id</code>, batches up to 15 posts into a single structured Gemini JSON call to stay under the 50-subrequest free-tier cap, records low-scoring noise to prevent re-scoring, and serves a token-protected zero-build dashboard with Monitor CRUD.</p>
-          </div>
-          <div class="card-meta">
-            <a href="https://github.com/infamous-lucifer/intent-scout" target="_blank" rel="noopener noreferrer">GitHub Repo &nearr;</a>
-            <a href="https://intent-scout.bikshat062.workers.dev" target="_blank" rel="noopener noreferrer">Live Dashboard &nearr;</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="sample-card video-card">
-        <div class="workflow-shot-wrap" data-preview-src="/images/intent-scout-digest.jpg" data-preview-title="IntentScout: Automated Daily Digest Email via Resend REST API">
-          <img src="/images/intent-scout-digest.jpg" alt="IntentScout daily HTML digest email delivered via Resend showing scored high-intent leads" width="1600" height="900" loading="lazy" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/intent-scout-digest.jpg" data-preview-title="IntentScout: Automated Daily Digest Email via Resend REST API" aria-label="Full screen preview of IntentScout Daily Digest Email">Full Screen</button>
-        </div>
-        <div class="video-body">
-          <div>
-            <div class="pill-row">
-              <span class="pill accent">Resend REST API</span>
-              <span class="pill">Google Apps Script</span>
-              <span class="pill">$0/mo Free Tier</span>
-            </div>
-            <h3>Daily Digest Delivery &amp; Automated Pain Log Sync</h3>
-            <p>Queries unnotified leads (<code>intent_score &gt;= 7</code>), delivers a clean HTML digest at 03:00 UTC (8:30 AM IST) via native <code>fetch</code> to the Resend API, and marks rows notified only after a successful send. Paired with a time-driven Google Apps Script that pulls new leads into a Pain Log sheet with zero duplicates.</p>
-          </div>
-          <div class="card-meta">
-            <span>Zero-Dependency Edge Runtime</span>
-            <span>Fault-Isolated Sources</span>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section class="section" id="make-automation">
   <div class="container">
     <div class="section-head">
-      <h2>3. Make.com No-Code Automation Pipelines</h2>
+      <h2>2. Make.com No-Code Automation Pipelines</h2>
     </div>
     <p class="section-desc">
       Production Make.com scenarios built to automate SEO/GEO content ops, live webpage auditing, and inbound lead qualification using webhooks, HTTP scraping, conditional filters, structured JSON outputs, routers, and Google Workspace write-backs.
@@ -377,87 +319,10 @@ description: Make.com automation pipelines, AI-assisted SEO research workflows, 
   });
 </script>
 
-<section class="section" id="technical-seo">
-  <div class="container">
-    <div class="section-head">
-      <h2>4. Technical SEO Audits, GA4 &amp; Looker Studio Reporting</h2>
-    </div>
-    <p class="section-desc">
-      Hands-on crawl diagnostics, Core Web Vitals and JSON-LD schema remediation, GA4 traffic and conversion analysis, and executive Looker Studio reporting built with Screaming Frog, PageSpeed Insights, and Google Analytics.
-    </p>
-
-    <div class="make-grid">
-      <article class="sample-card video-card">
-        <div class="workflow-shot-wrap" data-preview-src="/images/seo-pagespeed-cwv-audit.webp" data-preview-title="Technical SEO Remediation: 99 Mobile Performance, 100 SEO &amp; Zero Schema Warnings">
-          <img src="/images/seo-pagespeed-cwv-audit.webp" alt="Mobile PageSpeed Insights report showing 99 Performance, 100 SEO, and 1.5s LCP" width="1400" height="680" loading="lazy" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/seo-pagespeed-cwv-audit.webp" data-preview-title="Technical SEO Remediation: 99 Mobile Performance, 100 SEO &amp; Zero Schema Warnings" aria-label="Full screen preview of PageSpeed Insights audit">Full Screen</button>
-        </div>
-        <div class="video-body">
-          <div>
-            <div class="pill-row">
-              <span class="pill accent">Audit 01</span>
-              <span class="pill">Screaming Frog + Schema + CWV</span>
-            </div>
-            <h3>Live Technical SEO &amp; Schema Remediation</h3>
-            <p>Ran a full Screaming Frog crawl, PageSpeed Insights Mobile audit, and Rich Results / Schema validation on this Eleventy site. Eliminated all 12 duplicate H1 templates, shortened 11 over-length meta titles, added explicit image dimensions, and cleared all Article JSON-LD warnings to reach 99 Mobile Performance, 100 SEO, 1.5s LCP, and 0 ms TBT.</p>
-          </div>
-          <div class="card-meta">
-            <span>12 to 0 H1 Warnings</span>
-            <span>99 Mobile / 100 SEO</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="sample-card video-card">
-        <div class="workflow-shot-wrap" data-preview-src="/images/looker-studio-ga4-dashboard.webp" data-preview-title="Looker Studio Executive Dashboard: GA4 Organic Search &amp; Revenue Reporting">
-          <img src="/images/looker-studio-ga4-dashboard.webp" alt="Looker Studio SEO and GA4 dashboard showing Sessions, Engagement rate, and Revenue" width="1400" height="522" loading="lazy" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/looker-studio-ga4-dashboard.webp" data-preview-title="Looker Studio Executive Dashboard: GA4 Organic Search &amp; Revenue Reporting" aria-label="Full screen preview of Looker Studio GA4 Dashboard">Full Screen</button>
-        </div>
-        <div class="video-body">
-          <div>
-            <div class="pill-row">
-              <span class="pill accent">Reporting 02</span>
-              <span class="pill">GA4 + Looker Studio</span>
-            </div>
-            <h3>Executive SEO &amp; Organic Growth Dashboard</h3>
-            <p>Built an interactive 1-page Looker Studio dashboard connected to live GA4 Merchandise Store data with period-over-period KPI scorecards, channel revenue mix, one-click channel filtering (isolating Organic Search at 67.71% engagement vs. 42.69% site average and $132.6k revenue), and a data-hygiene filter excluding <code>(not set)</code> landing pages.</p>
-          </div>
-          <div class="card-meta">
-            <a href="https://datastudio.google.com/reporting/0ec61a53-8cc8-407f-8ff4-9151940bda39" target="_blank" rel="noopener">Open Live Dashboard &rarr;</a>
-            <span>GA4 Data Hygiene</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="sample-card video-card make-card-wide">
-        <div class="workflow-shot-wrap" data-preview-src="/images/teardown-cwv-anonymized.webp" data-preview-title="Anonymized AI Health-Tech SaaS Teardown: Mobile CrUX Core Web Vitals Assessment">
-          <img src="/images/teardown-cwv-anonymized.webp" alt="Anonymized Mobile Chrome UX Report showing 2.9s LCP failure and 1.5s TTFB" width="1600" height="720" loading="lazy" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/teardown-cwv-anonymized.webp" data-preview-title="Anonymized AI Health-Tech SaaS Teardown: Mobile CrUX Core Web Vitals Assessment" aria-label="Full screen preview of Anonymized Mobile Core Web Vitals Assessment">Full Screen</button>
-        </div>
-        <div class="video-body">
-          <div>
-            <div class="pill-row">
-              <span class="pill accent">Teardown 03</span>
-              <span class="pill">AI Health-Tech SaaS (Anonymized)</span>
-              <span class="pill">CrUX Field Data + YMYL Schema</span>
-            </div>
-            <h3>5-Point Technical SEO &amp; Core Web Vitals Teardown</h3>
-            <p>Audited a live AI health-tech product site across Screaming Frog, Mobile PageSpeed Insights (real-user CrUX data), Rich Results Test, and Schema Markup Validator. Identified a failed Mobile Core Web Vitals assessment (2.9s LCP driven by 1.5s server TTFB and 270 ms render-blocking CSS chunks), 1 high-priority <code>robots.txt</code> crawl block, 30 images missing alt text, 16 internal links missing anchor text, and a YMYL E-E-A-T gap where medical insights articles attributed authorship to <code>Organization</code> instead of named <code>Person</code> reviewers.</p>
-          </div>
-          <div class="card-meta">
-            <span>Prioritized by Ranking Impact</span>
-            <span>CWV + Crawlability + E-E-A-T</span>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section class="section" id="video-demos">
   <div class="container">
     <div class="section-head">
-      <h2>5. AI-Directed Video &amp; Product Demos</h2>
+      <h2>3. AI-Directed Video &amp; Product Demos</h2>
     </div>
     <p class="section-desc">
       Faceless demos and animated technical explainers produced by directing Antigravity and Claude with open-source GitHub skill workflows, iterating on pacing, script hooks, and visuals until render-ready.
@@ -502,7 +367,7 @@ description: Make.com automation pipelines, AI-assisted SEO research workflows, 
 <section class="section" id="stack">
   <div class="container">
     <div class="section-head">
-      <h2>6. Tools &amp; Workflow Stack</h2>
+      <h2>4. Tools &amp; Workflow Stack</h2>
     </div>
     <p class="section-desc">
       Daily stack used across agency content operations, automation builds, and creative projects.

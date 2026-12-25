@@ -15,7 +15,7 @@ featured: false
 # 2026 Guide to Prevent Brute Force Attacks
 
 <figure>
-  <img src="/images/prevent-brute-force-attacks/hero.jpg" alt="2026 Guide to Prevent Brute Force Attacks">
+  <img src="/images/prevent-brute-force-attacks/hero.jpg" alt="2026 Guide to Prevent Brute Force Attacks" width="1280" height="720">
 </figure>
 
 <div class="takeaways-box">

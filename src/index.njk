@@ -47,6 +47,7 @@ description: SEO content, GEO case studies, and AI workflow portfolio of Akshat 
 
     <div class="work-grid">
       {% for item in collections.work %}
+      {% if loop.index <= 2 %}
       <article class="sample-card work-card">
         <div>
           <a href="{{ item.url }}" class="work-card-thumb" aria-label="Inspect {{ item.data.title }}">
@@ -70,6 +71,7 @@ description: SEO content, GEO case studies, and AI workflow portfolio of Akshat 
           <a href="{{ item.data.liveUrl }}" target="_blank" rel="noopener noreferrer">Live Page &nearr;</a>
         </div>
       </article>
+      {% endif %}
       {% endfor %}
     </div>
   </div>
@@ -83,8 +85,10 @@ description: SEO content, GEO case studies, and AI workflow portfolio of Akshat 
     </div>
 
     <div class="sample-grid">
+      {% set shownSamples = 0 %}
       {% for sample in collections.samples %}
-        {% if sample.data.featured %}
+        {% if sample.data.featured and shownSamples < 2 %}
+        {% set shownSamples = shownSamples + 1 %}
         <article class="sample-card">
           <div>
             <div class="pill-row">

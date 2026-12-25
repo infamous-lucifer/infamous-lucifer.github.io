@@ -1492,6 +1492,69 @@ body {
   font-size: 1.3rem;
   margin: 0.15rem 0 0.6rem;
 }
+/* Skills Library */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+.filter-controls .filter-bar {
+  margin-bottom: 0;
+}
+.search-wrap {
+  flex: 1 1 320px;
+  max-width: 380px;
+  min-width: 240px;
+}
+.search-wrap .search-input {
+  width: 100%;
+  min-width: 0;
+}
+.install-bar {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  max-width: 100%;
+  margin: 0 0 1.75rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: inset 0 1px 0 var(--glass-highlight), var(--glass-shadow);
+}
+.install-bar code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.84rem;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.install-bar .copy-email-btn {
+  margin-left: 0;
+}
+.skill-card code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+.skill-card[hidden] {
+  display: none;
+}
+
 .creative-teaser-card {
   padding: 0;
   overflow: hidden;

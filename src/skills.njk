@@ -1,0 +1,161 @@
+---
+layout: base.njk
+title: Open-Source AI Agent Skills
+metaTitle: 24 Open-Source SEO, GEO & Content Agent Skills | Akshat Singh
+description: Browse and install 24 MIT-licensed markdown AI agent skills for SEO, GEO (AI search visibility), content writing pipelines, technical audits, reporting, and research.
+---
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Open Source &bull; MIT Licensed &bull; 24 Portable Skills</span>
+    <h1>SEO, GEO &amp; Content Ops Agent Skills.</h1>
+    <p class="hero-sub">
+      A browsable library of 24 markdown-driven agent skills built for Claude Code, Antigravity, Cursor, and Gemini CLI—covering AI search visibility (GEO), technical audits, content production pipelines, executive reporting, and research radars. Every card links directly to its live <code>SKILL.md</code> on GitHub.
+    </p>
+    <div class="cta-row">
+      <a href="{{ agentSkills.repoUrl }}" class="btn primary" target="_blank" rel="noopener noreferrer">Star on GitHub &nearr;</a>
+      <a href="#catalog" class="btn">Browse All {{ agentSkills.items.length }} Skills &darr;</a>
+      <a href="/creative/" class="btn">Creative &amp; Video Lab</a>
+    </div>
+
+    <div class="install-bar">
+      <code id="skills-clone-cmd">{{ agentSkills.cloneCmd }}</code>
+      <button type="button" id="copy-clone-btn" class="copy-email-btn" data-copy="{{ agentSkills.cloneCmd }}" aria-label="Copy git clone command">Copy</button>
+      <span id="copy-clone-status" class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+
+    <div class="stats-strip">
+      <div>
+        <span class="stat-num">{{ agentSkills.items.length }}</span>
+        <span class="stat-label">Open-source agent skills (MIT)</span>
+      </div>
+      <div>
+        <span class="stat-num">4</span>
+        <span class="stat-label">Core SEO, content &amp; ops categories</span>
+      </div>
+      <div>
+        <span class="stat-num">SKILL.md</span>
+        <span class="stat-label">Self-contained, zero lock-in format</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="catalog">
+  <div class="container">
+    <div class="section-head">
+      <h2>Skills Catalog</h2>
+      <a href="{{ agentSkills.repoUrl }}/tree/main/skills" target="_blank" rel="noopener noreferrer">Open repo tree &nearr;</a>
+    </div>
+    <p class="section-desc">
+      Filter by workflow category or search by skill name, deliverable, or use case. Every skill is readable directly on GitHub with no setup required.
+    </p>
+
+    <div class="filter-controls">
+      <div class="filter-bar" role="group" aria-label="Filter agent skills by category">
+        {% for cat in agentSkills.categories %}
+        <button class="filter-btn skill-filter{% if loop.first %} active{% endif %}" data-category="{{ cat.id }}" type="button" aria-pressed="{{ 'true' if loop.first else 'false' }}">
+          {{ cat.label }}
+        </button>
+        {% endfor %}
+      </div>
+      <div class="search-wrap">
+        <label for="skill-search" class="sr-only">Search agent skills</label>
+        <input type="search" id="skill-search" class="search-input" placeholder="Search skills (e.g. GEO, schema, brief, GSC)..." autocomplete="off">
+      </div>
+    </div>
+
+    <div class="sample-grid" id="skills-grid">
+      {% for skill in agentSkills.items %}
+      <article class="sample-card skill-card" data-category="{{ skill.category }}" data-search="{{ skill.name | lower }} {{ skill.slug | lower }} {{ skill.categoryLabel | lower }} {{ skill.tag | lower }} {{ skill.summary | lower }}">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">{{ skill.tag }}</span>
+            <span class="pill">{{ skill.categoryLabel }}</span>
+          </div>
+          <h3><a href="{{ agentSkills.repoUrl }}/blob/main/{{ skill.path }}" target="_blank" rel="noopener noreferrer">{{ skill.name }}</a></h3>
+          <p>{{ skill.summary }}</p>
+        </div>
+        <div class="card-meta">
+          <code>{{ skill.slug }}</code>
+          <a href="{{ agentSkills.repoUrl }}/blob/main/{{ skill.path }}" target="_blank" rel="noopener noreferrer">View SKILL.md &nearr;</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p id="skills-empty" class="empty-state" hidden>No skills match your current filter. Try clearing the search or choosing <strong>All Skills</strong>.</p>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container">
+    <div class="work-footer-cta" style="margin-top: 0;">
+      <div>
+        <strong>Want to see how these workflows ship in practice?</strong>
+        <p>Pair the open-source skill library with live client breakdowns, technical SEO audits, and the 4-engine programmatic video explainers.</p>
+      </div>
+      <a href="/creative/" class="btn primary">Watch Creative Lab &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const copyBtn = document.getElementById('copy-clone-btn');
+    const copyStatus = document.getElementById('copy-clone-status');
+    if (copyBtn && copyStatus) {
+      copyBtn.addEventListener('click', async () => {
+        const text = copyBtn.getAttribute('data-copy');
+        try {
+          await navigator.clipboard.writeText(text);
+          copyStatus.textContent = 'Copied!';
+        } catch {
+          copyStatus.textContent = 'Select command to copy';
+        }
+        setTimeout(() => { copyStatus.textContent = ''; }, 2400);
+      });
+    }
+
+    const filterBtns = Array.from(document.querySelectorAll('.skill-filter'));
+    const searchInput = document.getElementById('skill-search');
+    const cards = Array.from(document.querySelectorAll('.skill-card'));
+    const emptyEl = document.getElementById('skills-empty');
+    let activeCat = 'all';
+
+    // Show live counts inside filter buttons
+    filterBtns.forEach(btn => {
+      const cat = btn.getAttribute('data-category');
+      const count = cat === 'all' ? cards.length : cards.filter(c => c.getAttribute('data-category') === cat).length;
+      btn.textContent = `${btn.textContent.trim()} (${count})`;
+    });
+
+    function applyFilters() {
+      const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      let shown = 0;
+      cards.forEach(card => {
+        const matchCat = activeCat === 'all' || card.getAttribute('data-category') === activeCat;
+        const matchQ = !q || (card.getAttribute('data-search') || '').includes(q);
+        const visible = matchCat && matchQ;
+        card.hidden = !visible;
+        if (visible) shown++;
+      });
+      if (emptyEl) emptyEl.hidden = shown > 0;
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.getAttribute('data-category') || 'all';
+        filterBtns.forEach(b => {
+          const isActive = b === btn;
+          b.classList.toggle('active', isActive);
+          b.setAttribute('aria-pressed', String(isActive));
+        });
+        applyFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilters);
+    }
+  });
+</script>

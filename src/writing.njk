@@ -83,10 +83,8 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
     </div>
     {% set sampleNiches = collections.samples | countByField('niche') %}
     <p class="section-desc">
-      Anonymized long-form guides and pillar articles across {{ sampleNiches.length }} verticals. Search by topic, keyword, or niche to inspect structure and metadata.
+      Anonymized long-form guides and pillar articles across {{ sampleNiches.length }} verticals. Filter by niche to inspect structure and metadata.
     </p>
-
-    <input id="sample-search" class="search-input" type="search" placeholder="Search by topic, keyword, or niche..." aria-label="Search writing samples">
 
     <div class="filter-bar" role="group" aria-label="Filter writing samples by niche">
       <button class="filter-btn sample-filter active" data-niche="all" type="button" aria-pressed="true">All ({{ collections.samples.length }})</button>
@@ -97,7 +95,7 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
 
     <div class="sample-grid" id="samples-grid">
       {% for sample in collections.samples %}
-      <article class="sample-card" data-niche="{{ sample.data.niche }}" data-search="{{ (sample.data.title + ' ' + sample.data.description + ' ' + sample.data.targetKeyword + ' ' + sample.data.niche) | lower }}">
+      <article class="sample-card" data-niche="{{ sample.data.niche }}">
         <div>
           <div class="pill-row">
             <span class="pill accent">{{ sample.data.niche }}</span>
@@ -113,7 +111,6 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
       </article>
       {% endfor %}
     </div>
-    <p id="samples-empty" class="empty-state" role="status" aria-live="polite" hidden>No writing samples match your current filter and search.</p>
   </div>
 </section>
 
@@ -138,22 +135,6 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
 
     const sampleButtons = document.querySelectorAll('.sample-filter');
     const sampleCards = document.querySelectorAll('#samples-grid .sample-card');
-    const searchInput = document.getElementById('sample-search');
-    const emptyState = document.getElementById('samples-empty');
-    let activeNiche = 'all';
-
-    function applySampleFilters() {
-      const q = (searchInput && searchInput.value || '').trim().toLowerCase();
-      let visible = 0;
-      sampleCards.forEach(card => {
-        const matchesNiche = activeNiche === 'all' || card.dataset.niche === activeNiche;
-        const matchesQuery = !q || card.dataset.search.includes(q);
-        const show = matchesNiche && matchesQuery;
-        card.hidden = !show;
-        if (show) visible += 1;
-      });
-      if (emptyState) emptyState.hidden = visible > 0;
-    }
 
     sampleButtons.forEach(btn => {
       btn.addEventListener('click', () => {
@@ -163,13 +144,11 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
         });
         btn.classList.add('active');
         btn.setAttribute('aria-pressed', 'true');
-        activeNiche = btn.dataset.niche;
-        applySampleFilters();
+        const activeNiche = btn.dataset.niche;
+        sampleCards.forEach(card => {
+          card.hidden = !(activeNiche === 'all' || card.dataset.niche === activeNiche);
+        });
       });
     });
-
-    if (searchInput) {
-      searchInput.addEventListener('input', applySampleFilters);
-    }
   });
 </script>

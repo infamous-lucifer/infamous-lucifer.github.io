@@ -63,7 +63,7 @@ Most homeowners only need to recognize a handful of terms. Utah roofs typically 
 Flashing metal is usually aluminum, galvanized steel, or copper. Aluminum is the most common and the least expensive choice. Copper lasts the longest and is the most visible option on a chimney. A corrugated metal roof needs its flashing custom-bent to match the panel profile, which is one more reason this is fitted work rather than a stock part.
 
 <figure>
-  <img src="/images/roof-flashing/where-flashing-goes.png" alt="Diagram showing roof flashing locations including chimney cricket, step, valley, pipe boot, drip edge, and kick-out">
+  <img src="/images/roof-flashing/where-flashing-goes.png" alt="Diagram showing roof flashing locations including chimney cricket, step, valley, pipe boot, drip edge, and kick-out" width="2048" height="1205">
   <figcaption>Where flashing goes on a roof: chimney cricket, step flashing, counterflashing, valley flashing, pipe boot, drip edge, and kick-out diverter.</figcaption>
 </figure>
 
@@ -90,7 +90,7 @@ None of that shows up as a missing shingle. It shows up as a stain on the ceilin
 An ice dam forms when heat escaping from the house warms the upper roof deck, melts the snow sitting on it, and sends that water down to the cold eaves, where it refreezes. The ridge of ice that builds up traps more water behind it, and that water has nowhere to go but up and under the shingles, according to the [Insurance Institute for Business & Home Safety](https://ibhs.org/ibhs-news-releases/ice-dams-prevent-them-and-your-roof-will-thank-you/).
 
 <figure>
-  <img src="/images/roof-flashing/how-ice-dam-forms.png" alt="Diagram of ice dam formation: attic heat melts roof snow, water flows down, refreezes at cold eave, and backs up under shingles">
+  <img src="/images/roof-flashing/how-ice-dam-forms.png" alt="Diagram of ice dam formation: attic heat melts roof snow, water flows down, refreezes at cold eave, and backs up under shingles" width="2048" height="832">
   <figcaption>How an ice dam forms: attic heat loss melts snow, which refreezes at the cold eave and forces water under shingles.</figcaption>
 </figure>
 
@@ -162,7 +162,7 @@ A roof rarely fails because of one obvious hole. Most roof leak repair calls tra
 Any one of these issues can sit quietly for a season before water works its way into the home and shows up as an interior ceiling stain.
 
 <figure>
-  <img src="/images/roof-flashing/where-flashing-fails.png" alt="Five roof flashing failure points, including counterflashing joints and ice barriers, illustrated on a house model">
+  <img src="/images/roof-flashing/where-flashing-fails.png" alt="Five roof flashing failure points, including counterflashing joints and ice barriers, illustrated on a house model" width="2048" height="1205">
   <figcaption>Five common flashing failure points: counterflashing joints, kick-out flashing, pipe boots, valley flashing, and ice barriers.</figcaption>
 </figure>
 

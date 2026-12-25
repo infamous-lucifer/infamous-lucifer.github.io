@@ -10,16 +10,18 @@ metaTitle: "Networking vs. Cybersecurity: Career, Salary & Certs Guide"
 metaDescription: "Compare networking and cybersecurity careers, certifications, salaries, and day-to-day responsibilities to choose the right IT path."
 wordCount: 3207
 featured: false
+image: "/images/networking-vs-cybersecurity/hero.webp"
+imageAlt: "Network engineer at a server rack and cybersecurity analyst at a multi-monitor workstation"
 ---
 
 # Networking vs. Cybersecurity: Which IT Career Is Right for You?
 
 <figure>
-  <img src="/images/networking-vs-cybersecurity/hero.png" alt="Network engineer at a server rack and cybersecurity analyst at a multi-monitor workstation" width="1280" height="720">
+  <img src="/images/networking-vs-cybersecurity/hero.webp" alt="Network engineer at a server rack and cybersecurity analyst at a multi-monitor workstation" width="1280" height="720">
 </figure>
 
 <div class="takeaways-box">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li><strong>Core focus:</strong> Networking professionals primarily build and maintain systems, while cybersecurity professionals investigate and protect them.</li>
     <li><strong>Work environment:</strong> Networking offers a more structured, predictable day, while cybersecurity is an investigative field characterized by high-stakes, reactive situations.</li>

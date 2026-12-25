@@ -5,12 +5,12 @@ description: The requested page could not be found.
 permalink: /404.html
 eleventyExcludeFromCollections: true
 ---
-<section class="container" style="padding: 5rem 0; max-width: 712px;">
+<section class="container not-found-section">
   <p class="eyebrow">404 | Page Not Found</p>
   <h1>This page doesn't exist.</h1>
-  <p>The link may have moved or been removed. You can browse all {{ collections.samples.length }} writing samples, view AI workflows, or return to the overview.</p>
-  <p style="margin-top: 1.5rem;">
+  <p>The link may have moved or been removed. You can browse all {{ collections.samples.length }} writing samples, explore systems and audits, or return to the overview.</p>
+  <div class="not-found-actions">
     <a href="/" class="btn primary">Back to Overview</a>
-    <a href="/writing/#samples" class="btn" style="margin-left: 0.75rem;">Writing Samples &rarr;</a>
-  </p>
+    <a href="/writing/#samples" class="btn">Writing Samples &rarr;</a>
+  </div>
 </section>

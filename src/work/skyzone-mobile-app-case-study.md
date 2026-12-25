@@ -2,7 +2,7 @@
 order: 2
 title: "Skyzone Trampoline Park: Cross-Platform Mobile App Case Study"
 metaTitle: "Skyzone Mobile App Case Study | WebSpero"
-description: "Technical mobile app case study documenting WebSpero's React Native iOS and Android build for Skyzone, bridging live Roller POS API sync, MySQL rewards, WiFi kitchen printing, and polygon geofencing."
+description: "Mobile app case study for Skyzone's React Native iOS/Android build integrating Roller POS API sync, MySQL rewards, and geofencing."
 client: "Skyzone (via WebSpero)"
 format: "Product Case Study"
 industry: "Indoor Entertainment / Mobile App"

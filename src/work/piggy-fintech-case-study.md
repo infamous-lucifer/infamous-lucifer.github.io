@@ -2,7 +2,7 @@
 order: 3
 title: "Piggy Fintech: White-Label Financial Planning Platform"
 metaTitle: "Piggy Fintech Platform Case Study | WebSpero"
-description: "B2B fintech software case study highlighting WebSpero's white-label financial planning platform across iOS, Android, and web with Plaid/Finicity bank sync, advisor video calling, and cashflow projections."
+description: "Fintech case study for WebSpero's white-label planning platform across iOS, Android, and web with Plaid sync, video calls, and forecasting."
 client: "Piggy Fintech (via WebSpero)"
 format: "Product Case Study"
 industry: "B2B Fintech / Financial Planning"

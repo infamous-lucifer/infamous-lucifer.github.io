@@ -2,7 +2,7 @@
 order: 5
 title: "Utah Storm Damage Roof Inspection & Documentation Guide"
 metaTitle: "Rooval Roofing: Utah Storm Damage Guide"
-description: "Local commercial homeowner guide for Rooval Roofing featuring a timed 48-hour post-storm checklist, NWS severe hail standards, slope-by-slope inspection criteria, and insurance documentation boundaries."
+description: "Utah homeowner guide for Rooval Roofing with a 48-hour storm checklist, NWS hail standards, inspection criteria, and insurance boundaries."
 client: "Rooval Roofing"
 format: "Service & Local SEO"
 industry: "Home Services / Local SEO (Utah)"

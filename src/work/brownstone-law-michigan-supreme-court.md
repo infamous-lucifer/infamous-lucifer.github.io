@@ -2,7 +2,7 @@
 order: 6
 title: "Michigan Supreme Court Appellate Jurisdiction & Filing Guide"
 metaTitle: "Brownstone Law: Michigan Supreme Court Guide"
-description: "YMYL legal content refresh for Brownstone Law detailing Michigan Supreme Court jurisdiction under Article 6, Section 4, MCR 7.305 leave-to-appeal deadlines, and appellate counsel handoff."
+description: "YMYL legal refresh for Brownstone Law covering Michigan Supreme Court jurisdiction, MCR 7.305 deadlines, and appellate counsel handoff."
 client: "Brownstone Law"
 format: "Legal Reference"
 industry: "Appellate Law / YMYL Legal"

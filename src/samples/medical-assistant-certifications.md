@@ -10,6 +10,8 @@ metaTitle: "Medical Assistant Certifications: CMA, RMA & CCMA"
 metaDescription: "Explore CMA, RMA, and CCMA credentials, specialized add-ons, salary increases, and career advancement paths in healthcare."
 wordCount: 2931
 featured: true
+image: "/images/medical-assistant-certifications/hero.jpg"
+imageAlt: "Guide to Medical Assistant Certifications: CMA, RMA, CCMA, PMAC, and COA"
 ---
 
 # Guide to Medical Assistant Certifications: CMA, RMA, CCMA, and Beyond
@@ -19,7 +21,7 @@ featured: true
 </figure>
 
 <div class="takeaways-box">
-  <h3>At a Glance</h3>
+  <h2>At a Glance</h2>
   <ul>
     <li><strong>Certification is a practical necessity:</strong> 70% of healthcare employers prefer certified MAs to reduce clinic liability and training time.</li>
     <li><strong>The core credentials:</strong> Choose the CMA for the gold standard in versatility (requires formal schooling), the RMA to convert existing work experience into a pay raise, or the CCMA for the fastest route to hands-on patient care.</li>

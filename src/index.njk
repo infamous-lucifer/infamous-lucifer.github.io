@@ -1,19 +1,20 @@
 ---
 layout: base.njk
 title: SEO Content & AI Workflow Portfolio
-description: SEO/GEO content, AI systems, and technical SEO portfolio of Akshat Singh: live client work, writing samples, IntentScout, and Make.com pipelines.
+description: "SEO/GEO content, AI systems, and technical SEO portfolio of Akshat Singh: live client work, writing samples, IntentScout, and Make.com pipelines."
 ---
 <section class="hero">
   <div class="container">
     <span class="eyebrow">Akshat Singh &bull; SEO Content &amp; AI Operations</span>
     <h1>SEO Content, Research Systems &amp; AI Workflow Portfolio.</h1>
     <p class="hero-sub">
-      I build SEO/GEO content, product case studies, and AI automation pipelines for B2B, SaaS, legal, healthcare, and home-service brands using Make.com, Claude, Google Search Console, Semrush, Google Apps Script, and Antigravity. Across 75+ client domains, I pair primary-source research with automated briefs, live page audits, and editorial QA workflows.
+      I ship search-driven content and automated ops pipelines across 75+ B2B, SaaS, legal, healthcare, and home-service domains—pairing primary-source SEO/GEO research with Make.com, Claude MCP, Cloudflare Workers, and editorial QA workflows.
     </p>
     <div class="cta-row">
       <a href="/writing/" class="btn primary">Writing Archive ({{ collections.work.length + collections.samples.length }}) &rarr;</a>
       <a href="/systems/" class="btn">Systems &amp; Audits</a>
       <a href="/about/" class="btn">About &amp; Contact</a>
+      <a href="/assets/Akshat-Singh-Resume.pdf" class="btn" download>Resume (PDF)</a>
     </div>
 
     <div class="stats-strip">
@@ -40,7 +41,7 @@ description: SEO/GEO content, AI systems, and technical SEO portfolio of Akshat 
       <a href="/writing/#live-work">View all {{ collections.work.length }} live pages &rarr;</a>
     </div>
 
-    <div class="work-grid">
+    <div class="sample-grid cols-2">
       {% for item in collections.work %}
       {% if loop.index <= 2 %}
       <article class="sample-card work-card">
@@ -72,14 +73,14 @@ description: SEO/GEO content, AI systems, and technical SEO portfolio of Akshat 
   </div>
 </section>
 
-<section class="section" style="padding-top: 0.5rem;">
+<section class="section section-tight">
   <div class="container">
     <div class="section-head">
       <h2>Featured Writing Samples</h2>
       <a href="/writing/#samples">View all {{ collections.samples.length }} samples &rarr;</a>
     </div>
 
-    <div class="sample-grid">
+    <div class="sample-grid cols-2">
       {% set shownSamples = 0 %}
       {% for sample in collections.samples %}
         {% if sample.data.featured and shownSamples < 2 %}
@@ -104,7 +105,7 @@ description: SEO/GEO content, AI systems, and technical SEO portfolio of Akshat 
   </div>
 </section>
 
-<section class="section" id="featured-systems" style="padding-top: 0.5rem;">
+<section class="section section-tight" id="featured-systems">
   <div class="container">
     <div class="section-head">
       <h2>Featured Systems &amp; Builds</h2>
@@ -113,9 +114,10 @@ description: SEO/GEO content, AI systems, and technical SEO portfolio of Akshat 
 
     <div class="make-grid">
       <article class="sample-card video-card">
-        <a href="/systems/#projects" class="workflow-shot-wrap" aria-label="View IntentScout project details">
-          <img src="/images/projects/intent-scout-dashboard.jpg" alt="IntentScout serverless buying-intent monitor dashboard" width="1600" height="900" loading="lazy" class="workflow-shot">
-        </a>
+        <div class="workflow-shot-wrap dark-frame" data-preview-src="/images/projects/intent-scout-dashboard.jpg" data-preview-title="IntentScout: Zero-Build Web Dashboard (Cloudflare Workers + D1)" data-preview-theme="dark">
+          <img src="/images/projects/intent-scout-dashboard.jpg" alt="IntentScout serverless buying-intent monitor dashboard" width="2000" height="1123" loading="lazy" decoding="async" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/projects/intent-scout-dashboard.jpg" data-preview-title="IntentScout: Zero-Build Web Dashboard (Cloudflare Workers + D1)" data-preview-theme="dark" aria-label="Full screen preview of IntentScout dashboard">Full Screen</button>
+        </div>
         <div class="video-body">
           <div>
             <div class="pill-row">
@@ -133,9 +135,10 @@ description: SEO/GEO content, AI systems, and technical SEO portfolio of Akshat 
       </article>
 
       <article class="sample-card video-card">
-        <a href="/systems/#make-automation" class="workflow-shot-wrap" aria-label="View Make.com automation pipelines">
-          <img src="/images/workflows/make-editorial-qa-pipeline.png" alt="Make.com two-pass AI writer and editorial QA pipeline" width="1600" height="762" loading="lazy" class="workflow-shot">
-        </a>
+        <div class="workflow-shot-wrap" data-preview-src="/images/workflows/make-editorial-qa-pipeline.png" data-preview-title="Make Build 05: Two-Pass AI Writer &amp; Editorial QA Pipeline">
+          <img src="/images/workflows/make-editorial-qa-pipeline.png" alt="Make.com two-pass AI writer and editorial QA pipeline" width="1600" height="762" loading="lazy" decoding="async" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/workflows/make-editorial-qa-pipeline.png" data-preview-title="Make Build 05: Two-Pass AI Writer &amp; Editorial QA Pipeline" aria-label="Full screen preview of Make.com editorial QA pipeline">Full Screen</button>
+        </div>
         <div class="video-body">
           <div>
             <div class="pill-row">
@@ -155,7 +158,7 @@ description: SEO/GEO content, AI systems, and technical SEO portfolio of Akshat 
   </div>
 </section>
 
-<section class="section" id="stack" style="padding-top: 0.5rem;">
+<section class="section section-tight" id="stack">
   <div class="container">
     <div class="section-head">
       <h2>Tools &amp; Workflow Stack</h2>

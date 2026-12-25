@@ -1,7 +1,7 @@
 ---
 layout: sample.njk
 title: "Will AI Replace Pharmacy Technicians? The Data, The Risks, and The Reality"
-description: "Why AI is replacing pill counting rather than pharmacy technicians, covering BLS growth projections, SynMed automation speed, liability shields, and sterile compounding."
+description: "Why AI replaces pill counting rather than pharmacy technicians: BLS job growth, SynMed automation, liability shields, and compounding."
 niche: "Healthcare"
 format: "Data-Driven Industry Analysis"
 clientSector: "US Healthcare Career Institute"
@@ -10,6 +10,8 @@ metaTitle: "Will AI Replace Pharmacy Technicians? Data vs. The Reality"
 metaDescription: "AI is replacing pill counting, not technicians. Discover the data-backed reality of job growth, the human advantage, and how to future-proof your career today."
 wordCount: 1620
 featured: false
+image: "/images/will-ai-replace-pharmacy-technicians/hero.jpg"
+imageAlt: "Pharmacy technician operating an automated medication dispensing terminal"
 ---
 
 # Will AI Replace Pharmacy Technicians? The Data, The Risks, and The Reality
@@ -19,7 +21,7 @@ featured: false
 </figure>
 
 <div class="takeaways-box">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li><strong>Pills vs. People:</strong> AI will replace the "pill counter," not the technician. Your role is shifting from manual labor to technical oversight.</li>
     <li><strong>The Dexterity Gap:</strong> Robots are fast but clumsy. They cannot handle complex inventory, fragile packaging, or the chaotic reality of a physical pharmacy.</li>

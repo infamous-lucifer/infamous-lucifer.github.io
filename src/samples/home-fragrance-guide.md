@@ -10,12 +10,14 @@ metaTitle: "How to Choose a Luxury Home Fragrance | Guide"
 metaDescription: "Learn how to match fragrance families to every room, select the right reed diffuser capacity, layer anchor scents, and care for reeds and candles."
 wordCount: 1580
 featured: false
+image: "/images/home-fragrance-guide/citrus-scent.webp"
+imageAlt: "Fresh sliced lemons in clear water illustrating crisp citrus botanical notes"
 ---
 
 # How to Choose the Perfect Luxury Home Fragrance: A Complete Guide
 
 <div class="takeaways-box">
-  <h3>Key Takeaways: At a Glance</h3>
+  <h2>Key Takeaways: At a Glance</h2>
   <ul>
     <li><strong>Start with room mood, not bottle style:</strong> Match bright citrus and botanicals to kitchens and home offices, soft florals to bedrooms, and warm amber or woods to living rooms.</li>
     <li><strong>Size the diffuser to the floor area:</strong> A 100–200 ml vessel suits 5–10 m² cloakrooms, while 1,000–2,200 ml diffusers or dual setups are needed for 25–50+ m² open-plan spaces.</li>
@@ -50,7 +52,7 @@ Here are some simple fragrance ideas for different areas of your home:
 ## Step 2: Choose a Scent Family
 
 <figure>
-  <img src="/images/home-fragrance-guide/citrus-scent.png" alt="Fresh sliced lemons in clear water illustrating crisp citrus botanical notes" width="624" height="312">
+  <img src="/images/home-fragrance-guide/citrus-scent.webp" alt="Fresh sliced lemons in clear water illustrating crisp citrus botanical notes" width="624" height="312">
   <figcaption>Crisp citrus and botanical notes bring natural brightness and energy to morning living spaces.</figcaption>
 </figure>
 

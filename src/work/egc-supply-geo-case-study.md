@@ -2,7 +2,7 @@
 order: 1
 title: "EGC Supply: +312% AI Citation Growth in B2B Industrial"
 metaTitle: "EGC Supply GEO Case Study (+312% AI Citations)"
-description: "B2B industrial GEO case study showing how specification-level content architecture grew EGC Supply from 25 to 103 AI citations (+312%) and 22 to 89 cited pages (+304%) in six months."
+description: "B2B industrial GEO case study: how spec-level content grew EGC Supply from 25 to 103 AI citations (+312%) and 89 cited pages in 6 months."
 client: "EGC Supply (via WebSpero)"
 format: "GEO Case Study"
 industry: "B2B Industrial Supply"

@@ -15,7 +15,7 @@ featured: false
 # How Long Does 501(c)(3) Approval Take? Form 1023 and 1023-EZ Timelines
 
 <div class="takeaways-box">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li><strong>Current IRS benchmarks:</strong> The IRS issues 80% of Form 1023-EZ determinations within 22 days and 80% of Form 1023 determinations within 191 days.</li>
     <li><strong>Eligibility matters:</strong> Form 1023-EZ is faster, but only eligible smaller organizations can use it.</li>

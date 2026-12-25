@@ -10,16 +10,18 @@ metaTitle: "How to Safely Exfoliate Dead Skin on Face | Guide"
 metaDescription: "Compare chemical exfoliants (AHA, BHA, PHA) and gentle routines to smooth skin texture without damaging your moisture barrier."
 wordCount: 2573
 featured: false
+image: "/images/skincare-exfoliation-guide/hero.webp"
+imageAlt: "Close-up editorial portrait illustrating healthy, smooth, glowing skin"
 ---
 
 # Best Ways to Get Rid of Dead Skin on Face for Smooth, Glowing Skin
 
 <figure>
-  <img src="/images/skincare-exfoliation-guide/hero.png" alt="Close-up editorial portrait illustrating healthy, smooth, glowing skin" width="1024" height="559">
+  <img src="/images/skincare-exfoliation-guide/hero.webp" alt="Close-up editorial portrait illustrating healthy, smooth, glowing skin" width="1024" height="559">
 </figure>
 
 <div class="takeaways-box">
-  <h3>Key Takeaways: At a Glance</h3>
+  <h2>Key Takeaways: At a Glance</h2>
   <ul>
     <li><strong>It’s not just dryness:</strong> That dull, rough texture is usually a buildup of dead cells and sebum, not just a lack of moisture.</li>
     <li><strong>Chemical &gt; physical:</strong> For most skin types, chemical exfoliants (AHAs like Glycolic or BHAs like Salicylic) are safer and more effective than harsh walnut scrubs.</li>

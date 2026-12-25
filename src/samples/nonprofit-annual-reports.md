@@ -10,6 +10,8 @@ metaTitle: "Nonprofit Annual Report Rules by State | Compliance Guide"
 metaDescription: "Learn which states require a nonprofit annual report, when it is due, statutory fees, penalties, and how it differs from IRS Form 990."
 wordCount: 2039
 featured: true
+image: "/images/nonprofit-annual-reports/hero-overview.png"
+imageAlt: "Nonprofit Annual Report Requirements by State: 16-state benchmark overview"
 ---
 
 # Nonprofit Annual Report Requirements by State: Deadlines, Fees and Penalties
@@ -19,7 +21,7 @@ featured: true
 </figure>
 
 <div class="takeaways-box">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li><strong>What it is:</strong> A state filing that updates your nonprofit's officers, directors, and addresses, completely separate from IRS Form 990.</li>
     <li><strong>Rules vary by state:</strong> Due dates, fees, and filing frequency differ across states; some states don't require a regular corporate report at all.</li>

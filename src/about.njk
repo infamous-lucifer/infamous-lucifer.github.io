@@ -1,22 +1,22 @@
 ---
 layout: base.njk
 title: Process & Contact
-description: How Akshat Singh runs SEO research, AI-assisted content workflows, and editorial QA.
+description: How Akshat Singh runs SEO/GEO research, Make.com automation, and AI content QA. Download the resume or connect via email, GitHub, and LinkedIn.
 ---
 <section class="section">
   <div class="container narrow">
-    <div style="display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
-      <img src="/images/akshat-headshot.jpg" alt="Akshat Singh" width="112" height="112" style="width: 112px; height: 112px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border); flex-shrink: 0;">
+    <div class="about-intro">
+      <img src="/images/akshat-headshot.jpg" alt="Akshat Singh" width="112" height="112" decoding="async" class="headshot">
       <div>
         <span class="eyebrow">How I Work</span>
-        <h1 style="font-family: var(--serif); font-size: clamp(2.1rem, 4vw, 3rem); font-weight: 400; margin: 0;">Process, workflows, and contact.</h1>
+        <h1>Process, workflows, and contact.</h1>
       </div>
     </div>
     <p class="hero-sub">
       I'm Akshat Singh. I work on SEO content, AI-assisted research systems, and content operations across B2B, SaaS, legal, healthcare, and home-service websites.
     </p>
 
-    <div class="prose" style="margin-top: 2rem;">
+    <div class="prose about-prose">
       <h2>How My Workflow Runs</h2>
       <ol>
         <li><strong>Search &amp; Competitor Research:</strong> I connect Claude to Google Search Console and Semrush to audit keyword gaps, inspect what already ranks, and pull People Also Ask, Autocomplete, and fan-out queries before drafting.</li>
@@ -39,7 +39,12 @@ description: How Akshat Singh runs SEO research, AI-assisted content workflows, 
       <h2>Get in Touch &amp; Resume</h2>
       <ul>
         <li><strong>Resume:</strong> <a href="/assets/Akshat-Singh-Resume.pdf" download>Download Resume (PDF)</a></li>
-        <li><strong>Email:</strong> <a href="mailto:bikshat062@gmail.com">bikshat062@gmail.com</a></li>
+        <li>
+          <strong>Email:</strong>
+          <a href="mailto:bikshat062@gmail.com">bikshat062@gmail.com</a>
+          <button type="button" id="copy-email-btn" class="copy-email-btn" data-email="bikshat062@gmail.com" aria-label="Copy email address">Copy</button>
+          <span id="copy-email-status" class="copy-status" role="status" aria-live="polite"></span>
+        </li>
         <li><strong>GitHub:</strong> <a href="https://github.com/infamous-lucifer" target="_blank" rel="noopener noreferrer">github.com/infamous-lucifer</a></li>
         <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/akshat-singh-60695b313" target="_blank" rel="noopener noreferrer">linkedin.com/in/akshat-singh-60695b313</a></li>
         <li><strong>Live Agent:</strong> <a href="https://intent-scout.bikshat062.workers.dev" target="_blank" rel="noopener noreferrer">IntentScout Dashboard</a></li>
@@ -47,3 +52,21 @@ description: How Akshat Singh runs SEO research, AI-assisted content workflows, 
     </div>
   </div>
 </section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('copy-email-btn');
+    const status = document.getElementById('copy-email-status');
+    if (!btn || !status) return;
+    btn.addEventListener('click', async () => {
+      const email = btn.getAttribute('data-email');
+      try {
+        await navigator.clipboard.writeText(email);
+        status.textContent = 'Copied!';
+      } catch {
+        status.textContent = 'Select email to copy';
+      }
+      setTimeout(() => { status.textContent = ''; }, 2400);
+    });
+  });
+</script>

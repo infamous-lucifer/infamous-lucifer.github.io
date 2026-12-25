@@ -1,11 +1,12 @@
-<div class="lightbox-overlay" id="workflow-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+<div class="lightbox-overlay" id="workflow-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
   <div class="lightbox-shell">
     <div class="lightbox-bar">
       <span id="lightbox-title">Preview</span>
       <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close full screen preview">Close &times;</button>
     </div>
-    <div class="lightbox-stage">
-      <img id="lightbox-img" src="" alt="">
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img id="lightbox-img" alt="">
+      <div id="lightbox-svg-host" class="lightbox-svg-host" hidden></div>
     </div>
   </div>
 </div>
@@ -13,15 +14,47 @@
 <script>
   document.addEventListener('DOMContentLoaded', function () {
     const overlay = document.getElementById('workflow-lightbox');
+    const stage = document.getElementById('lightbox-stage');
     const imgEl = document.getElementById('lightbox-img');
+    const svgHost = document.getElementById('lightbox-svg-host');
     const titleEl = document.getElementById('lightbox-title');
     const closeBtn = document.getElementById('lightbox-close');
-    if (!overlay || !imgEl || !titleEl || !closeBtn) return;
+    if (!overlay || !stage || !imgEl || !svgHost || !titleEl || !closeBtn) return;
 
-    function openLightbox(src, title, alt) {
+    let lastTrigger = null;
+
+    function getFocusable() {
+      return Array.from(overlay.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])'))
+        .filter(el => !el.hidden && !el.disabled);
+    }
+
+    function openImageLightbox(src, title, alt, trigger, isDark) {
+      lastTrigger = trigger || document.activeElement;
+      svgHost.hidden = true;
+      svgHost.innerHTML = '';
+      imgEl.hidden = false;
       imgEl.src = src;
-      imgEl.alt = alt || title;
+      imgEl.alt = alt || title || 'Expanded preview';
+      stage.classList.toggle('dark-frame', Boolean(isDark));
       titleEl.textContent = title || 'Preview';
+      overlay.hidden = false;
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+
+    function openSvgLightbox(svgNode, title, trigger) {
+      lastTrigger = trigger || document.activeElement;
+      imgEl.hidden = true;
+      imgEl.removeAttribute('src');
+      svgHost.innerHTML = '';
+      const clone = svgNode.cloneNode(true);
+      clone.removeAttribute('style');
+      svgHost.appendChild(clone);
+      svgHost.hidden = false;
+      stage.classList.remove('dark-frame');
+      titleEl.textContent = title || 'Diagram Preview';
+      overlay.hidden = false;
       overlay.classList.add('open');
       document.body.style.overflow = 'hidden';
       closeBtn.focus();
@@ -29,18 +62,83 @@
 
     function closeLightbox() {
       overlay.classList.remove('open');
-      imgEl.src = '';
+      overlay.hidden = true;
+      imgEl.removeAttribute('src');
+      imgEl.alt = '';
+      svgHost.innerHTML = '';
+      svgHost.hidden = true;
+      stage.classList.remove('dark-frame');
       document.body.style.overflow = '';
+      if (lastTrigger && typeof lastTrigger.focus === 'function') {
+        lastTrigger.focus();
+      }
+      lastTrigger = null;
     }
 
+    // Bind explicit workflow / SEO screenshot cards
     document.querySelectorAll('[data-preview-src]').forEach(function (el) {
       el.addEventListener('click', function (e) {
+        if (el.tagName !== 'BUTTON' && e.target.closest('button')) return;
+        e.preventDefault();
         e.stopPropagation();
         const src = el.getAttribute('data-preview-src');
         const title = el.getAttribute('data-preview-title');
-        const img = el.tagName === 'BUTTON' ? el.parentElement.querySelector('img') : el.querySelector('img');
-        openLightbox(src, title, img ? img.alt : title);
+        const wrap = el.closest('.workflow-shot-wrap') || el.parentElement;
+        const img = wrap ? wrap.querySelector('img') : null;
+        const isDark = el.getAttribute('data-preview-theme') === 'dark' || (wrap && wrap.classList.contains('dark-frame'));
+        openImageLightbox(src, title, img ? img.alt : title, el.tagName === 'BUTTON' ? el : (wrap && wrap.querySelector('.preview-btn')) || el, isDark);
       });
+    });
+
+    // Auto-bind article diagrams and images in /samples/* for lightbox parity
+    document.querySelectorAll('.prose figure img').forEach(function (img) {
+      const fig = img.closest('figure');
+      if (!fig || fig.querySelector('.preview-btn')) return;
+      fig.classList.add('zoomable-figure');
+      const wrap = document.createElement('div');
+      wrap.className = 'zoomable-img-wrap';
+      img.parentNode.insertBefore(wrap, img);
+      wrap.appendChild(img);
+
+      const caption = fig.querySelector('figcaption');
+      const title = caption ? caption.textContent.trim() : (img.alt || 'Article visual');
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'preview-btn';
+      btn.textContent = 'Full Screen';
+      btn.setAttribute('aria-label', 'Full screen preview of ' + title);
+      wrap.appendChild(btn);
+
+      function triggerOpen(e) {
+        e.stopPropagation();
+        openImageLightbox(img.currentSrc || img.src, title, img.alt, btn, false);
+      }
+      img.addEventListener('click', triggerOpen);
+      btn.addEventListener('click', triggerOpen);
+    });
+
+    // Auto-bind inline SVG charts/diagrams in /work/* and /systems/* for lightbox parity
+    document.querySelectorAll('.work-visual-canvas svg, .diagram-box svg').forEach(function (svg) {
+      const frame = svg.closest('.work-visual-frame, .diagram-box');
+      if (!frame || frame.querySelector('.preview-btn')) return;
+      frame.classList.add('zoomable-svg-frame');
+      const caption = frame.querySelector('figcaption');
+      const title = svg.getAttribute('aria-label') || (caption ? caption.textContent.trim() : 'Diagram Preview');
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'preview-btn svg-preview-btn';
+      btn.textContent = 'Full Screen';
+      btn.setAttribute('aria-label', 'Full screen preview of ' + title);
+      frame.appendChild(btn);
+
+      function triggerOpen(e) {
+        e.stopPropagation();
+        openSvgLightbox(svg, title, btn);
+      }
+      svg.addEventListener('click', triggerOpen);
+      btn.addEventListener('click', triggerOpen);
     });
 
     closeBtn.addEventListener('click', closeLightbox);
@@ -48,7 +146,22 @@
       if (e.target === overlay) closeLightbox();
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && overlay.classList.contains('open')) closeLightbox();
+      if (!overlay.classList.contains('open')) return;
+      if (e.key === 'Escape') {
+        closeLightbox();
+      } else if (e.key === 'Tab') {
+        const focusable = getFocusable();
+        if (!focusable.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     });
   });
 </script>

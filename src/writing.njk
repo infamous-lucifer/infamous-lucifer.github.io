@@ -42,13 +42,12 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
       Live pages shipped across GEO case studies, product and mobile app case studies, BOFU legal filing guides, local service SEO, and YMYL legal refreshes.
     </p>
 
+    {% set workFormats = collections.work | countByField('format') %}
     <div class="filter-bar" role="group" aria-label="Filter live work by format">
-      <button class="filter-btn work-filter active" data-format="all" type="button">All ({{ collections.work.length }})</button>
-      <button class="filter-btn work-filter" data-format="GEO Case Study" type="button">GEO Case Study</button>
-      <button class="filter-btn work-filter" data-format="Product Case Study" type="button">Product Case Study</button>
-      <button class="filter-btn work-filter" data-format="BOFU Legal Guide" type="button">BOFU Legal Guide</button>
-      <button class="filter-btn work-filter" data-format="Service & Local SEO" type="button">Service &amp; Local SEO</button>
-      <button class="filter-btn work-filter" data-format="Legal Reference" type="button">Legal Reference</button>
+      <button class="filter-btn work-filter active" data-format="all" type="button" aria-pressed="true">All ({{ collections.work.length }})</button>
+      {% for cat in workFormats %}
+      <button class="filter-btn work-filter" data-format="{{ cat.label }}" type="button" aria-pressed="false">{{ cat.label }} ({{ cat.count }})</button>
+      {% endfor %}
     </div>
 
     <div class="work-grid" id="work-grid">
@@ -86,19 +85,18 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
     <div class="section-head">
       <h2>2. Curated Writing Samples</h2>
     </div>
+    {% set sampleNiches = collections.samples | countByField('niche') %}
     <p class="section-desc">
-      Anonymized long-form guides and pillar articles across five verticals. Search by topic, keyword, or niche to inspect structure and metadata.
+      Anonymized long-form guides and pillar articles across {{ sampleNiches.length }} verticals. Search by topic, keyword, or niche to inspect structure and metadata.
     </p>
 
     <input id="sample-search" class="search-input" type="search" placeholder="Search by topic, keyword, or niche..." aria-label="Search writing samples">
 
     <div class="filter-bar" role="group" aria-label="Filter writing samples by niche">
-      <button class="filter-btn sample-filter active" data-niche="all" type="button">All ({{ collections.samples.length }})</button>
-      <button class="filter-btn sample-filter" data-niche="Tech & Careers" type="button">Tech &amp; Careers</button>
-      <button class="filter-btn sample-filter" data-niche="Legal & Compliance" type="button">Legal &amp; Compliance</button>
-      <button class="filter-btn sample-filter" data-niche="Healthcare" type="button">Healthcare</button>
-      <button class="filter-btn sample-filter" data-niche="Home Services" type="button">Home Services</button>
-      <button class="filter-btn sample-filter" data-niche="Lifestyle & Travel" type="button">Lifestyle &amp; Travel</button>
+      <button class="filter-btn sample-filter active" data-niche="all" type="button" aria-pressed="true">All ({{ collections.samples.length }})</button>
+      {% for cat in sampleNiches %}
+      <button class="filter-btn sample-filter" data-niche="{{ cat.label }}" type="button" aria-pressed="false">{{ cat.label }} ({{ cat.count }})</button>
+      {% endfor %}
     </div>
 
     <div class="sample-grid" id="samples-grid">
@@ -119,6 +117,7 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
       </article>
       {% endfor %}
     </div>
+    <p id="samples-empty" class="empty-state" role="status" aria-live="polite" hidden>No writing samples match your current filter and search.</p>
   </div>
 </section>
 
@@ -128,8 +127,12 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
     const workCards = document.querySelectorAll('#work-grid .work-card');
     workButtons.forEach(btn => {
       btn.addEventListener('click', () => {
-        workButtons.forEach(b => b.classList.remove('active'));
+        workButtons.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         const fmt = btn.dataset.format;
         workCards.forEach(card => {
           card.style.display = (fmt === 'all' || card.dataset.format === fmt) ? 'flex' : 'none';
@@ -140,21 +143,30 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
     const sampleButtons = document.querySelectorAll('.sample-filter');
     const sampleCards = document.querySelectorAll('#samples-grid .sample-card');
     const searchInput = document.getElementById('sample-search');
+    const emptyState = document.getElementById('samples-empty');
     let activeNiche = 'all';
 
     function applySampleFilters() {
-      const q = (searchInput.value || '').trim().toLowerCase();
+      const q = (searchInput && searchInput.value || '').trim().toLowerCase();
+      let visible = 0;
       sampleCards.forEach(card => {
         const matchesNiche = activeNiche === 'all' || card.dataset.niche === activeNiche;
         const matchesQuery = !q || card.dataset.search.includes(q);
-        card.style.display = (matchesNiche && matchesQuery) ? 'flex' : 'none';
+        const show = matchesNiche && matchesQuery;
+        card.style.display = show ? 'flex' : 'none';
+        if (show) visible += 1;
       });
+      if (emptyState) emptyState.hidden = visible > 0;
     }
 
     sampleButtons.forEach(btn => {
       btn.addEventListener('click', () => {
-        sampleButtons.forEach(b => b.classList.remove('active'));
+        sampleButtons.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         activeNiche = btn.dataset.niche;
         applySampleFilters();
       });

@@ -10,6 +10,8 @@ metaTitle: "F-1 Visa Renewal Guide (2026): Travel, Status & OPT"
 metaDescription: "F-1 visa renewals in 2026: learn the difference between visa and status, when renewal is required, interview expectations, OPT travel cautions, and AVR rules."
 wordCount: 4945
 featured: false
+image: "/images/f1-visa-renewals/hero.jpg"
+imageAlt: "U.S. passport, Form I-20, boarding pass, and travel calendar"
 ---
 
 # The Complete Guide to F-1 Visa Renewals (2026)
@@ -19,7 +21,7 @@ featured: false
 </figure>
 
 <div class="takeaways-box">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li><strong>Visa ≠ Status:</strong> Your F-1 visa is an entry document used to request admission at the U.S. border. Your ability to stay depends on maintaining F-1 status (valid I-20 + active SEVIS record + I-94 marked "D/S").</li>
     <li><strong>No in-U.S. visa renewals:</strong> You generally cannot renew an F-1 visa stamp inside the U.S.; visa stamps are issued only by U.S. embassies or consulates abroad.</li>
@@ -339,7 +341,7 @@ Here’s a clear workflow that matches how most students experience the renewal 
 
 Submit DS-160 and save the confirmation page.
 
-#### Step 2, Pay Fees \+ Use the Scheduling Portal
+#### Step 2, Pay Fees + Use the Scheduling Portal
 
 Pay the MRV fee and schedule your appointment (or document drop-off) based on the embassy’s system.
 
@@ -347,7 +349,7 @@ Pay the MRV fee and schedule your appointment (or document drop-off) based on th
 
 Some applicants may qualify for an interview waiver depending on visa type, expiration timing, and local post rules. This varies by country and changes over time, assume an interview may be required unless the system confirms a waiver.
 
-#### Step 4, Processing \+ Passport Return
+#### Step 4, Processing + Passport Return
 
 * If approved, your passport is held for visa printing and returned by pickup or courier. Some cases go into additional processing (221(g)).
 
@@ -404,7 +406,7 @@ If you attempt to re-enter on Day 31 or later, automatic visa revalidation no lo
 
 Because flight delays and border issues can occur, many advisors recommend planning a shorter trip (for example, returning within 20–25 days) rather than using the full 30-day window.
 
-#### Do You Need a New Visa Stamp?
+### Do You Need a New Visa Stamp?
 
 One benefit of automatic visa revalidation is that, if all requirements are met, you do not need to obtain a new F-1 visa stamp for a short, qualifying trip. Your previously issued visa is considered valid solely for re-entry from that trip.
 

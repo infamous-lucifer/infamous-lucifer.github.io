@@ -2,7 +2,7 @@
 order: 4
 title: "Texas LLC Certificate of Formation (Form 205) Filing Guide"
 metaTitle: "Swyft Filings: Texas Form 205 LLC Guide"
-description: "High-intent BOFU legal formation guide for Swyft Filings covering Texas Form 205, Section 3.005 statutory requirements, a filled-in sample, $300 filing fee details, and post-formation compliance."
+description: "BOFU legal guide for Swyft Filings covering Texas Form 205, Section 3.005 rules, a filled sample, $300 filing fee, and compliance steps."
 client: "Swyft Filings"
 format: "BOFU Legal Guide"
 industry: "Legal SaaS / Business Formation"

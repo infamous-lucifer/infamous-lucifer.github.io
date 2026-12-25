@@ -1,7 +1,7 @@
 ---
 layout: sample.njk
 title: "IIMA PGPX Admission Preparation: Application, Interview & Extempore Guide"
-description: "Structured admissions guide for IIM Ahmedabad’s one-year PGPX programme covering eligibility, application components, 2026–27 deadlines, essay frameworks, and personal interview & extempore strategy."
+description: "Admissions guide for IIMA PGPX covering work experience expectations, GMAT/GRE prep, application essays, interviews, and fee breakdown."
 niche: "Education & Career"
 format: "Admissions & Career Guide"
 clientSector: "Executive MBA Admissions Consulting Platform"
@@ -10,6 +10,8 @@ metaTitle: "IIMA PGPX Admission Guide | Essay & Interview Prep"
 metaDescription: "Prepare for the IIM Ahmedabad PGPX admission process with eligibility criteria, Round 1 & 2 timelines, essay strategies, and common interview questions."
 wordCount: 1120
 featured: true
+image: "/images/iima-pgpx-admission-guide/mentorship-hero.png"
+imageAlt: "Isometric illustration of candidates climbing stacked books toward an executive MBA graduation cap"
 ---
 
 # IIMA PGPX Admission Preparation: Application, Interview & Extempore Guide
@@ -19,7 +21,7 @@ featured: true
 </figure>
 
 <div class="takeaways-box">
-  <h3>Key Takeaways: At a Glance</h3>
+  <h2>Key Takeaways: At a Glance</h2>
   <ul>
     <li><strong>Two-stage evaluation:</strong> IIMA PGPX assesses candidates across Stage 1 (GMAT/GRE score, academics, and work experience) and Stage 2 (resume/essay submission, extempore, and personal interview).</li>
     <li><strong>Cohort benchmarks:</strong> While minimum eligibility requires 4 years of full-time work experience and age 25+, the typical admitted cohort averages 31 years of age, 7.5–8 years of experience, and a GMAT Focus score of 645+ (or 720+ GMAT Classic).</li>

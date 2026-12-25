@@ -1,7 +1,7 @@
 ---
 layout: sample.njk
 title: "Future-Proof Entry-Level IT Jobs in the Age of AI: What’s Real, What’s Not"
-description: "Why 'future-proof' is shifting to 'future-resilient' in entry-level IT, and which cybersecurity, cloud, and support paths hold up."
+description: "Why entry-level IT is shifting from future-proof to future-resilient, and which cyber, cloud, and support roles hold up."
 niche: "Tech & Careers"
 format: "Long-Form Pillar Blog"
 clientSector: "US Career & Technical Training Institute"
@@ -10,16 +10,18 @@ metaTitle: "What Are the Most Future-Proof Entry-Level IT Jobs?"
 metaDescription: "AI affects all IT jobs, but it can also augment your skills. See why future-resilient paths like cyber and cloud offer the strongest outlook."
 wordCount: 2387
 featured: true
+image: "/images/it-jobs-age-of-ai/hero.webp"
+imageAlt: "Illustration of entry-level IT professionals collaborating with AI analytics dashboards"
 ---
 
 # Future-Proof Entry-Level IT Jobs in the Age of AI? (What's Real, What's Not)
 
 <figure>
-  <img src="/images/it-jobs-age-of-ai/hero.png" alt="Illustration of entry-level IT professionals collaborating with AI analytics dashboards" width="1280" height="720">
+  <img src="/images/it-jobs-age-of-ai/hero.webp" alt="Illustration of entry-level IT professionals collaborating with AI analytics dashboards" width="1280" height="720">
 </figure>
 
 <div class="takeaways-box">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li><strong>"Future-Proof" is a myth:</strong> No job is 100% safe from AI. The new goal is to be "future-resilient", finding a role where a human using AI is more valuable than the AI alone.</li>
     <li><strong>The IT market is splitting:</strong> AI is "culling" simple, repetitive jobs (like basic coding and user support) while causing an "explosion" in demand for complex, strategic jobs (like cybersecurity and cloud).</li>

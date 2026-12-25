@@ -1,0 +1,169 @@
+---
+layout: base.njk
+title: Coded Projects & AI Agents
+description: Custom-coded serverless AI agents, TypeScript tools, and free-tier Cloudflare Workers applications built by Akshat Singh.
+---
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Coded Projects &bull; Serverless AI Engineering</span>
+    <h1>Custom-coded AI agents &amp; serverless tools.</h1>
+    <p class="hero-sub">
+      Production TypeScript projects running on free-tier edge infrastructure—separate from my <a href="/ai-workflows/">no-code Make.com workflows</a> and <a href="/technical-seo/">technical SEO audits</a>. Engineered around real operational limits like subrequest budgets, deduplication before inference, and per-source fault isolation.
+    </p>
+    <div class="cta-row">
+      <a href="#intent-scout" class="btn primary">Explore IntentScout &darr;</a>
+      <a href="https://github.com/infamous-lucifer/intent-scout" class="btn" target="_blank" rel="noopener noreferrer">View GitHub &nearr;</a>
+      <a href="/ai-workflows/" class="btn">No-Code AI Workflows</a>
+    </div>
+
+    <div class="stats-strip">
+      <div>
+        <span class="stat-num">$0/mo</span>
+        <span class="stat-label">Cloudflare Workers + D1 free tier</span>
+      </div>
+      <div>
+        <span class="stat-num">15:1</span>
+        <span class="stat-label">Posts batched per Gemini JSON call</span>
+      </div>
+      <div>
+        <span class="stat-num">24/7</span>
+        <span class="stat-label">Cron-driven ingestion &amp; email digest</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="intent-scout">
+  <div class="container">
+    <div class="section-head">
+      <h2>IntentScout &mdash; Serverless Buying-Intent Monitor</h2>
+      <a href="https://intent-scout.bikshat062.workers.dev" target="_blank" rel="noopener noreferrer">Open Live Dashboard &nearr;</a>
+    </div>
+    <p class="section-desc">
+      An autonomous background agent on Cloudflare Workers (TypeScript) that monitors public developer and SaaS communities, filters noise with batched Gemini 2.5 Flash structured JSON scoring, stores high-intent leads in Cloudflare D1, and delivers a daily HTML digest via Resend.
+    </p>
+
+    <div class="make-grid">
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/intent-scout-dashboard.jpg" data-preview-title="IntentScout: Zero-Build Web Dashboard (Cloudflare Workers + D1)">
+          <img src="/images/intent-scout-dashboard.jpg" alt="IntentScout dark-themed web dashboard displaying scored Hacker News buying-intent leads and copy-ready replies" width="1600" height="900" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/intent-scout-dashboard.jpg" data-preview-title="IntentScout: Zero-Build Web Dashboard (Cloudflare Workers + D1)" aria-label="Full screen preview of IntentScout Dashboard">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Live Project</span>
+              <span class="pill">Cloudflare Workers + D1</span>
+              <span class="pill">Gemini 2.5 Flash</span>
+            </div>
+            <h3>Zero-Build Dashboard &amp; Monitor CRUD</h3>
+            <p>Serves a token-protected HTML/CSS/JS dashboard directly from the Worker with no external build step. Supports live <strong>Run Scrape Now</strong> and <strong>Send Digest Now</strong> triggers, one-click reply copying, and full D1 monitor management (<code>GET/POST/PATCH/DELETE /monitors</code>).</p>
+          </div>
+          <div class="card-meta">
+            <a href="https://github.com/infamous-lucifer/intent-scout" target="_blank" rel="noopener noreferrer">GitHub Repo &nearr;</a>
+            <a href="https://intent-scout.bikshat062.workers.dev" target="_blank" rel="noopener noreferrer">Live Dashboard &nearr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/intent-scout-digest.jpg" data-preview-title="IntentScout: Automated Daily Digest Email via Resend REST API">
+          <img src="/images/intent-scout-digest.jpg" alt="IntentScout daily HTML digest email delivered via Resend showing scored high-intent leads" width="1600" height="900" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/intent-scout-digest.jpg" data-preview-title="IntentScout: Automated Daily Digest Email via Resend REST API" aria-label="Full screen preview of IntentScout Daily Digest Email">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Resend REST API</span>
+              <span class="pill">Google Apps Script</span>
+              <span class="pill">Cron Triggers</span>
+            </div>
+            <h3>Daily Digest Delivery &amp; Automated Pain Log</h3>
+            <p>Queries unnotified leads (<code>intent_score &gt;= 7</code>), delivers a clean HTML digest at 03:00 UTC (8:30 AM IST) via native <code>fetch</code> to Resend, and marks rows notified only after a successful send. Paired with a daily Google Apps Script syncing new leads into a Pain Log sheet with zero duplicates.</p>
+          </div>
+          <div class="card-meta">
+            <span>Zero-Dependency Edge Runtime</span>
+            <span>MIT Licensed</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="engineering-decisions">
+  <div class="container">
+    <div class="section-head">
+      <h2>Key Engineering Decisions</h2>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-card">
+        <h3>Batched LLM Inference</h3>
+        <p>Cloudflare Workers Free tier caps invocations at 50 subrequests. IntentScout batches up to 15 unseen posts into a single structured JSON call to Gemini 2.5 Flash instead of making 1 call per post.</p>
+      </div>
+      <div class="stack-card">
+        <h3>Zero Re-Scoring Dedup</h3>
+        <p>Every evaluated post—including low-intent noise (<code>score &lt; 7</code>)—is stored in D1 via <code>INSERT OR IGNORE</code> on an indexed <code>external_id</code> so future Cron runs never burn quota re-scoring old threads.</p>
+      </div>
+      <div class="stack-card">
+        <h3>Fault-Isolated Ingestion</h3>
+        <p>Sources run sequentially inside isolated error boundaries. If anonymous Reddit RSS throttles datacenter IPs (<code>404</code>/<code>429</code>), errors are logged without interrupting Hacker News Algolia ingestion.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox-overlay" id="workflow-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+  <div class="lightbox-shell">
+    <div class="lightbox-bar">
+      <span id="lightbox-title">Preview</span>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close full screen preview">Close &times;</button>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const overlay = document.getElementById('workflow-lightbox');
+    const imgEl = document.getElementById('lightbox-img');
+    const titleEl = document.getElementById('lightbox-title');
+    const closeBtn = document.getElementById('lightbox-close');
+    if (!overlay || !imgEl || !titleEl || !closeBtn) return;
+
+    function openLightbox(src, title, alt) {
+      imgEl.src = src;
+      imgEl.alt = alt || title;
+      titleEl.textContent = title || 'Preview';
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+
+    function closeLightbox() {
+      overlay.classList.remove('open');
+      imgEl.src = '';
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-preview-src]').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const src = el.getAttribute('data-preview-src');
+        const title = el.getAttribute('data-preview-title');
+        const img = el.tagName === 'BUTTON' ? el.parentElement.querySelector('img') : el.querySelector('img');
+        openLightbox(src, title, img ? img.alt : title);
+      });
+    });
+
+    closeBtn.addEventListener('click', closeLightbox);
+    overlay.addEventListener('click', function (e) {
+      if (e.target === overlay) closeLightbox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && overlay.classList.contains('open')) closeLightbox();
+    });
+  });
+</script>

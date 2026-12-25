@@ -36,7 +36,7 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
       <a href="{{ agentSkills.repoUrl }}" target="_blank" rel="noopener noreferrer">Star on GitHub &nearr;</a>
     </div>
     <p class="section-desc">
-      Filter by workflow category or search by name and use case. Every card opens its readable <code>SKILL.md</code> directly on GitHub.
+      Filter by workflow category. Every card opens its readable <code>SKILL.md</code> directly on GitHub.
     </p>
 
     <div class="install-bar">
@@ -44,8 +44,6 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
       <button type="button" id="copy-clone-btn" class="copy-email-btn" data-copy="{{ agentSkills.cloneCmd }}" aria-label="Copy git clone command">Copy</button>
       <span id="copy-clone-status" class="copy-status" role="status" aria-live="polite"></span>
     </div>
-
-    <input type="search" id="skill-search" class="search-input" placeholder="Search skills (e.g. GEO, schema, brief, GSC)..." aria-label="Search agent skills" autocomplete="off">
 
     <div class="filter-bar" role="group" aria-label="Filter agent skills by category">
       {% for cat in agentSkills.categories %}
@@ -63,7 +61,7 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
 
     <div class="sample-grid" id="skills-grid">
       {% for skill in agentSkills.items %}
-      <article class="sample-card skill-card" data-category="{{ skill.category }}" data-search="{{ skill.name | lower }} {{ skill.slug | lower }} {{ skill.categoryLabel | lower }} {{ skill.tag | lower }} {{ skill.summary | lower }}">
+      <article class="sample-card skill-card" data-category="{{ skill.category }}">
         <div>
           <div class="pill-row">
             <span class="pill accent">{{ skill.tag }}</span>
@@ -79,8 +77,6 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
       </article>
       {% endfor %}
     </div>
-
-    <p id="skills-empty" class="empty-state" role="status" aria-live="polite" hidden>No skills match your current filter and search.</p>
   </div>
 </section>
 
@@ -102,38 +98,20 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
     }
 
     const filterBtns = Array.from(document.querySelectorAll('.skill-filter'));
-    const searchInput = document.getElementById('skill-search');
     const cards = Array.from(document.querySelectorAll('.skill-card'));
-    const emptyEl = document.getElementById('skills-empty');
-    let activeCat = 'all';
-
-    function applyFilters() {
-      const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
-      let shown = 0;
-      cards.forEach(card => {
-        const matchCat = activeCat === 'all' || card.getAttribute('data-category') === activeCat;
-        const matchQ = !q || (card.getAttribute('data-search') || '').includes(q);
-        const visible = matchCat && matchQ;
-        card.hidden = !visible;
-        if (visible) shown++;
-      });
-      if (emptyEl) emptyEl.hidden = shown > 0;
-    }
 
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
-        activeCat = btn.getAttribute('data-category') || 'all';
+        const activeCat = btn.getAttribute('data-category') || 'all';
         filterBtns.forEach(b => {
           const isActive = b === btn;
           b.classList.toggle('active', isActive);
           b.setAttribute('aria-pressed', String(isActive));
         });
-        applyFilters();
+        cards.forEach(card => {
+          card.hidden = !(activeCat === 'all' || card.getAttribute('data-category') === activeCat);
+        });
       });
     });
-
-    if (searchInput) {
-      searchInput.addEventListener('input', applyFilters);
-    }
   });
 </script>

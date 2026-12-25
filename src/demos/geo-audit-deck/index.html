@@ -3,145 +3,147 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GEO &amp; AI Search Visibility Strategy Deck — Interactive Demo</title>
+<title>plausible.io — Real GEO &amp; Technical SEO Audit Deck</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{width:100%;height:100%;background:#070b14;color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;overflow:hidden}
-  .top{position:fixed;top:0;left:0;right:0;height:52px;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:rgba(7,11,20,.9);border-bottom:1px solid rgba(148,163,184,.16)}
+  .top{position:fixed;top:0;left:0;right:0;height:52px;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:rgba(7,11,20,.92);border-bottom:1px solid rgba(148,163,184,.16)}
   .back{color:#38bdf8;font-size:13px;font-weight:600;text-decoration:none}
   .meta{font-size:12px;color:#94a3b8;font-weight:600}
   .prog{position:fixed;top:52px;left:0;height:3px;background:#38bdf8;transition:width .25s ease;z-index:21}
   main{position:fixed;inset:55px 0 64px 0;display:flex;align-items:center;justify-content:center;padding:24px}
-  .slide{display:none;width:min(1040px,100%);min-height:min(540px,100%);background:#0f172a;border:1px solid rgba(148,163,184,.2);border-radius:18px;padding:42px 48px;box-shadow:0 24px 60px rgba(0,0,0,.45);flex-direction:column;justify-content:center}
+  .slide{display:none;width:min(1040px,100%);min-height:min(540px,100%);background:#0f172a;border:1px solid rgba(148,163,184,.2);border-radius:18px;padding:38px 46px;box-shadow:0 24px 60px rgba(0,0,0,.45);flex-direction:column;justify-content:center}
   .slide.active{display:flex}
-  .eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#38bdf8;margin-bottom:12px}
-  h1{font-size:clamp(28px,4vw,44px);line-height:1.1;letter-spacing:-.03em;margin-bottom:14px;color:#f8fafc}
-  h2{font-size:clamp(22px,3vw,32px);line-height:1.15;letter-spacing:-.025em;margin-bottom:16px;color:#f8fafc}
-  p.lead{font-size:17px;color:#cbd5e1;line-height:1.5;max-width:64ch}
-  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px}
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-  .card{background:#111c33;border:1px solid rgba(148,163,184,.18);border-radius:12px;padding:18px}
-  .card h3{font-size:15px;color:#f8fafc;margin-bottom:6px}
-  .card p,.card li{font-size:13.5px;color:#cbd5e1;line-height:1.45}
-  .card ul{padding-left:18px}
-  .stat{font-size:28px;font-weight:800;color:#34d399;margin-bottom:4px;font-variant-numeric:tabular-nums}
-  .code{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#7dd3fc}
-  .tbl{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}
-  .tbl th{text-align:left;padding:9px 10px;background:#172540;color:#93c5fd;border-bottom:1px solid rgba(148,163,184,.22)}
-  .tbl td{padding:9px 10px;border-bottom:1px solid rgba(148,163,184,.12);color:#e2e8f0}
+  .eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#38bdf8;margin-bottom:10px}
+  h1{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.03em;margin-bottom:12px;color:#f8fafc}
+  h2{font-size:clamp(21px,2.8vw,30px);line-height:1.15;letter-spacing:-.025em;margin-bottom:14px;color:#f8fafc}
+  p.lead{font-size:16px;color:#cbd5e1;line-height:1.5;max-width:66ch}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+  .card{background:#111c33;border:1px solid rgba(148,163,184,.18);border-radius:12px;padding:16px}
+  .card h3{font-size:14.5px;color:#f8fafc;margin-bottom:6px}
+  .card p,.card li{font-size:13px;color:#cbd5e1;line-height:1.45}
+  .card ul{padding-left:17px}
+  .stat{font-size:27px;font-weight:800;color:#34d399;margin-bottom:4px;font-variant-numeric:tabular-nums}
+  .warn{color:#fbbf24}
+  .bad{color:#f87171}
+  .code{font-family:ui-monospace,Menlo,monospace;font-size:11.8px;color:#7dd3fc}
+  .tbl{width:100%;border-collapse:collapse;margin-top:10px;font-size:12.6px}
+  .tbl th{text-align:left;padding:8px 10px;background:#172540;color:#93c5fd;border-bottom:1px solid rgba(148,163,184,.22)}
+  .tbl td{padding:8px 10px;border-bottom:1px solid rgba(148,163,184,.12);color:#e2e8f0}
   .bar-chart{margin-top:14px;display:grid;gap:10px}
-  .brow{display:grid;grid-template-columns:150px 1fr 56px;align-items:center;gap:12px;font-size:13px}
+  .brow{display:grid;grid-template-columns:160px 1fr 82px;align-items:center;gap:12px;font-size:13px}
   .btrack{height:18px;background:#1e293b;border-radius:999px;overflow:hidden}
   .bfill{height:100%;border-radius:999px;background:linear-gradient(90deg,#38bdf8,#34d399)}
-  footer{position:fixed;bottom:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:rgba(7,11,20,.9);border-top:1px solid rgba(148,163,184,.16)}
+  .bfill.mid{background:linear-gradient(90deg,#fbbf24,#f97316)}
+  footer{position:fixed;bottom:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:rgba(7,11,20,.92);border-top:1px solid rgba(148,163,184,.16)}
   .nav-btn{padding:9px 18px;border-radius:8px;border:1px solid rgba(148,163,184,.3);background:#111c33;color:#f8fafc;font-weight:700;font-size:13px;cursor:pointer}
   .nav-btn:hover:not(:disabled){background:#1d4ed8;border-color:#38bdf8}
   .nav-btn:disabled{opacity:.35;cursor:default}
   .cnt{font-size:13px;color:#94a3b8;font-variant-numeric:tabular-nums;font-weight:700}
-  @media(max-width:760px){.slide{padding:26px 22px;overflow:auto}.grid2,.grid3{grid-template-columns:1fr}.brow{grid-template-columns:110px 1fr 48px}}
+  .foot-note{font-size:11.5px;color:#94a3b8;margin-top:12px}
+  @media(max-width:760px){.slide{padding:24px 20px;overflow:auto}.grid2,.grid3{grid-template-columns:1fr}.brow{grid-template-columns:120px 1fr 68px}}
 </style>
 </head>
 <body>
 <header class="top">
   <a class="back" href="/technical-seo/">&larr; Back to Tech SEO</a>
-  <span class="meta">Illustrative Strategy Deck &bull; Use &larr; / &rarr; arrow keys</span>
+  <span class="meta">Real Public Teardown: plausible.io (25 Dec 2026) &bull; &larr; / &rarr; keys</span>
 </header>
 <div class="prog" id="prog"></div>
 
 <main>
   <section class="slide active">
-    <div class="eyebrow">SEO &amp; GEO Strategy Deck &bull; Illustrative Sample</div>
-    <h1>Winning Citations in Both Google &amp; AI Search.</h1>
-    <p class="lead">An 8-slide executive walkthrough demonstrating the audit framework from <code>ai-visibility-audit</code>, <code>opportunity-scoring</code>, and <code>rank-citation-tracker</code>—built as a self-contained HTML presentation with inline charts.</p>
+    <div class="eyebrow">Real Unsolicited Public Teardown &bull; 25 December 2026</div>
+    <h1>GEO &amp; Technical SEO Audit: plausible.io</h1>
+    <p class="lead">Live outside-in crawl of <strong>plausible.io</strong> (<code>172</code> sitemap URLs, <code>robots.txt</code>, <code>llms.txt</code>, JSON-LD, raw HTML) paired with real <strong>Chrome UX Report</strong> field data (<code>202601</code>) vs. Umami, Fathom, and Matomo.</p>
     <div class="grid3">
-      <div class="card"><div class="stat">6 Surfaces</div><p>Measured separately — never blended into one score.</p></div>
-      <div class="card"><div class="stat">5 Codes</div><p>Clear root-cause diagnosis per missing topic.</p></div>
-      <div class="card"><div class="stat">90 Days</div><p>Sequenced fixes from crawlability to outreach.</p></div>
+      <div class="card"><div class="stat">600 ms</div><p>Phone p75 LCP (CrUX Jan 2026) &mdash; fastest of all 4 analytics tools.</p></div>
+      <div class="card"><div class="stat warn">172 URLs</div><p>Includes 2 non-content sitemap entries &amp; 1 missing <code>/pricing</code> route.</p></div>
+      <div class="card"><div class="stat bad">BlogPosting</div><p>Used on commercial landers &amp; interactive calculators instead of WebApplication.</p></div>
     </div>
   </section>
 
   <section class="slide">
-    <div class="eyebrow">Slide 02 &bull; The Problem</div>
-    <h2>Ranking #3 on Google no longer guarantees visibility in AI answers.</h2>
-    <div class="grid2">
-      <div class="card">
-        <h3>Old SEO View</h3>
-        <ul><li>Track blue-link rank only.</li><li>Write long prose with buried answers.</li><li>Measure clicks and impressions without lead mapping.</li></ul>
-      </div>
-      <div class="card" style="border-color:rgba(52,211,153,.45)">
-        <h3>GEO + Evidence View</h3>
-        <ul><li>Track ranks <strong>and</strong> AI mentions per surface.</li><li>Lead with direct facts, specs, and comparison tables.</li><li>Tie every change to qualified inquiries and revenue.</li></ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="slide">
-    <div class="eyebrow">Slide 03 &bull; Crawler Access</div>
-    <h2>Separate search bots from training bots before changing <code>robots.txt</code>.</h2>
+    <div class="eyebrow">Slide 02 &bull; AI Crawler &amp; llms.txt Comparison</div>
+    <h2>All 4 tools allow search bots; only Umami adds <code>Content-Signal</code>.</h2>
     <table class="tbl">
-      <thead><tr><th>Bot</th><th>Role</th><th>Impact if Blocked</th><th>Recommended</th></tr></thead>
+      <thead><tr><th>Site</th><th>robots.txt Rules</th><th>/llms.txt</th><th>Homepage JSON-LD</th></tr></thead>
       <tbody>
-        <tr><td class="code">OAI-SearchBot</td><td>ChatGPT Search</td><td>Hidden from ChatGPT live citations</td><td>Allow</td></tr>
-        <tr><td class="code">Claude-SearchBot</td><td>Claude Search</td><td>Hidden from Claude live citations</td><td>Allow</td></tr>
-        <tr><td class="code">PerplexityBot</td><td>Perplexity Index</td><td>Hidden from Perplexity answers</td><td>Allow</td></tr>
-        <tr><td class="code">GPTBot / ClaudeBot</td><td>Model Training</td><td>No impact on live search citations</td><td>Brand choice</td></tr>
+        <tr><td class="code">plausible.io</td><td>Sitemap only (all bots allowed)</td><td>HTTP 200 (3,553 B)</td><td>WebSite, Organization</td></tr>
+        <tr><td class="code">umami.is</td><td>Explicit <code>Content-Signal</code></td><td>HTTP 200 (22,320 B)</td><td>Organization, <strong>SoftwareApplication</strong></td></tr>
+        <tr><td class="code">usefathom.com</td><td>Disallows <code>/docs/_next/</code>, <code>/share/</code></td><td>HTTP 200 (19,874 B)</td><td>Organization</td></tr>
+        <tr><td class="code">matomo.org</td><td>Disallows <code>/wp-admin/</code>, <code>/recommends/</code></td><td><strong>HTTP 404</strong></td><td>WebPage, Breadcrumb, WebSite, Org</td></tr>
       </tbody>
     </table>
+    <p class="foot-note">Note: <code>llms.txt</code> is optional (not required for Google AI Overviews). Search bots and training bots are evaluated separately per <code>ai-visibility-audit</code>.</p>
   </section>
 
   <section class="slide">
-    <div class="eyebrow">Slide 04 &bull; Illustrative Benchmark</div>
-    <h2>AI Visibility Baseline by Surface (20 Buyer Prompts — Sample Data)</h2>
-    <p class="lead">Each surface is reported independently. Failed runs are excluded from the denominator—never recorded as zero.</p>
+    <div class="eyebrow">Slide 03 &bull; Real Core Web Vitals (CrUX BigQuery 202601)</div>
+    <h2>Plausible wins mobile field LCP against every tracked competitor.</h2>
+    <p class="lead">Origin-level phone <strong>p75 LCP</strong> from <code>chrome-ux-report.materialized.device_summary</code> (lower is faster; Good &le; 2,500 ms).</p>
     <div class="bar-chart">
-      <div class="brow"><span>Perplexity</span><div class="btrack"><div class="bfill" style="width:40%"></div></div><span>8 / 20</span></div>
-      <div class="brow"><span>ChatGPT Search</span><div class="btrack"><div class="bfill" style="width:35%"></div></div><span>7 / 20</span></div>
-      <div class="brow"><span>AI Overviews*</span><div class="btrack"><div class="bfill" style="width:30%"></div></div><span>6 / 20</span></div>
-      <div class="brow"><span>Gemini</span><div class="btrack"><div class="bfill" style="width:25%"></div></div><span>5 / 20</span></div>
+      <div class="brow"><span>plausible.io</span><div class="btrack"><div class="bfill" style="width:30%"></div></div><span>600 ms</span></div>
+      <div class="brow"><span>usefathom.com</span><div class="btrack"><div class="bfill" style="width:45%"></div></div><span>900 ms</span></div>
+      <div class="brow"><span>umami.is</span><div class="btrack"><div class="bfill mid" style="width:75%"></div></div><span>1,500 ms</span></div>
+      <div class="brow"><span>matomo.org</span><div class="btrack"><div class="bfill mid" style="width:100%"></div></div><span>2,000 ms</span></div>
+    </div>
+    <p class="foot-note">Desktop p75 LCP / INP / CLS: Plausible 600ms / 50ms / 0 &bull; Fathom 500ms / 25ms / 0 &bull; Umami 1,000ms / 0ms / 0.1 &bull; Matomo 1,200ms / 25ms / 0.</p>
+  </section>
+
+  <section class="slide">
+    <div class="eyebrow">Slide 04 &bull; Real Technical &amp; Sitemap Hygiene Findings</div>
+    <h2>3 verified quick wins sitting in live HTML &amp; <code>sitemap.xml</code>.</h2>
+    <div class="grid3">
+      <div class="card"><h3>1. Sitemap Leaks</h3><p><code>/google72239e9704451ff9.html</code> (GSC verification file) and <code>/layouts/changes</code> sit inside <code>sitemap.xml</code>. Exclude both.</p></div>
+      <div class="card"><h3>2. Missing /pricing URL</h3><p>Direct requests to <code>plausible.io/pricing</code> return <strong>HTTP 404</strong>; pricing sits on homepage anchor <code>/#pricing</code> instead of a dedicated indexable page.</p></div>
+      <div class="card"><h3>3. Schema Mismatch</h3><p>Homepage lacks <code>SoftwareApplication</code> + <code>Offer</code>. Commercial landers and free calculators all emit <code>BlogPosting</code> instead of <code>WebPage</code> / <code>WebApplication</code>.</p></div>
     </div>
   </section>
 
   <section class="slide">
-    <div class="eyebrow">Slide 05 &bull; Root-Cause Codes</div>
-    <h2>Every missing topic gets exactly one failure code.</h2>
+    <div class="eyebrow">Slide 05 &bull; Snippet &amp; Cannibalization Audit</div>
+    <h2>Long titles, long metas, and two overlapping privacy URLs.</h2>
     <table class="tbl">
-      <thead><tr><th>Code</th><th>What It Means</th><th>Fastest Fix</th></tr></thead>
+      <thead><tr><th>Live URL</th><th>Words</th><th>Title</th><th>Meta</th><th>Flag</th></tr></thead>
       <tbody>
-        <tr><td class="code">BLOCKED</td><td>Crawler or JS-rendering issue</td><td>Allow search bot + ship raw HTML</td></tr>
-        <tr><td class="code">THIN</td><td>Page exists, lacks direct facts/answer</td><td>Add 40–60 word opening answer + dates</td></tr>
-        <tr><td class="code">FORMAT</td><td>Winners use tables; page uses prose</td><td>Add comparison table + spec matrix</td></tr>
-        <tr><td class="code">NO-PROOF</td><td>AI cites third-party lists you're not on</td><td>Targeted <code>mention-outreach</code></td></tr>
-        <tr><td class="code">NO-PAGE</td><td>No URL covers the buyer question</td><td>Build dedicated pillar or guide</td></tr>
+        <tr><td class="code">/privacy-friendly-web-analytics</td><td>3,031</td><td>73 ch</td><td>148 ch</td><td>Buyer guide (cross-links)</td></tr>
+        <tr><td class="code">/privacy-focused-web-analytics</td><td>1,526</td><td><strong>100 ch</strong></td><td><strong>165 ch</strong></td><td>Overlaps friendly + truncated</td></tr>
+        <tr><td class="code">/google-search-console</td><td>1,693</td><td><strong>102 ch</strong></td><td>159 ch</td><td>Title truncation risk</td></tr>
+        <tr><td class="code">/for-public-sector</td><td>1,373</td><td>71 ch</td><td><strong>222 ch</strong></td><td>Meta way over ~155 ch</td></tr>
+        <tr><td class="code">/for-ecommerce</td><td>2,155</td><td>88 ch</td><td><strong>201 ch</strong></td><td>Meta + title long</td></tr>
       </tbody>
     </table>
+    <p class="foot-note">Both privacy pages cross-link. Differentiate intent clearly (guide vs. feature page) or consolidate only after checking first-party GSC query overlap.</p>
   </section>
 
   <section class="slide">
-    <div class="eyebrow">Slide 06 &bull; Priority Scoring</div>
-    <h2>Ship money-page fixes first using a 0–100 Opportunity Score.</h2>
+    <div class="eyebrow">Slide 06 &bull; AI Visibility Measurement Status</div>
+    <h2>What we verified vs. what requires logged-out prompt runs.</h2>
     <div class="grid2">
-      <div class="card"><h3>Scoring Formula</h3><p>Weights buyer intent, verified search demand, implementation ease, and AI citation gap so leadership sees why each URL goes first.</p></div>
-      <div class="card"><h3>Top Sample Picks</h3><ul><li><strong>92 / 100:</strong> API 600 vs. 602 Table (FORMAT)</li><li><strong>86 / 100:</strong> Class 600 Rating Matrix (THIN)</li><li><strong>74 / 100:</strong> Roundup Citation Outreach (NO-PROOF)</li></ul></div>
+      <div class="card"><h3>Verified Outside-In</h3><ul><li><code>robots.txt</code> allows search bots (zero <code>BLOCKED</code> flags).</li><li>Raw HTML returns 1,010&ndash;3,031 words with JS off.</li><li>Public live dashboard at <code>plausible.io/plausible.io</code> proves real product data.</li><li>Optional <code>/llms.txt</code> live (3,553 B).</li></ul></div>
+      <div class="card" style="border-color:rgba(251,191,36,.4)"><h3>Left Unmeasured (Honest Gap)</h3><ul><li>ChatGPT / Perplexity / Gemini / Claude citation % requires repeated clean logged-out runs.</li><li>First-party GSC query overlap for privacy URLs requires owner access.</li><li>Per <code>seo-evidence-rules</code>: no invented AI visibility %.</li></ul></div>
     </div>
   </section>
 
   <section class="slide">
-    <div class="eyebrow">Slide 07 &bull; 90-Day Roadmap</div>
-    <h2>Sequence fixes so quick technical wins compound into citations.</h2>
+    <div class="eyebrow">Slide 07 &bull; 90-Day Fix Sequence</div>
+    <h2>Highest-impact, lowest-risk fixes first.</h2>
     <div class="grid3">
-      <div class="card"><h3>Days 1–30: Fix</h3><ul><li>Audit search bots &amp; raw HTML</li><li>Repair broken links / schema</li><li>Add answer blocks on top 5 URLs</li></ul></div>
-      <div class="card"><h3>Days 31–60: Build</h3><ul><li>Publish spec matrices &amp; tables</li><li>Consolidate thin overlapping pages</li><li>Build internal hub/spoke links</li></ul></div>
-      <div class="card"><h3>Days 61–90: Amplify</h3><ul><li>Run citation-gap outreach</li><li>Track moves weekly by surface</li><li>Refresh slides &amp; monthly report</li></ul></div>
+      <div class="card"><h3>Days 1&ndash;30: Hygiene</h3><ul><li>Remove 2 junk URLs from <code>sitemap.xml</code></li><li>Launch dedicated <code>/pricing</code> page</li><li>Trim titles/metas on top 6 truncated URLs</li></ul></div>
+      <div class="card"><h3>Days 31&ndash;60: Entity &amp; Structure</h3><ul><li>Add <code>SoftwareApplication</code> on homepage</li><li>Switch calculators to <code>WebApplication</code></li><li>Expand <code>/llms.txt</code> to full vertical index</li></ul></div>
+      <div class="card"><h3>Days 61&ndash;90: Authority</h3><ul><li>Add <code>/vs-fathom</code> &amp; <code>/vs-umami</code> pages</li><li>Check GSC before merging privacy URLs</li><li>Log monthly AI-referral prompt runs</li></ul></div>
     </div>
   </section>
 
   <section class="slide">
-    <div class="eyebrow">Slide 08 &bull; Next Steps</div>
-    <h2>Run this exact playbook with the open-source skills.</h2>
-    <p class="lead">Every framework in this deck ships as a readable MIT-licensed <code>SKILL.md</code> on GitHub—ready for Claude Code, Antigravity, Cursor, or Gemini CLI.</p>
+    <div class="eyebrow">Slide 08 &bull; Methodology &amp; Open-Source Skills</div>
+    <h2>Zero fabricated stats. Every finding is reproducible.</h2>
+    <p class="lead">Built by combining <code>ai-visibility-audit</code>, <code>technical-audit</code>, <code>entity-schema</code>, <code>cannibalization-check</code>, and BigQuery CrUX (<code>chrome-ux-report.materialized.device_summary</code>, Jan 2026).</p>
     <div class="grid2">
-      <div class="card"><h3>Open-Source Repo</h3><p class="code">github.com/infamous-lucifer/seo-geo-agent-skills</p></div>
-      <div class="card"><h3>Portfolio Contact</h3><p class="code">infamous-lucifer.github.io/about/</p></div>
+      <div class="card"><h3>Open-Source Skills Repo</h3><p class="code">github.com/infamous-lucifer/seo-geo-agent-skills</p></div>
+      <div class="card"><h3>Public Subject Analytics</h3><p class="code">plausible.io/plausible.io (read-only reference)</p></div>
     </div>
   </section>
 </main>

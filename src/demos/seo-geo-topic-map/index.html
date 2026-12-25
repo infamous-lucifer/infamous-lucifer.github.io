@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>SEO &amp; GEO Topic Cluster Mind Map — Interactive Demo</title>
+<title>plausible.io — Live Sitemap Architecture &amp; Gap Mind Map</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{width:100%;height:100%;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;background:#f8fafc;color:#0f172a;touch-action:none;user-select:none;-webkit-user-select:none}
@@ -78,11 +78,11 @@
   <div class="topbar-l">
     <a class="back" href="/skills/">&larr; Back to Portfolio</a>
     <div>
-      <h1>Northstar Valve Co. — SEO &amp; GEO Topic Cluster Mind Map</h1>
+      <h1>plausible.io — Live 172-URL SEO &amp; GEO Cluster Map</h1>
       <p>Click silos/hubs to expand &bull; Drag nodes or background to pan &bull; Toggle Gaps ON/OFF</p>
     </div>
   </div>
-  <span class="chip">Illustrative Sample &bull; Built with mindmap skill</span>
+  <span class="chip">Live Crawl (25 Dec 2026) &bull; Built with mindmap skill</span>
 </header>
 
 <div id="vp">
@@ -105,77 +105,93 @@
 <script>
 const SL = [
   {
-    id:"steam", n:"Steam Valves", c:"#0284c7",
-    p:{t:"600°F Steam Valve Selection Guide", u:"/steam-valves/"},
+    id:"privacy", n:"Privacy & Compliance", c:"#0284c7",
+    p:{t:"/privacy-friendly-web-analytics (3,031w)", u:"https://plausible.io/privacy-friendly-web-analytics"},
     b:[
-      {h:"High-Temp Specs", lk:"→ RFQ Page", ps:[
-        {t:"ASME B16.34 Class 600 Chart", u:"/asme-b16-34/", ln:["Pillar","RFQ"]},
-        {t:"PTFE vs. Graphite Max Temp", u:"/ptfe-vs-graphite/", ln:["Pillar","Trim Hub"]}
+      {h:"Core Privacy Pages", lk:"→ Data Policy", ps:[
+        {t:"/privacy-friendly-web-analytics (3,031w)", u:"https://plausible.io/privacy-friendly-web-analytics", ln:["Pillar","EU Hosting"], w:"BlogPosting schema"},
+        {t:"/privacy-focused-web-analytics (1,526w)", u:"https://plausible.io/privacy-focused-web-analytics", ln:["Privacy Hub","vs GA4"], w:"100-char title + overlap"},
+        {t:"/cookieless-web-analytics (1,668w)", u:"https://plausible.io/cookieless-web-analytics", ln:["Pillar","Calculator"]},
+        {t:"/eu-hosted-web-analytics (1,417w)", u:"https://plausible.io/eu-hosted-web-analytics", ln:["DPA","Public Sector"]}
       ], gaps:[
-        {t:"Thermal Cycling Failure Modes", kw:"steam valve thermal cycling failure", pri:"high"}
+        {t:"Consolidate or differentiate friendly vs focused", kw:"privacy friendly vs focused", pri:"high"}
       ]},
-      {h:"Standards", lk:"→ Submittals", ps:[
-        {t:"API 600 vs. API 602 Gate", u:"/api-600-vs-602/", ln:["Pillar","Standards"]}
+      {h:"Compliance & Legal", lk:"→ Procurement", ps:[
+        {t:"/compliance & /dpa & /security", u:"https://plausible.io/compliance", ln:["Public Sector","Data Policy"]},
+        {t:"/procurement", u:"https://plausible.io/procurement", ln:["DPA","EU Hosting"]}
       ], gaps:[
-        {t:"ASME B16.10 Face-to-Face Matrix", kw:"asme b16.10 valve dimensions", pri:"med"}
+        {t:"EU Procurement FAQ Matrix (PDF)", kw:"gdpr analytics procurement checklist", pri:"med"}
       ]}
     ]
   },
   {
-    id:"trim", n:"Trim & Packing", c:"#16a34a",
-    p:{t:"API Valve Trim Selection Guide", u:"/valve-trim/"},
+    id:"verticals", n:"Persona Verticals (5)", c:"#16a34a",
+    p:{t:"/features — Audience Hub", u:"https://plausible.io/features"},
     b:[
-      {h:"Erosion Control", lk:"→ Steam Pillar", ps:[
-        {t:"API Trim 8 vs. Trim 5", u:"/trim-8-vs-5/", ln:["Pillar","Steam Valves"]},
-        {t:"Stellite-Faced Disc Guide", u:"/stellite-disc/", ln:["Pillar","RFQ"]}
+      {h:"/for-* Landers", lk:"→ Pricing / Demo", ps:[
+        {t:"/for-saas (2,430w)", u:"https://plausible.io/for-saas", ln:["vs GA4","AI Traffic"], w:"82-char title"},
+        {t:"/for-ecommerce (2,155w)", u:"https://plausible.io/for-ecommerce", ln:["UTM Builder","Loss Calc"], w:"201-char meta"},
+        {t:"/for-freelancers-agencies (1,776w)", u:"https://plausible.io/for-freelancers-agencies", ln:["White Label","Looker"]},
+        {t:"/for-bloggers-creators (2,405w)", u:"https://plausible.io/for-bloggers-creators", ln:["WP Plugin","CF Compare"]},
+        {t:"/for-public-sector (1,373w)", u:"https://plausible.io/for-public-sector", ln:["EU Hosting","DPA"], w:"222-char meta"}
       ], gaps:[
-        {t:"Wet Steam Wire-Drawing Fixes", kw:"wire drawing erosion steam valve", pri:"high"}
+        {t:"Create standalone /pricing URL (404 now)", kw:"plausible analytics pricing", pri:"high"}
       ]}
     ]
   },
   {
-    id:"geo", n:"Standards & GEO", c:"#7c3aed",
-    p:{t:"⚠ Missing Engineering Spec Hub", u:""},
+    id:"comp", n:"Comparisons (4)", c:"#0d9488",
+    p:{t:"/plausible-umami-fathom-simple-analytics", u:"https://plausible.io/plausible-umami-fathom-simple-analytics"},
     b:[
-      {h:"AI-Cited Tables", lk:"→ Product Pages", ps:[
-        {t:"Pressure-Temp Lookup Table", u:"/pt-table/", ln:["Pillar","Class 600"]}
+      {h:"VS Pages", lk:"→ Switch / Trial", ps:[
+        {t:"/vs-google-analytics (1,948w)", u:"https://plausible.io/vs-google-analytics", ln:["Migrate GA4","SaaS"]},
+        {t:"/vs-matomo (1,500w)", u:"https://plausible.io/vs-matomo", ln:["Self-Host","EU Hosting"]},
+        {t:"/vs-cloudflare-web-analytics (1,582w)", u:"https://plausible.io/vs-cloudflare-web-analytics", ln:["Creators","Free vs Paid"], w:"95-char title"},
+        {t:"/when-not-to-use-plausible", u:"https://plausible.io/when-not-to-use-plausible", ln:["Trust","Open Source"]}
       ], gaps:[
-        {t:"Copy-Ready CSI Spec Clauses", kw:"csi section 23 05 23 steam valves", pri:"high"},
-        {t:"Valve Glossary + Schema FAQ", kw:"globe valve Cv value meaning", pri:"low"}
+        {t:"Standalone /vs-fathom & /vs-umami", kw:"plausible vs umami / fathom", pri:"high"}
       ]}
     ]
   },
   {
-    id:"maint", n:"Maintenance SOPs", c:"#ea580c",
-    p:{t:"Plant Valve Reliability Hub", u:"/maintenance/"},
+    id:"ai", n:"AI & Integrations", c:"#7c3aed",
+    p:{t:"/track-ai-traffic (1,280w)", u:"https://plausible.io/track-ai-traffic"},
     b:[
-      {h:"Field Repacking", lk:"→ Spare Kits", ps:[
-        {t:"Steam Repacking Checklist", u:"/repacking-sop/", ln:["Pillar","Spare Kits"], w:"No video embed yet"}
+      {h:"GEO & MCP", lk:"→ Docs / llms.txt", ps:[
+        {t:"/mcp-server (1,322w)", u:"https://plausible.io/mcp-server", ln:["AI Traffic","Docs"], w:"90t / 172m chars"},
+        {t:"/llms.txt (3,553 B, HTTP 200)", u:"https://plausible.io/llms.txt", ln:["Docs","API"]},
+        {t:"/google-search-console (1,693w)", u:"https://plausible.io/google-search-console", ln:["Looker","Features"], w:"102-char title"},
+        {t:"/looker-studio-connector", u:"https://plausible.io/looker-studio-connector", ln:["Agencies","GSC"]}
       ], gaps:[
-        {t:"Seat Lapping Procedure", kw:"globe valve seat lapping steps", pri:"med"}
+        {t:"Add SoftwareApplication JSON-LD", kw:"plausible structured data", pri:"high"}
       ]}
     ]
   },
   {
-    id:"comm", n:"Buying & TCO", c:"#db2777",
-    p:{t:"Industrial Valve Buying Guide", u:"/buying-guide/"},
+    id:"tools", n:"Free Tools (8)", c:"#ea580c",
+    p:{t:"/tools — Free Calculators", u:"https://plausible.io/tools"},
     b:[
-      {h:"Cost & Lead Time", lk:"→ RFQ Page", ps:[
-        {t:"3-Year Steam Valve TCO", u:"/valve-tco/", ln:["Pillar","RFQ"]},
-        {t:"MTR Certs & Warranty Terms", u:"/mtr-warranty/", ln:["Pillar","Specs"]}
+      {h:"pSEO Calculators", lk:"→ Product CTA", ps:[
+        {t:"/cookie-banner-traffic-loss-calculator", u:"https://plausible.io/cookie-banner-traffic-loss-calculator", ln:["Ecommerce","Cookieless"], w:"BlogPosting LD"},
+        {t:"/ab-test-significance-calculator", u:"https://plausible.io/ab-test-significance-calculator", ln:["SaaS","Tools"], w:"BlogPosting LD"},
+        {t:"/utm-builder & /utm-checker", u:"https://plausible.io/utm-builder", ln:["Campaigns","Ecommerce"], w:"33-char title"},
+        {t:"/google-analytics-script-size", u:"https://plausible.io/google-analytics-script-size", ln:["Lightweight","vs GA4"]}
       ], gaps:[
-        {t:"Class 600 Lead-Time Guide", kw:"class 600 forged valve lead time", pri:"high"}
+        {t:"Switch calculators to WebApplication schema", kw:"calculator webapplication schema", pri:"med"}
       ]}
     ]
   },
   {
-    id:"comp", n:"Comparisons", c:"#0d9488",
-    p:{t:"Gate vs. Globe vs. Ball Matrix", u:"/comparisons/"},
+    id:"tech", n:"Tech & Sitemap (172)", c:"#db2777",
+    p:{t:"⚠ 2 Non-Content URLs in Sitemap", u:"https://plausible.io/sitemap.xml"},
     b:[
-      {h:"Selection Guides", lk:"→ Both Pillars", ps:[
-        {t:"Throttling: Globe vs. Gate", u:"/throttle-globe-gate/", ln:["Steam Pillar","Trim Hub"]}
+      {h:"Open Source & Blog", lk:"→ 113 Blog Posts", ps:[
+        {t:"/self-hosted-web-analytics (1,603w)", u:"https://plausible.io/self-hosted-web-analytics", ln:["GitHub","CE"]},
+        {t:"/open-source-website-analytics (1,266w)", u:"https://plausible.io/open-source-website-analytics", ln:["Trust","Matomo"]},
+        {t:"/google72239e9704451ff9.html", u:"https://plausible.io/sitemap.xml", ln:["Remove"], w:"GSC file in sitemap!"},
+        {t:"/layouts/changes", u:"https://plausible.io/sitemap.xml", ln:["Remove"], w:"Layout route in sitemap"}
       ], gaps:[
-        {t:"Bolted vs. Pressure-Seal Bonnet", kw:"pressure seal vs bolted bonnet", pri:"med"}
+        {t:"Clean sitemap.xml & robots.txt bot notes", kw:"sitemap hygiene technical seo", pri:"high"}
       ]}
     ]
   }
@@ -184,7 +200,7 @@ const SL = [
 const OFF={root:[-88,-39],silo:[-72,-25],pillar:[-88,-30],hub:[-77,-34],post:[-89,-32],gap:[-89,-36]};
 const world=document.getElementById('world'), svgEl=document.getElementById('svg'), info=document.getElementById('info');
 let nPos={}, edgeArr=[], chMap={}, pan={x:0,y:36}, zm=0.50, showGaps=true;
-let exS=new Set(['steam','trim']), exH=new Set(['trim-0']);
+let exS=new Set(['privacy','ai']), exH=new Set(['privacy-0']);
 let drag=null, moved=0, pinchD=0, pinchZ=1;
 
 function allItems(h){
@@ -265,7 +281,7 @@ function drawNodes(){
     const o=OFF[m.tp]||[-60,-20];
     if(m.tp==='root'){
       d.className+=' nd-root';
-      d.innerHTML='<h2>Northstar Valve</h2><span>SEO / GEO CLUSTER MAP</span>';
+      d.innerHTML='<h2>plausible.io</h2><span>172 SITEMAP URLS</span>';
     } else if(m.tp==='silo'){
       d.className+=' nd-silo';
       const ct=m.s.b.reduce((a,b)=>a+b.ps.length,0);

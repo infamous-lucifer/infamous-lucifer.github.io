@@ -1,18 +1,18 @@
 ---
 layout: base.njk
 title: Technical SEO & Analytics
-description: Technical SEO audits, 52-page forensic site QA, Core Web Vitals remediation, JSON-LD schema fixes, GA4 data hygiene, and Looker Studio dashboards by Akshat Singh.
+description: Screaming Frog crawls, Core Web Vitals fixes, Schema.org validation, GA4 data hygiene, and Looker Studio dashboards by Akshat Singh.
 ---
 <section class="hero">
   <div class="container">
-    <span class="eyebrow">Technical SEO &bull; Forensic QA &amp; Analytics</span>
-    <h1>Technical SEO audits, forensic QA &amp; Looker Studio reporting.</h1>
+    <span class="eyebrow">Technical SEO &bull; Site Audits &amp; Analytics</span>
+    <h1>Technical SEO audits, schema QA &amp; GA4 reporting.</h1>
     <p class="hero-sub">
-      Hands-on Screaming Frog crawls, Core Web Vitals and JSON-LD schema remediation, page-by-page forensic site audits, GA4 data hygiene, and executive Looker Studio reporting. Client domains and proprietary identifiers are anonymized.
+      Hands-on Screaming Frog crawls, Core Web Vitals remediation, JSON-LD schema validation, full-site SEO audits, GA4 data hygiene, and executive Looker Studio reporting. Client domains and proprietary identifiers are anonymized.
     </p>
     <div class="cta-row">
-      <a href="#audits" class="btn primary">Core Audits &amp; Dashboards &darr;</a>
-      <a href="#forensic-audit" class="btn">52-Page Forensic Audit &darr;</a>
+      <a href="#audits" class="btn primary">Audits &amp; Dashboards &darr;</a>
+      <a href="#site-audits" class="btn">Site Audits &darr;</a>
     </div>
 
     <div class="stats-strip">
@@ -21,12 +21,12 @@ description: Technical SEO audits, 52-page forensic site QA, Core Web Vitals rem
         <span class="stat-label">Mobile Performance &amp; SEO score</span>
       </div>
       <div>
-        <span class="stat-num">52 Pages</span>
-        <span class="stat-label">Full forensic site audit delivered</span>
+        <span class="stat-num">0 Errors</span>
+        <span class="stat-label">Schema.org Article validation</span>
       </div>
       <div>
-        <span class="stat-num">135</span>
-        <span class="stat-label">Categorized issues &amp; fixes logged</span>
+        <span class="stat-num">52 Pages</span>
+        <span class="stat-label">Largest full-site audit (135 fixes)</span>
       </div>
     </div>
   </div>
@@ -35,73 +35,135 @@ description: Technical SEO audits, 52-page forensic site QA, Core Web Vitals rem
 <section class="section" id="audits">
   <div class="container">
     <div class="section-head">
-      <h2>1. Core Technical Audits, Schema &amp; GA4 Reporting</h2>
+      <h2>1. Screaming Frog, Core Web Vitals, Schema &amp; GA4</h2>
     </div>
     <p class="section-desc">
-      Click any report for a full-screen preview. Anonymized teardowns preserve real Screaming Frog, CrUX, and Rich Results findings while keeping client domains private.
+      Click any report for a full-screen preview. Anonymized teardowns preserve real Screaming Frog, CrUX, and Schema Validator findings while keeping client domains private.
     </p>
 
     <div class="make-grid">
       <article class="sample-card video-card">
-        <div class="workflow-shot-wrap" data-preview-src="/images/seo/seo-pagespeed-cwv-audit.webp" data-preview-title="Technical SEO Remediation: 99 Mobile Performance, 100 SEO &amp; Zero Schema Warnings">
-          <img src="/images/seo/seo-pagespeed-cwv-audit.webp" alt="Mobile PageSpeed Insights report showing 99 Performance, 100 SEO, and 1.5s LCP" width="1400" height="680" loading="lazy" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/seo/seo-pagespeed-cwv-audit.webp" data-preview-title="Technical SEO Remediation: 99 Mobile Performance, 100 SEO &amp; Zero Schema Warnings" aria-label="Full screen preview of PageSpeed Insights audit">Full Screen</button>
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/screaming-frog-crawl.png" data-preview-title="Screaming Frog Full Crawl: 145 URLs Encountered, 62 Internal 200 OK">
+          <img src="/images/seo/screaming-frog-crawl.png" alt="Screaming Frog SEO Spider crawl showing 100% completion across 62 internal URLs" width="1600" height="1000" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/screaming-frog-crawl.png" data-preview-title="Screaming Frog Full Crawl: 145 URLs Encountered, 62 Internal 200 OK" aria-label="Full screen preview of Screaming Frog crawl overview">Full Screen</button>
         </div>
         <div class="video-body">
           <div>
             <div class="pill-row">
-              <span class="pill accent">Audit 01</span>
-              <span class="pill">Screaming Frog + Schema + CWV</span>
+              <span class="pill accent">Screaming Frog</span>
+              <span class="pill">Crawl Overview</span>
             </div>
-            <h3>Live Technical SEO &amp; Schema Remediation</h3>
-            <p>Ran a full Screaming Frog crawl, PageSpeed Insights Mobile audit, and Rich Results / Schema validation on this Eleventy site. Eliminated all 12 duplicate H1 templates, shortened 11 over-length meta titles, added explicit image dimensions, and cleared all Article JSON-LD warnings to reach 99 Mobile Performance, 100 SEO, 1.5s LCP, and 0 ms TBT.</p>
+            <h3>Full-Site Crawl &amp; Indexability Check</h3>
+            <p>Crawled all 145 encountered URLs (62 internal, 83 external) in Screaming Frog SEO Spider—confirming 100% 200 OK internal responses, zero broken links (4xx/5xx), zero redirect loops, and shallow click depth (max 2 clicks from home).</p>
           </div>
           <div class="card-meta">
-            <span>12 to 0 H1 Warnings</span>
+            <span>0 Internal 4xx / 5xx</span>
+            <span>Max Depth: 2 Clicks</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/screaming-frog-issues.png" data-preview-title="Screaming Frog Issues Report: Prioritized Triage &amp; Remediation">
+          <img src="/images/seo/screaming-frog-issues.png" alt="Screaming Frog Issues tab listing canonical, image size, and metadata warnings" width="1600" height="1000" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/screaming-frog-issues.png" data-preview-title="Screaming Frog Issues Report: Prioritized Triage &amp; Remediation" aria-label="Full screen preview of Screaming Frog issues triage">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Issue Triage</span>
+              <span class="pill">Prioritized Fixes</span>
+            </div>
+            <h3>Screaming Frog Issues Triage &amp; Fixes</h3>
+            <p>Separated real technical wins from false positives—fixing fragment canonicals on redirect stubs, updating 18 internal back-links to bypass meta-refresh hops, adding native width/height to 23 article images, and tightening long meta descriptions.</p>
+          </div>
+          <div class="card-meta">
+            <span>High &rarr; Low Prioritized</span>
+            <span>Verified Fixes Shipped</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/seo-pagespeed-cwv-audit.webp" data-preview-title="Core Web Vitals Remediation: 99 Mobile Performance, 100 SEO">
+          <img src="/images/seo/seo-pagespeed-cwv-audit.webp" alt="Mobile PageSpeed Insights report showing 99 Performance, 100 SEO, and 1.5s LCP" width="1400" height="680" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/seo-pagespeed-cwv-audit.webp" data-preview-title="Core Web Vitals Remediation: 99 Mobile Performance, 100 SEO" aria-label="Full screen preview of PageSpeed Insights audit">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">CWV Audit</span>
+              <span class="pill">PageSpeed Insights</span>
+            </div>
+            <h3>Core Web Vitals &amp; On-Page Remediation</h3>
+            <p>Eliminated 12 duplicate H1 templates, shortened 11 over-length meta titles, and added explicit image dimensions on this Eleventy site to reach 99 Mobile Performance, 100 SEO, 1.5s LCP, and 0 ms TBT.</p>
+          </div>
+          <div class="card-meta">
+            <span>12 &rarr; 0 H1 Warnings</span>
             <span>99 Mobile / 100 SEO</span>
           </div>
         </div>
       </article>
 
       <article class="sample-card video-card">
-        <div class="workflow-shot-wrap" data-preview-src="/images/seo/looker-studio-ga4-dashboard.webp" data-preview-title="Looker Studio Executive Dashboard: GA4 Organic Search &amp; Revenue Reporting">
-          <img src="/images/seo/looker-studio-ga4-dashboard.webp" alt="Looker Studio SEO and GA4 dashboard showing Sessions, Engagement rate, and Revenue" width="1400" height="522" loading="lazy" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/seo/looker-studio-ga4-dashboard.webp" data-preview-title="Looker Studio Executive Dashboard: GA4 Organic Search &amp; Revenue Reporting" aria-label="Full screen preview of Looker Studio GA4 Dashboard">Full Screen</button>
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/schema-org-validator.png" data-preview-title="Schema.org Validator: Article Structured Data (0 Errors, 0 Warnings)">
+          <img src="/images/seo/schema-org-validator.png" alt="Schema.org Validator showing Article JSON-LD with 0 errors and 0 warnings" width="1600" height="1000" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/schema-org-validator.png" data-preview-title="Schema.org Validator: Article Structured Data (0 Errors, 0 Warnings)" aria-label="Full screen preview of Schema.org Validator report">Full Screen</button>
         </div>
         <div class="video-body">
           <div>
             <div class="pill-row">
-              <span class="pill accent">Reporting 02</span>
+              <span class="pill accent">Schema QA</span>
+              <span class="pill">JSON-LD Validation</span>
+            </div>
+            <h3>Structured Data &amp; Article Schema Validation</h3>
+            <p>Implemented clean <code>Article</code>, <code>ProfilePage</code>, and <code>WebSite</code> JSON-LD templates with named <code>Person</code> authorship, canonical <code>mainEntityOfPage</code>, and verified 0 errors and 0 warnings in Schema.org Validator.</p>
+          </div>
+          <div class="card-meta">
+            <span>0 Errors / 0 Warnings</span>
+            <span>Rich Results Ready</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/looker-studio-ga4-dashboard.webp" data-preview-title="Looker Studio Executive Dashboard: GA4 Organic Search &amp; Revenue">
+          <img src="/images/seo/looker-studio-ga4-dashboard.webp" alt="Looker Studio SEO and GA4 dashboard showing Sessions, Engagement rate, and Revenue" width="1400" height="522" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/looker-studio-ga4-dashboard.webp" data-preview-title="Looker Studio Executive Dashboard: GA4 Organic Search &amp; Revenue" aria-label="Full screen preview of Looker Studio GA4 Dashboard">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Reporting</span>
               <span class="pill">GA4 + Looker Studio</span>
             </div>
             <h3>Executive SEO &amp; Organic Growth Dashboard</h3>
-            <p>Built an interactive 1-page Looker Studio dashboard connected to live GA4 Merchandise Store data with period-over-period KPI scorecards, channel revenue mix, one-click channel filtering (isolating Organic Search at 67.71% engagement vs. 42.69% site average and $132.6k revenue), and a data-hygiene filter excluding <code>(not set)</code> landing pages.</p>
+            <p>Interactive 1-page Looker Studio report connected to live GA4 data with period-over-period KPIs, Organic Search filtering (67.71% engagement vs. 42.69% site average, $132.6k revenue), and filters excluding <code>(not set)</code> landing pages.</p>
           </div>
           <div class="card-meta">
-            <a href="https://datastudio.google.com/reporting/0ec61a53-8cc8-407f-8ff4-9151940bda39" target="_blank" rel="noopener">Open Live Dashboard &rarr;</a>
+            <a href="https://datastudio.google.com/reporting/0ec61a53-8cc8-407f-8ff4-9151940bda39" target="_blank" rel="noopener noreferrer">Open Live Dashboard &nearr;</a>
             <span>GA4 Data Hygiene</span>
           </div>
         </div>
       </article>
 
-      <article class="sample-card video-card make-card-wide">
-        <div class="workflow-shot-wrap" data-preview-src="/images/seo/teardown-cwv-anonymized.webp" data-preview-title="Anonymized AI Health-Tech SaaS Teardown: Mobile CrUX Core Web Vitals Assessment">
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/teardown-cwv-anonymized.webp" data-preview-title="Anonymized AI Health-Tech SaaS Teardown: Mobile CrUX Core Web Vitals">
           <img src="/images/seo/teardown-cwv-anonymized.webp" alt="Anonymized Mobile Chrome UX Report showing 2.9s LCP failure and 1.5s TTFB" width="1600" height="720" loading="lazy" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/seo/teardown-cwv-anonymized.webp" data-preview-title="Anonymized AI Health-Tech SaaS Teardown: Mobile CrUX Core Web Vitals Assessment" aria-label="Full screen preview of Anonymized Mobile Core Web Vitals Assessment">Full Screen</button>
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/teardown-cwv-anonymized.webp" data-preview-title="Anonymized AI Health-Tech SaaS Teardown: Mobile CrUX Core Web Vitals" aria-label="Full screen preview of Anonymized Mobile Core Web Vitals Assessment">Full Screen</button>
         </div>
         <div class="video-body">
           <div>
             <div class="pill-row">
-              <span class="pill accent">Teardown 03</span>
-              <span class="pill">AI Health-Tech SaaS (Anonymized)</span>
-              <span class="pill">CrUX Field Data + YMYL Schema</span>
+              <span class="pill accent">SaaS Teardown</span>
+              <span class="pill">CrUX + Crawl + E-E-A-T</span>
             </div>
-            <h3>5-Point Technical SEO &amp; Core Web Vitals Teardown</h3>
-            <p>Audited a live AI health-tech product site across Screaming Frog, Mobile PageSpeed Insights (real-user CrUX data), Rich Results Test, and Schema Markup Validator. Identified a failed Mobile Core Web Vitals assessment (2.9s LCP driven by 1.5s server TTFB and 270 ms render-blocking CSS chunks), 1 high-priority <code>robots.txt</code> crawl block, 30 images missing alt text, 16 internal links missing anchor text, and a YMYL E-E-A-T gap where medical insights articles attributed authorship to <code>Organization</code> instead of named <code>Person</code> reviewers.</p>
+            <h3>Technical SEO &amp; CrUX Field Data Teardown</h3>
+            <p>Audited an anonymized AI health-tech SaaS site across Screaming Frog, CrUX, and Rich Results. Flagged 2.9s mobile LCP (1.5s TTFB, 270 ms render-blocking CSS), a <code>robots.txt</code> block, 30 missing alt tags, and YMYL authorship schema gaps.</p>
           </div>
           <div class="card-meta">
-            <span>Prioritized by Ranking Impact</span>
-            <span>CWV + Crawlability + E-E-A-T</span>
+            <span>Prioritized by Impact</span>
+            <span>CWV + Crawlability</span>
           </div>
         </div>
       </article>
@@ -109,13 +171,13 @@ description: Technical SEO audits, 52-page forensic site QA, Core Web Vitals rem
   </div>
 </section>
 
-<section class="section" id="forensic-audit">
+<section class="section" id="site-audits">
   <div class="container">
     <div class="section-head">
-      <h2>2. Anonymized 52-Page Forensic Site Audit Suite</h2>
+      <h2>2. Screaming Frog &amp; Full-Site SEO Audits</h2>
     </div>
     <p class="section-desc">
-      Full-site QA, technical SEO, compliance, and architecture audit delivered for a multi-county US home-services brand (anonymized). Every URL was audited individually and rolled up into a master CSV problem ledger plus an interactive HTML navigation dashboard.
+      Page-by-page crawl, technical QA, compliance, and architecture audit delivered for a multi-county US home-services brand (anonymized). Every URL was audited individually and tracked in a severity-ranked CSV ledger.
     </p>
 
     <div class="sample-grid">
@@ -146,11 +208,11 @@ description: Technical SEO audits, 52-page forensic site QA, Core Web Vitals rem
             <span class="pill accent">Findings</span>
             <span class="pill">135 Issues Logged</span>
           </div>
-          <h3>Technical, Compliance &amp; UX Diagnosis</h3>
+          <h3>Technical, Compliance &amp; UX Fixes</h3>
           <ul class="stack-list">
-            <li>Caught a global CSS font-rendering bug splitting characters and breaking crawler/ADA text parsing</li>
+            <li>Caught a global CSS font-rendering bug splitting letters and breaking crawler/ADA parsing</li>
             <li>Flagged licensing/DBA disclosure mismatches across site footer templates</li>
-            <li>Audited operational scope claims vs. multi-county service territory</li>
+            <li>Audited operational claims vs. multi-county service coverage</li>
             <li>Mapped missing credentials, warranty clarity, and E-E-A-T trust signals</li>
           </ul>
         </div>
@@ -164,19 +226,19 @@ description: Technical SEO audits, 52-page forensic site QA, Core Web Vitals rem
         <div>
           <div class="pill-row">
             <span class="pill accent">Deliverables</span>
-            <span class="pill">Executive Handoff</span>
+            <span class="pill">Dev &amp; Ops Handoff</span>
           </div>
-          <h3>Structured Audit Ledger &amp; Dashboard</h3>
+          <h3>Audit Ledger &amp; Navigation Dashboard</h3>
           <ul class="stack-list">
-            <li>Master Deep Problem Ledger CSV (135 rows: Category, Severity, Diagnosis, Fix)</li>
-            <li>Page-Level Audit Status Ledger CSV (52 URLs tracked end-to-end)</li>
+            <li>Master Problem Ledger CSV (135 rows: Category, Severity, Diagnosis, Fix)</li>
+            <li>Page-Level Status Ledger CSV (52 URLs tracked end-to-end)</li>
             <li>Consolidated 52-Page Archive (Markdown + DOCX)</li>
             <li>Standalone HTML Master Navigation Dashboard</li>
           </ul>
         </div>
         <div class="card-meta">
           <span>SEO + GEO Strategy</span>
-          <span>Ready for Dev &amp; Ops</span>
+          <span>Ready for Implementation</span>
         </div>
       </article>
     </div>

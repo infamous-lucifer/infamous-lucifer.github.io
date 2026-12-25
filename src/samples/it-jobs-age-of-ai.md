@@ -15,7 +15,7 @@ featured: true
 # Future-Proof Entry-Level IT Jobs in the Age of AI? (What's Real, What's Not)
 
 <figure>
-  <img src="/images/it-jobs-age-of-ai/hero.png" alt="Illustration of entry-level IT professionals collaborating with AI analytics dashboards">
+  <img src="/images/it-jobs-age-of-ai/hero.png" alt="Illustration of entry-level IT professionals collaborating with AI analytics dashboards" width="1280" height="720">
 </figure>
 
 <div class="takeaways-box">

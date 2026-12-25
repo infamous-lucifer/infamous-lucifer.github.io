@@ -15,7 +15,7 @@ featured: true
 # Guide to Medical Assistant Certifications: CMA, RMA, CCMA, and Beyond
 
 <figure>
-  <img src="/images/medical-assistant-certifications/hero.jpg" alt="Guide to Medical Assistant Certifications: CMA, RMA, CCMA, PMAC, and COA">
+  <img src="/images/medical-assistant-certifications/hero.jpg" alt="Guide to Medical Assistant Certifications: CMA, RMA, CCMA, PMAC, and COA" width="1280" height="720">
 </figure>
 
 <div class="takeaways-box">
@@ -39,7 +39,7 @@ Choosing the right path depends on your goals: do you want to draw blood and tak
 ## What Does a Medical Assistant Do?
 
 <figure>
-  <img src="/images/medical-assistant-certifications/duties-venn.jpg" alt="Venn diagram of clinical and administrative medical assistant duties">
+  <img src="/images/medical-assistant-certifications/duties-venn.jpg" alt="Venn diagram of clinical and administrative medical assistant duties" width="1280" height="720">
   <figcaption>Clinical vs. administrative medical assistant duties and where comprehensive MAs bridge both workflows.</figcaption>
 </figure>
 
@@ -177,7 +177,7 @@ But what does that actually mean for your bank account?
 ### General Salary Averages and CMA Pay Bumps
 
 <figure>
-  <img src="/images/medical-assistant-certifications/salary-bump.jpg" alt="Certified Medical Assistant salary chart showing a $2,500 annual ROI over uncertified MAs">
+  <img src="/images/medical-assistant-certifications/salary-bump.jpg" alt="Certified Medical Assistant salary chart showing a $2,500 annual ROI over uncertified MAs" width="1280" height="720">
   <figcaption>Certified MAs (CMA, RMA, CCMA) earn an average $2,500+ annual pay bump over uncertified peers.</figcaption>
 </figure>
 
@@ -200,7 +200,7 @@ Here are the most common ways a certified MA scales their career:
 ## How to Choose the Right Certification for You
 
 <figure>
-  <img src="/images/medical-assistant-certifications/certification-flowchart.jpg" alt="Flowchart guide to choose CMA, RMA, or CCMA medical assistant certifications">
+  <img src="/images/medical-assistant-certifications/certification-flowchart.jpg" alt="Flowchart guide to choose CMA, RMA, or CCMA medical assistant certifications" width="1280" height="720">
   <figcaption>Decision flowchart for choosing between CMA, RMA, and CCMA based on schooling and experience.</figcaption>
 </figure>
 

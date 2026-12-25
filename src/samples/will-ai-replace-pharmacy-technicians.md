@@ -15,7 +15,7 @@ featured: false
 # Will AI Replace Pharmacy Technicians? The Data, The Risks, and The Reality
 
 <figure>
-  <img src="/images/will-ai-replace-pharmacy-technicians/hero.jpg" alt="Pharmacy technician operating an automated medication dispensing terminal">
+  <img src="/images/will-ai-replace-pharmacy-technicians/hero.jpg" alt="Pharmacy technician operating an automated medication dispensing terminal" width="1280" height="720">
 </figure>
 
 <div class="takeaways-box">

@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 2
 title: "Utah Storm Damage Roof Inspection & Documentation Guide"
 metaTitle: "Rooval Roofing: Utah Storm Damage Guide"
 description: "Utah homeowner guide for Rooval Roofing with a 48-hour storm checklist, NWS hail standards, inspection criteria, and insurance boundaries."
@@ -66,3 +66,14 @@ After a hailstorm or windstorm in Utah, homeowners face two immediate anxieties:
 - **Emergency Escape Hatch Above the Fold:** Added a direct phone CTA right under the intro for homeowners dealing with active leaks, followed by a concise Key Takeaways block.
 - **Timed 48-Hour Checklist:** Broke post-storm actions into clear time windows (hours 0 to 4, 4 to 12, 12 to 24, and 24 to 48) including practical tips like photographing hailstones next to a coin and scanning soft metals from the ground.
 - **Transparent Inspection Scope:** Detailed every component checked on the roof (slope fields, ridges, flashing, pipe boots, skylights, hand-tested seal strips, and chalk-marked hail bruises) plus long-term protection options like Class 4 (UL 2218) shingles and standing-seam metal.
+
+## How This Guide Was Built (End-to-End Content Workflow)
+
+This piece is a representative example of the documented workflow behind my [`client-blog-pipeline`](https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/client-blog-pipeline/SKILL.md) and [`seo-evidence-rules`](https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/seo-evidence-rules/SKILL.md) open-source skills:
+
+1. **Cluster & Inventory Check:** Mapped existing service and location pages first so this guide filled a distinct storm-documentation search need without cannibalizing sibling roofing URLs.
+2. **Keyword, Autocomplete & SERP Audit:** Combined local storm-damage query variants, People Also Ask questions, and top-ranking competitor structures to surface trust and compliance gaps (most rivals skipped insurance boundaries and honest "no damage found" expectations).
+3. **Primary-Source Fact Checking:** Grounded severe-hail thresholds in National Weather Service (1-inch) criteria, impact resistance in UL 2218 Class 4 guidance, and contractor trust signals in verified Utah licensing—with every claim traced to a source before drafting.
+4. **Answer-First, Reader-Safe Drafting:** Structured the page around short scannable paragraphs, an immediate emergency phone escape hatch, a timed 48-hour checklist SVG, and zero high-pressure sales language.
+5. **Three-Pass Editorial Review & Automated QA:** Reviewed separately across three lenses—*facts & SEO*, *writing clarity*, and *reader engagement*—then checked meta lengths, sentence caps, banned filler phrasing, internal link targets, and invisible characters.
+6. **Ready-to-Publish Handoff:** Delivered with clean metadata, alt text, descriptive anchor text, and supporting source notes for straightforward CMS staging.

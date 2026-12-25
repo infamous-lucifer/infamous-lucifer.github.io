@@ -87,12 +87,10 @@
       <a href="/" class="brand">Akshat Singh</a>
       <nav class="nav-links" aria-label="Primary">
         <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Overview</a>
-        <a href="/work/" {% if '/work' in page.url %}aria-current="page"{% endif %}>Published Work</a>
-        <a href="/samples/" {% if '/samples' in page.url %}aria-current="page"{% endif %}>Writing Samples</a>
-        <a href="/ai-workflows/" {% if '/ai-workflows' in page.url %}aria-current="page"{% endif %}>AI Workflows</a>
-        <a href="/projects/" {% if '/projects' in page.url %}aria-current="page"{% endif %}>Projects</a>
+        <a href="/writing/" {% if '/writing' in page.url or '/work' in page.url or '/samples' in page.url %}aria-current="page"{% endif %}>Writing</a>
+        <a href="/systems/" {% if '/systems' in page.url or '/ai-workflows' in page.url or '/projects' in page.url %}aria-current="page"{% endif %}>Systems</a>
         <a href="/technical-seo/" {% if '/technical-seo' in page.url %}aria-current="page"{% endif %}>Tech SEO</a>
-        <a href="/about/" {% if page.url == '/about/' %}aria-current="page"{% endif %}>Process &amp; Contact</a>
+        <a href="/about/" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode">◐</button>
       </nav>
     </div>
@@ -106,12 +104,10 @@
     <div class="container footer-inner">
       <p><strong>Akshat Singh</strong> | SEO Content, GEO &amp; AI Workflows. Published agency and client work plus curated writing samples.</p>
       <div class="footer-links">
-        <a href="/work/">Published Work</a>
-        <a href="/samples/">Samples</a>
-        <a href="/ai-workflows/">AI Workflows</a>
-        <a href="/projects/">Projects</a>
+        <a href="/writing/">Writing</a>
+        <a href="/systems/">Systems</a>
         <a href="/technical-seo/">Tech SEO</a>
-        <a href="/about/">Contact</a>
+        <a href="/about/">About</a>
       </div>
     </div>
   </footer>

@@ -1,16 +1,186 @@
 ---
-permalink: /technical-seo/index.html
-eleventyExcludeFromCollections: true
+layout: base.njk
+title: Technical SEO & Analytics
+description: Technical SEO audits, 52-page forensic site QA, Core Web Vitals remediation, JSON-LD schema fixes, GA4 data hygiene, and Looker Studio dashboards by Akshat Singh.
 ---
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Redirecting to Systems...</title>
-  <link rel="canonical" href="https://infamous-lucifer.github.io/systems/#technical-seo">
-  <meta http-equiv="refresh" content="0; url=/systems/#technical-seo">
-</head>
-<body>
-  <p>Moved to <a href="/systems/#technical-seo">Systems &rarr; Technical SEO Audits</a>.</p>
-</body>
-</html>
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Technical SEO &bull; Forensic QA &amp; Analytics</span>
+    <h1>Technical SEO audits, forensic QA &amp; Looker Studio reporting.</h1>
+    <p class="hero-sub">
+      Hands-on Screaming Frog crawls, Core Web Vitals and JSON-LD schema remediation, page-by-page forensic site audits, GA4 data hygiene, and executive Looker Studio reporting. Client domains and proprietary identifiers are anonymized.
+    </p>
+    <div class="cta-row">
+      <a href="#audits" class="btn primary">Core Audits &amp; Dashboards &darr;</a>
+      <a href="#forensic-audit" class="btn">52-Page Forensic Audit &darr;</a>
+    </div>
+
+    <div class="stats-strip">
+      <div>
+        <span class="stat-num">99 / 100</span>
+        <span class="stat-label">Mobile Performance &amp; SEO score</span>
+      </div>
+      <div>
+        <span class="stat-num">52 Pages</span>
+        <span class="stat-label">Full forensic site audit delivered</span>
+      </div>
+      <div>
+        <span class="stat-num">135</span>
+        <span class="stat-label">Categorized issues &amp; fixes logged</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="audits">
+  <div class="container">
+    <div class="section-head">
+      <h2>1. Core Technical Audits, Schema &amp; GA4 Reporting</h2>
+    </div>
+    <p class="section-desc">
+      Click any report for a full-screen preview. Anonymized teardowns preserve real Screaming Frog, CrUX, and Rich Results findings while keeping client domains private.
+    </p>
+
+    <div class="make-grid">
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/seo-pagespeed-cwv-audit.webp" data-preview-title="Technical SEO Remediation: 99 Mobile Performance, 100 SEO &amp; Zero Schema Warnings">
+          <img src="/images/seo/seo-pagespeed-cwv-audit.webp" alt="Mobile PageSpeed Insights report showing 99 Performance, 100 SEO, and 1.5s LCP" width="1400" height="680" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/seo-pagespeed-cwv-audit.webp" data-preview-title="Technical SEO Remediation: 99 Mobile Performance, 100 SEO &amp; Zero Schema Warnings" aria-label="Full screen preview of PageSpeed Insights audit">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Audit 01</span>
+              <span class="pill">Screaming Frog + Schema + CWV</span>
+            </div>
+            <h3>Live Technical SEO &amp; Schema Remediation</h3>
+            <p>Ran a full Screaming Frog crawl, PageSpeed Insights Mobile audit, and Rich Results / Schema validation on this Eleventy site. Eliminated all 12 duplicate H1 templates, shortened 11 over-length meta titles, added explicit image dimensions, and cleared all Article JSON-LD warnings to reach 99 Mobile Performance, 100 SEO, 1.5s LCP, and 0 ms TBT.</p>
+          </div>
+          <div class="card-meta">
+            <span>12 to 0 H1 Warnings</span>
+            <span>99 Mobile / 100 SEO</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="sample-card video-card">
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/looker-studio-ga4-dashboard.webp" data-preview-title="Looker Studio Executive Dashboard: GA4 Organic Search &amp; Revenue Reporting">
+          <img src="/images/seo/looker-studio-ga4-dashboard.webp" alt="Looker Studio SEO and GA4 dashboard showing Sessions, Engagement rate, and Revenue" width="1400" height="522" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/looker-studio-ga4-dashboard.webp" data-preview-title="Looker Studio Executive Dashboard: GA4 Organic Search &amp; Revenue Reporting" aria-label="Full screen preview of Looker Studio GA4 Dashboard">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Reporting 02</span>
+              <span class="pill">GA4 + Looker Studio</span>
+            </div>
+            <h3>Executive SEO &amp; Organic Growth Dashboard</h3>
+            <p>Built an interactive 1-page Looker Studio dashboard connected to live GA4 Merchandise Store data with period-over-period KPI scorecards, channel revenue mix, one-click channel filtering (isolating Organic Search at 67.71% engagement vs. 42.69% site average and $132.6k revenue), and a data-hygiene filter excluding <code>(not set)</code> landing pages.</p>
+          </div>
+          <div class="card-meta">
+            <a href="https://datastudio.google.com/reporting/0ec61a53-8cc8-407f-8ff4-9151940bda39" target="_blank" rel="noopener">Open Live Dashboard &rarr;</a>
+            <span>GA4 Data Hygiene</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="sample-card video-card make-card-wide">
+        <div class="workflow-shot-wrap" data-preview-src="/images/seo/teardown-cwv-anonymized.webp" data-preview-title="Anonymized AI Health-Tech SaaS Teardown: Mobile CrUX Core Web Vitals Assessment">
+          <img src="/images/seo/teardown-cwv-anonymized.webp" alt="Anonymized Mobile Chrome UX Report showing 2.9s LCP failure and 1.5s TTFB" width="1600" height="720" loading="lazy" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/seo/teardown-cwv-anonymized.webp" data-preview-title="Anonymized AI Health-Tech SaaS Teardown: Mobile CrUX Core Web Vitals Assessment" aria-label="Full screen preview of Anonymized Mobile Core Web Vitals Assessment">Full Screen</button>
+        </div>
+        <div class="video-body">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">Teardown 03</span>
+              <span class="pill">AI Health-Tech SaaS (Anonymized)</span>
+              <span class="pill">CrUX Field Data + YMYL Schema</span>
+            </div>
+            <h3>5-Point Technical SEO &amp; Core Web Vitals Teardown</h3>
+            <p>Audited a live AI health-tech product site across Screaming Frog, Mobile PageSpeed Insights (real-user CrUX data), Rich Results Test, and Schema Markup Validator. Identified a failed Mobile Core Web Vitals assessment (2.9s LCP driven by 1.5s server TTFB and 270 ms render-blocking CSS chunks), 1 high-priority <code>robots.txt</code> crawl block, 30 images missing alt text, 16 internal links missing anchor text, and a YMYL E-E-A-T gap where medical insights articles attributed authorship to <code>Organization</code> instead of named <code>Person</code> reviewers.</p>
+          </div>
+          <div class="card-meta">
+            <span>Prioritized by Ranking Impact</span>
+            <span>CWV + Crawlability + E-E-A-T</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="forensic-audit">
+  <div class="container">
+    <div class="section-head">
+      <h2>2. Anonymized 52-Page Forensic Site Audit Suite</h2>
+    </div>
+    <p class="section-desc">
+      Full-site QA, technical SEO, compliance, and architecture audit delivered for a multi-county US home-services brand (anonymized). Every URL was audited individually and rolled up into a master CSV problem ledger plus an interactive HTML navigation dashboard.
+    </p>
+
+    <div class="sample-grid">
+      <article class="sample-card">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">Scope</span>
+            <span class="pill">52 URLs Audited</span>
+          </div>
+          <h3>Full-Site Page-by-Page Coverage</h3>
+          <ul class="stack-list">
+            <li>8 Core Foundation &amp; Conversion Pages</li>
+            <li>12 Technical Service Landing Pages</li>
+            <li>18 Municipal Local-SEO Location Pages</li>
+            <li>12 Educational Guides &amp; Authority Hubs</li>
+            <li>2 Legal Compliance Pages (Terms &amp; Privacy)</li>
+          </ul>
+        </div>
+        <div class="card-meta">
+          <span>Individual Audit Docs</span>
+          <span>Master TOC + Index</span>
+        </div>
+      </article>
+
+      <article class="sample-card">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">Findings</span>
+            <span class="pill">135 Issues Logged</span>
+          </div>
+          <h3>Technical, Compliance &amp; UX Diagnosis</h3>
+          <ul class="stack-list">
+            <li>Caught a global CSS font-rendering bug splitting characters and breaking crawler/ADA text parsing</li>
+            <li>Flagged licensing/DBA disclosure mismatches across site footer templates</li>
+            <li>Audited operational scope claims vs. multi-county service territory</li>
+            <li>Mapped missing credentials, warranty clarity, and E-E-A-T trust signals</li>
+          </ul>
+        </div>
+        <div class="card-meta">
+          <span>Severity-Ranked CSV</span>
+          <span>Actionable Remediation</span>
+        </div>
+      </article>
+
+      <article class="sample-card">
+        <div>
+          <div class="pill-row">
+            <span class="pill accent">Deliverables</span>
+            <span class="pill">Executive Handoff</span>
+          </div>
+          <h3>Structured Audit Ledger &amp; Dashboard</h3>
+          <ul class="stack-list">
+            <li>Master Deep Problem Ledger CSV (135 rows: Category, Severity, Diagnosis, Fix)</li>
+            <li>Page-Level Audit Status Ledger CSV (52 URLs tracked end-to-end)</li>
+            <li>Consolidated 52-Page Archive (Markdown + DOCX)</li>
+            <li>Standalone HTML Master Navigation Dashboard</li>
+          </ul>
+        </div>
+        <div class="card-meta">
+          <span>SEO + GEO Strategy</span>
+          <span>Ready for Dev &amp; Ops</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+{% include "lightbox.njk" %}

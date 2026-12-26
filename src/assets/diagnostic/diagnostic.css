@@ -27,15 +27,33 @@
 }
 
 .diag-hero {
-  padding: 3.5rem 0 2.75rem;
+  padding: 2.25rem 0 1.8rem;
+}
+
+.diag-hero .hero-sub {
+  margin-bottom: 1.35rem;
+}
+
+.diag-hero .stats-strip {
+  padding-top: 1.25rem;
 }
 
 #diag-app {
-  padding: 2rem 0 2.5rem;
+  padding: 1.25rem 0 2.5rem;
   font-family: var(--sans);
   color: var(--text);
   min-width: 0;
   scroll-margin-top: 88px;
+}
+
+#diag-app .btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  pointer-events: none;
+  box-shadow: none;
+  background: var(--surface-alt);
+  color: var(--muted);
+  border-color: var(--border);
 }
 
 .diag-quiz-shell,
@@ -101,9 +119,25 @@ body.diag-focus-shared #diag-app {
 }
 
 .diag-quickstart-actions .btn {
-  min-height: 44px;
-  font-size: 0.86rem;
-  padding: 0.6rem 1rem;
+  min-height: 42px;
+  font-size: 0.85rem;
+  padding: 0.55rem 0.95rem;
+}
+
+.diag-quickstart-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  width: 100%;
+}
+
+.diag-quickstart-hint {
+  font-size: 0.8rem;
+  color: var(--muted);
+  width: 100%;
+  margin: -0.25rem 0 0;
 }
 
 #diag-app *,

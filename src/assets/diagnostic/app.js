@@ -702,6 +702,7 @@
   }
 
   function clearRoot() {
+    clearLoadingTimer();
     rootEl.replaceChildren();
   }
 
@@ -950,8 +951,27 @@
     return req;
   }
 
+    let loadingTimer = null;
+    function clearLoadingTimer() {
+      if (loadingTimer) {
+        clearTimeout(loadingTimer);
+        loadingTimer = null;
+      }
+    }
+
   function renderLoading(message) {
     clearRoot();
+    if (message === 'Loading diagnostic catalog...') {
+      // Avoid flashing a screen-reader status announcement when meta.json resolves quickly
+      loadingTimer = setTimeout(() => {
+        loadingTimer = null;
+        if (!state.meta && state.view !== 'shared') {
+          clearRoot();
+          rootEl.appendChild(el('div', { className: 'diag-loading', role: 'status', 'aria-live': 'polite', text: message }));
+        }
+      }, 250);
+      return;
+    }
     rootEl.appendChild(el('div', { className: 'diag-loading', role: 'status', 'aria-live': 'polite', text: message }));
   }
 
@@ -1727,11 +1747,20 @@
       }));
     }
     rootEl.appendChild(el('div', { className: 'diag-quickstart' }, [
-      el('div', { className: 'diag-quickstart-copy' }, [
-        el('strong', { text: 'Quick 20-question baselines (zero repeat concepts)' }),
-        el('span', { text: 'Take both tracks combined (10 SEO + 10 Writing), or check one track at a time.' })
+      el('div', { className: 'diag-quickstart-top' }, [
+        el('div', { className: 'diag-quickstart-copy' }, [
+          el('strong', { text: 'Quick 20-question baselines (zero repeat concepts)' }),
+          el('span', { text: 'Take both tracks combined (10 SEO + 10 Writing), or check one track at a time.' })
+        ]),
+        buildModeToggle(() => renderTracks())
       ]),
-      el('div', { className: 'diag-quickstart-actions' }, quickActions)
+      el('div', { className: 'diag-quickstart-actions' }, quickActions),
+      el('p', {
+        className: 'diag-quickstart-hint',
+        text: state.mode === 'exam'
+          ? 'Strict Exam selected: no feedback until all 20 questions finish — best for a pure baseline.'
+          : 'Study Mode selected: shows answers and explanations right after each question. Switch to Strict Exam for a pure baseline.'
+      })
     ]));
 
     const grid = el('div', { className: 'diag-track-grid' });

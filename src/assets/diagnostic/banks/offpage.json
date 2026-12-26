@@ -404,7 +404,7 @@
         "A paid placement marketplace vetting SaaS blogs for editorial fit"
       ],
       "a": 2,
-      "e": "PBNs use controlled domains—often expired ones—to manufacture ranking credit, violating Google's link spam policies. Legitimate regional brand sites differ in purpose and oversight."
+      "e": "PBNs use controlled domains (often expired ones) to manufacture ranking credit, violating Google's link spam policies. Legitimate regional brand sites differ in purpose and oversight."
     },
     {
       "id": "OF028",
@@ -944,7 +944,7 @@
         "It shows which vendors passed the highest DR"
       ],
       "a": 1,
-      "e": "'Best by Links' highlights proven link magnets—calculators, studies, templates—that attract citations in your vertical. It cannot show private outreach emails or vendor spend."
+      "e": "'Best by Links' highlights proven link magnets (calculators, studies, templates) that attract citations in your vertical. It cannot show private outreach emails or vendor spend."
     },
     {
       "id": "OF064",
@@ -1064,7 +1064,7 @@
         "High-velocity spikes of links from viral original research studies"
       ],
       "a": 0,
-      "e": "Link spam covers links placed primarily to manipulate ranking credit—paid followed links, PBNs, or scaled swaps. Properly qualified sponsorships and organic viral spikes comply with policy."
+      "e": "Link spam covers links placed primarily to manipulate ranking credit: paid followed links, PBNs, or scaled swaps. Properly qualified sponsorships and organic viral spikes comply with policy."
     },
     {
       "id": "OF072",
@@ -1169,7 +1169,7 @@
         "Move domains using 301 maps, skip audits"
       ],
       "a": 0,
-      "e": "Manual Action recovery requires documented cleanup—removing links where feasible, disavowing remaining paid/spam domains, and filing a candid reconsideration request. Redirecting a penalized domain transfers the issue."
+      "e": "Manual Action recovery requires documented cleanup: removing links where feasible, disavowing remaining paid/spam domains, and filing a candid reconsideration request. Redirecting a penalized domain transfers the issue."
     },
     {
       "id": "OF079",
@@ -1379,7 +1379,7 @@
         "Social buzz raises crawl budget despite quality"
       ],
       "a": 0,
-      "e": "Strong brand mentions and rising branded demand build entity prominence across classic and AI search results. They complement—rather than replace—authoritative editorial links."
+      "e": "Strong brand mentions and rising branded demand build entity prominence across classic and AI search results. They complement, rather than replace, authoritative editorial links."
     },
     {
       "id": "OF093",

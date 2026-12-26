@@ -569,7 +569,7 @@
         "Removals temporarily hid the URL for six full months"
       ],
       "a": 0,
-      "e": "For Google to detect and obey `noindex`, the URL must be crawlable first—unlike `robots.txt` blocks, which stop crawling before HTML or headers are read. Verify no priority landing page received `noindex` accidentally."
+      "e": "For Google to detect and obey `noindex`, the URL must be crawlable first, unlike `robots.txt` blocks, which stop crawling before HTML or headers are read. Verify no priority landing page received `noindex` accidentally."
     },
     {
       "id": "GS039",
@@ -869,7 +869,7 @@
         "Co-hosted domains sharing your server IP block range"
       ],
       "a": 2,
-      "e": "Host status flags critical connectivity issues—DNS resolution timeouts, unreachable servers, and `robots.txt` fetch errors—that can stall crawling entirely. It does not monitor billing quotas or TLS expiry dates."
+      "e": "Host status flags critical connectivity issues (DNS resolution timeouts, unreachable servers, and `robots.txt` fetch errors) that can stall crawling entirely. It does not monitor billing quotas or TLS expiry dates."
     },
     {
       "id": "GS059",
@@ -1079,7 +1079,7 @@
         "Urgently hiding leaked staging URLs during a permanent fix"
       ],
       "a": 3,
-      "e": "Use Removals strictly for urgent exposures—such as leaked PII or indexed staging subdomains—alongside permanent removal directives. For routine pruning or migrations, use `404`/`410`, `noindex`, or `301` redirects."
+      "e": "Use Removals strictly for urgent exposures (such as leaked PII or indexed staging subdomains) alongside permanent removal directives. For routine pruning or migrations, use `404`/`410`, `noindex`, or `301` redirects."
     },
     {
       "id": "GS073",
@@ -1379,7 +1379,7 @@
         "Ahrefs mirrors raw GSC links skipping canonicals"
       ],
       "a": 2,
-      "e": "Every tool uses distinct crawl indexes, update schedules, and sampling—GSC displays a representative sample of links Google discovered, not an exhaustive dump. Pair GSC with independent crawlers for competitive depth."
+      "e": "Every tool uses distinct crawl indexes, update schedules, and sampling; GSC displays a representative sample of links Google discovered, not an exhaustive dump. Pair GSC with independent crawlers for competitive depth."
     },
     {
       "id": "GS093",
@@ -1394,7 +1394,7 @@
         "It flags broken anchors inside header menus"
       ],
       "a": 0,
-      "e": "Comparing internal link counts exposes imbalances—like utility pages holding 500 internal links while money pages have 4. Because only linked pages appear, finding orphan pages requires crawling against sitemaps."
+      "e": "Comparing internal link counts exposes imbalances, such as utility pages holding 500 internal links while money pages have 4. Because only linked pages appear, finding orphan pages requires crawling against sitemaps."
     },
     {
       "id": "GS094",
@@ -1469,7 +1469,7 @@
         "A simple view of top or trending content"
       ],
       "a": 3,
-      "e": "Search Console Insights surfaces quick editorial takeaways—top pages, rising queries, and trending content—optionally enriched by GA4 engagement. Raw bot logs and full API exports require server access or BigQuery."
+      "e": "Search Console Insights surfaces quick editorial takeaways (top pages, rising queries, and trending content), optionally enriched by GA4 engagement. Raw bot logs and full API exports require server access or BigQuery."
     },
     {
       "id": "GS099",
@@ -1844,7 +1844,7 @@
         "It counts Discover referrals with web search"
       ],
       "a": 0,
-      "e": "Organic Search groups all recognized search engines together (`google`, `bing`, `duckduckgo`, `yahoo`, `ecosia`, etc.). Paid `cpc` belongs in Paid Search, and Direct returns stay out of `Organic Search` unless attributed by last non-direct click—which applies equally to `google / organic`."
+      "e": "Organic Search groups all recognized search engines together (`google`, `bing`, `duckduckgo`, `yahoo`, `ecosia`, etc.). Paid `cpc` belongs in Paid Search, and Direct returns stay out of `Organic Search` unless attributed by last non-direct click, which applies equally to `google / organic`."
     },
     {
       "id": "GA024",
@@ -2084,7 +2084,7 @@
         "Sitewide tables hit cardinality limits sooner"
       ],
       "a": 2,
-      "e": "Blended sitewide totals credit SEO for paid ad launches, email blasts, and PR spikes—or hide organic declines behind paid spend. Filtering to `Organic Search` (and `google / organic` when reconciling GSC) isolates real SEO movement."
+      "e": "Blended sitewide totals credit SEO for paid ad launches, email blasts, and PR spikes, or hide organic declines behind paid spend. Filtering to `Organic Search` (and `google / organic` when reconciling GSC) isolates real SEO movement."
     },
     {
       "id": "GA040",
@@ -2144,7 +2144,7 @@
         "Source rows are case-sensitive so split"
       ],
       "a": 3,
-      "e": "While Default Channel Group regex matching is case-insensitive, raw `Session source` and `Session campaign` rows stay case-sensitive—splitting `LinkedIn`, `linkedin`, and `LINKEDIN` into three separate rows and hurting reporting rollups."
+      "e": "While Default Channel Group regex matching is case-insensitive, raw `Session source` and `Session campaign` rows stay case-sensitive, splitting `LinkedIn`, `linkedin`, and `LINKEDIN` into three separate rows and hurting reporting rollups."
     },
     {
       "id": "GA044",
@@ -2189,7 +2189,7 @@
         "PII inflates cardinality past Looker limits"
       ],
       "a": 1,
-      "e": "GA4 does not auto-reject `@` emails—it ingests them, exposing PII in logs, referrers, and reports in breach of Google's TOS and regulations like GDPR. Use opaque numeric CRM IDs if non-PII keying is needed."
+      "e": "GA4 does not auto-reject `@` emails; it ingests them, exposing PII in logs, referrers, and reports in breach of Google's TOS and regulations like GDPR. Use opaque numeric CRM IDs if non-PII keying is needed."
     },
     {
       "id": "GA047",
@@ -2849,7 +2849,7 @@
         "Unconsented modeled users drop out during quarterly API aggregation"
       ],
       "a": 2,
-      "e": "`Users`, `Active Users`, and `Total Users` are non-additive metrics: someone visiting in Jan and Mar counts once in each month but once in Q1. Never sum unique user rows manually in Looker Studio—use a Q1-scoped scorecard."
+      "e": "`Users`, `Active Users`, and `Total Users` are non-additive metrics: someone visiting in Jan and Mar counts once in each month but once in Q1. Never sum unique user rows manually in Looker Studio. Use a Q1-scoped scorecard."
     },
     {
       "id": "GA091",
@@ -2939,7 +2939,7 @@
         "GSC drops views from office IPs"
       ],
       "a": 1,
-      "e": "Repeated staff testing and content edits distort conversion rates, bounce rate, and landing-page winners—especially on B2B sites with low monthly volume. Defining the IP rule alone isn't enough; you must switch the Data Filter from Testing to Active."
+      "e": "Repeated staff testing and content edits distort conversion rates, bounce rate, and landing-page winners, especially on B2B sites with low monthly volume. Defining the IP rule alone isn't enough; you must switch the Data Filter from Testing to Active."
     },
     {
       "id": "GA097",
@@ -2954,7 +2954,7 @@
         "Daily batch pauses past 1M events per day"
       ],
       "a": 3,
-      "e": "Free GA4 exports unsampled raw data (including unregistered `event_params`) with unlimited BigQuery retention, yet daily batch exports cap at 1 million events/day—crossing it pauses exports without backfilling missed days. Exclude noisy events or use paid streaming (`events_intraday_`) if close."
+      "e": "Free GA4 exports unsampled raw data (including unregistered `event_params`) with unlimited BigQuery retention, yet daily batch exports cap at 1 million events/day, and crossing it pauses exports without backfilling missed days. Exclude noisy events or use paid streaming (`events_intraday_`) if close."
     },
     {
       "id": "GA098",
@@ -2976,7 +2976,7 @@
       "sub": "ga4",
       "set": 5,
       "topic": "Consent, Sampling & Data Retention",
-      "q": "How do GA4's three Reporting Identity options—Blended, Observed, and Device-based—differ?",
+      "q": "How do GA4's three Reporting Identity options (Blended, Observed, and Device-based) differ?",
       "o": [
         "They alter raw BigQuery export IDs",
         "They toggle IDs or modeling in UI",

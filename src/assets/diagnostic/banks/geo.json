@@ -134,7 +134,7 @@
         "RAG covers static brand history; parametric memory tracks real-time pricing"
       ],
       "a": 2,
-      "e": "Parametric knowledge comes from patterns baked in during training, whereas RAG retrieves fresh web pages dynamically at query time. It is RAG—not parametric memory—that surfaces current pricing and live citations."
+      "e": "Parametric knowledge comes from patterns baked in during training, whereas RAG retrieves fresh web pages dynamically at query time. It is RAG, not parametric memory, that surfaces current pricing and live citations."
     },
     {
       "id": "GE010",
@@ -404,7 +404,7 @@
         "Named quotes replace the need for data tables and testing methods"
       ],
       "a": 1,
-      "e": "Concrete quotes from named practitioners add original perspective and verifiable authority—one of the strongest tactics in GEO research. Blockquotes alone neither guarantee snippets nor replace tables."
+      "e": "Concrete quotes from named practitioners add original perspective and verifiable authority, one of the strongest tactics in GEO research. Blockquotes alone neither guarantee snippets nor replace tables."
     },
     {
       "id": "GE028",
@@ -779,7 +779,7 @@
         "Impressions fall sharply while CTR rises as fewer casual users search"
       ],
       "a": 2,
-      "e": "This 'great decoupling'—steady or higher impressions paired with falling CTR—happens because basic informational queries finish directly inside the AI block. That shifts priority toward mid- and bottom-funnel intent."
+      "e": "This 'great decoupling' (steady or higher impressions paired with falling CTR) happens because basic informational queries finish directly inside the AI block. That shifts priority toward mid- and bottom-funnel intent."
     },
     {
       "id": "GE053",
@@ -794,7 +794,7 @@
         "AI search engines restrict clickable source links to commercial buyer terms"
       ],
       "a": 0,
-      "e": "Users who bypass a synthesized answer to click a cited page usually want deeper proof, specs, or a tool—raising conversion intent despite lower raw volume. GA4 does not double-count these sessions by default."
+      "e": "Users who bypass a synthesized answer to click a cited page usually want deeper proof, specs, or a tool, raising conversion intent despite lower raw volume. GA4 does not double-count these sessions by default."
     },
     {
       "id": "GE054",
@@ -833,10 +833,10 @@
       "topic": "AI Overviews vs Traditional SERPs",
       "q": "Does Google require special new 'AI-only' meta tags or proprietary `llms.txt` files to be eligible for Google AI Overviews?",
       "o": [
-        "No—standard crawlable HTML basics govern AIO eligibility",
-        "Yes—a valid `/llms.txt` index is required before citations",
-        "Yes—Google requires `<meta name='geo'>` on eligible URLs",
-        "No—though Vertex API registration speeds AIO inclusion"
+        "No, standard crawlable HTML basics govern AIO eligibility",
+        "Yes, a valid `/llms.txt` index is required before citations",
+        "Yes, Google requires `<meta name='geo'>` on eligible URLs",
+        "No, though Vertex API registration speeds AIO inclusion"
       ],
       "a": 0,
       "e": "Google confirms AI Overviews require no special AI meta tags, Vertex API registration, or `/llms.txt` file. Being crawled, indexed, and genuinely helpful under core Search guidelines remains the baseline."
@@ -899,7 +899,7 @@
         "Search Console reports ChatGPT and Perplexity citation share natively too"
       ],
       "a": 2,
-      "e": "Being cited and positioned accurately inside generative answers captures influence even when classic SERP clicks soften. It complements—not replaces—organic revenue metrics, and GSC covers only Google Search surfaces."
+      "e": "Being cited and positioned accurately inside generative answers captures influence even when classic SERP clicks soften. It complements, not replaces, organic revenue metrics, and GSC covers only Google Search surfaces."
     },
     {
       "id": "GE061",
@@ -959,7 +959,7 @@
         "A robots-level directive that blocks training scrapers while allowing search"
       ],
       "a": 1,
-      "e": "`llms.txt` is an optional Markdown directory—useful for some docs or coding agents—with zero proven Google ranking boost; Google compared it to `meta keywords`. Crawl studies show major search bots rely on HTML and internal links instead."
+      "e": "`llms.txt` is an optional Markdown directory (useful for some docs or coding agents) with zero proven Google ranking boost; Google compared it to `meta keywords`. Crawl studies show major search bots rely on HTML and internal links instead."
     },
     {
       "id": "GE065",
@@ -1109,7 +1109,7 @@
         "Models corroborate claims externally instead of trusting one self-serving list"
       ],
       "a": 3,
-      "e": "Self-ranked lists frame positioning, but LLMs cross-verify against independent reviews and press. Listing your brand #1 draws no automatic penalty—it just carries weaker weight without outside proof."
+      "e": "Self-ranked lists frame positioning, but LLMs cross-verify against independent reviews and press. Listing your brand #1 draws no automatic penalty; it just carries weaker weight without outside proof."
     },
     {
       "id": "GE075",
@@ -1169,7 +1169,7 @@
         "Notability plus third-party source rules remove self-edited promo"
       ],
       "a": 3,
-      "e": "Wikipedia and Wikidata reward independent secondary coverage, so promotional self-edits get reverted or deleted quickly. Both remain influential entity anchors—not pay-to-list directories."
+      "e": "Wikipedia and Wikidata reward independent secondary coverage, so promotional self-edits get reverted or deleted quickly. Both remain influential entity anchors, not pay-to-list directories."
     },
     {
       "id": "GE079",
@@ -1259,7 +1259,7 @@
         "Live answers refresh weekly, distorting ad-hoc spot checks"
       ],
       "a": 1,
-      "e": "One-off runs produce noisy anecdotes—never quote exact citation percentages from a small prompt test. Reliable measurement tracks repeated runs across a fixed prompt set in clean contexts over time."
+      "e": "One-off runs produce noisy anecdotes; never quote exact citation percentages from a small prompt test. Reliable measurement tracks repeated runs across a fixed prompt set in clean contexts over time."
     },
     {
       "id": "GE085",
@@ -1349,7 +1349,7 @@
         "Downloadable PDF brochures gated behind email-capture signup forms"
       ],
       "a": 2,
-      "e": "AI citations overwhelmingly link to pages offering concrete facts, transparent pricing, specs, or original data—verify your own mix in GA4 Landing Pages. Gated assets and policy templates rarely answer buyer prompts."
+      "e": "AI citations overwhelmingly link to pages offering concrete facts, transparent pricing, specs, or original data. Verify your own mix in GA4 Landing Pages. Gated assets and policy templates rarely answer buyer prompts."
     },
     {
       "id": "GE091",
@@ -1379,7 +1379,7 @@
         "Publishing two thoroughly edited practitioner guides weekly with SME sign-off"
       ],
       "a": 0,
-      "e": "Intent and user value draw the line: mass-producing derivative pages—whether by AI scripts or cheap farms—violates Scaled Content Abuse. Legitimate localization and rich product templates remain compliant."
+      "e": "Intent and user value draw the line: mass-producing derivative pages (whether by AI scripts or cheap farms) violates Scaled Content Abuse. Legitimate localization and rich product templates remain compliant."
     },
     {
       "id": "GE093",
@@ -1439,7 +1439,7 @@
         "LLMs often invent plausible stats, dead links, or old pricing"
       ],
       "a": 3,
-      "e": "Fluent hallucinations look convincing enough to fool casual reviewers, wrecking trust and accuracy—especially on YMYL pages. Neither Googlebot nor schema validators automatically fact-check prose claims."
+      "e": "Fluent hallucinations look convincing enough to fool casual reviewers, wrecking trust and accuracy, especially on YMYL pages. Neither Googlebot nor schema validators automatically fact-check prose claims."
     },
     {
       "id": "GE097",
@@ -1454,7 +1454,7 @@
         "Scoring near zero proves compliance with Scaled Content rules"
       ],
       "a": 0,
-      "e": "Third-party detectors frequently misflag concise human writing while saying nothing about accuracy, depth, or originality. Google judges helpfulness and value—not detector scores."
+      "e": "Third-party detectors frequently misflag concise human writing while saying nothing about accuracy, depth, or originality. Google judges helpfulness and value, not detector scores."
     },
     {
       "id": "GE098",

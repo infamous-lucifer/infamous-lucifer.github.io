@@ -74,7 +74,7 @@
         "Pitch the consumer delivery angle since readers shop online daily"
       ],
       "a": 2,
-      "e": "Framing the story around industry impact—spoilage cost—matches the reporter's readers directly. Firmware specs and funding bios read like product brochures unless tied to broader stakes."
+      "e": "Framing the story around industry impact (spoilage cost) matches the reporter's readers directly. Firmware specs and funding bios read like product brochures unless tied to broader stakes."
     },
     {
       "id": "PR006",
@@ -104,7 +104,7 @@
         "Offer raw CSV data or an analyst within two hours"
       ],
       "a": 3,
-      "e": "Offering specific next-step assets—raw data or a fast expert intro—matches deadline reality without forcing a meeting. Vague calendar links or 'explore a partnership' push work back onto the reporter."
+      "e": "Offering specific next-step assets (raw data or a fast expert intro) matches deadline reality without forcing a meeting. Vague calendar links or 'explore a partnership' push work back onto the reporter."
     },
     {
       "id": "PR008",
@@ -164,7 +164,7 @@
         "Launching a new brand tagline developed across a six-month sprint"
       ],
       "a": 2,
-      "e": "A category-shaping acquisition affects customers, competitors, and pricing—real external news. Homepage redesigns and routine taglines belong on your blog or LinkedIn, not in newsroom pitches."
+      "e": "A category-shaping acquisition affects customers, competitors, and pricing: real external news. Homepage redesigns and routine taglines belong on your blog or LinkedIn, not in newsroom pitches."
     },
     {
       "id": "PR012",
@@ -239,7 +239,7 @@
         "'Today marks a proud, historic milestone for our user base.'"
       ],
       "a": 1,
-      "e": "Editors keep quotes that add facts, accountability, or clear human judgment—like exact fix time and prevention steps. Hollow corporate praise gets deleted or paraphrased out."
+      "e": "Editors keep quotes that add facts, accountability, or clear human judgment, like exact fix time and prevention steps. Hollow corporate praise gets deleted or paraphrased out."
     },
     {
       "id": "PR017",
@@ -254,7 +254,7 @@
         "Declare the update an exclusive embargo for five niche trade blogs"
       ],
       "a": 1,
-      "e": "Minor updates matter to existing users, not newsrooms—owned channels like changelogs and email deliver higher ROI without spending PR goodwill. Over-pitching small releases hurts future open rates."
+      "e": "Minor updates matter to existing users, not newsrooms; owned channels like changelogs and email deliver higher ROI without spending PR goodwill. Over-pitching small releases hurts future open rates."
     },
     {
       "id": "PR018",
@@ -269,7 +269,7 @@
         "The spokesperson's direct mobile number and personal LinkedIn URL"
       ],
       "a": 2,
-      "e": "Datelines establish place and timing (e.g., 'AUSTIN, Texas — May 4, 2026') so editors know immediately how fresh and local the announcement is. Media contact details sit separately at the end."
+      "e": "Datelines establish place and timing (e.g., 'AUSTIN, Texas, May 4, 2026') so editors know immediately how fresh and local the announcement is. Media contact details sit separately at the end."
     },
     {
       "id": "PR019",
@@ -419,14 +419,14 @@
         "Quoting one angry user complaining loudly about a rival vendor"
       ],
       "a": 0,
-      "e": "Aggregated, anonymized patterns reveal industry-wide friction reporters can cite safely—like rising failed-payment rates across SaaS. Single rants or sloppy screenshots invite legal and privacy issues."
+      "e": "Aggregated, anonymized patterns reveal industry-wide friction reporters can cite safely, like rising failed-payment rates across SaaS. Single rants or sloppy screenshots invite legal and privacy issues."
     },
     {
       "id": "PR029",
       "sub": "pr-outreach",
       "set": 5,
       "topic": "Digital PR Angles & Campaign Hooks",
-      "q": "Your campaign's main finding turns out to be flat—no surprising gap appeared in the data. What is the honest call?",
+      "q": "Your campaign's main finding turns out to be flat: no surprising gap appeared in the data. What is the honest call?",
       "o": [
         "Reframe the real finding around stability or kill the weak pitch",
         "Cherry-pick one tiny sub-group of 12 people to create drama",
@@ -464,7 +464,7 @@
         "Generic reminders to monitor bills and cut waste"
       ],
       "a": 2,
-      "e": "Reporters copy-paste quotable, specific insights directly into drafts—numbers and clear mechanisms stand out immediately. Generic reminders and sales pitches get skipped every time."
+      "e": "Reporters copy-paste quotable, specific insights directly into drafts: numbers and clear mechanisms stand out immediately. Generic reminders and sales pitches get skipped every time."
     },
     {
       "id": "PR032",
@@ -479,7 +479,7 @@
         "Reply within the first few hours with complete, attributed quotes"
       ],
       "a": 3,
-      "e": "Writers often close reactive slots once they have 3 to 5 strong quotes—sometimes within hours. A polished, attributed response sent quickly beats a perfect essay arriving after draft lock."
+      "e": "Writers often close reactive slots once they have 3 to 5 strong quotes, sometimes within hours. A polished, attributed response sent quickly beats a perfect essay arriving after draft lock."
     },
     {
       "id": "PR033",
@@ -569,7 +569,7 @@
         "Refusing to explain when the standard approach still works well"
       ],
       "a": 2,
-      "e": "Journalists love clear points of view grounded in real conditions and evidence—not baseless attacks. Naming where common advice breaks down makes a quote stand out without losing rigor."
+      "e": "Journalists love clear points of view grounded in real conditions and evidence, not baseless attacks. Naming where common advice breaks down makes a quote stand out without losing rigor."
     },
     {
       "id": "PR039",
@@ -584,7 +584,7 @@
         "Swap in another team member's photo while keeping the CEO's title"
       ],
       "a": 2,
-      "e": "Never publish words under an executive's name without their approval—one inaccurate or off-tone claim risks reputational damage. Fast async approval works; otherwise, let the single deadline pass."
+      "e": "Never publish words under an executive's name without their approval. One inaccurate or off-tone claim risks reputational damage. Fast async approval works; otherwise, let the single deadline pass."
     },
     {
       "id": "PR040",
@@ -614,7 +614,7 @@
         "New poll shows 100% of Fortune 500 leaders distrust legacy vendors"
       ],
       "a": 0,
-      "e": "A 250-respondent sample cannot justify 'global proof' or 'definitive census'—stating the actual group and count builds reporter confidence. Overstating scope gets studies torn apart in edits."
+      "e": "A 250-respondent sample cannot justify 'global proof' or 'definitive census'; stating the actual group and count builds reporter confidence. Overstating scope gets studies torn apart in edits."
     },
     {
       "id": "PR042",
@@ -644,7 +644,7 @@
         "Spreadsheet workflows eliminate growth opportunities for B2B firms"
       ],
       "a": 1,
-      "e": "Correlation does not prove causation—company size or budget could explain both choices. Stating what respondents reported keeps the claim accurate and survives fact-checking."
+      "e": "Correlation does not prove causation: company size or budget could explain both choices. Stating what respondents reported keeps the claim accurate and survives fact-checking."
     },
     {
       "id": "PR044",
@@ -674,7 +674,7 @@
         "Average the two years quietly and report steady 3% growth instead"
       ],
       "a": 2,
-      "e": "Showing both percentage points and baseline rates prevents sensationalist confusion—'2% to 4%' is a 2-point / 100% relative rise, never 200%. Journalists catch vague relative jumps fast."
+      "e": "Showing both percentage points and baseline rates prevents sensationalist confusion: '2% to 4%' is a 2-point / 100% relative rise, never 200%. Journalists catch vague relative jumps fast."
     },
     {
       "id": "PR046",
@@ -689,7 +689,7 @@
         "Median pay figure paired with a clear note on sample skew"
       ],
       "a": 3,
-      "e": "Outliers drag the mean upward and distort reality in skewed data like salaries or revenue. Leading with the median—plus noting skew—produces far more accurate headlines."
+      "e": "Outliers drag the mean upward and distort reality in skewed data like salaries or revenue. Leading with the median (plus noting skew) produces far more accurate headlines."
     },
     {
       "id": "PR047",
@@ -749,7 +749,7 @@
         "Upload raw spreadsheets only inside password-protected folders"
       ],
       "a": 1,
-      "e": "Removing friction—open high-res charts, alt text, and clean CSV tables—turns curious reporters into published links. Form gates drive busy journalists on deadline straight to competing studies."
+      "e": "Removing friction (open high-res charts, alt text, and clean CSV tables) turns curious reporters into published links. Form gates drive busy journalists on deadline straight to competing studies."
     },
     {
       "id": "PR051",
@@ -794,7 +794,7 @@
         "Confirm they accept the embargo date and time before sending facts"
       ],
       "a": 3,
-      "e": "An embargo is an agreed-upon gentleman's pact, not binding until the journalist agrees—dumping details cold without consent leaves you exposed. Routine announcements rarely warrant formal NDAs."
+      "e": "An embargo is an agreed-upon gentleman's pact, not binding until the journalist agrees; dumping details cold without consent leaves you exposed. Routine announcements rarely warrant formal NDAs."
     },
     {
       "id": "PR054",
@@ -809,7 +809,7 @@
         "Reply to your own thread asking 'Did you read my earlier email?'"
       ],
       "a": 0,
-      "e": "One polite nudge 3 to 5 business days later—ideally adding a fresh stat or local angle—respects busy schedules. Daily bumps or guilt-trip phrasing ('Did you read?') get senders blocked."
+      "e": "One polite nudge 3 to 5 business days later (ideally adding a fresh stat or local angle) respects busy schedules. Daily bumps or guilt-trip phrasing ('Did you read?') get senders blocked."
     },
     {
       "id": "PR055",
@@ -899,7 +899,7 @@
         "Clarify agreed embargo scope calmly regarding independent facts"
       ],
       "a": 3,
-      "e": "Independent reporting isn't owned by your embargo—only materials you shared under agreed terms. Clarify boundaries calmly; threats escalate disputes and poison media perception."
+      "e": "Independent reporting isn't owned by your embargo, only materials you shared under agreed terms. Clarify boundaries calmly; threats escalate disputes and poison media perception."
     },
     {
       "id": "PR061",
@@ -914,7 +914,7 @@
         "Spoken press quotes should avoid strong verbs or clear stances"
       ],
       "a": 0,
-      "e": "Journalists want crisp, vivid one-or-two-sentence insights a real person would actually say—not bloated marketing paragraphs packed with feature names."
+      "e": "Journalists want crisp, vivid one-or-two-sentence insights a real person would actually say, not bloated marketing paragraphs packed with feature names."
     },
     {
       "id": "PR062",
@@ -959,7 +959,7 @@
         "Request a short pause so PR staff can answer the reporter instead"
       ],
       "a": 2,
-      "e": "Good bridging ('That's a fair concern—what we're actually seeing in claims is...') stays respectful and responsive while guiding the conversation back to grounded messages."
+      "e": "Good bridging ('That's a fair concern; what we're actually seeing in claims is...') stays respectful and responsive while guiding the conversation back to grounded messages."
     },
     {
       "id": "PR065",
@@ -989,7 +989,7 @@
         "Stacking abstractions like 'synergistic end-to-end transformation'"
       ],
       "a": 3,
-      "e": "No human talks in buzzword strings like 'synergistic transformation'—try reading drafts aloud first. Concrete nouns and natural cadence make quotes printable."
+      "e": "No human talks in buzzword strings like 'synergistic transformation'. Try reading drafts aloud first. Concrete nouns and natural cadence make quotes printable."
     },
     {
       "id": "PR067",
@@ -1004,7 +1004,7 @@
         "Expect that norm while asking only to verify key factual figures"
       ],
       "a": 3,
-      "e": "Independent publications almost never grant copy approval—that protects newsroom ethics. Preparing spokespeople thoroughly and offering factual check-ins keeps relationships healthy."
+      "e": "Independent publications almost never grant copy approval, since that protects newsroom ethics. Preparing spokespeople thoroughly and offering factual check-ins keeps relationships healthy."
     },
     {
       "id": "PR068",
@@ -1056,7 +1056,7 @@
       "sub": "pr-outreach",
       "set": 1,
       "topic": "Crisis, Corrections & Right of Reply",
-      "q": "An article gets a material fact wrong about your product—saying it costs $500/mo when it costs $50/mo. What is the best correction email?",
+      "q": "An article gets a material fact wrong about your product, saying it costs $500/mo when it costs $50/mo. What is the best correction email?",
       "o": [
         "A long promotional thread pitching an unrelated Q4 product launch",
         "A sharp complaint accusing the reporter of negligent fact-checking",
@@ -1124,7 +1124,7 @@
         "Syndicated outlets re-crawl pages to erase silent edits soon"
       ],
       "a": 0,
-      "e": "Journalists and readers notice stealth edits—logging what changed and why shows editorial integrity and helps citing outlets update their stories cleanly."
+      "e": "Journalists and readers notice stealth edits. Logging what changed and why shows editorial integrity and helps citing outlets update their stories cleanly."
     },
     {
       "id": "PR076",
@@ -1154,7 +1154,7 @@
         "Blame the survey panel vendor inside a fresh press pitch tomorrow"
       ],
       "a": 1,
-      "e": "Proactively correcting reporters before they publish saves them from printing an error—making you far more trustworthy than teams that hide mistakes until caught."
+      "e": "Proactively correcting reporters before they publish saves them from printing an error, making you far more trustworthy than teams that hide mistakes until caught."
     },
     {
       "id": "PR078",
@@ -1409,7 +1409,7 @@
         "Try it on reactive quote portals outside national outlets"
       ],
       "a": 0,
-      "e": "Journalists routinely verify expert identities—fabricated personas spark public exposés that damage the brand far worse than a slower outreach reply rate."
+      "e": "Journalists routinely verify expert identities; fabricated personas spark public exposés that damage the brand far worse than a slower outreach reply rate."
     },
     {
       "id": "PR095",
@@ -1424,7 +1424,7 @@
         "No, since nofollow flips to dofollow links after day 30"
       ],
       "a": 0,
-      "e": "Earned coverage in respected publications strengthens brand awareness, referral traffic, and unlinked entity signals—all valuable even with `nofollow`. It never automatically converts to dofollow."
+      "e": "Earned coverage in respected publications strengthens brand awareness, referral traffic, and unlinked entity signals, all valuable even with `nofollow`. It never automatically converts to dofollow."
     },
     {
       "id": "PR096",

@@ -1049,7 +1049,7 @@
         "Canonicalize color variants to one product unless demand exists"
       ],
       "a": 3,
-      "e": "Near-identical variant URLs should canonicalize to the main product URL to consolidate signals—unless specific color queries justify separate optimized pages. Self-canonicalizing identical copies splits rankings across duplicates."
+      "e": "Near-identical variant URLs should canonicalize to the main product URL to consolidate signals, unless specific color queries justify separate optimized pages. Self-canonicalizing identical copies splits rankings across duplicates."
     },
     {
       "id": "TS071",
@@ -1154,7 +1154,7 @@
         "The conflicting state logs a `302` and pauses rendering runs"
       ],
       "a": 1,
-      "e": "When Googlebot sees `noindex` in raw HTML, it can honor the directive immediately and bypass the rendering queue altogether—so JS never gets to remove it. Always serve accurate robots directives in the initial response."
+      "e": "When Googlebot sees `noindex` in raw HTML, it can honor the directive immediately and bypass the rendering queue altogether, so JS never gets to remove it. Always serve accurate robots directives in the initial response."
     },
     {
       "id": "TS078",
@@ -1394,7 +1394,7 @@
         "At least one full year and ideally kept live permanently"
       ],
       "a": 3,
-      "e": "Google advises keeping migration `301` redirects live for at least a year—and ideally indefinitely—so old external links and bookmarks keep resolving cleanly. GSC's Change of Address stays active for 180 days, which is shorter than recommended redirect retention."
+      "e": "Google advises keeping migration `301` redirects live for at least a year (and ideally indefinitely) so old external links and bookmarks keep resolving cleanly. GSC's Change of Address stays active for 180 days, which is shorter than recommended redirect retention."
     },
     {
       "id": "TS094",
@@ -1724,7 +1724,7 @@
         "Clicks, taps, and keypresses count; hovering and scrolling are excluded"
       ],
       "a": 3,
-      "e": "INP counts only discrete interactions — mouse clicks, touchscreen taps, and keyboard presses — while ignoring continuous or passive actions like hovering, scrolling, and zooming."
+      "e": "INP counts only discrete interactions (mouse clicks, touchscreen taps, and keyboard presses) while ignoring continuous or passive actions like hovering, scrolling, and zooming."
     },
     {
       "id": "CW016",
@@ -3569,7 +3569,7 @@
         "They indicate unauthorized spam injection inside RSS templates"
       ],
       "a": 0,
-      "e": "WordPress exposes RSS endpoints automatically, and Google rightly declines to index raw XML feeds as search results. Only worry if core HTML Posts or Pages—not `/feed/` URLs—accumulate in that report."
+      "e": "WordPress exposes RSS endpoints automatically, and Google rightly declines to index raw XML feeds as search results. Only worry if core HTML Posts or Pages, not `/feed/` URLs, accumulate in that report."
     },
     {
       "id": "WP039",
@@ -3623,10 +3623,10 @@
       "topic": "Media Library & Image Handling",
       "q": "You edit an image's `Alt Text` in the Media Library after embedding it in ten posts. Do those ten posts update?",
       "o": [
-        "Yes—WordPress queries live Media Library alt text on render",
-        "Yes—but only for images uploaded in WebP or AVIF formats",
-        "Yes—right after purging page cache and Cloudflare edge cache",
-        "No—Gutenberg copies alt text into post HTML when inserted"
+        "Yes, WordPress queries live Media Library alt text on render",
+        "Yes, but only for images uploaded in WebP or AVIF formats",
+        "Yes, right after purging page cache and Cloudflare edge cache",
+        "No, Gutenberg copies alt text into post HTML when inserted"
       ],
       "a": 3,
       "e": "The Gutenberg Image block stores `alt` directly inside saved post HTML at insertion time, so later Media Library edits do not retroactively update existing posts. Set alt text before inserting, or edit each block instance."
@@ -3854,7 +3854,7 @@
         "Resolves stale Cloudflare edge HTML cached at distant PoPs"
       ],
       "a": 2,
-      "e": "Trimming bloat—paired with `WP_POST_REVISIONS` limits—keeps admin queries and uncached PHP page builds snappy. It does not fix front-end CLS, image formats, or stale edge caches."
+      "e": "Trimming bloat (paired with `WP_POST_REVISIONS` limits) keeps admin queries and uncached PHP page builds snappy. It does not fix front-end CLS, image formats, or stale edge caches."
     },
     {
       "id": "WP058",
@@ -4193,9 +4193,9 @@
       "topic": "Staging, Live Publishing & Redirects",
       "q": "Before its publish timestamp arrives, is a WordPress `Scheduled` post visible publicly or in sitemaps?",
       "o": [
-        "Yes—listed inside `post-sitemap.xml` with a `future` status tag",
-        "No—it stays private until WP-Cron publishes it on schedule",
-        "Yes—accessible publicly behind `noindex, follow` until launch",
+        "Yes, listed inside `post-sitemap.xml` with a `future` status tag",
+        "No, it stays private until WP-Cron publishes it on schedule",
+        "Yes, accessible publicly behind `noindex, follow` until launch",
         "When the post already has a Featured Image slot assigned"
       ],
       "a": 1,
@@ -4424,7 +4424,7 @@
         "It triggers harmless license nag banners in `/wp-admin/` screens"
       ],
       "a": 1,
-      "e": "Cracked commercial plugins routinely embed malware that injects hidden spam links, doorway pages, or cloaked redirects—triggering severe manual actions. Always obtain plugins from official vendors or WordPress.org."
+      "e": "Cracked commercial plugins routinely embed malware that injects hidden spam links, doorway pages, or cloaked redirects, triggering severe manual actions. Always obtain plugins from official vendors or WordPress.org."
     },
     {
       "id": "WP096",
@@ -4484,7 +4484,7 @@
         "Broken backlinks, anchor drift, and missing 301 redirects"
       ],
       "a": 2,
-      "e": "Site Health checks core server/CMS hygiene—PHP version, SSL, persistent object/page caching, loopback, REST API, and inactive plugins. Content and link diagnostics belong in crawlers and Search Console."
+      "e": "Site Health checks core server/CMS hygiene: PHP version, SSL, persistent object/page caching, loopback, REST API, and inactive plugins. Content and link diagnostics belong in crawlers and Search Console."
     },
     {
       "id": "WP100",

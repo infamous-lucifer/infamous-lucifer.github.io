@@ -59,7 +59,7 @@
         "Measure the share of paid clicks that scroll past the hero within the first five seconds"
       ],
       "a": 0,
-      "e": "The 5-Second Test checks comprehension from a fresh visitor's memory—if they can't explain your offer, the copy isn't clear. Speed, word count, and scroll metrics reveal symptoms, not whether the message actually landed."
+      "e": "The 5-Second Test checks comprehension from a fresh visitor's memory: if they can't explain your offer, the copy isn't clear. Speed, word count, and scroll metrics reveal symptoms, not whether the message actually landed."
     },
     {
       "id": "CP005",
@@ -149,7 +149,7 @@
         "Adding a full footer matrix comparing your logo count against ten adjacent categories"
       ],
       "a": 1,
-      "e": "A real differentiator points to a defensible edge—like speed, pricing model, workflow fit, or niche focus—that alternatives can't easily claim. Phrases like 'best-in-class quality' are table stakes every competitor prints."
+      "e": "A real differentiator points to a defensible edge (like speed, pricing model, workflow fit, or niche focus) that alternatives can't easily claim. Phrases like 'best-in-class quality' are table stakes every competitor prints."
     },
     {
       "id": "CP011",
@@ -209,7 +209,7 @@
         "Keep high-ticket pages short, pushing buyers to calls for missing details"
       ],
       "a": 1,
-      "e": "Good copy is as long as needed to resolve real buyer objections—no shorter and no padded. High-ticket or unfamiliar offers stall on ultra-short pages because unanswered doubts block the click."
+      "e": "Good copy is as long as needed to resolve real buyer objections: no shorter and no padded. High-ticket or unfamiliar offers stall on ultra-short pages because unanswered doubts block the click."
     },
     {
       "id": "CP015",
@@ -254,7 +254,7 @@
         "Separate copy and visuals into distinct bands so readers scan one medium at a time"
       ],
       "a": 2,
-      "e": "Show-and-tell pairing turns claims into verifiable proof—readers grasp the product faster when the visual demonstrates the adjacent headline. Generic stock photos add decoration without answering how the product works."
+      "e": "Show-and-tell pairing turns claims into verifiable proof: readers grasp the product faster when the visual demonstrates the adjacent headline. Generic stock photos add decoration without answering how the product works."
     },
     {
       "id": "CP018",
@@ -299,7 +299,7 @@
         "Funnel drop-offs, scroll heatmaps, session replays, and real sales or support objections"
       ],
       "a": 3,
-      "e": "Diagnosing where visitors drop off and why buyers hesitate lets you fix the actual leak instead of rewriting from instinct. Copying competitors imports their assumptions—and possibly their conversion leaks—onto your page."
+      "e": "Diagnosing where visitors drop off and why buyers hesitate lets you fix the actual leak instead of rewriting from instinct. Copying competitors imports their assumptions (and possibly their conversion leaks) onto your page."
     },
     {
       "id": "CP021",
@@ -329,7 +329,7 @@
         "A short reassurance like 'No credit card required' that eases immediate hesitation"
       ],
       "a": 3,
-      "e": "Click triggers neutralize the final doubt firing right before someone clicks—setup time, card requirements, or cancellation freedom. Adding legalese or urgency timers below the button adds friction instead of relieving it."
+      "e": "Click triggers neutralize the final doubt firing right before someone clicks: setup time, card requirements, or cancellation freedom. Adding legalese or urgency timers below the button adds friction instead of relieving it."
     },
     {
       "id": "CP023",
@@ -344,7 +344,7 @@
         "When both buttons open separate checkout flows tailored to annual versus monthly billing"
       ],
       "a": 0,
-      "e": "One primary CTA plus one muted secondary option captures evaluators who aren't ready to sign up without diluting the main path. Giving multiple CTAs equal visual weight—or stacking three or four links—triggers choice paralysis."
+      "e": "One primary CTA plus one muted secondary option captures evaluators who aren't ready to sign up without diluting the main path. Giving multiple CTAs equal visual weight (or stacking three or four links) triggers choice paralysis."
     },
     {
       "id": "CP024",
@@ -404,7 +404,7 @@
         "Keep the form heading generic ('Contact Us') so visitors submit without overthinking risk"
       ],
       "a": 0,
-      "e": "Anxiety drops when people understand why you need each field and what happens next ('We'll reply within one business day—no spam'). Front-loading extra fields or dropping visible labels shifts friction onto the buyer."
+      "e": "Anxiety drops when people understand why you need each field and what happens next ('We'll reply within one business day, no spam'). Front-loading extra fields or dropping visible labels shifts friction onto the buyer."
     },
     {
       "id": "CP028",
@@ -434,7 +434,7 @@
         "It fails to capture urgent upsell revenue by skipping a hard-sell annual contract pitch"
       ],
       "a": 1,
-      "e": "Right after converting, attention and goodwill peak—use the confirmation page to state exact response times, confirm what arrives in the inbox, and offer one helpful resource. Hard-selling an annual plan too early breaks trust."
+      "e": "Right after converting, attention and goodwill peak; use the confirmation page to state exact response times, confirm what arrives in the inbox, and offer one helpful resource. Hard-selling an annual plan too early breaks trust."
     },
     {
       "id": "CP030",
@@ -524,7 +524,7 @@
         "Anchoring list prices, bundled add-ons, and savings tags near checkout"
       ],
       "a": 2,
-      "e": "Risk reversal lowers the psychological downside of saying yes—especially for first-time buyers who don't yet trust your product. Hiding refund rules until checkout or forcing lock-in multiplies anxiety right when buyers decide."
+      "e": "Risk reversal lowers the psychological downside of saying yes, especially for first-time buyers who don't yet trust your product. Hiding refund rules until checkout or forcing lock-in multiplies anxiety right when buyers decide."
     },
     {
       "id": "CP036",
@@ -539,7 +539,7 @@
         "Genuine deadlines lift lifetime value even when onboarding lags behind"
       ],
       "a": 1,
-      "e": "Trust takes months to earn and one resetting timer to ruin—especially on high-consideration B2B pages revisited multiple times. Authentic deadlines (cohort starts, seasonal stock) motivate action without credibility damage."
+      "e": "Trust takes months to earn and one resetting timer to ruin, especially on high-consideration B2B pages revisited multiple times. Authentic deadlines (cohort starts, seasonal stock) motivate action without credibility damage."
     },
     {
       "id": "CP037",
@@ -554,7 +554,7 @@
         "Quantifying ongoing losses from the status quo such as hours, leads, or errors"
       ],
       "a": 3,
-      "e": "People often act faster to stop an ongoing loss—like missed leads or wasted reconciliation hours—than to chase an abstract future gain. Overplaying scare tactics or constant couponing, by contrast, undermines believability."
+      "e": "People often act faster to stop an ongoing loss (like missed leads or wasted reconciliation hours) than to chase an abstract future gain. Overplaying scare tactics or constant couponing, by contrast, undermines believability."
     },
     {
       "id": "CP038",
@@ -576,7 +576,7 @@
       "sub": "copywrite",
       "set": 5,
       "topic": "Persuasion & Objections",
-      "q": "Why can acknowledging a real trade-off (e.g., 'Not the cheapest—built for zero-downtime teams') increase conversion?",
+      "q": "Why can acknowledging a real trade-off (e.g., 'Not the cheapest; built for zero-downtime teams') increase conversion?",
       "o": [
         "Two-sided candor lowers skepticism and makes your strongest claim feel far more credible",
         "Mentioning a downside pre-qualifies shoppers to expect steep end-of-quarter discounting",
@@ -606,7 +606,7 @@
       "sub": "copywrite",
       "set": 1,
       "topic": "Social Proof & Trust",
-      "q": "Why does 'Cut monthly close from 6 hours to 20 minutes — Priya S., Ops Lead' beat 'Great tool, highly recommend!'?",
+      "q": "Why does 'Cut monthly close from 6 hours to 20 minutes (Priya S., Ops Lead)' beat 'Great tool, highly recommend!'?",
       "o": [
         "Longer quotes fill mobile testimonial cards more evenly than brief one-line praise",
         "Measurable outcomes tied to a real role answer buyer doubts directly",
@@ -629,7 +629,7 @@
         "Beside key friction spots from the hero through pricing and final CTAs"
       ],
       "a": 3,
-      "e": "Proof works hardest right where doubt spikes—reassuring credibility near the hero and ROI quotes beside pricing. Burying testimonials on a separate tab or footer hides them from most visitors."
+      "e": "Proof works hardest right where doubt spikes, reassuring credibility near the hero and ROI quotes beside pricing. Burying testimonials on a separate tab or footer hides them from most visitors."
     },
     {
       "id": "CP043",
@@ -644,7 +644,7 @@
         "Pairing customer logos with five-star badges, dates, and brief praise lines"
       ],
       "a": 0,
-      "e": "A ten-person agency rarely relates to a Fortune 500 bank case study—buyers ask 'does this work for someone like me?' Matched proof answers that instantly, whereas chasing only big logos can signal poor fit."
+      "e": "A ten-person agency rarely relates to a Fortune 500 bank case study. Buyers ask 'does this work for someone like me?' Matched proof answers that instantly, whereas chasing only big logos can signal poor fit."
     },
     {
       "id": "CP044",
@@ -734,7 +734,7 @@
         "Gate pricing tiers, UI previews, and demos behind calls to build exclusivity"
       ],
       "a": 1,
-      "e": "Transparency—showing the working product, credible founder background, honest beta wins, and strong risk reversal—earns trust before marquee logos arrive. Borrowing advisor employer logos misleads prospects."
+      "e": "Transparency (showing the working product, credible founder background, honest beta wins, and strong risk reversal) earns trust before marquee logos arrive. Borrowing advisor employer logos misleads prospects."
     },
     {
       "id": "CP050",
@@ -809,7 +809,7 @@
         "Deliver promised value, set expectations, and guide users to a quick win"
       ],
       "a": 3,
-      "e": "Attention peaks right after signup—welcoming users with immediate value and one clear quick win drives activation and trust. Hard-selling enterprise contracts in email one wastes that momentum."
+      "e": "Attention peaks right after signup; welcoming users with immediate value and one clear quick win drives activation and trust. Hard-selling enterprise contracts in email one wastes that momentum."
     },
     {
       "id": "CP055",
@@ -869,7 +869,7 @@
         "Privacy proxies like Apple MPP pre-load tracking pixels and inflate opens"
       ],
       "a": 3,
-      "e": "Because privacy tools prefetch images automatically, open rates overstate real reads. Replies, qualified clicks, and downstream conversions—screened for bot clicks—offer a much truer engagement signal."
+      "e": "Because privacy tools prefetch images automatically, open rates overstate real reads. Replies, qualified clicks, and downstream conversions (screened for bot clicks) offer a much truer engagement signal."
     },
     {
       "id": "CP059",

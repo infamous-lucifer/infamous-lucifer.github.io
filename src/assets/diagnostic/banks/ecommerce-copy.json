@@ -10,7 +10,7 @@
       "o": [
         "CloudStride v4 Men's Waterproof Trail Running Shoe",
         "CloudStride v4 Premium Next-Gen Athletic Footwear Collection",
-        "CloudStride v4 — Built for Every Bold Outdoor Runner Today",
+        "CloudStride v4: Built for Every Bold Outdoor Runner Today",
         "SKU-88412 CloudStride v4 Official Store Product Page Online"
       ],
       "a": 0,
@@ -119,7 +119,7 @@
         "Remove the product rating badge to reclaim vertical hero padding"
       ],
       "a": 0,
-      "e": "Concise titles keep the core anchor items—product name, star proof, and price—visible together on first load. Hiding price or shrinking type breaks usability and trust."
+      "e": "Concise titles keep the core anchor items (product name, star proof, and price) visible together on first load. Hiding price or shrinking type breaks usability and trust."
     },
     {
       "id": "EC009",
@@ -164,7 +164,7 @@
         "Eighteen ounces of ultralight insulated backpacking technology"
       ],
       "a": 2,
-      "e": "Backpackers care what 800-fill and hydrophobic actually feel like on trail—less pack bulk and warmth in damp weather. Repeating jargon fails non-expert shoppers."
+      "e": "Backpackers care what 800-fill and hydrophobic actually feel like on trail: less pack bulk and warmth in damp weather. Repeating jargon fails non-expert shoppers."
     },
     {
       "id": "EC012",
@@ -191,7 +191,7 @@
         "Built with whisper-tuned brushless suction acoustic insulation",
         "Produces 72 dB suction metrics audited in standard lab booths",
         "Operates seamlessly inside our low-noise acoustic spec envelope",
-        "Runs at 60 decibels—about the level of normal conversation"
+        "Runs at 60 decibels, about the level of normal conversation"
       ],
       "a": 3,
       "e": "Anchoring 60 dB to an everyday sound (normal conversation) makes acoustic specs tangible for parents or pet owners cleaning around naps. Technical lab phrasing alone leaves buyers guessing."
@@ -209,7 +209,7 @@
         "Guaranteed indestructible against saltwater spray and pool shocks"
       ],
       "a": 0,
-      "e": "IP68 lab ratings specify freshwater depth/duration limits—not saltwater, saunas, or permanent submersion. Accurate framing avoids warranty disputes and angry 1-star reviews."
+      "e": "IP68 lab ratings specify freshwater depth/duration limits, not saltwater, saunas, or permanent submersion. Accurate framing avoids warranty disputes and angry 1-star reviews."
     },
     {
       "id": "EC015",
@@ -224,7 +224,7 @@
         "List raw metrics twice using metric alongside imperial prose"
       ],
       "a": 0,
-      "e": "Pairing real data with practical payoff ('3-layer GORE-TEX shell — stays dry in steady mountain rain') serves both technical buyers and newcomers cleanly."
+      "e": "Pairing real data with practical payoff ('3-layer GORE-TEX shell that stays dry in steady mountain rain') serves both technical buyers and newcomers cleanly."
     },
     {
       "id": "EC016",
@@ -254,7 +254,7 @@
         "Heavy-duty mechanical desk chassis built for enterprise offices"
       ],
       "a": 1,
-      "e": "Remote workers actually worry about noise on Zoom calls and wobble under monitors—connecting motors and load rating to stability and quiet shifts answers the real objection."
+      "e": "Remote workers actually worry about noise on Zoom calls and wobble under monitors. Connecting motors and load rating to stability and quiet shifts answers the real objection."
     },
     {
       "id": "EC018",
@@ -284,7 +284,7 @@
         "Conical geometry built using calibrated industrial cutting specs"
       ],
       "a": 2,
-      "e": "Beginners don't know burr geometry—they care about even grind size, cleaner taste, and covering multiple brewing methods without buying two grinders."
+      "e": "Beginners don't know burr geometry; they care about even grind size, cleaner taste, and covering multiple brewing methods without buying two grinders."
     },
     {
       "id": "EC020",
@@ -314,7 +314,7 @@
         "Filter checkboxes break when placed beneath long H2 headings"
       ],
       "a": 0,
-      "e": "Category visitors came to browse items—pushing the product grid down multiple mobile screens tanks engagement and conversion. Keep the top intro to 1–2 crisp lines and move deep guidance below the grid."
+      "e": "Category visitors came to browse items, so pushing the product grid down multiple mobile screens tanks engagement and conversion. Keep the top intro to 1–2 crisp lines and move deep guidance below the grid."
     },
     {
       "id": "EC022",
@@ -329,7 +329,7 @@
         "Paste seasonal promo terms and full privacy policy disclaimers"
       ],
       "a": 1,
-      "e": "A sharp top blurb clarifies range and buying angle ('Road, trail, and race shoes—filter by cushion and terrain') so shoppers start filtering immediately instead of skimming fluff."
+      "e": "A sharp top blurb clarifies range and buying angle ('Road, trail, and race shoes. Filter by cushion and terrain') so shoppers start filtering immediately instead of skimming fluff."
     },
     {
       "id": "EC023",
@@ -374,7 +374,7 @@
         "Noindex both collections to link boots straight from blog posts"
       ],
       "a": 2,
-      "e": "Distinct angle copy—dress/care focus for leather vs. weather/traction focus for waterproof—prevents thin near-duplicate category pages and guides buyers to the right shelf."
+      "e": "Distinct angle copy (dress/care focus for leather vs. weather/traction focus for waterproof) prevents thin near-duplicate category pages and guides buyers to the right shelf."
     },
     {
       "id": "EC026",
@@ -464,7 +464,7 @@
         "Highlighting rival flaws while hiding entry-level pricing"
       ],
       "a": 2,
-      "e": "Shoppers stuck between three tiers need clear differences—price, heat-up time, milk wand, footprint—and a quick 'Best for' verdict to commit without fear of overpaying."
+      "e": "Shoppers stuck between three tiers need clear differences (price, heat-up time, milk wand, footprint) and a quick 'Best for' verdict to commit without fear of overpaying."
     },
     {
       "id": "EC032",
@@ -569,7 +569,7 @@
         "Listing internal firmware commit hashes without user impact"
       ],
       "a": 2,
-      "e": "Honest delta summaries ('Better battery and USB-C; identical blade — keep v2 if cord works') earn fierce repeat loyalty and prevent buyer's remorse."
+      "e": "Honest delta summaries ('Better battery and USB-C; identical blade, so keep v2 if your cord works') earn fierce repeat loyalty and prevent buyer's remorse."
     },
     {
       "id": "EC039",
@@ -614,7 +614,7 @@
         "Repeat the generic ISO chart table with no practical fit note"
       ],
       "a": 0,
-      "e": "Putting honest real-world fit advice right beside size selectors prevents wrong orders before shipping—saving reverse-logistics costs and customer frustration."
+      "e": "Putting honest real-world fit advice right beside size selectors prevents wrong orders before shipping, saving reverse-logistics costs and customer frustration."
     },
     {
       "id": "EC042",
@@ -683,7 +683,7 @@
       "topic": "Sizing, Fit & Buyer Objections",
       "q": "A subscription coffee page sees high drop-off over fear of 'getting trapped.' What microcopy relieves that risk?",
       "o": [
-        "'Flexible terms apply—see Section 14 of our Legal Agreement'",
+        "'Flexible terms apply. See Section 14 of our Legal Agreement'",
         "'Trusted by thousands of dedicated morning coffee fans globally'",
         "'Lock in your recurring fresh roast rhythm before beans sell out'",
         "'Cancel or skip in two clicks from your account. Zero phone calls'"
@@ -719,7 +719,7 @@
         "Admitting packaging frequently arrives crushed with missing parts"
       ],
       "a": 0,
-      "e": "Setting realistic expectations ('Not built for freezing alpine nights—ideal down to 40°F') filters out wrong-fit orders while raising buyer trust in your stated specs."
+      "e": "Setting realistic expectations ('Not built for freezing alpine nights; ideal down to 40°F') filters out wrong-fit orders while raising buyer trust in your stated specs."
     },
     {
       "id": "EC049",
@@ -809,7 +809,7 @@
         "Short two-word fragments listing raw factory nouns without context"
       ],
       "a": 0,
-      "e": "Formatting bullets like 'LEAK-PROOF LID — Triple-seal gasket keeps bags dry during commutes' lets skimmers absorb the hook immediately and verify proof if interested."
+      "e": "Formatting bullets like 'LEAK-PROOF LID: Triple-seal gasket keeps bags dry during commutes' lets skimmers absorb the hook immediately and verify proof if interested."
     },
     {
       "id": "EC055",
@@ -899,7 +899,7 @@
         "Process stories showing materials beside honest maker timelines"
       ],
       "a": 3,
-      "e": "Craft marketplace buyers pay for origin, handmade nuance, and honest sizing/lead times—clear maker context validates pricing and deepens buyer trust."
+      "e": "Craft marketplace buyers pay for origin, handmade nuance, and honest sizing/lead times. Clear maker context validates pricing and deepens buyer trust."
     },
     {
       "id": "EC061",
@@ -914,7 +914,7 @@
         "Average reviewer first-name length across regional cohorts"
       ],
       "a": 0,
-      "e": "Real buyer phrasing ('fit under Ryanair seats easily!') mirrors how the next prospect thinks—turning authentic proof into sharper headlines and FAQ copy."
+      "e": "Real buyer phrasing ('fit under Ryanair seats easily!') mirrors how the next prospect thinks, turning authentic proof into sharper headlines and FAQ copy."
     },
     {
       "id": "EC062",
@@ -929,7 +929,7 @@
         "Which rival product names should be blocked from site search"
       ],
       "a": 1,
-      "e": "Balanced 3-star reviews expose specific expectation gaps—clarifying heat or sizing notes on the PDP prevents mismatched buyers from leaving 1-star returns later."
+      "e": "Balanced 3-star reviews expose specific expectation gaps; clarifying heat or sizing notes on the PDP prevents mismatched buyers from leaving 1-star returns later."
     },
     {
       "id": "EC063",
@@ -944,7 +944,7 @@
         "Blend two separate reviewers' sentences into one composite quote"
       ],
       "a": 1,
-      "e": "Never fabricate or splice quotes—preserving intent with light transparent cleanup (or getting quick permission) keeps social proof honest and legally defensible."
+      "e": "Never fabricate or splice quotes. Preserving intent with light transparent cleanup (or getting quick permission) keeps social proof honest and legally defensible."
     },
     {
       "id": "EC064",
@@ -959,7 +959,7 @@
         "Automated shipping tracking notices sent after package delivery"
       ],
       "a": 2,
-      "e": "Support chats and competitor complaints reveal the exact raw fears and frustrations buyers feel *before* picking a brand—ideal inputs for headlines and objection blocks."
+      "e": "Support chats and competitor complaints reveal the exact raw fears and frustrations buyers feel *before* picking a brand, making them ideal inputs for headlines and objection blocks."
     },
     {
       "id": "EC065",
@@ -998,9 +998,9 @@
       "topic": "Review Mining & Voice of Customer",
       "q": "When pulling customer quotes onto a landing page hero, which attribution tag strengthens trust most?",
       "o": [
-        "'— Awesome Reviewer' stamped beside unlinked stock headshots",
-        "'— Happy Customer, Verified Purchase' with zero buyer detail",
-        "'— John D.' pulled anonymously with no product or date label",
+        "'Awesome Reviewer' stamped beside unlinked stock headshots",
+        "'Happy Customer, Verified Purchase' with zero buyer detail",
+        "'John D.' pulled anonymously with no product or date label",
         "'A.S. · Size M Trail Runner' giving real buyer context"
       ],
       "a": 3,
@@ -1094,7 +1094,7 @@
         "Exact gap math like 'Add $14 for free shipping' with add-ons"
       ],
       "a": 3,
-      "e": "Showing the exact dollar gap—paired with 1 or 2 relevant low-cost add-ons—makes hitting free shipping feel effortless instead of confusing."
+      "e": "Showing the exact dollar gap, paired with 1 or 2 relevant low-cost add-ons, makes hitting free shipping feel effortless instead of confusing."
     },
     {
       "id": "EC074",
@@ -1109,7 +1109,7 @@
         "Longer button labels lift average order values across devices"
       ],
       "a": 0,
-      "e": "Telling shoppers clearly what the next click triggers—especially confirming exact charge before payment—removes hesitation and accidental abandonments."
+      "e": "Telling shoppers clearly what the next click triggers (especially confirming the exact charge before payment) removes hesitation and accidental abandonments."
     },
     {
       "id": "EC075",
@@ -1124,7 +1124,7 @@
         "Open promo inputs expose private customer addresses in logs"
       ],
       "a": 0,
-      "e": "Prominent empty coupon boxes spark FOMO—buyers leave to Google 'brand coupon code' and never finish. Tucking it behind a subtle 'Have a code?' link keeps focus on checkout."
+      "e": "Prominent empty coupon boxes spark FOMO, so buyers leave to Google 'brand coupon code' and never finish. Tucking it behind a subtle 'Have a code?' link keeps focus on checkout."
     },
     {
       "id": "EC076",
@@ -1154,7 +1154,7 @@
         "Advertise the 15% savings alone omitting total renewal price"
       ],
       "a": 1,
-      "e": "Transparent cadence, pricing, and easy skip terms win repeat subscribers who stay months—dark-pattern defaults earn refunds and bank disputes."
+      "e": "Transparent cadence, pricing, and easy skip terms win repeat subscribers who stay months, while dark-pattern defaults earn refunds and bank disputes."
     },
     {
       "id": "EC078",
@@ -1214,7 +1214,7 @@
         "A long monthly newsletter packed with ten unrelated blog links"
       ],
       "a": 0,
-      "e": "Many early abandons happen from distractions or a quick question—not price. Leading with a calm reminder preserves margin before you ever consider discounting later."
+      "e": "Many early abandons happen from distractions or a quick question, not price. Leading with a calm reminder preserves margin before you ever consider discounting later."
     },
     {
       "id": "EC082",
@@ -1299,9 +1299,9 @@
       "q": "Which shipping-delay email subject line preserves goodwill best during peak holiday backlog?",
       "o": [
         "'Shipping status alert: carrier issues notice'",
-        "'Oops! Holidays are crazy — hang tight!'",
+        "'Oops! Holidays are crazy, hang tight!'",
         "'Check out our winter sale while you wait!'",
-        "'Update on order #4821 — new ship date inside'"
+        "'Update on order #4821: new ship date inside'"
       ],
       "a": 3,
       "e": "Specific, accountable subjects quoting the order number calm worried buyers instantly. Pitching a sale mid-delay reads as tone-deaf and sparks cancellation requests."
@@ -1319,7 +1319,7 @@
         "Email laws impose instant fines for any order confirmation echo"
       ],
       "a": 0,
-      "e": "Proper flow exit triggers save brands from awkwardly urging paid customers to 'finish checking out'—or worse, handing them a discount code right after they paid full price."
+      "e": "Proper flow exit triggers save brands from awkwardly urging paid customers to 'finish checking out', or worse, handing them a discount code right after they paid full price."
     },
     {
       "id": "EC089",
@@ -1364,7 +1364,7 @@
         "Swap colors from red to navy so urgency looks more premium"
       ],
       "a": 2,
-      "e": "Evergreen resetting timers are deceptive dark patterns regulated in the UK/EU/US—and shoppers catch them instantly on reload, poisoning repeat brand trust."
+      "e": "Evergreen resetting timers are deceptive dark patterns regulated in the UK/EU/US, and shoppers catch them instantly on reload, poisoning repeat brand trust."
     },
     {
       "id": "EC092",
@@ -1390,8 +1390,8 @@
       "o": [
         "'Final chance deals live today!' running unchanged for 30 days",
         "'UP TO 70% OFF EVERYTHING!' (when one sock SKU hits 70% off)",
-        "'Biggest secret flash event ever — ends soon, act right now!'",
-        "'20% off outerwear through Dec 1 — exclusions noted at checkout'"
+        "'Biggest secret flash event ever: ends soon, act right now!'",
+        "'20% off outerwear through Dec 1; exclusions noted at checkout'"
       ],
       "a": 3,
       "e": "Clear percent, scope, and expiry date let shoppers budget honestly. Bait-and-switch 'Up to 70% off' hooks erode credibility fast when hero items sit at full price."
@@ -1439,7 +1439,7 @@
         "Fake 'Extending by 1 hour!' text recycled from early December"
       ],
       "a": 1,
-      "e": "Keeping the live URL updated with an honest '2026 sale closed — join the list for early access' preserves SEO equity and captures high-intent leads year-round."
+      "e": "Keeping the live URL updated with an honest '2026 sale closed; join the list for early access' preserves SEO equity and captures high-intent leads year-round."
     },
     {
       "id": "EC097",
@@ -1469,14 +1469,14 @@
         "Label high-margin SKUs as Editor Favorites without test proof"
       ],
       "a": 2,
-      "e": "Clear curation notes build confidence—buyers don't mind brand-curated gift picks when labeled honestly, whereas disguised ads destroy credibility fast."
+      "e": "Clear curation notes build confidence. Buyers don't mind brand-curated gift picks when labeled honestly, whereas disguised ads destroy credibility fast."
     },
     {
       "id": "EC099",
       "sub": "ecommerce-copy",
       "set": 5,
       "topic": "Seasonal, Promo & Scarcity Integrity",
-      "q": "Why does running 'Last chance — 25% off!' every weekend train customers badly?",
+      "q": "Why does running 'Last chance: 25% off!' every weekend train customers badly?",
       "o": [
         "Frequent promos erase Google Shopping review star histories",
         "Repeat weekends violate email provider daily sending caps fast",
@@ -1484,7 +1484,7 @@
         "Weekend codes block abandoned-cart triggers in email flows"
       ],
       "a": 2,
-      "e": "Constant fake urgency destroys brand equity and trains loyal buyers to wait for the next inevitable code—hurting full-price conversion and profitability."
+      "e": "Constant fake urgency destroys brand equity and trains loyal buyers to wait for the next inevitable code, hurting full-price conversion and profitability."
     },
     {
       "id": "EC100",
@@ -1499,7 +1499,7 @@
         "Verify checkout math aligns with stated promo terms cleanly"
       ],
       "a": 3,
-      "e": "Mismatched promo math—a banner saying 25% off while checkout deducts 15%, or missing timezone cutoffs—drives instant support floods and refund demands."
+      "e": "Mismatched promo math (a banner saying 25% off while checkout deducts 15%, or missing timezone cutoffs) drives instant support floods and refund demands."
     }
   ]
 }

@@ -89,7 +89,7 @@
         "Search snippets rarely pull from the opening paragraph when an H2 sits nearby"
       ],
       "a": 2,
-      "e": "Drafting naturally starts with throat-clearing, so the sharpest opening line frequently lands at the start of paragraph two. It isn't usually a title-duplication problem — it's that the argument hasn't started yet."
+      "e": "Drafting naturally starts with throat-clearing, so the sharpest opening line frequently lands at the start of paragraph two. It isn't usually a title-duplication problem; it's that the argument hasn't started yet."
     },
     {
       "id": "CWK007",
@@ -119,7 +119,7 @@
         "Honest headlines make a specific promise the piece delivers; clickbait exaggerates or withholds"
       ],
       "a": 3,
-      "e": "Curiosity itself isn't clickbait — breaking the implied promise is. Avoiding curiosity or strong verbs altogether just produces flat headlines nobody clicks."
+      "e": "Curiosity itself isn't clickbait; breaking the implied promise is. Avoiding curiosity or strong verbs altogether just produces flat headlines nobody clicks."
     },
     {
       "id": "CWK009",
@@ -134,7 +134,7 @@
         "It narrows the topic enough to appeal evenly across executive and junior readers"
       ],
       "a": 1,
-      "e": "A recognizable operational tension makes the right reader nod immediately and trust your depth. It doesn't remove the need for a thesis or evidence — it earns the attention to deliver them."
+      "e": "A recognizable operational tension makes the right reader nod immediately and trust your depth. It doesn't remove the need for a thesis or evidence; it earns the attention to deliver them."
     },
     {
       "id": "CWK010",
@@ -171,7 +171,7 @@
       "sub": "writing",
       "set": 1,
       "topic": "Clarity, Conciseness & Plain English",
-      "q": "When revising web prose, why is active voice usually preferred — and when is passive voice the better edit?",
+      "q": "When revising web prose, why is active voice usually preferred, and when is passive voice the better edit?",
       "o": [
         "Active voice trims prepositional phrases; passive fits mainly inside quoted material",
         "Active voice fixes weak helping verbs; passive is best reserved for past-tense events",
@@ -179,7 +179,7 @@
         "Active voice clarifies who acts directly; passive fits when the recipient matters most"
       ],
       "a": 3,
-      "e": "Active voice makes agency unmistakable and cuts clutter, while deliberate passive voice spotlights the affected object ('The API key was rotated'). Passive voice isn't tied to tense or legal prose — it's an emphasis choice."
+      "e": "Active voice makes agency unmistakable and cuts clutter, while deliberate passive voice spotlights the affected object ('The API key was rotated'). Passive voice isn't tied to tense or legal prose; it's an emphasis choice."
     },
     {
       "id": "CWK013",
@@ -209,7 +209,7 @@
         "They sound overly conversational compared with neutral, institutional product copy"
       ],
       "a": 1,
-      "e": "Readers discount empty phrases any competitor could paste onto their homepage; concrete mechanics build real authority. The problem isn't syllable count or keyword overlap — it's zero informational specificity."
+      "e": "Readers discount empty phrases any competitor could paste onto their homepage; concrete mechanics build real authority. The problem isn't syllable count or keyword overlap: it's zero informational specificity."
     },
     {
       "id": "CWK015",
@@ -224,7 +224,7 @@
         "Putting longer sentences before shorter ones keeps paragraphs tidy and easy to scan"
       ],
       "a": 0,
-      "e": "Varied cadence gives the reader momentum: short lines punch home key points, while medium lines unpack cause and effect. Uniform sentence length — even short — quickly feels choppy and robotic."
+      "e": "Varied cadence gives the reader momentum: short lines punch home key points, while medium lines unpack cause and effect. Uniform sentence length (even short) quickly feels choppy and robotic."
     },
     {
       "id": "CWK016",
@@ -239,7 +239,7 @@
         "Breaking complex technical concepts into short bullet fragments with minimal prose"
       ],
       "a": 2,
-      "e": "Plain English simplifies phrasing, not substance — experts appreciate crisp syntax that preserves exact terminology like 'idempotency' or 'canonical'. Swapping out accurate terms for analogies slows experts down and erodes trust."
+      "e": "Plain English simplifies phrasing, not substance: experts appreciate crisp syntax that preserves exact terminology like 'idempotency' or 'canonical'. Swapping out accurate terms for analogies slows experts down and erodes trust."
     },
     {
       "id": "CWK017",
@@ -269,7 +269,7 @@
         "Explaining elementary definitions too slowly and frustrating senior decision-makers"
       ],
       "a": 1,
-      "e": "Once a concept feels obvious to the writer, invisible mental leaps slip onto the page and lose smart readers from adjacent roles. Explaining basics too slowly is the opposite mistake — poor audience calibration, not missing bridges."
+      "e": "Once a concept feels obvious to the writer, invisible mental leaps slip onto the page and lose smart readers from adjacent roles. Explaining basics too slowly is the opposite mistake: poor audience calibration, not missing bridges."
     },
     {
       "id": "CWK019",
@@ -299,7 +299,7 @@
         "It removes vague adjectives and matches rules most editorial style guides enforce"
       ],
       "a": 2,
-      "e": "Concrete numbers make a claim tangible, memorable, and auditable — whereas superlatives like 'dramatically' read like filler. Style guides don't ban adjectives categorically; they push writers to back claims with evidence."
+      "e": "Concrete numbers make a claim tangible, memorable, and auditable, whereas superlatives like 'dramatically' read like filler. Style guides don't ban adjectives categorically; they push writers to back claims with evidence."
     },
     {
       "id": "CWK021",
@@ -344,7 +344,7 @@
         "Longer paragraphs force awkward line wrapping that stretches total scroll depth"
       ],
       "a": 0,
-      "e": "Whitespace and single-idea paragraphs reduce visual fatigue — especially on narrow mobile viewports. It's a reader-psychology decision, not a technical constraint on anchor links or keyword isolation."
+      "e": "Whitespace and single-idea paragraphs reduce visual fatigue, especially on narrow mobile viewports. It's a reader-psychology decision, not a technical constraint on anchor links or keyword isolation."
     },
     {
       "id": "CWK024",
@@ -359,7 +359,7 @@
         "Pairing each bullet item with a short rationale clause so list depth stays even"
       ],
       "a": 2,
-      "e": "Consistent syntax — all imperative verbs or all noun phrases — lets the eye glide through items without re-parsing grammar. Matching word counts visually can look neat yet still read awkwardly if forms clash."
+      "e": "Consistent syntax (all imperative verbs or all noun phrases) lets the eye glide through items without re-parsing grammar. Matching word counts visually can look neat yet still read awkwardly if forms clash."
     },
     {
       "id": "CWK025",
@@ -504,7 +504,7 @@
       "q": "How should an editor handle a compelling stat from a small, biased, or vendor-sponsored survey?",
       "o": [
         "Cite the headline stat plainly, naming the brand, even with a tiny sample",
-        "Name the sponsor, sample size, and year honestly — or swap for independent data",
+        "Name the sponsor, sample size, and year honestly, or swap for independent data",
         "Drop the sponsor's name entirely, letting readers weigh the stat on merit",
         "Soften the figure with 'roughly' to keep the claim sounding fair and balanced"
       ],
@@ -524,7 +524,7 @@
         "Synthesizing ideas across sources in your own structure, examples, and original voice"
       ],
       "a": 3,
-      "e": "Original synthesis combines multiple perspectives with your own structure and real examples. Mirroring one competitor's outline sentence-for-sentence — even with fresh synonyms — is derivative rewriting, not original research."
+      "e": "Original synthesis combines multiple perspectives with your own structure and real examples. Mirroring one competitor's outline sentence-for-sentence (even with fresh synonyms) is derivative rewriting, not original research."
     },
     {
       "id": "CWK036",
@@ -554,7 +554,7 @@
         "Matching publication years keeps reference lists formatted cleanly end to end"
       ],
       "a": 2,
-      "e": "Product rules and pricing tiers evolve quarterly, turning a 2022 screenshot or quota into bad advice today. Date checks are about factual accuracy — a timeless primary study can still outrank a weak new blog post."
+      "e": "Product rules and pricing tiers evolve quarterly, turning a 2022 screenshot or quota into bad advice today. Date checks are about factual accuracy; a timeless primary study can still outrank a weak new blog post."
     },
     {
       "id": "CWK038",
@@ -578,7 +578,7 @@
       "topic": "Research, Fact-Checking & Sources",
       "q": "How do you get standout material from a busy Subject Matter Expert (SME) in 15 minutes?",
       "o": [
-        "Send 4-5 sharp questions ahead — skipping basics — on examples, mistakes, and tradeoffs",
+        "Send 4-5 sharp questions ahead (skipping basics) on examples, mistakes, and tradeoffs",
         "Run through a 15-item checklist covering standard definitions, history, and core terms",
         "Keep prompts broad like 'What matters most right now?' to leave room for surprises",
         "Send a finished draft beforehand and ask the SME to dictate edits line by line"
@@ -614,7 +614,7 @@
         "B2B targets longer dwell times, higher depth, and slower multi-session reads"
       ],
       "a": 2,
-      "e": "B2B content still reads warmly and clearly, but it must satisfy multiple stakeholders justifying budget and operational risk. Tone formality isn't the divide — the buying committee and stakes are."
+      "e": "B2B content still reads warmly and clearly, but it must satisfy multiple stakeholders justifying budget and operational risk. Tone formality isn't the divide; the buying committee and stakes are."
     },
     {
       "id": "CWK042",
@@ -674,7 +674,7 @@
         "Features persuade technical leads, while benefits persuade finance stakeholders"
       ],
       "a": 2,
-      "e": "'Automated webhook sync' is the feature; 'eliminating two hours of manual CSV imports every Monday' is the benefit. Engineers care about outcomes too — mapping features to impact serves the whole committee."
+      "e": "'Automated webhook sync' is the feature; 'eliminating two hours of manual CSV imports every Monday' is the benefit. Engineers care about outcomes too: mapping features to impact serves the whole committee."
     },
     {
       "id": "CWK046",
@@ -734,7 +734,7 @@
         "Superlatives add long syllables that inflate readability scores inside hero copy"
       ],
       "a": 2,
-      "e": "Empty bragging raises buyer skepticism — swap claims like 'unparalleled uptime' for verifiable numbers like '99.98% uptime over 12 months'. It's a credibility issue, not a third-person style rule."
+      "e": "Empty bragging raises buyer skepticism. Swap claims like 'unparalleled uptime' for verifiable numbers like '99.98% uptime over 12 months'. It's a credibility issue, not a third-person style rule."
     },
     {
       "id": "CWK050",
@@ -764,7 +764,7 @@
         "Copywriting uses casual spoken tone; content writing uses formal editorial tone"
       ],
       "a": 1,
-      "e": "Conversion copy (ads, landing pages, CTAs) is built to spark an immediate decision, while content writing earns authority and organic traffic through education. Both rely on crisp human voice — the real split is immediate action versus sustained education."
+      "e": "Conversion copy (ads, landing pages, CTAs) is built to spark an immediate decision, while content writing earns authority and organic traffic through education. Both rely on crisp human voice; the real split is immediate action versus sustained education."
     },
     {
       "id": "CWK052",
@@ -809,7 +809,7 @@
         "A preview label naming the optional upsell shown on the confirmation screen"
       ],
       "a": 2,
-      "e": "Targeted microcopy resolves the exact worry in the visitor's head — cost, effort, or spam — right when they decide to act. Repeating the hero tagline wastes the highest-intent real estate on the form."
+      "e": "Targeted microcopy resolves the exact worry in the visitor's head (cost, effort, or spam) right when they decide to act. Repeating the hero tagline wastes the highest-intent real estate on the form."
     },
     {
       "id": "CWK055",
@@ -884,7 +884,7 @@
         "Authentic urgency skips dates entirely; fake scarcity posts launch windows"
       ],
       "a": 0,
-      "e": "Real constraints ('Q1 onboarding closes Friday, 2 slots left') help buyers plan honestly, while resetting timers signal manipulation. Note that waitlists aren't fake — fabricating capacity or resetting timers is."
+      "e": "Real constraints ('Q1 onboarding closes Friday, 2 slots left') help buyers plan honestly, while resetting timers signal manipulation. Note that waitlists aren't fake; fabricating capacity or resetting timers is."
     },
     {
       "id": "CWK060",
@@ -899,7 +899,7 @@
         "Earn the open honestly by signaling relevance that matches the email body"
       ],
       "a": 3,
-      "e": "Subject lines sell the open, not the entire email — paired cleanly with preview text that pays off inside. Full-summary subjects remove any reason to read, while unrelated teasers spike unsubscribes."
+      "e": "Subject lines sell the open, not the entire email, paired cleanly with preview text that pays off inside. Full-summary subjects remove any reason to read, while unrelated teasers spike unsubscribes."
     },
     {
       "id": "CWK061",
@@ -959,7 +959,7 @@
         "Showing the baseline, final outcome, and timeframe for the project"
       ],
       "a": 3,
-      "e": "Going from 1 demo to 5 is '+400%' — baselines, timeframes, and scope prove a jump is substantive. Unanchored percentages look inflated to experienced buyers even when mathematically accurate."
+      "e": "Going from 1 demo to 5 is '+400%': baselines, timeframes, and scope prove a jump is substantive. Unanchored percentages look inflated to experienced buyers even when mathematically accurate."
     },
     {
       "id": "CWK065",
@@ -1016,7 +1016,7 @@
         "Opening the page with a KPI summary strip ahead of client background info",
         "Centering the entire narrative on one engagement instead of a cohort study",
         "Linking to the client's live project URL when written NDA clearance allows",
-        "Skipping the 'how' — jumping from client goal to big lift with zero tactics"
+        "Skipping the 'how': jumping from client goal to big lift with zero tactics"
       ],
       "a": 3,
       "e": "Without explaining the actual technical, content, or workflow levers pulled, prospects assume luck rather than repeatable skill. Leading with KPIs or linking live work actually strengthens proof."
@@ -1034,7 +1034,7 @@
         "It mirrors PR announcement norms and streamlines executive layout review"
       ],
       "a": 2,
-      "e": "Direct side-by-side contrast makes transformation impossible to miss while readers skim. It complements — rather than replaces — the narrative showing how the shift happened."
+      "e": "Direct side-by-side contrast makes transformation impossible to miss while readers skim. It complements, rather than replaces, the narrative showing how the shift happened."
     },
     {
       "id": "CWK070",
@@ -1049,7 +1049,7 @@
         "Repurposing lets lean teams pause gathering new client proof each quarter"
       ],
       "a": 1,
-      "e": "Verified customer proof takes serious effort to earn, so tailoring one core story to each channel compounds ROI. The goal is native adaptation per channel — never pasting identical duplicate pages everywhere."
+      "e": "Verified customer proof takes serious effort to earn, so tailoring one core story to each channel compounds ROI. The goal is native adaptation per channel, never pasting identical duplicate pages everywhere."
     },
     {
       "id": "CWK071",
@@ -1064,7 +1064,7 @@
         "Voice changes per buyer stage; tone stays fixed across channel formats"
       ],
       "a": 0,
-      "e": "Think of voice as who you are and tone as how you speak in a given situation — upbeat on a launch post, sober during an incident update. Swapping the two reverses fixed versus flexible."
+      "e": "Think of voice as who you are and tone as how you speak in a given situation: upbeat on a launch post, sober during an incident update. Swapping the two reverses fixed versus flexible."
     },
     {
       "id": "CWK072",
@@ -1094,7 +1094,7 @@
         "Shift lifestyle copy toward formal phrasing so claims carry stronger weight"
       ],
       "a": 2,
-      "e": "Agency writers calibrate register to stakes, buyer expectations, and regulatory risk — precision protects legal clients, while warmth engages consumer and SaaS readers. One house voice across every client mismatches context."
+      "e": "Agency writers calibrate register to stakes, buyer expectations, and regulatory risk: precision protects legal clients, while warmth engages consumer and SaaS readers. One house voice across every client mismatches context."
     },
     {
       "id": "CWK074",
@@ -1104,7 +1104,7 @@
       "q": "Which traits define the 'Peer Collaborator' voice favored by top modern B2B editorial blogs?",
       "o": [
         "Formal institutional prose, skipping contractions to reinforce authority",
-        "Direct and respectful expertise — never lecturing down or groveling",
+        "Direct and respectful expertise, never lecturing down or groveling",
         "Breezy conversational chat built around pop-culture hooks and punchlines",
         "High-energy promotional prose, keeping upbeat framing on bold claims"
       ],
@@ -1139,7 +1139,7 @@
         "Spelling switched cleanly to UK forms while leaving US tax rules inside body text"
       ],
       "a": 1,
-      "e": "Full localization keeps readers grounded in their own market — wrong tax rules, date orders (`04/07`), or currencies instantly break trust. Switching only spelling leaves jarring factual mismatches inside the examples."
+      "e": "Full localization keeps readers grounded in their own market; wrong tax rules, date orders (`04/07`), or currencies instantly break trust. Switching only spelling leaves jarring factual mismatches inside the examples."
     },
     {
       "id": "CWK077",
@@ -1169,7 +1169,7 @@
         "Strip warmth across formal verticals so humor stays clear for ESL teams"
       ],
       "a": 0,
-      "e": "Restrained wit makes sharp commentary feel human, while forced puns or sarcasm backfire on high-stakes topics like compliance or outages. You don't need sterile prose — you just need calibrated judgment."
+      "e": "Restrained wit makes sharp commentary feel human, while forced puns or sarcasm backfire on high-stakes topics like compliance or outages. You don't need sterile prose; you just need calibrated judgment."
     },
     {
       "id": "CWK079",
@@ -1199,7 +1199,7 @@
         "Leave final takeaways implicit so sophisticated readers draw their own insights"
       ],
       "a": 2,
-      "e": "Instead of telling readers a workflow is 'seamless' or 'intuitive', show the two-step setup or concrete time saved. Non-fiction still states clear conclusions — it just earns them with tangible proof."
+      "e": "Instead of telling readers a workflow is 'seamless' or 'intuitive', show the two-step setup or concrete time saved. Non-fiction still states clear conclusions; it just earns them with tangible proof."
     },
     {
       "id": "CWK081",
@@ -1229,7 +1229,7 @@
         "Stock phrases like 'delve', 'not just X, it's Y', and rigid 3-item symmetry"
       ],
       "a": 3,
-      "e": "Formulaic AI tics — hollow buzz-verbs, relentless `'not X, it's Y'` contrasts, and mechanical triples — flatten genuine perspective. Good human mechanics like active voice and tight paragraphs never trigger that 'bot' feel."
+      "e": "Formulaic AI tics (hollow buzz-verbs, relentless `'not X, it's Y'` contrasts, and mechanical triples) flatten genuine perspective. Good human mechanics like active voice and tight paragraphs never trigger that 'bot' feel."
     },
     {
       "id": "CWK083",
@@ -1319,7 +1319,7 @@
         "Title the second pass 'Key Recap' so scanning readers appreciate the echo"
       ],
       "a": 2,
-      "e": "State each insight cleanly once where it lands hardest — dressing up the same claim with new synonyms wastes the reader's time and dilutes structure."
+      "e": "State each insight cleanly once where it lands hardest. Dressing up the same claim with new synonyms wastes the reader's time and dilutes structure."
     },
     {
       "id": "CWK089",
@@ -1394,7 +1394,7 @@
         "'The page loads fast, it still ranks, poorly.'"
       ],
       "a": 2,
-      "e": "A semicolon cleanly joins two closely related independent clauses (as do a period or comma + `'but'`). Adding `'therefore'` after a comma still leaves a comma splice — conjunctive adverbs require a semicolon or period."
+      "e": "A semicolon cleanly joins two closely related independent clauses (as do a period or comma + `'but'`). Adding `'therefore'` after a comma still leaves a comma splice; conjunctive adverbs require a semicolon or period."
     },
     {
       "id": "CWK094",
@@ -1424,7 +1424,7 @@
         "'After fixing the redirect chain, we saw mobile organic clicks climb fast.'"
       ],
       "a": 3,
-      "e": "An introductory participial or infinitive phrase must modify the subject right after the comma — here, `'we'` fixed the chain. Passive or shifted subjects imply that canonicals audited logs or clicks fixed redirects."
+      "e": "An introductory participial or infinitive phrase must modify the subject right after the comma. Here, `'we'` fixed the chain. Passive or shifted subjects imply that canonicals audited logs or clicks fixed redirects."
     },
     {
       "id": "CWK096",
@@ -1544,7 +1544,7 @@
         "Intent Coverage Plan: the keyword cluster list defining which H2 subtopics each post answers"
       ],
       "a": 0,
-      "e": "The ICP anchors every judgment call—what objections to address, which scenarios feel real, and how deep to go. Knowing the conversion path matters too, yet without a defined ICP even strong funnel pages speak to the wrong buyer."
+      "e": "The ICP anchors every judgment call: what objections to address, which scenarios feel real, and how deep to go. Knowing the conversion path matters too, yet without a defined ICP even strong funnel pages speak to the wrong buyer."
     },
     {
       "id": "BW004",
@@ -1604,7 +1604,7 @@
         "A distinct stance, framework, or insight missing from top-10 SERP guides"
       ],
       "a": 3,
-      "e": "Differentiation means giving readers new signal—a clear stance, framework, or evidence they cannot get elsewhere on page one. Combining every rival H2 into a bloated guide just adds word count without information gain."
+      "e": "Differentiation means giving readers new signal: a clear stance, framework, or evidence they cannot get elsewhere on page one. Combining every rival H2 into a bloated guide just adds word count without information gain."
     },
     {
       "id": "BW008",
@@ -1643,10 +1643,10 @@
       "topic": "Briefs & ICP Alignment",
       "q": "A brief lists a target range of '1,800-2,200 words'. How should a senior writer treat that number?",
       "o": [
-        "As a hard floor—add extra context so drafts never land below 1,800 words",
-        "As a depth guide—stop once core reader questions are answered sharply",
-        "As a strict ceiling—trim real examples once a draft crosses 2,200 words",
-        "As a rivalry benchmark—exceed 2,200 words to outlast shorter SERP posts"
+        "As a hard floor: add extra context so drafts never land below 1,800 words",
+        "As a depth guide: stop once core reader questions are answered sharply",
+        "As a strict ceiling: trim real examples once a draft crosses 2,200 words",
+        "As a rivalry benchmark: exceed 2,200 words to outlast shorter SERP posts"
       ],
       "a": 1,
       "e": "Word count estimates expected topical depth, not a quota. Padding below-range drafts with filler weakens signal, and cutting a vital example solely to stay under 2,200 words hurts usefulness."
@@ -1664,7 +1664,7 @@
         "Surfacing real trade-offs, edge cases, and examples absent from competitors"
       ],
       "a": 3,
-      "e": "Internal SMEs deliver genuine information gain—real failure modes and operational nuance no competitor can paraphrase from page one. Raw transcript dumps bury those insights under rambling filler and still need editorial synthesis."
+      "e": "Internal SMEs deliver genuine information gain: real failure modes and operational nuance no competitor can paraphrase from page one. Raw transcript dumps bury those insights under rambling filler and still need editorial synthesis."
     },
     {
       "id": "BW012",
@@ -1754,7 +1754,7 @@
         "Paraphrase the insight anonymously to keep editorial timelines on schedule"
       ],
       "a": 2,
-      "e": "Lightly cleaning stumbles while preserving intent—and confirming technical accuracy—makes the SME sound sharp and protects credibility. Rewriting someone's remark in corporate voice inside quotation marks misattributes words they never said."
+      "e": "Lightly cleaning stumbles while preserving intent (and confirming technical accuracy) makes the SME sound sharp and protects credibility. Rewriting someone's remark in corporate voice inside quotation marks misattributes words they never said."
     },
     {
       "id": "BW018",
@@ -2069,7 +2069,7 @@
         "Listing six to eight focused vendors rather than twenty-five options"
       ],
       "a": 0,
-      "e": "Buyers immediately discount self-promotional roundups where the publisher magically sweeps every row. Fair, transparent trade-offs—and a tight, well-evaluated shortlist—make your own recommendation believable."
+      "e": "Buyers immediately discount self-promotional roundups where the publisher magically sweeps every row. Fair, transparent trade-offs (and a tight, well-evaluated shortlist) make your own recommendation believable."
     },
     {
       "id": "BW039",
@@ -2324,7 +2324,7 @@
         "It keeps high-intent readers above the fold rather than scrolling to quotes"
       ],
       "a": 1,
-      "e": "Busy executives and sales reps need instant fit signals—sector, scale, and headline KPI—before investing time in the full story. It supplements the narrative rather than replacing rollout context."
+      "e": "Busy executives and sales reps need instant fit signals (sector, scale, and headline KPI) before investing time in the full story. It supplements the narrative rather than replacing rollout context."
     },
     {
       "id": "BW056",
@@ -2339,7 +2339,7 @@
         "Lean on upbeat quotes, brand praise, and warm notes from executive sponsors"
       ],
       "a": 0,
-      "e": "Observable workflow detail—cutting five spreadsheets down to one review—still persuades skeptical buyers without breaching confidentiality. Inventing rounded estimates or falling back on generic praise breaks trust immediately."
+      "e": "Observable workflow detail (cutting five spreadsheets down to one review) still persuades skeptical buyers without breaching confidentiality. Inventing rounded estimates or falling back on generic praise breaks trust immediately."
     },
     {
       "id": "BW057",
@@ -2354,7 +2354,7 @@
         "Internal sales teams cannot share PDFs unless legal watermarks the header"
       ],
       "a": 2,
-      "e": "Customer approval protects both legal compliance and the account relationship—especially if metrics touch sensitive earnings or headcount. Waiting for sign-off avoids painful takedown requests after launch."
+      "e": "Customer approval protects both legal compliance and the account relationship, especially if metrics touch sensitive earnings or headcount. Waiting for sign-off avoids painful takedown requests after launch."
     },
     {
       "id": "BW058",
@@ -2399,7 +2399,7 @@
         "Negative anecdotes deter mismatched enterprise leads from booking calls"
       ],
       "a": 0,
-      "e": "Acknowledging the same objections sitting in the reader's head—migration risk, team retraining—builds instant credibility when paired with how the rollout succeeded. Glossing over friction makes outcomes sound too polished to trust."
+      "e": "Acknowledging the same objections sitting in the reader's head (migration risk, team retraining) builds instant credibility when paired with how the rollout succeeded. Glossing over friction makes outcomes sound too polished to trust."
     },
     {
       "id": "BW061",
@@ -2594,7 +2594,7 @@
         "A prominent demo-booking module above the fold with comparison copy below"
       ],
       "a": 2,
-      "e": "Active evaluators want immediate orientation—who each tool fits best and how key criteria stack up—before reading deep breakdowns. Forcing buyers through category history or a premature demo wall increases exits."
+      "e": "Active evaluators want immediate orientation (who each tool fits best and how key criteria stack up) before reading deep breakdowns. Forcing buyers through category history or a premature demo wall increases exits."
     },
     {
       "id": "BW074",
@@ -2624,7 +2624,7 @@
         "Summarizing G2 star ratings alphabetically without switching context"
       ],
       "a": 2,
-      "e": "Real switching triggers—cost creep, missing APIs, steep onboarding—help buyers filter options immediately instead of slogging through twenty generic blurbs. Alphabetical star summaries miss why a team actually leaves."
+      "e": "Real switching triggers (cost creep, missing APIs, steep onboarding) help buyers filter options immediately instead of slogging through twenty generic blurbs. Alphabetical star summaries miss why a team actually leaves."
     },
     {
       "id": "BW076",
@@ -2654,7 +2654,7 @@
         "High-level brand awards, badges, and homepage positioning summaries"
       ],
       "a": 2,
-      "e": "Buyers evaluate how tools behave inside real workflows, scale pricing, and security reviews—not raw checkmark volume. Binary ticks hide critical gaps like API limits or costly add-on tiers."
+      "e": "Buyers evaluate how tools behave inside real workflows, scale pricing, and security reviews, not raw checkmark volume. Binary ticks hide critical gaps like API limits or costly add-on tiers."
     },
     {
       "id": "BW078",
@@ -2684,7 +2684,7 @@
         "A low-friction migration offer such as guided import or sandbox testing"
       ],
       "a": 3,
-      "e": "Addressing switching effort—data import, side-by-side testing, or migration help—targets the top objection of active evaluators. Sending comparison readers back to a newsletter signup loses purchase momentum."
+      "e": "Addressing switching effort (data import, side-by-side testing, or migration help) targets the top objection of active evaluators. Sending comparison readers back to a newsletter signup loses purchase momentum."
     },
     {
       "id": "BW080",
@@ -2954,7 +2954,7 @@
         "Running drafts through detectors rewrites tone and removes contractions"
       ],
       "a": 2,
-      "e": "Detectors regularly misclassify concise, structured human writing—especially non-native English—while letting generic human-typed fluff slip through. Evaluate substance, original proof, verification, and voice directly."
+      "e": "Detectors regularly misclassify concise, structured human writing (especially non-native English) while letting generic human-typed fluff slip through. Evaluate substance, original proof, verification, and voice directly."
     },
     {
       "id": "BW098",
@@ -2984,7 +2984,7 @@
         "Review objectively, clarify edge cases, and apply lessons to future drafts"
       ],
       "a": 3,
-      "e": "Treating feedback as calibration—asking when a cut shifts meaning and carrying patterns forward—accelerates growth and trims revision rounds. Blindly accepting or defensively fighting notes both slow editorial trust."
+      "e": "Treating feedback as calibration (asking when a cut shifts meaning and carrying patterns forward) accelerates growth and trims revision rounds. Blindly accepting or defensively fighting notes both slow editorial trust."
     },
     {
       "id": "BW100",

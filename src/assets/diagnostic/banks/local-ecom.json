@@ -134,7 +134,7 @@
         "Updating holiday hours early beside a post"
       ],
       "a": 2,
-      "e": "Simultaneous edits to core identity fields—especially combined with a non-compliant virtual office—frequently trigger automated suspensions. Routine photos, posts, and holiday hour updates rarely carry that risk."
+      "e": "Simultaneous edits to core identity fields (especially combined with a non-compliant virtual office) frequently trigger automated suspensions. Routine photos, posts, and holiday hour updates rarely carry that risk."
     },
     {
       "id": "LE010",
@@ -329,7 +329,7 @@
         "Local staff photos, area FAQs, job reviews"
       ],
       "a": 3,
-      "e": "Authentic local proof—team photos, parking/access notes, neighborhood case studies, and local reviews—adds unique entity value for users and crawlers. ZIP code blocks and generic copied blurbs still read as thin templates."
+      "e": "Authentic local proof (team photos, parking/access notes, neighborhood case studies, and local reviews) adds unique entity value for users and crawlers. ZIP code blocks and generic copied blurbs still read as thin templates."
     },
     {
       "id": "LE023",
@@ -824,7 +824,7 @@
         "They prevent deep SKU pages from inheriting parent category canonicals"
       ],
       "a": 1,
-      "e": "Contextual sibling links distribute internal equity across deep catalog nodes and reduce orphan risk. They complement—rather than replace—clean XML sitemaps and breadcrumb hierarchies."
+      "e": "Contextual sibling links distribute internal equity across deep catalog nodes and reduce orphan risk. They complement, rather than replace, clean XML sitemaps and breadcrumb hierarchies."
     },
     {
       "id": "LE056",
@@ -869,7 +869,7 @@
         "Merchant feeds, `Product` schema, stock, reviews"
       ],
       "a": 3,
-      "e": "Visual product grids combine Merchant Center product feeds with on-page `Product` schema, accurate pricing, stock status, shipping/returns, and review ratings—even without paid ad spend."
+      "e": "Visual product grids combine Merchant Center product feeds with on-page `Product` schema, accurate pricing, stock status, shipping/returns, and review ratings, even without paid ad spend."
     },
     {
       "id": "LE059",
@@ -899,7 +899,7 @@
         "Translated slugs break canonical links across subfolders"
       ],
       "a": 0,
-      "e": "Literal translations often miss local search vocabulary, measurement units, sizing charts, and regional currency cues—hurting both rankings and conversion rates. Properly localized multilingual sites are fully supported."
+      "e": "Literal translations often miss local search vocabulary, measurement units, sizing charts, and regional currency cues, hurting both rankings and conversion rates. Properly localized multilingual sites are fully supported."
     },
     {
       "id": "LE061",
@@ -1094,7 +1094,7 @@
         "It breaks review rules risking Manual Actions"
       ],
       "a": 3,
-      "e": "Product review markup must reflect genuine, visible reviews for that specific product—reusing sitewide ratings or inventing scores breaks spam policy and risks losing rich results across the site via a manual action."
+      "e": "Product review markup must reflect genuine, visible reviews for that specific product; reusing sitewide ratings or inventing scores breaks spam policy and risks losing rich results across the site via a manual action."
     },
     {
       "id": "LE074",
@@ -1364,7 +1364,7 @@
         "Console CTR, position, Core Web Vitals"
       ],
       "a": 0,
-      "e": "GBP action metrics—calls, directions, website clicks, bookings, and messages—connect Maps visibility directly to foot traffic and phone inquiries. Photo impressions alone can spike without generating leads."
+      "e": "GBP action metrics (calls, directions, website clicks, bookings, and messages) connect Maps visibility directly to foot traffic and phone inquiries. Photo impressions alone can spike without generating leads."
     },
     {
       "id": "LE092",
@@ -1379,7 +1379,7 @@
         "INP timings on supporting blog articles"
       ],
       "a": 1,
-      "e": "Local Pack rankings depend heavily on GBP-specific relevance, physical proximity, verification/filter state, and review strength—signals that strong organic web rankings alone do not guarantee."
+      "e": "Local Pack rankings depend heavily on GBP-specific relevance, physical proximity, verification/filter state, and review strength, signals that strong organic web rankings alone do not guarantee."
     },
     {
       "id": "LE093",

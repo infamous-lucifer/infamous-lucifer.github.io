@@ -209,7 +209,7 @@
         "GA4 suppresses organic session events on blogs, guides, and FAQs lacking tagged UTM links"
       ],
       "a": 2,
-      "e": "TOFU traffic enters early in the buying journey, so judge it by assisted conversions, email signups, links, and progression to MOFU/BOFU. Last-click demo attribution routinely under-credits—not over-credits—educational entry points."
+      "e": "TOFU traffic enters early in the buying journey, so judge it by assisted conversions, email signups, links, and progression to MOFU/BOFU. Last-click demo attribution routinely under-credits (not over-credits) educational entry points."
     },
     {
       "id": "CS015",
@@ -224,7 +224,7 @@
         "Conversion stays flat when the modal highlights a trial, short form, and clear guarantee"
       ],
       "a": 1,
-      "e": "Matching the CTA to buyer readiness earns far better conversion and engagement—offer checklists, templates, or MOFU guides on TOFU posts. Aggressive demo modals interrupt early readers before trust or urgency exists."
+      "e": "Matching the CTA to buyer readiness earns far better conversion and engagement: offer checklists, templates, or MOFU guides on TOFU posts. Aggressive demo modals interrupt early readers before trust or urgency exists."
     },
     {
       "id": "CS016",
@@ -479,7 +479,7 @@
         "Update date, Add FAQs, Split URL, or Redirect to homepage"
       ],
       "a": 2,
-      "e": "Every audited URL should land in a clear data-backed bucket—keep, refresh, merge with a 301, or prune. Redirecting weak URLs indiscriminately to the homepage or just tweaking dates avoids addressing the real diagnosis."
+      "e": "Every audited URL should land in a clear data-backed bucket: keep, refresh, merge with a 301, or prune. Redirecting weak URLs indiscriminately to the homepage or just tweaking dates avoids addressing the real diagnosis."
     },
     {
       "id": "CS033",
@@ -524,7 +524,7 @@
         "Expand it into a broad evergreen overview covering a separate high-volume query"
       ],
       "a": 1,
-      "e": "Pruning genuinely obsolete zero-equity pages removes index bloat cleanly—returning 410/404 or 301-ing only if a closely matching live replacement exists. Blocking in robots.txt while keeping it in the sitemap sends conflicting signals."
+      "e": "Pruning genuinely obsolete zero-equity pages removes index bloat cleanly, returning 410/404 or 301-ing only if a closely matching live replacement exists. Blocking in robots.txt while keeping it in the sitemap sends conflicting signals."
     },
     {
       "id": "CS036",
@@ -539,7 +539,7 @@
         "Redirect the URL straight to the homepage to lift root-domain authority metrics quickly"
       ],
       "a": 0,
-      "e": "Never discard earned editorial link equity with a 404 or 410—either revitalize the URL or 301 it to the closest topically matched page. Redirecting unrelated content to the homepage often gets treated as a soft 404."
+      "e": "Never discard earned editorial link equity with a 404 or 410; either revitalize the URL or 301 it to the closest topically matched page. Redirecting unrelated content to the homepage often gets treated as a soft 404."
     },
     {
       "id": "CS037",
@@ -554,7 +554,7 @@
         "Keep it live and preserve it after checking multi-channel and sales value"
       ],
       "a": 3,
-      "e": "Audits must evaluate full business utility, not organic clicks in isolation—pages driving sales enablement or newsletter conversions earn their place. Pruning solely on GSC clicks destroys profitable non-SEO assets."
+      "e": "Audits must evaluate full business utility, not organic clicks in isolation. Pages driving sales enablement or newsletter conversions earn their place. Pruning solely on GSC clicks destroys profitable non-SEO assets."
     },
     {
       "id": "CS038",
@@ -794,7 +794,7 @@
         "Delayed SME input or client approvals with no buffer SLAs or clear owner"
       ],
       "a": 3,
-      "e": "Most schedule slips happen in review queues, not drafting—setting explicit SME response SLAs and buffer windows keeps launches predictable. Switching PM tools rarely fixes missing accountability or late sign-offs."
+      "e": "Most schedule slips happen in review queues, not drafting; setting explicit SME response SLAs and buffer windows keeps launches predictable. Switching PM tools rarely fixes missing accountability or late sign-offs."
     },
     {
       "id": "CS054",
@@ -839,7 +839,7 @@
         "It verifies whether freelance writers deliver drafts ahead of calendar SLAs"
       ],
       "a": 0,
-      "e": "Stage-level cycle time exposes real bottlenecks—often waiting on SME or legal feedback—so ops managers fix the system rather than pushing writers faster. It measures internal throughput, not Google crawl speed."
+      "e": "Stage-level cycle time exposes real bottlenecks (often waiting on SME or legal feedback) so ops managers fix the system rather than pushing writers faster. It measures internal throughput, not Google crawl speed."
     },
     {
       "id": "CS057",
@@ -959,7 +959,7 @@
         "Low-cost contracts restrict licensing for email and social repurposing"
       ],
       "a": 1,
-      "e": "Total cost equals writer fee plus editor hours plus opportunity cost of weak rankings—commodity drafts routinely burn editor bandwidth and miss commercial goals. Higher-craft writers often cost less per ranking lead."
+      "e": "Total cost equals writer fee plus editor hours plus opportunity cost of weak rankings; commodity drafts routinely burn editor bandwidth and miss commercial goals. Higher-craft writers often cost less per ranking lead."
     },
     {
       "id": "CS065",
@@ -1229,7 +1229,7 @@
         "Early content campaigns require heavy paid promotion before organic impressions register steadily"
       ],
       "a": 0,
-      "e": "Content behaves like a compounding asset—production costs hit upfront while organic visibility and recurring conversions scale over months. Setting clear 3–6+ month expectations paired with leading indicators prevents premature cancellation."
+      "e": "Content behaves like a compounding asset: production costs hit upfront while organic visibility and recurring conversions scale over months. Setting clear 3–6+ month expectations paired with leading indicators prevents premature cancellation."
     },
     {
       "id": "CS083",
@@ -1274,7 +1274,7 @@
         "Estimated media value calculated by multiplying blog views by average category CPC rates"
       ],
       "a": 1,
-      "e": "Assisted conversions capture multi-touch reality—readers often discover a brand via an organic guide and return days later to buy. Measuring only first-visit or last-click conversions hides content's true influence."
+      "e": "Assisted conversions capture multi-touch reality: readers often discover a brand via an organic guide and return days later to buy. Measuring only first-visit or last-click conversions hides content's true influence."
     },
     {
       "id": "CS086",
@@ -1364,7 +1364,7 @@
         "Scaling first-draft YMYL medical, tax, and legal posts with light review"
       ],
       "a": 2,
-      "e": "AI excels at operational glue—synthesizing research, structuring briefs, flagging QA gaps, and drafting metadata—while humans guard truth, voice, and risk. Unreviewed YMYL publishing or invented quotes jeopardize trust and compliance."
+      "e": "AI excels at operational glue (synthesizing research, structuring briefs, flagging QA gaps, and drafting metadata), while humans guard truth, voice, and risk. Unreviewed YMYL publishing or invented quotes jeopardize trust and compliance."
     },
     {
       "id": "CS092",
@@ -1409,7 +1409,7 @@
         "Security teams revoke analytics, CMS, and tag access after uploads"
       ],
       "a": 0,
-      "e": "Sensitive inputs belong strictly in approved enterprise or zero-retention API tiers—or anonymized before prompting—to meet NDA and privacy obligations. The core risk is data leakage, not minor formatting glitches."
+      "e": "Sensitive inputs belong strictly in approved enterprise or zero-retention API tiers (or anonymized before prompting) to meet NDA and privacy obligations. The core risk is data leakage, not minor formatting glitches."
     },
     {
       "id": "CS095",

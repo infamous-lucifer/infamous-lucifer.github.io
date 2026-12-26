@@ -44,7 +44,7 @@
         "Ask them for final drafts, editing typos and spacing alone"
       ],
       "a": 1,
-      "e": "Diffing the executive's own redlines reveals exactly where they cut hedging words, sharpen verbs, or state blunt trade-offs—turning guesswork into a repeatable voice guide."
+      "e": "Diffing the executive's own redlines reveals exactly where they cut hedging words, sharpen verbs, or state blunt trade-offs, turning guesswork into a repeatable voice guide."
     },
     {
       "id": "GM004",
@@ -134,7 +134,7 @@
         "Daily before drafting each social post and email issue"
       ],
       "a": 0,
-      "e": "Executives' views, war stories, and customer conversations evolve quickly—fresh quarterly captures keep content anchored in current lived experience instead of recycled tales."
+      "e": "Executives' views, war stories, and customer conversations evolve quickly. Fresh quarterly captures keep content anchored in current lived experience instead of recycled tales."
     },
     {
       "id": "GM010",
@@ -149,7 +149,7 @@
         "Count whether at least four emojis break up the body text cleanly"
       ],
       "a": 1,
-      "e": "The peer-recognition ear test—reading aloud to hear cadence, humor, and word choice—catches stiff phrasing and off-character claims instantly."
+      "e": "The peer-recognition ear test (reading aloud to hear cadence, humor, and word choice) catches stiff phrasing and off-character claims instantly."
     },
     {
       "id": "GM011",
@@ -186,7 +186,7 @@
       "sub": "ghostwriting-media",
       "set": 2,
       "topic": "Interview-to-Essay Translation",
-      "q": "While transcribing an interview, the executive says 'we cut onboarding time roughly in half—maybe 45%, I forget.' How do you draft it?",
+      "q": "While transcribing an interview, the executive says 'we cut onboarding time roughly in half (maybe 45%, I forget).' How do you draft it?",
       "o": [
         "Drop the example entirely even though it anchored the whole piece",
         "Print '50% faster onboarding' boldly to sharpen hooks and reads",
@@ -299,7 +299,7 @@
         "One memorable takeaway or open trade-off without a sales pitch"
       ],
       "a": 3,
-      "e": "Thought leadership earns authority when the final line leaves readers thinking—not recoiling from an abrupt sales trap. Subtle next links belong in a quiet bio or footer note."
+      "e": "Thought leadership earns authority when the final line leaves readers thinking, not recoiling from an abrupt sales trap. Subtle next links belong in a quiet bio or footer note."
     },
     {
       "id": "GM021",
@@ -329,7 +329,7 @@
         "Removing paragraphs past eight words, forcing vertical scrolling"
       ],
       "a": 1,
-      "e": "Mobile-friendly pacing uses short paragraphs where they earn clarity—mixing 1-line punchy beats with 2–3-sentence explanations feels adult and credible rather than manipulative."
+      "e": "Mobile-friendly pacing uses short paragraphs where they earn clarity. Mixing 1-line punchy beats with 2–3-sentence explanations feels adult and credible rather than manipulative."
     },
     {
       "id": "GM023",
@@ -344,7 +344,7 @@
         "External profile cards load faster when threads stay under 3 tweets"
       ],
       "a": 1,
-      "e": "If tweet one holds the core thesis or payoff crisply—no vague 'Thread:' tease—it earns trust, bookmarks, and reads down the stack."
+      "e": "If tweet one holds the core thesis or payoff crisply (no vague 'Thread:' tease), it earns trust, bookmarks, and reads down the stack."
     },
     {
       "id": "GM024",
@@ -419,7 +419,7 @@
         "Asking readers to tag colleagues and share your product now"
       ],
       "a": 0,
-      "e": "Specific, low-ego prompts invite real stories from peers—turning the comment thread into added value instead of hollow 'Great post!' filler."
+      "e": "Specific, low-ego prompts invite real stories from peers, turning the comment thread into added value instead of hollow 'Great post!' filler."
     },
     {
       "id": "GM029",
@@ -458,7 +458,7 @@
       "topic": "Newsletter Voice & Reader Retention",
       "q": "Which newsletter subject line builds steady long-term opens without feeling clickbaity?",
       "o": [
-        "Generic recurring label ('Weekly Newsletter Issue #42 — May')",
+        "Generic recurring label ('Weekly Newsletter Issue #42, May')",
         "Vague ALL-CAPS urgency screaming open now before vanishing",
         "Specific curiosity with payoff like 'Why our $9 tier flopped'",
         "Bait-and-switch promise unrelated to the actual issue body copy"
@@ -599,7 +599,7 @@
         "It feels personal by loading cleanly across dark mode"
       ],
       "a": 3,
-      "e": "Clean letter-style layouts resemble a real note from a colleague—avoiding cropped dark-mode images, clipped messages, and promotional-tab bloat."
+      "e": "Clean letter-style layouts resemble a real note from a colleague, avoiding cropped dark-mode images, clipped messages, and promotional-tab bloat."
     },
     {
       "id": "GM041",
@@ -614,7 +614,7 @@
         "Recite a 45-second life story covering three earlier job roles"
       ],
       "a": 0,
-      "e": "The first seconds must confirm the title and thumbnail promise instantly—showing proof or payoff right away stops early drop-off. Logo stingers and greetings bleed viewers fast."
+      "e": "The first seconds must confirm the title and thumbnail promise instantly. Showing proof or payoff right away stops early drop-off. Logo stingers and greetings bleed viewers fast."
     },
     {
       "id": "GM042",
@@ -644,7 +644,7 @@
         "Repeating the call to subscribe at the start of every single chapter"
       ],
       "a": 1,
-      "e": "Teasing a genuine payoff ('Step 3 saved the most—and nearly broke production') keeps curiosity alive across transitions as long as you actually deliver the answer."
+      "e": "Teasing a genuine payoff ('Step 3 saved the most, and nearly broke production') keeps curiosity alive across transitions as long as you actually deliver the answer."
     },
     {
       "id": "GM044",
@@ -674,7 +674,7 @@
         "Adding accurate YouTube chapter timestamps inside descriptions"
       ],
       "a": 2,
-      "e": "Early cliffs signal momentum loss right after promising value—jumping directly into point one (and moving subscribe asks after real payoff) preserves viewers."
+      "e": "Early cliffs signal momentum loss right after promising value; jumping directly into point one (and moving subscribe asks after real payoff) preserves viewers."
     },
     {
       "id": "GM046",
@@ -689,7 +689,7 @@
         "Adding clean pattern interrupts every 60–90s, like demos or charts"
       ],
       "a": 3,
-      "e": "Visual shifts tied to the actual explanation—zooming a diagram, showing a real failure case, switching examples—reset attention naturally while elevating clarity."
+      "e": "Visual shifts tied to the actual explanation (zooming a diagram, showing a real failure case, switching examples) reset attention naturally while elevating clarity."
     },
     {
       "id": "GM047",
@@ -711,7 +711,7 @@
       "sub": "ghostwriting-media",
       "set": 4,
       "topic": "YouTube Retention Hooks & Scripts",
-      "q": "Which video outro earns higher session watch time than saying 'Well, that's all for today—thanks for watching!'?",
+      "q": "Which video outro earns higher session watch time than saying 'Well, that's all for today, thanks for watching!'?",
       "o": [
         "Bridge straight into one related problem with a matching video",
         "Play a 20-second silent fade-out listing social handle links",
@@ -749,7 +749,7 @@
         "Narrating interface steps lowers HD video encoding bitrates"
       ],
       "a": 1,
-      "e": "Eyes already track the cursor and zoom callout—narration adds way more value by explaining the decision logic, edge cases, and expected outcome."
+      "e": "Eyes already track the cursor and zoom callout, so narration adds way more value by explaining the decision logic, edge cases, and expected outcome."
     },
     {
       "id": "GM051",
@@ -764,7 +764,7 @@
         "Ask people to follow and bookmark before delivering any insight"
       ],
       "a": 2,
-      "e": "Vertical feeds swipe past in under two seconds—an immediate visual + spoken hook stops thumbs long enough to earn the rest of the clip."
+      "e": "Vertical feeds swipe past in under two seconds; an immediate visual + spoken hook stops thumbs long enough to earn the rest of the clip."
     },
     {
       "id": "GM052",
@@ -809,7 +809,7 @@
         "Tucked into the top status bar covering system battery indicators"
       ],
       "a": 0,
-      "e": "Platform UI buttons, handles, and captions overlap outer margins on 9:16 feeds—keeping key text inside central safe zones preserves legibility across every app."
+      "e": "Platform UI buttons, handles, and captions overlap outer margins on 9:16 feeds. Keeping key text inside central safe zones preserves legibility across every app."
     },
     {
       "id": "GM055",
@@ -839,7 +839,7 @@
         "Two minutes of quiet polite agreement and closing small talk"
       ],
       "a": 1,
-      "e": "Cold feed viewers owe the clip zero patience—pick standalone moments with clear premise, tension, and payoff inside 30–60 seconds."
+      "e": "Cold feed viewers owe the clip zero patience, so pick standalone moments with clear premise, tension, and payoff inside 30–60 seconds."
     },
     {
       "id": "GM057",
@@ -944,7 +944,7 @@
         "Listeners skip host-read segments less if zero promo codes exist"
       ],
       "a": 1,
-      "e": "Adapting sponsor talking points into how the host genuinely talks prevents jarring tone shifts—while keeping disclosures and claims accurate."
+      "e": "Adapting sponsor talking points into how the host genuinely talks prevents jarring tone shifts while keeping disclosures and claims accurate."
     },
     {
       "id": "GM064",
@@ -959,7 +959,7 @@
         "UTM parameters violate Dynamic Ad Insertion audio loudness rules"
       ],
       "a": 2,
-      "e": "Audio audiences listen while driving or walking—saying 'slash-podcast' cleanly works on memory alone, while the destination redirect carries UTM tracking silently."
+      "e": "Audio audiences listen while driving or walking, so saying 'slash-podcast' cleanly works on memory alone, while the destination redirect carries UTM tracking silently."
     },
     {
       "id": "GM065",
@@ -984,12 +984,12 @@
       "q": "What differentiates an engaging podcast episode title from a flat internal filing label?",
       "o": [
         "Stuffing ten broad topic keywords separated by pipes into titles",
-        "Leading with 'EP #142 — Chat With VP John Smith (Full Audio)'",
+        "Leading with 'EP #142: Chat With VP John Smith (Full Audio)'",
         "Using vague poetic titles hiding the episode's actual topic",
         "Lead with clear tension first leaving episode info at the end"
       ],
       "a": 3,
-      "e": "Most new listeners don't know your guest yet—leading with the concrete topic ('Why B2B Pricing Pages Lose Half Their Leads | Ep. 142') earns plays."
+      "e": "Most new listeners don't know your guest yet. Leading with the concrete topic ('Why B2B Pricing Pages Lose Half Their Leads | Ep. 142') earns plays."
     },
     {
       "id": "GM067",
@@ -1019,7 +1019,7 @@
         "Generic markers like 'Intro', 'Chat', 'Deep Dive', 'Wrapping Up'"
       ],
       "a": 0,
-      "e": "Descriptive chapter names turn long audio files into jumpable reference assets—serving both impatient listeners and Google Key Moments indexing."
+      "e": "Descriptive chapter names turn long audio files into jumpable reference assets, serving both impatient listeners and Google Key Moments indexing."
     },
     {
       "id": "GM069",
@@ -1064,7 +1064,7 @@
         "Save practical examples only for gated follow-up PDFs"
       ],
       "a": 2,
-      "e": "Attendees give 45 minutes to solve a live job problem. Delivering genuine standalone teaching earns trust—making a brief, focused product tie-in feel natural instead of ambush selling."
+      "e": "Attendees give 45 minutes to solve a live job problem. Delivering genuine standalone teaching earns trust, making a brief, focused product tie-in feel natural instead of ambush selling."
     },
     {
       "id": "GM072",
@@ -1094,7 +1094,7 @@
         "Costly status quo, what changed, proof, plan, and clear decision"
       ],
       "a": 3,
-      "e": "A tension-to-decision arc anchors *why act now* before walking into how the solution works—keeping senior rooms engaged from slide one."
+      "e": "A tension-to-decision arc anchors *why act now* before walking into how the solution works, keeping senior rooms engaged from slide one."
     },
     {
       "id": "GM074",
@@ -1124,7 +1124,7 @@
         "A tiny footer caption listing the data export query timestamp"
       ],
       "a": 0,
-      "e": "Reading action titles top-to-bottom should tell the whole deck story in 30 seconds—busy executives grasp the conclusion immediately and scan the chart to verify."
+      "e": "Reading action titles top-to-bottom should tell the whole deck story in 30 seconds: busy executives grasp the conclusion immediately and scan the chart to verify."
     },
     {
       "id": "GM076",
@@ -1139,7 +1139,7 @@
         "Questions replace the need for follow-up replay email sequences"
       ],
       "a": 1,
-      "e": "Live Q&A exposes the exact real-world objections your slides missed—often producing the most memorable moments and sharpest follow-up post ideas."
+      "e": "Live Q&A exposes the exact real-world objections your slides missed, often producing the most memorable moments and sharpest follow-up post ideas."
     },
     {
       "id": "GM077",
@@ -1154,7 +1154,7 @@
         "Close screen share completely between every single speaker"
       ],
       "a": 1,
-      "e": "Crisp scripted handoffs ('That covers audit fixes—Priya, walk us through how your team ships them') keep energy seamless and professional."
+      "e": "Crisp scripted handoffs ('That covers audit fixes. Priya, walk us through how your team ships them') keep energy seamless and professional."
     },
     {
       "id": "GM078",
@@ -1214,7 +1214,7 @@
         "Posting exact URLs everywhere with zero standalone value given"
       ],
       "a": 0,
-      "e": "One anchor asset can feed a sharp visual carousel, a blunt LinkedIn hot take, a curated newsletter letter, and a 40s Short—each feeling native rather than copy-pasted."
+      "e": "One anchor asset can feed a sharp visual carousel, a blunt LinkedIn hot take, a curated newsletter letter, and a 40s Short, each feeling native rather than copy-pasted."
     },
     {
       "id": "GM082",
@@ -1259,7 +1259,7 @@
         "The closing boilerplate biography summarizing founding milestones"
       ],
       "a": 2,
-      "e": "Visual feeds stop on instant clarity—one clean diagram or delta card tells a complete micro-story without squinting."
+      "e": "Visual feeds stop on instant clarity: one clean diagram or delta card tells a complete micro-story without squinting."
     },
     {
       "id": "GM085",
@@ -1304,7 +1304,7 @@
         "Cluster answers by search intent while checking every claim"
       ],
       "a": 3,
-      "e": "Searchers don't want a rambling transcript—grouping related questions into focused, well-structured guides creates durable traffic while dodging thin pages."
+      "e": "Searchers don't want a rambling transcript. Grouping related questions into focused, well-structured guides creates durable traffic while dodging thin pages."
     },
     {
       "id": "GM088",
@@ -1319,7 +1319,7 @@
         "Remove human sign-off once prompt templates hit ten past runs"
       ],
       "a": 0,
-      "e": "AI excels at rough structural reshaping when grounded in real facts and client do/don'ts—yet human taste must sharpen hooks, cut clichés, and verify claims."
+      "e": "AI excels at rough structural reshaping when grounded in real facts and client do/don'ts, yet human taste must sharpen hooks, cut clichés, and verify claims."
     },
     {
       "id": "GM089",
@@ -1349,7 +1349,7 @@
         "Check whether each social post closes with identical emojis"
       ],
       "a": 1,
-      "e": "During rapid editing, one post often says '38% faster' while the Short says 'almost 50%'—reconciling facts across assets keeps brand credibility rock-solid."
+      "e": "During rapid editing, one post often says '38% faster' while the Short says 'almost 50%'; reconciling facts across assets keeps brand credibility rock-solid."
     },
     {
       "id": "GM091",
@@ -1364,7 +1364,7 @@
         "Auto-scheduling silently if no reply arrives within 24 hours"
       ],
       "a": 2,
-      "e": "Words under a real person's name carry career, PR, and legal consequences. Never rely on 'silence means approved'—secure clear sign-off on final copy."
+      "e": "Words under a real person's name carry career, PR, and legal consequences. Never rely on 'silence means approved'; secure clear sign-off on final copy."
     },
     {
       "id": "GM092",
@@ -1409,7 +1409,7 @@
         "Publish first and swap the logo later only if legal objects"
       ],
       "a": 0,
-      "e": "Paying invoices does not grant automatic marketing publicity rights—written approval protects both brands from contract breaches and awkward takedowns."
+      "e": "Paying invoices does not grant automatic marketing publicity rights. Written approval protects both brands from contract breaches and awkward takedowns."
     },
     {
       "id": "GM095",
@@ -1454,7 +1454,7 @@
         "Publish unchanged because spoken ads bypass advertising rules"
       ],
       "a": 1,
-      "e": "Unsubstantiated comparative superlatives trigger ad-platform rejections, competitor disputes, and FTC issues—spoken video claims face the exact same rigor as written ads."
+      "e": "Unsubstantiated comparative superlatives trigger ad-platform rejections, competitor disputes, and FTC issues; spoken video claims face the exact same rigor as written ads."
     },
     {
       "id": "GM098",
@@ -1469,7 +1469,7 @@
         "Reclaim earlier client-paid drafts onto your personal Medium blog"
       ],
       "a": 2,
-      "e": "Clean offboarding—returning assets, revoking delegated access, and honoring IP transfer—marks true professionalism and preserves long-term referrals."
+      "e": "Clean offboarding (returning assets, revoking delegated access, and honoring IP transfer) marks true professionalism and preserves long-term referrals."
     },
     {
       "id": "GM099",
@@ -1499,7 +1499,7 @@
         "Notify the client swiftly to fix cleanly with a logged note"
       ],
       "a": 3,
-      "e": "Owning mistakes swiftly—alerting the client, fixing the exact error, and noting the correction if material—protects trust far better than stealth edits or blame."
+      "e": "Owning mistakes swiftly (alerting the client, fixing the exact error, and noting the correction if material) protects trust far better than stealth edits or blame."
     }
   ]
 }

@@ -50,7 +50,7 @@ visualSvg: |
 <div class="takeaways-box">
   <h2>Editorial &amp; Technical Writing Highlights</h2>
   <ul>
-    <li><strong>Real-world engineering details:</strong> Explained the tricky parts clearly—which system owns which data (Roller vs. MySQL), short booking holds to prevent double-booking, and retry queues for spotty café WiFi printers.</li>
+    <li><strong>Real-world engineering details:</strong> Explained the tricky parts clearly: which system owns which data (Roller vs. MySQL), short booking holds to prevent double-booking, and retry queues for spotty café WiFi printers.</li>
     <li><strong>Easy for both executives and engineers:</strong> Opened with what guests actually care about (skipping front-desk lines) before covering the delivery phases, 9 feature modules, and deeper technical notes for product and engineering leads.</li>
     <li><strong>Goal-vs-delivered table:</strong> Placed each original business requirement side by side with the exact feature the team shipped.</li>
   </ul>
@@ -58,7 +58,7 @@ visualSvg: |
 
 ## Turning a Technical Build Into a Clear Product Story
 
-Most agency development case studies stop at generic feature lists. For Skyzone Trampoline Park, the real story was behind the scenes: keeping a React Native mobile app (one shared build for iPhone and Android) in live sync with the park's existing Roller ticketing system, while storing app-only features—loyalty points at $1 = 1 point, digital waivers, and push notification tokens—in a separate MySQL database.
+Most agency development case studies stop at generic feature lists. For Skyzone Trampoline Park, the real story was behind the scenes: keeping a React Native mobile app (one shared build for iPhone and Android) in live sync with the park's existing Roller ticketing system, while storing app-only features (loyalty points at $1 = 1 point, digital waivers, and push notification tokens) in a separate MySQL database.
 
 ## Key Sections Written on the Live Page
 

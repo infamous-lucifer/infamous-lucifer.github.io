@@ -2,7 +2,7 @@
 order: 3
 title: "Piggy Fintech: White-Label Financial Planning Platform"
 metaTitle: "Piggy Fintech Platform Case Study | WebSpero"
-description: "Product case study for WebSpero's rebrandable financial planning platform on iOS, Android, and web—with live bank sync, video calls, and cashflow forecasts."
+description: "Product case study for WebSpero's rebrandable financial planning platform on iOS, Android, and web, with live bank sync, video calls, and cashflow forecasts."
 client: "Piggy Fintech (via WebSpero)"
 format: "Product Case Study"
 industry: "Financial Tech / Planning"
@@ -46,7 +46,7 @@ visualSvg: |
 <div class="takeaways-box">
   <h2>Editorial &amp; Product Positioning Highlights</h2>
   <ul>
-    <li><strong>Written for financial-firm buyers:</strong> Focused on the features advisory firms actually check before buying—rebrandable ("white-label") setup, live bank connections via Plaid and Finicity, and advisor-client collaboration.</li>
+    <li><strong>Written for financial-firm buyers:</strong> Focused on the features advisory firms actually check before buying: rebrandable ("white-label") setup, live bank connections via Plaid and Finicity, and advisor-client collaboration.</li>
     <li><strong>Clear across every screen:</strong> Explained how mobile (iOS and Android) and web apps work together for both clients and advisors without extra busywork.</li>
     <li><strong>Tied features to business outcomes:</strong> Connected each piece of the build directly to the goal of launching a branded financial planning product faster.</li>
   </ul>
@@ -57,5 +57,5 @@ visualSvg: |
 Buyers in financial tech care about reliable bank connections, trust, and getting to market quickly. For the Piggy Fintech case study, I organized the story around the three features that matter most:
 
 1. **Two Live Bank-Sync Options:** Highlighted both Plaid and Finicity (widely trusted tools for linking live bank accounts) to show the data connection is built for real-world reliability.
-2. **Built-In Advisor Tools:** Paired future cashflow forecasting with built-in advisor video calls so the product reads as a complete planning workspace—not just a basic budgeting app.
+2. **Built-In Advisor Tools:** Paired future cashflow forecasting with built-in advisor video calls so the product reads as a complete planning workspace, not just a basic budgeting app.
 3. **Ready to Rebrand Across All Three Platforms:** Showed how firms can launch the exact same experience under their own brand on iOS, Android, and web.

@@ -15,7 +15,7 @@
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
       "tag": "AI Search",
-      "summary": "Checks if ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews mention your brand when buyers ask questions—and shows which competitors get recommended instead.",
+      "summary": "Checks if ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews mention your brand when buyers ask questions, and shows which competitors get recommended instead.",
       "path": "skills/seo-and-geo-audits/ai-visibility-audit/SKILL.md"
     },
     {
@@ -105,7 +105,7 @@
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
       "tag": "Site Health",
-      "summary": "Finds technical problems stopping Google and AI bots from reading your site—like slow pages, broken links, or blocked pages—sorted by urgency with plain-English fixes.",
+      "summary": "Finds technical problems stopping Google and AI bots from reading your site (slow pages, broken links, or blocked pages), sorted by urgency with clear fixes.",
       "path": "skills/seo-and-geo-audits/technical-audit/SKILL.md"
     },
     {
@@ -141,7 +141,7 @@
       "category": "content-writing",
       "categoryLabel": "Content Writing",
       "tag": "Updates",
-      "summary": "Reviews older articles losing traffic and tells you exactly what to keep, cut, rewrite, or expand—so you fix what you have instead of publishing filler.",
+      "summary": "Reviews older articles losing traffic and tells you what to keep, cut, rewrite, or expand so you fix what you have instead of publishing filler.",
       "path": "skills/content-writing/content-refresh/SKILL.md"
     },
     {
@@ -213,7 +213,7 @@
       "category": "research-and-planning",
       "categoryLabel": "Research & Planning",
       "tag": "Tech Watch",
-      "summary": "Tracks important updates in websites, AI tools, and cloud software—and explains why each change matters to different types of customers.",
+      "summary": "Tracks important updates in websites, AI tools, and cloud software, and explains why each change matters to different types of customers.",
       "path": "skills/research-and-planning/tech-dev-radar/SKILL.md"
     },
     {

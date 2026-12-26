@@ -47,7 +47,7 @@ visualSvg: |
 <div class="takeaways-box">
   <h2>Editorial &amp; Legal Trust Highlights</h2>
   <ul>
-    <li><strong>Clear disclaimer up front:</strong> Because law is a high-trust topic affecting people's rights, the page opens by stating plainly that Brownstone Law is an independent guide—not the court clerk's office—protecting reader trust.</li>
+    <li><strong>Clear disclaimer up front:</strong> Because law is a high-trust topic affecting people's rights, the page opens by stating plainly that Brownstone Law is an independent guide (not the court clerk's office), protecting reader trust.</li>
     <li><strong>Grounded in primary law:</strong> Tied court authority and filing rules directly to Article 6, Section 4 of the Michigan Constitution and Michigan Court Rule MCR 7.305(B) and (C).</li>
     <li><strong>Helpful next step for readers:</strong> Explained why trial lawyers bring in dedicated appeals lawyers when asking the court for permission to hear a case, turning a directory lookup into a real consultation inquiry.</li>
   </ul>

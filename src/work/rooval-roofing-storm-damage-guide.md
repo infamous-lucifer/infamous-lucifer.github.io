@@ -51,7 +51,7 @@ visualSvg: |
 <div class="takeaways-box">
   <h2>Editorial &amp; Local Search Highlights</h2>
   <ul>
-    <li><strong>Safety-first, zero-pressure tone:</strong> Built trust with Utah homeowners wary of storm-chasing roofers by promising an honest written summary—including "no damage found" when the roof is fine.</li>
+    <li><strong>Safety-first, zero-pressure tone:</strong> Built trust with Utah homeowners wary of storm-chasing roofers by promising an honest written summary, including "no damage found" when the roof is fine.</li>
     <li><strong>Grounded in local facts:</strong> Tied the guide to Utah canyon windstorms, heavy snow loads, the National Weather Service's 1-inch severe hail standard, and Rooval's Utah General Contractor License (#13861046-5501).</li>
     <li><strong>Clear insurance boundaries:</strong> Spelled out what Rooval does (inspecting and documenting damage) versus what stays with the homeowner (filing an insurance claim).</li>
   </ul>
@@ -73,7 +73,7 @@ This piece shows the exact step-by-step workflow behind my free open-source [`cl
 
 1. **Existing-Page Check:** Reviewed the site's current service and location pages first so this guide covered a new storm-documentation topic without competing against Rooval's own roofing pages.
 2. **Search &amp; Competitor Review:** Checked local storm-damage searches, Google's common follow-up questions, and top-ranking rival guides to spot missing trust details (most rivals left out insurance boundaries and honest "no damage found" outcomes).
-3. **Fact Checking From Primary Sources:** Tied severe-hail standards to National Weather Service (1-inch) criteria, impact ratings to UL 2218 Class 4 guidance, and contractor credentials to verified Utah licensing—tracing every claim to a source before writing.
+3. **Fact Checking From Primary Sources:** Tied severe-hail standards to National Weather Service (1-inch) criteria, impact ratings to UL 2218 Class 4 guidance, and contractor credentials to verified Utah licensing, tracing every claim to a source before writing.
 4. **Answer-First, Reader-Safe Drafting:** Used short scannable paragraphs, an immediate emergency phone number, a visual 48-hour checklist, and zero high-pressure sales copy.
-5. **Three-Pass Edit &amp; Final Checks:** Reviewed separately for *facts &amp; search accuracy*, *writing clarity*, and *reader engagement*—then checked page titles, sentence lengths, filler wording, related page links, and stray formatting characters.
+5. **Three-Pass Edit &amp; Final Checks:** Reviewed separately for *facts &amp; search accuracy*, *writing clarity*, and *reader engagement*, then checked page titles, sentence lengths, filler wording, related page links, and stray formatting characters.
 6. **Ready-to-Publish Handoff:** Delivered with clean page metadata, image descriptions, clear link labels, and source notes so it was ready to paste straight into the website editor.

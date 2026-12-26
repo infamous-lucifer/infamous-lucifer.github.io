@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>plausible.io — Live Sitemap Architecture &amp; Gap Mind Map</title>
+<title>plausible.io: Live Sitemap Architecture &amp; Gap Mind Map</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{width:100%;height:100%;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;background:#f8fafc;color:#0f172a;touch-action:none;user-select:none;-webkit-user-select:none}
@@ -78,7 +78,7 @@
   <div class="topbar-l">
     <a class="back" href="/skills/">&larr; Back to Portfolio</a>
     <div>
-      <h1>plausible.io — Live 172-URL SEO &amp; GEO Cluster Map</h1>
+      <h1>plausible.io: Live 172-URL SEO &amp; GEO Cluster Map</h1>
       <p>Click silos/hubs to expand &bull; Drag nodes or background to pan &bull; Toggle Gaps ON/OFF</p>
     </div>
   </div>
@@ -126,7 +126,7 @@ const SL = [
   },
   {
     id:"verticals", n:"Persona Verticals (5)", c:"#16a34a",
-    p:{t:"/features — Audience Hub", u:"https://plausible.io/features"},
+    p:{t:"/features (Audience Hub)", u:"https://plausible.io/features"},
     b:[
       {h:"/for-* Landers", lk:"→ Pricing / Demo", ps:[
         {t:"/for-saas (2,430w)", u:"https://plausible.io/for-saas", ln:["vs GA4","AI Traffic"], w:"82-char title"},
@@ -169,7 +169,7 @@ const SL = [
   },
   {
     id:"tools", n:"Free Tools (8)", c:"#ea580c",
-    p:{t:"/tools — Free Calculators", u:"https://plausible.io/tools"},
+    p:{t:"/tools (Free Calculators)", u:"https://plausible.io/tools"},
     b:[
       {h:"pSEO Calculators", lk:"→ Product CTA", ps:[
         {t:"/cookie-banner-traffic-loss-calculator", u:"https://plausible.io/cookie-banner-traffic-loss-calculator", ln:["Ecommerce","Cookieless"], w:"BlogPosting LD"},
@@ -347,7 +347,7 @@ document.addEventListener('pointerup',()=>{
     else if(m.tp==='hub'){exH.has(d.id)?exH.delete(d.id):exH.add(d.id);render();}
     else if(m.tp==='post'){showNodeInfo(m.p.t,`Simulated URL: <code>${m.p.u}</code><br>Links to: ${(m.p.ln||[]).join(', ')}${m.p.w?'<br>Note: '+m.p.w:''}`);}
     else if(m.tp==='gap'){showNodeInfo('Content Gap: '+m.g.t,`Target query: <code>${m.g.kw}</code><br>Priority: <b>${m.g.pri}</b> (illustrative SEO plan)`);}
-    else if(m.tp==='pillar'){showNodeInfo(m.s.p.t,m.s.p.u?`Pillar URL: <code>${m.s.p.u}</code>`:'Missing pillar page — recommended highest-priority hub.');}
+    else if(m.tp==='pillar'){showNodeInfo(m.s.p.t,m.s.p.u?`Pillar URL: <code>${m.s.p.u}</code>`:'Missing pillar page: recommended highest-priority hub.');}
   }
 });
 document.getElementById('vp').addEventListener('wheel',e=>{e.preventDefault();zm=Math.max(.25,Math.min(2.0,zm+(e.deltaY<0?.08:-.08)));updateTransform();},{passive:false});

@@ -1402,7 +1402,7 @@
       kind: 'pillar-mix',
       trackId: pillar.track,
       pillarId: pillar.id,
-      label: pillar.name + ' — Quick Mix (' + picked.length + ' Q)',
+      label: pillar.name + ': Quick Mix (' + picked.length + ' Q)',
       mode: state.mode,
       questions: picked
     });
@@ -1415,7 +1415,7 @@
       pillarId: pillar.id,
       subId: sub.id,
       setNum,
-      label: pillar.name + ' — ' + (pillar.subdomains.length > 1 ? sub.name + ' ' : '') + 'Set ' + setNum,
+      label: pillar.name + ': ' + (pillar.subdomains.length > 1 ? sub.name + ' ' : '') + 'Set ' + setNum,
       mode: state.mode,
       questions
     });
@@ -1597,7 +1597,7 @@
   function buildMarkdownReport(results) {
     const modeLabel = results.mode === 'exam' ? 'Strict Exam' : 'Study Mode';
     const lines = [
-      '# ' + results.label + ' — Diagnostic Report',
+      '# ' + results.label + ' Diagnostic Report',
       '',
       '- **Date:** ' + formatIsoDate(results.ts),
       '- **Mode:** ' + modeLabel,
@@ -1634,7 +1634,7 @@
         const yourAns = it.status === 'blind'
           ? 'I Don\'t Know (Blind Spot)'
           : it.q.o[it.ans];
-        lines.push('### ' + (i + 1) + '. [' + (it.q.id || 'Q') + '] ' + statusText + ' — ' + (it.q.topic || it.q.subName || 'General'));
+        lines.push('### ' + (i + 1) + '. [' + (it.q.id || 'Q') + '] ' + statusText + ': ' + (it.q.topic || it.q.subName || 'General'));
         lines.push(it.q.q);
         lines.push('');
         lines.push('- **Your answer:** ' + yourAns);
@@ -1758,7 +1758,7 @@
       el('p', {
         className: 'diag-quickstart-hint',
         text: state.mode === 'exam'
-          ? 'Strict Exam selected: no feedback until all 20 questions finish — best for a pure baseline.'
+          ? 'Strict Exam selected: no feedback until all 20 questions finish (best for a pure baseline).'
           : 'Study Mode selected: shows answers and explanations right after each question. Switch to Strict Exam for a pure baseline.'
       })
     ]));
@@ -2235,7 +2235,7 @@
       rootEl.appendChild(el('div', { className: 'diag-share-panel' }, [
         el('div', { className: 'diag-share-panel-head' }, [
           el('strong', { text: 'Share your scorecard' }),
-          el('span', { text: 'Encoded inside the link — nothing stored on a server' })
+          el('span', { text: 'Encoded inside the link. Nothing is stored on a server.' })
         ]),
         el('div', { className: 'diag-share-row' }, [
           shareInput,

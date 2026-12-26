@@ -2,11 +2,11 @@
 order: 4
 title: "Texas LLC Certificate of Formation (Form 205) Guide"
 metaTitle: "Swyft Filings: Texas Form 205 LLC Guide"
-description: "Step-by-step guide for Swyft Filings written for founders ready to form a Texas LLC—covering Form 205, Section 3.005 rules, a filled sample, and the $300 state fee."
+description: "Step-by-step guide for Swyft Filings written for founders ready to form a Texas LLC, covering Form 205, Section 3.005 rules, a filled sample, and the $300 state fee."
 client: "Swyft Filings"
 format: "Action-Ready Legal Guide"
 industry: "Legal Software / Business Formation"
-objective: "Help founders ready to file a Texas LLC complete Form 205 accurately—or hand the paperwork to Swyft Filings"
+objective: "Help founders ready to file a Texas LLC complete Form 205 accurately, or hand the paperwork to Swyft Filings"
 liveDomain: "swyftfilings.com"
 liveUrl: "https://www.swyftfilings.com/blog/texas-certificate-of-formation-for-an-llc/"
 highlightStat: "Step-by-Step Guide"
@@ -52,14 +52,14 @@ visualSvg: |
   <h2>Editorial &amp; Search Highlights</h2>
   <ul>
     <li><strong>Clear naming from line 1:</strong> Immediately connected "Texas articles of organization" (what founders search for) to "Certificate of Formation / Form 205" (the official Texas name).</li>
-    <li><strong>Accurate to the rulebook:</strong> Tied every field to Section 3.005 of the Texas Business Organizations Code—including street-address rules for registered offices, the Form 206 rule for licensed professionals (PLLCs), and veteran fee waivers.</li>
+    <li><strong>Accurate to the rulebook:</strong> Tied every field to Section 3.005 of the Texas Business Organizations Code, including street-address rules for registered offices, the Form 206 rule for licensed professionals (PLLCs), and veteran fee waivers.</li>
     <li><strong>Natural next-step link:</strong> Paired an honest DIY walkthrough and filled-in sample with a simple handoff to Swyft Filings' $0 + $300 state fee filing plan for people ready to act.</li>
   </ul>
 </div>
 
 ## Why This Page Works for Founders Ready to File
 
-Founders searching for Texas LLC instructions are usually hours away from filing through the state portal themselves—or paying a service to avoid paperwork mistakes and delays. A generic overview loses both groups.
+Founders searching for Texas LLC instructions are usually hours away from filing through the state portal themselves, or paying a service to avoid paperwork mistakes and delays. A generic overview loses both groups.
 
 ## Structure &amp; Search Choices
 

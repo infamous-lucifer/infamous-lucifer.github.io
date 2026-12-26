@@ -38,7 +38,7 @@ visualSvg: |
   </svg>
 ---
 
-**My role:** I wrote this case study. The campaign and results were the WebSpero team's — I didn't run the work for this brand.
+**My role:** I wrote this case study. The campaign and results were the WebSpero team's; I didn't run the work for this brand.
 
 <div class="takeaways-box">
   <h2>Editorial &amp; Strategy Highlights</h2>
@@ -57,7 +57,7 @@ My job as the writer was to turn raw campaign data and strategy notes into a cle
 
 ## How the Page Was Structured
 
-1. **Business Hook First:** Opened with the real shift in how buyers research suppliers, showing why AI visibility helps get on a buyer's shortlist early—not just as a nice-to-have number.
+1. **Business Hook First:** Opened with the real shift in how buyers research suppliers, showing why AI visibility helps get on a buyer's shortlist early rather than just being a nice-to-have number.
 2. **Clear Starting-Point Breakdown:** Split the starting problem into four concrete gaps: missing from AI sourcing answers, too few total citations, too few pages getting cited, and thin product-spec detail.
 3. **Repeatable Four-Step Method:** Documented the campaign's four core steps: Citation Audit and Gap Review, Content Organized Around Buyer Questions, Detailed Spec Accuracy, and Expanding Cited Pages where big competitors had weak coverage.
 4. **Practical Takeaways for Suppliers:** Closed with four lessons other industrial distributors can apply right away, making the page a useful asset for the sales team.

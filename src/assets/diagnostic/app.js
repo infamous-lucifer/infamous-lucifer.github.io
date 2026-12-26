@@ -2235,7 +2235,7 @@
       rootEl.appendChild(el('div', { className: 'diag-share-panel' }, [
         el('div', { className: 'diag-share-panel-head' }, [
           el('strong', { text: 'Share your scorecard' }),
-          el('span', { text: 'No login or server storage — encoded inside the link' })
+          el('span', { text: 'Encoded inside the link — nothing stored on a server' })
         ]),
         el('div', { className: 'diag-share-row' }, [
           shareInput,

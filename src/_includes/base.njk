@@ -4,10 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="Ty_SHRBHXCKQJpqc3qABZIjUBeFshGOvL-5DVu6sL4w">
-  {%- set seoTitle -%}{% if metaTitle %}{{ metaTitle }}{% elif title %}{% if title.length > 44 %}{{ title }}{% else %}{{ title }} | {{ site.name }}{% endif %}{% else %}{{ site.title }}{% endif %}{%- endset -%}
-  {%- set seoDescription -%}{{ description or site.description }}{%- endset -%}
-  {%- set seoImage -%}{{ site.url }}{{ image or site.image }}{%- endset -%}
-  {%- set seoImageAlt -%}{{ imageAlt or title or site.title }}{%- endset -%}
+  {%- if metaTitle -%}
+    {%- set seoTitle = metaTitle -%}
+  {%- elif title -%}
+    {%- if title.length > 44 -%}
+      {%- set seoTitle = title -%}
+    {%- else -%}
+      {%- set seoTitle = title + " | " + site.name -%}
+    {%- endif -%}
+  {%- else -%}
+    {%- set seoTitle = site.title -%}
+  {%- endif -%}
+  {%- set seoDescription = description or site.description -%}
+  {%- set seoImage = site.url + (image or site.image) -%}
+  {%- set seoImageAlt = imageAlt or title or site.title -%}
   <title>{{ seoTitle }}</title>
   <meta name="description" content="{{ seoDescription }}">
   {% if page.url == '/404.html' %}<meta name="robots" content="noindex">{% endif %}

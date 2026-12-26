@@ -572,6 +572,21 @@
     toastTimer: null
   };
 
+  function richNodes(text) {
+    const str = String(text === undefined || text === null ? '' : text);
+    const parts = str.split(/`([^`]+)`/g);
+    const out = [];
+    for (let i = 0; i < parts.length; i += 1) {
+      if (!parts[i]) continue;
+      if (i % 2 === 1) {
+        out.push(el('code', { className: 'diag-inline-code', text: parts[i] }));
+      } else {
+        out.push(document.createTextNode(parts[i]));
+      }
+    }
+    return out;
+  }
+
   function el(tag, attrs, children) {
     const node = document.createElement(tag);
     if (attrs) {
@@ -1740,7 +1755,7 @@
     shell.appendChild(el('span', { className: 'diag-topic-tag', text: tagParts.join(' \u00b7 ') || 'Scenario' }));
 
     // Stem
-    shell.appendChild(el('h2', { className: 'diag-stem', text: q.q }));
+    shell.appendChild(el('h2', { className: 'diag-stem' }, richNodes(q.q)));
 
     // 4 Options
     const optList = el('div', { className: 'diag-options' });
@@ -1762,7 +1777,7 @@
         onClick: () => selectAnswer(i)
       }, [
         el('span', { className: 'diag-opt-key', text: String(i + 1) }),
-        el('span', { text: q.o[i] })
+        el('span', null, richNodes(q.o[i]))
       ]));
     }
     shell.appendChild(optList);
@@ -1796,11 +1811,10 @@
       const explainKids = [el('strong', { text: heading })];
       if (ans !== q.a) {
         explainKids.push(el('p', {
-          style: 'margin: 0 0 0.45rem; font-weight: 600;',
-          text: 'Correct answer: ' + q.o[q.a]
-        }));
+          style: 'margin: 0 0 0.45rem; font-weight: 600;'
+        }, ['Correct answer: '].concat(richNodes(q.o[q.a]))));
       }
-      explainKids.push(el('p', { style: 'margin: 0;', text: q.e }));
+      explainKids.push(el('p', { style: 'margin: 0;' }, richNodes(q.e)));
       shell.appendChild(el('div', { className: explainCls, role: 'status', 'aria-live': 'polite' }, explainKids));
     }
 
@@ -1922,14 +1936,14 @@
     actionsRow.appendChild(el('button', {
       type: 'button',
       className: 'btn',
-      text: 'Copy Markdown Report',
+      text: 'Copy Report (.md)',
       onClick: () => copyText(buildMarkdownReport(r), 'Markdown report copied.')
     }));
 
     actionsRow.appendChild(el('button', {
       type: 'button',
       className: 'btn',
-      text: 'Download .md Report',
+      text: 'Download .md',
       onClick: () => {
         const md = buildMarkdownReport(r);
         downloadFile('diagnostic-' + slugify(r.label) + '-' + formatIsoDate(r.ts) + '.md', md, 'text/markdown;charset=utf-8');
@@ -2046,14 +2060,14 @@
           })
         ]);
 
-        const bodyKids = [headerRow, el('h4', { text: it.q.q })];
+        const bodyKids = [headerRow, el('h4', null, richNodes(it.q.q))];
         if (it.status === 'wrong') {
-          bodyKids.push(el('p', null, [el('strong', { text: 'Your answer: ' }), it.q.o[it.ans]]));
+          bodyKids.push(el('p', null, [el('strong', { text: 'Your answer: ' })].concat(richNodes(it.q.o[it.ans]))));
         } else if (it.status === 'blind') {
           bodyKids.push(el('p', null, [el('strong', { text: 'Your answer: ' }), 'I Don\u2019t Know (Blind Spot)']));
         }
-        bodyKids.push(el('p', null, [el('strong', { text: 'Correct answer: ' }), it.q.o[it.q.a]]));
-        bodyKids.push(el('p', null, [el('strong', { text: 'Why: ' }), it.q.e]));
+        bodyKids.push(el('p', null, [el('strong', { text: 'Correct answer: ' })].concat(richNodes(it.q.o[it.q.a]))));
+        bodyKids.push(el('p', null, [el('strong', { text: 'Why: ' })].concat(richNodes(it.q.e))));
 
         reviewList.appendChild(el('div', { className: 'diag-review-item ' + statusCls }, bodyKids));
       }

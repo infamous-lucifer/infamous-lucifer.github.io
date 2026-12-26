@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "issueRepoUrl": "https://github.com/infamous-lucifer/infamous-lucifer.github.io/issues/new",
+  "tracks": [
+    {
+      "id": "seo",
+      "name": "SEO",
+      "summary": "Practical judgment across on-page intent, technical audits, speed, links, local and e-commerce search, AI visibility, and analytics.",
+      "totalQuestions": 900,
+      "pillars": [
+        "onpage",
+        "tech-speed",
+        "offpage",
+        "local-ecom",
+        "geo",
+        "analytics"
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Content Writing",
+      "summary": "Real-world editorial judgment spanning B2B long-form, conversion copy, content ops, PR pitches, e-commerce pages, and multimedia ghostwriting.",
+      "totalQuestions": 700,
+      "pillars": [
+        "writing-editorial",
+        "conversion-copy",
+        "content-ops",
+        "pr-outreach",
+        "ecommerce-copy",
+        "ghostwriting-media"
+      ]
+    }
+  ],
+  "pillars": [
+    {
+      "id": "onpage",
+      "track": "seo",
+      "name": "On-Page & Search Intent",
+      "short": "On-Page",
+      "desc": "Keyword mapping, search intent matching, headings, title tags, snippets, internal links, and cannibalization fixes.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "onpage",
+          "name": "On-Page & Search Intent",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Keyword & Prompt Research skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/keyword-prompt-research/SKILL.md"
+        },
+        {
+          "label": "Cannibalization Check skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/cannibalization-check/SKILL.md"
+        },
+        {
+          "label": "Interactive Site Topic Map",
+          "url": "/demos/seo-geo-topic-map/"
+        }
+      ]
+    },
+    {
+      "id": "tech-speed",
+      "track": "seo",
+      "name": "Technical SEO, Speed & CMS",
+      "short": "Tech & Speed",
+      "desc": "Crawlability, indexing, canonicals, structured data, Core Web Vitals, rendering performance, and WordPress or CMS hygiene.",
+      "count": 300,
+      "subdomains": [
+        {
+          "id": "tech",
+          "name": "Technical SEO & Crawlability",
+          "count": 100
+        },
+        {
+          "id": "cwv",
+          "name": "Core Web Vitals & Speed",
+          "count": 100
+        },
+        {
+          "id": "wp",
+          "name": "WordPress & CMS",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Technical Audit skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/technical-audit/SKILL.md"
+        },
+        {
+          "label": "Internal Linking skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/internal-linking/SKILL.md"
+        },
+        {
+          "label": "Technical SEO Audits & Notes",
+          "url": "/technical-seo/"
+        }
+      ]
+    },
+    {
+      "id": "offpage",
+      "track": "seo",
+      "name": "Off-Page & Link Building",
+      "short": "Off-Page",
+      "desc": "Link quality evaluation, outreach strategy, digital PR signals, anchor risk, disavow restraint, and competitor backlink gaps.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "offpage",
+          "name": "Off-Page & Link Building",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Mention Outreach skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/mention-outreach/SKILL.md"
+        },
+        {
+          "label": "Competitor Gap skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/competitor-gap/SKILL.md"
+        },
+        {
+          "label": "Open-Source SEO & GEO Skills",
+          "url": "/skills/"
+        }
+      ]
+    },
+    {
+      "id": "local-ecom",
+      "track": "seo",
+      "name": "Local & E-Commerce SEO",
+      "short": "Local & E-Com",
+      "desc": "Google Business Profile, local packs, faceted navigation, product schema, out-of-stock handling, and multi-location architecture.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "localecom",
+          "name": "Local & E-Commerce SEO",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Entity Schema skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/entity-schema/SKILL.md"
+        },
+        {
+          "label": "Technical Audit skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/technical-audit/SKILL.md"
+        },
+        {
+          "label": "Programmatic SEO & CRO Teardown",
+          "url": "/demos/pseo-cro-teardown/"
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "track": "seo",
+      "name": "GEO & AI Search",
+      "short": "GEO & AI",
+      "desc": "Citation readiness across ChatGPT, Perplexity, Gemini, and Google AI Overviews, crawler access, entity clarity, and prompt audits.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "geo",
+          "name": "GEO & AI Search",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "AI Visibility Audit skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/ai-visibility-audit/SKILL.md"
+        },
+        {
+          "label": "Rank & Citation Tracker skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/rank-citation-tracker/SKILL.md"
+        },
+        {
+          "label": "Interactive GEO Audit Deck",
+          "url": "/demos/geo-audit-deck/"
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "track": "seo",
+      "name": "Search Data & Reporting",
+      "short": "Data & Reports",
+      "desc": "Diagnosing clicks, impressions, indexing trends, and conversion attribution across Google Search Console, GA4, and client reports.",
+      "count": 200,
+      "subdomains": [
+        {
+          "id": "gsc",
+          "name": "Google Search Console",
+          "count": 100
+        },
+        {
+          "id": "ga4",
+          "name": "GA4 & Analytics",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "GSC Analyst skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/gsc-analyst/SKILL.md"
+        },
+        {
+          "label": "Client Report Builder skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/reporting/client-report-builder/SKILL.md"
+        },
+        {
+          "label": "Weekly Report skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/reporting/weekly-report/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "writing-editorial",
+      "track": "writing",
+      "name": "Editorial & B2B Long-Form",
+      "short": "Editorial & B2B",
+      "desc": "Research-backed articles, SME interviews, source integrity, structure, clarity edits, and complex B2B thought leadership.",
+      "count": 200,
+      "subdomains": [
+        {
+          "id": "writing",
+          "name": "Editorial Writing",
+          "count": 100
+        },
+        {
+          "id": "b2bwrite",
+          "name": "B2B Long-Form",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "SEO Content Pipeline skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/seo-content-pipeline/SKILL.md"
+        },
+        {
+          "label": "SEO Evidence Rules skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/seo-evidence-rules/SKILL.md"
+        },
+        {
+          "label": "Published Writing Samples",
+          "url": "/writing/"
+        }
+      ]
+    },
+    {
+      "id": "conversion-copy",
+      "track": "writing",
+      "name": "Conversion & UX Copy",
+      "short": "Conversion Copy",
+      "desc": "Landing page hierarchy, value propositions, CTA clarity, objection handling, onboarding microcopy, and ethical persuasion.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "copywrite",
+          "name": "Conversion & UX Copy",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Audience Persona Builder skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/reporting/audience-persona-builder/SKILL.md"
+        },
+        {
+          "label": "Programmatic SEO & CRO Teardown",
+          "url": "/demos/pseo-cro-teardown/"
+        },
+        {
+          "label": "Published Writing Samples",
+          "url": "/writing/"
+        }
+      ]
+    },
+    {
+      "id": "content-ops",
+      "track": "writing",
+      "name": "Content Strategy & Ops",
+      "short": "Content Ops",
+      "desc": "Editorial calendars, briefs, QA gates, refresh prioritization, AI-assisted workflow guardrails, and topic-cluster planning.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "ops",
+          "name": "Content Strategy & Ops",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Topical Map skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/topical-map/SKILL.md"
+        },
+        {
+          "label": "Brief Writer skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/brief-writer/SKILL.md"
+        },
+        {
+          "label": "Content Systems & Workflows",
+          "url": "/systems/"
+        }
+      ]
+    },
+    {
+      "id": "pr-outreach",
+      "track": "writing",
+      "name": "PR & Media Outreach",
+      "short": "PR & Outreach",
+      "desc": "Journalist pitches, press releases, reactive commentary, data-story framing, embargoes, crisis statements, and media kits.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "pr-outreach",
+          "name": "PR & Media Outreach",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Mention Outreach skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/mention-outreach/SKILL.md"
+        },
+        {
+          "label": "SEO Evidence Rules skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/seo-evidence-rules/SKILL.md"
+        },
+        {
+          "label": "Open-Source SEO & GEO Skills",
+          "url": "/skills/"
+        }
+      ]
+    },
+    {
+      "id": "ecommerce-copy",
+      "track": "writing",
+      "name": "E-Commerce & Product Copy",
+      "short": "E-Com Copy",
+      "desc": "Product pages, specs-to-outcomes, collection copy, comparisons, sizing objections, review mining, bundles, and lifecycle emails.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "ecommerce-copy",
+          "name": "E-Commerce & Product Copy",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Opportunity Scoring skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/seo-and-geo-audits/opportunity-scoring/SKILL.md"
+        },
+        {
+          "label": "Audience Persona Builder skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/reporting/audience-persona-builder/SKILL.md"
+        },
+        {
+          "label": "Programmatic SEO & CRO Teardown",
+          "url": "/demos/pseo-cro-teardown/"
+        }
+      ]
+    },
+    {
+      "id": "ghostwriting-media",
+      "track": "writing",
+      "name": "Ghostwriting & Multimedia",
+      "short": "Ghostwriting",
+      "desc": "Executive voice capture, social POVs, newsletters, YouTube and short-form scripts, podcast copy, webinars, and repurposing.",
+      "count": 100,
+      "subdomains": [
+        {
+          "id": "ghostwriting-media",
+          "name": "Ghostwriting & Multimedia",
+          "count": 100
+        }
+      ],
+      "resources": [
+        {
+          "label": "Client Blog Pipeline skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/client-blog-pipeline/SKILL.md"
+        },
+        {
+          "label": "Content Refresh skill",
+          "url": "https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/content-refresh/SKILL.md"
+        },
+        {
+          "label": "Published Writing Samples",
+          "url": "/writing/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,29 +1,29 @@
 ---
 layout: base.njk
 title: Open-Source AI Agent Skills
-metaTitle: Open-Source SEO & GEO Agent Skills | Akshat Singh
-description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, content pipelines, audits, and reporting. Browse every SKILL.md on GitHub.
+metaTitle: Open-Source SEO & AI Search Skills | Akshat Singh
+description: 24 free, MIT-licensed instruction files for AI assistants covering Google SEO, AI search visibility, writing workflows, site audits, and client reports. Browse every SKILL.md on GitHub.
 ---
 <section class="hero">
   <div class="container">
-    <span class="eyebrow">Open Source &bull; MIT Licensed &bull; 24 Portable Skills</span>
-    <h1>SEO, GEO &amp; Content Ops Agent Skills.</h1>
+    <span class="eyebrow">Open Source &bull; MIT Licensed &bull; 24 Free Skills</span>
+    <h1>Free AI Skills for SEO, AI Search &amp; Writing.</h1>
     <p class="hero-sub">
-      24 free, easy-to-read instruction files you can plug into AI assistants (like Claude or Cursor) so they follow a real, honest SEO, writing, and reporting process instead of guessing.
+      24 free, readable instruction files you can give to AI assistants like Claude or Cursor. They cover showing up in Google, appearing inside AI answers like ChatGPT, Perplexity, and Google AI Overviews, writing, and reporting.
     </p>
 
     <div class="stats-strip">
       <div>
         <span class="stat-num">{{ agentSkills.items.length }}</span>
-        <span class="stat-label">Open-source agent skills (MIT)</span>
+        <span class="stat-label">Free instruction files (MIT license)</span>
       </div>
       <div>
         <span class="stat-num">4</span>
-        <span class="stat-label">Core SEO, content &amp; ops categories</span>
+        <span class="stat-label">Audit, writing, reporting &amp; planning groups</span>
       </div>
       <div>
         <span class="stat-num">SKILL.md</span>
-        <span class="stat-label">Self-contained, zero lock-in format</span>
+        <span class="stat-label">Plain text files, no special app needed</span>
       </div>
     </div>
   </div>
@@ -36,16 +36,16 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
       <a href="{{ agentSkills.repoUrl }}" target="_blank" rel="noopener noreferrer">Star on GitHub &nearr;</a>
     </div>
     <p class="section-desc">
-      Filter by workflow category. Every card opens its readable <code>SKILL.md</code> directly on GitHub.
+      Pick a category below to filter the list. Each card opens its plain-text <code>SKILL.md</code> instruction file on GitHub so you can read or copy it yourself.
     </p>
 
     <div class="install-bar">
       <code id="skills-clone-cmd">{{ agentSkills.cloneCmd }}</code>
-      <button type="button" id="copy-clone-btn" class="copy-email-btn" data-copy="{{ agentSkills.cloneCmd }}" aria-label="Copy git clone command">Copy</button>
+      <button type="button" id="copy-clone-btn" class="copy-email-btn" data-copy="{{ agentSkills.cloneCmd }}" aria-label="Copy command to download all 24 skills">Copy</button>
       <span id="copy-clone-status" class="copy-status" role="status" aria-live="polite"></span>
     </div>
 
-    <div class="filter-bar" role="group" aria-label="Filter agent skills by category">
+    <div class="filter-bar" role="group" aria-label="Filter AI skills by category">
       {% for cat in agentSkills.categories %}
       {% set catCount = 0 %}
       {% if cat.id == 'all' %}
@@ -86,12 +86,12 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
       <h2>How These Skills Work on a Real Website</h2>
     </div>
     <p class="section-desc">
-      Two quick examples showing these instructions actually doing the work—not just sitting in a folder. One blocks weak blog drafts automatically; the other turns a 172-page website into an interactive map.
+      Two examples showing these instruction files doing real work. One stops weak blog drafts before they go live; the other turns a 172-page website into a clickable map.
     </p>
 
     <div class="make-grid">
       <article class="sample-card video-card">
-        <video controls preload="none" poster="/assets/videos/qa-draft-terminal-poster.jpg" width="1280" height="720" aria-label="Live terminal recording of qa_draft.py auditing plausible.io/privacy-focused-web-analytics from FAIL to PASS">
+        <video controls preload="none" poster="/assets/videos/qa-draft-terminal-poster.jpg" width="1280" height="720" aria-label="Terminal recording showing the draft checker script reviewing plausible.io/privacy-focused-web-analytics and turning a failed draft into a passing one">
           <source src="/assets/videos/qa-draft-terminal-demo.mp4" type="video/mp4">
           Your browser does not support HTML5 video.
         </video>
@@ -102,7 +102,7 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
               <span class="pill">Draft Checker</span>
             </div>
             <h3>Automatic Draft Checker (Blocks Bad Edits)</h3>
-            <p>Before an article goes live, this script checks for things people miss: too-long Google titles, duplicate links, and robotic AI words. Here it catches real problems on a <code>plausible.io</code> draft and clears them before passing.</p>
+            <p>Before an article goes live, this checker catches easy-to-miss mistakes: Google titles that are too long, duplicate links, and stiff AI-sounding words. Here it flags real issues on a <code>plausible.io</code> draft and clears them before passing.</p>
           </div>
           <div class="card-meta">
             <span>19s Video Demo</span>
@@ -113,8 +113,8 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
 
       <article class="sample-card video-card">
         <div class="workflow-shot-wrap" data-preview-src="/images/demos/topic-map-preview.webp" data-preview-title="plausible.io Interactive Website Map">
-          <img src="/images/demos/topic-map-preview.webp" alt="Interactive plausible.io 172-URL SEO and GEO topic cluster mind map" width="1280" height="720" loading="lazy" decoding="async" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/demos/topic-map-preview.webp" data-preview-title="plausible.io Interactive Website Map" aria-label="Full screen preview of plausible.io mind map">Full Screen</button>
+          <img src="/images/demos/topic-map-preview.webp" alt="Interactive mind map of all 172 pages on plausible.io grouped by topic" width="1280" height="720" loading="lazy" decoding="async" class="workflow-shot">
+          <button type="button" class="preview-btn" data-preview-src="/images/demos/topic-map-preview.webp" data-preview-title="plausible.io Interactive Website Map" aria-label="Open full-screen preview of the plausible.io website map">Full Screen</button>
         </div>
         <div class="video-body">
           <div>
@@ -123,7 +123,7 @@ description: 24 MIT-licensed markdown AI agent skills for SEO, GEO visibility, c
               <span class="pill">plausible.io</span>
             </div>
             <h3>Interactive Map of plausible.io&rsquo;s 172 Pages</h3>
-            <p>Click around the site like a mind map to see how pages group together, which links are missing (like a broken <code>/pricing</code> page), and where two pages compete for the same topic.</p>
+            <p>Click and drag around the site like a mind map to see how pages group together, spot broken links (like a missing <code>/pricing</code> page), and see where two pages compete for the same topic.</p>
           </div>
           <div class="card-meta">
             <span>Click &amp; Drag Map</span>

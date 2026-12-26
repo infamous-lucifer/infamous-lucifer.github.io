@@ -2,25 +2,25 @@
 order: 2
 title: "Utah Storm Damage Roof Inspection & Documentation Guide"
 metaTitle: "Rooval Roofing: Utah Storm Damage Guide"
-description: "Utah homeowner guide for Rooval Roofing with a 48-hour storm checklist, NWS hail standards, inspection criteria, and insurance boundaries."
+description: "Utah homeowner guide for Rooval Roofing with a 48-hour storm checklist, National Weather Service hail standards, inspection steps, and clear insurance boundaries."
 client: "Rooval Roofing"
-format: "Service & Local SEO"
-industry: "Home Services / Local SEO (Utah)"
-objective: "Convert Utah hail and windstorm searches into booked free roof inspections"
+format: "Local Service Guide"
+industry: "Home Services / Utah Local Search"
+objective: "Turn local Utah hail and windstorm searches into booked free roof inspections"
 liveDomain: "rooval-roofing.com"
 liveUrl: "https://rooval-roofing.com/storm-damage-roof-documentation-utah/"
 highlightStat: "48-Hr Checklist"
-cardHeadline: "Timed Utah post-storm inspection guide built to drive local inspection bookings"
+cardHeadline: "Step-by-step Utah post-storm roof guide built to earn local inspection bookings"
 metrics:
   - value: "48 Hours"
-    label: "Timed Post-Storm Action Checklist"
+    label: "Step-by-Step Storm Checklist"
   - value: "1-Inch Hail"
-    label: "NWS Severe Hail Threshold Cited"
+    label: "NWS Severe Hail Standard Cited"
   - value: "UL 2218"
-    label: "Class 4 Impact Shingle Guidance"
+    label: "Impact-Resistant Shingle Rating"
   - value: "Local Trust"
     label: "Utah GC Lic. #13861046-5501"
-visualCaption: "Local commercial content funnel built for Utah storm-damage search intent."
+visualCaption: "48-hour post-storm homeowner guide built for Utah roof inspection searches."
 visualSvg: |
   <svg viewBox="0 0 760 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rooval Roofing 48-Hour Storm Documentation Flow">
     <rect x="16" y="16" width="728" height="198" rx="12" fill="var(--surface-alt)" stroke="var(--border)"/>
@@ -49,31 +49,31 @@ visualSvg: |
 ---
 
 <div class="takeaways-box">
-  <h2>Editorial &amp; Local SEO Highlights</h2>
+  <h2>Editorial &amp; Local Search Highlights</h2>
   <ul>
-    <li><strong>Safety-first, non-pushy tone:</strong> Built trust with Utah homeowners skeptical of storm-chasing roofers by promising an honest written summary, including "no damage found" when the roof is healthy.</li>
-    <li><strong>Actionable local proof:</strong> Grounded the page in Utah canyon windstorms, heavy snow loads, National Weather Service 1-inch severe hail standards, and Rooval's Utah General Contractor License (#13861046-5501).</li>
-    <li><strong>Clear compliance boundaries:</strong> Explicitly separated inspection documentation (which Rooval provides) from insurance claim filing (which the homeowner controls).</li>
+    <li><strong>Safety-first, zero-pressure tone:</strong> Built trust with Utah homeowners wary of storm-chasing roofers by promising an honest written summary—including "no damage found" when the roof is fine.</li>
+    <li><strong>Grounded in local facts:</strong> Tied the guide to Utah canyon windstorms, heavy snow loads, the National Weather Service's 1-inch severe hail standard, and Rooval's Utah General Contractor License (#13861046-5501).</li>
+    <li><strong>Clear insurance boundaries:</strong> Spelled out what Rooval does (inspecting and documenting damage) versus what stays with the homeowner (filing an insurance claim).</li>
   </ul>
 </div>
 
-## Solving Urgent Homeowner Search Intent
+## Solving Urgent Homeowner Questions
 
-After a hailstorm or windstorm in Utah, homeowners face two immediate anxieties: hidden damage that causes leaks months later, and aggressive door-to-door contractors pushing unnecessary replacements. This guide was written to win local commercial searches by answering both concerns plainly.
+After a hailstorm or windstorm in Utah, homeowners usually have two worries: hidden damage that leaks months later, and pushy door-to-door contractors selling replacements they don't need. This guide was written to win local searches by answering both concerns honestly.
 
-## Key Page Architecture Choices
+## Key Page Structure Choices
 
-- **Emergency Escape Hatch Above the Fold:** Added a direct phone CTA right under the intro for homeowners dealing with active leaks, followed by a concise Key Takeaways block.
-- **Timed 48-Hour Checklist:** Broke post-storm actions into clear time windows (hours 0 to 4, 4 to 12, 12 to 24, and 24 to 48) including practical tips like photographing hailstones next to a coin and scanning soft metals from the ground.
-- **Transparent Inspection Scope:** Detailed every component checked on the roof (slope fields, ridges, flashing, pipe boots, skylights, hand-tested seal strips, and chalk-marked hail bruises) plus long-term protection options like Class 4 (UL 2218) shingles and standing-seam metal.
+- **Emergency Phone Number Up Front:** Placed a direct phone link right below the intro for homeowners with active leaks, followed by a quick Key Takeaways summary.
+- **Timed 48-Hour Checklist:** Split post-storm steps into clear windows (hours 0 to 4, 4 to 12, 12 to 24, and 24 to 48), including practical tips like photographing hailstones next to a coin and checking metal vents from the ground.
+- **Honest Inspection Scope:** Listed every part of the roof checked during an inspection (slopes, ridges, flashing, pipe boots, skylights, seal strips, and chalk-marked hail bruises) plus durable upgrade options like Class 4 impact-resistant shingles (UL 2218 rating) and standing-seam metal.
 
-## How This Guide Was Built (End-to-End Content Workflow)
+## How This Guide Was Built (End-to-End Workflow)
 
-This piece is a representative example of the documented workflow behind my [`client-blog-pipeline`](https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/client-blog-pipeline/SKILL.md) and [`seo-evidence-rules`](https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/seo-evidence-rules/SKILL.md) open-source skills:
+This piece shows the exact step-by-step workflow behind my free open-source [`client-blog-pipeline`](https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/client-blog-pipeline/SKILL.md) and [`seo-evidence-rules`](https://github.com/infamous-lucifer/seo-geo-agent-skills/blob/main/skills/content-writing/seo-evidence-rules/SKILL.md) instruction files for AI assistants:
 
-1. **Cluster & Inventory Check:** Mapped existing service and location pages first so this guide filled a distinct storm-documentation search need without cannibalizing sibling roofing URLs.
-2. **Keyword, Autocomplete & SERP Audit:** Combined local storm-damage query variants, People Also Ask questions, and top-ranking competitor structures to surface trust and compliance gaps (most rivals skipped insurance boundaries and honest "no damage found" expectations).
-3. **Primary-Source Fact Checking:** Grounded severe-hail thresholds in National Weather Service (1-inch) criteria, impact resistance in UL 2218 Class 4 guidance, and contractor trust signals in verified Utah licensing—with every claim traced to a source before drafting.
-4. **Answer-First, Reader-Safe Drafting:** Structured the page around short scannable paragraphs, an immediate emergency phone escape hatch, a timed 48-hour checklist SVG, and zero high-pressure sales language.
-5. **Three-Pass Editorial Review & Automated QA:** Reviewed separately across three lenses—*facts & SEO*, *writing clarity*, and *reader engagement*—then checked meta lengths, sentence caps, banned filler phrasing, internal link targets, and invisible characters.
-6. **Ready-to-Publish Handoff:** Delivered with clean metadata, alt text, descriptive anchor text, and supporting source notes for straightforward CMS staging.
+1. **Existing-Page Check:** Reviewed the site's current service and location pages first so this guide covered a new storm-documentation topic without competing against Rooval's own roofing pages.
+2. **Search &amp; Competitor Review:** Checked local storm-damage searches, Google's common follow-up questions, and top-ranking rival guides to spot missing trust details (most rivals left out insurance boundaries and honest "no damage found" outcomes).
+3. **Fact Checking From Primary Sources:** Tied severe-hail standards to National Weather Service (1-inch) criteria, impact ratings to UL 2218 Class 4 guidance, and contractor credentials to verified Utah licensing—tracing every claim to a source before writing.
+4. **Answer-First, Reader-Safe Drafting:** Used short scannable paragraphs, an immediate emergency phone number, a visual 48-hour checklist, and zero high-pressure sales copy.
+5. **Three-Pass Edit &amp; Final Checks:** Reviewed separately for *facts &amp; search accuracy*, *writing clarity*, and *reader engagement*—then checked page titles, sentence lengths, filler wording, related page links, and stray formatting characters.
+6. **Ready-to-Publish Handoff:** Delivered with clean page metadata, image descriptions, clear link labels, and source notes so it was ready to paste straight into the website editor.

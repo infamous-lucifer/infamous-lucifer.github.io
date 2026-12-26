@@ -2,28 +2,28 @@
 layout: base.njk
 title: Writing Archive
 metaTitle: Published Client Work & Writing Samples | Akshat Singh
-description: Writing portfolio of Akshat Singh featuring 6 verified live client pages and 12 full-text SEO/GEO guides across B2B, SaaS, legal, and healthcare.
+description: Writing portfolio of Akshat Singh featuring 6 live client pages and 12 full-length articles built for Google and AI answers across business software, legal, healthcare, and home services.
 ---
 <section class="hero">
   <div class="container">
-    <span class="eyebrow">Writing Archive &bull; Live Work &amp; Editorial Samples</span>
-    <h1>Published client work &amp; SEO/GEO writing samples.</h1>
+    <span class="eyebrow">Writing Archive &bull; Live Work &amp; Writing Samples</span>
+    <h1>Published client work &amp; full-length writing samples.</h1>
     <p class="hero-sub">
-      Real articles published for clients alongside full-length writing samples across business software, legal, healthcare, and home services.
+      Real articles published for clients alongside full-length samples written to show up in Google and AI answers like ChatGPT, Perplexity, and Google AI Overviews.
     </p>
 
     <div class="stats-strip">
       <div>
         <span class="stat-num">{{ collections.work.length }}</span>
-        <span class="stat-label">Verified live client showcases</span>
+        <span class="stat-label">Live client showcase pages</span>
       </div>
       <div>
         <span class="stat-num">{{ collections.samples.length }}</span>
-        <span class="stat-label">Full-text SEO/GEO samples</span>
+        <span class="stat-label">Full-length writing samples</span>
       </div>
       <div>
         <span class="stat-num">150+</span>
-        <span class="stat-label">Confirmed live pages shipped</span>
+        <span class="stat-label">Live published pages shipped</span>
       </div>
     </div>
   </div>
@@ -32,10 +32,10 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
 <section class="section" id="live-work">
   <div class="container">
     <div class="section-head">
-      <h2>1. Published Agency &amp; Client Work</h2>
+      <h2>1. Published Client Work</h2>
     </div>
     <p class="section-desc">
-      Real client articles I wrote that are live on the web right now—covering case studies, legal filing guides, local service guides, and refreshed pages designed to show up in Google and AI search.
+      Real client articles I wrote that are live on the web right now—covering case studies, legal filing guides, local service guides, and refreshed pages built to show up in Google and AI answers.
     </p>
 
     {% set workFormats = collections.work | countByField('format') %}
@@ -50,7 +50,7 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
       {% for item in collections.work %}
       <article class="sample-card work-card" data-format="{{ item.data.format }}">
         <div>
-          <a href="{{ item.url }}" class="work-card-thumb" aria-label="Inspect {{ item.data.title }}">
+          <a href="{{ item.url }}" class="work-card-thumb" aria-label="Read breakdown of {{ item.data.title }}">
             <div class="work-thumb-top">
               <span class="work-thumb-domain">{{ item.data.liveDomain }}</span>
               <span class="work-thumb-badge">{{ item.data.highlightStat }}</span>
@@ -83,10 +83,10 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
     </div>
     {% set sampleNiches = collections.samples | countByField('niche') %}
     <p class="section-desc">
-      Anonymized long-form guides and pillar articles across {{ sampleNiches.length }} verticals. Filter by niche to inspect structure and metadata.
+      Full-length guides with client names removed, organized across {{ sampleNiches.length }} industries. Filter by topic to see how each piece is structured and written for search.
     </p>
 
-    <div class="filter-bar" role="group" aria-label="Filter writing samples by niche">
+    <div class="filter-bar" role="group" aria-label="Filter writing samples by topic">
       <button class="filter-btn sample-filter active" data-niche="all" type="button" aria-pressed="true">All ({{ collections.samples.length }})</button>
       {% for cat in sampleNiches %}
       <button class="filter-btn sample-filter" data-niche="{{ cat.label }}" type="button" aria-pressed="false">{{ cat.label }} ({{ cat.count }})</button>
@@ -117,15 +117,15 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
 <section class="section section-tight" id="strategy-teardown">
   <div class="container">
     <div class="section-head">
-      <h2>3. Real Website Strategy &amp; Page Redesign Teardown</h2>
+      <h2>3. Public Website Review &amp; Page Redesign</h2>
     </div>
     <p class="section-desc">
-      Separate from client work: a respectful public review of <strong><code>plausible.io</code></strong> showing how to clean up its free calculator pages, fix a missing pricing link, and make pages clearer for both Google and readers.
+      Separate from client work: a respectful public review of <strong><code>plausible.io</code></strong> showing how to fix a broken pricing link, untangle overlapping privacy pages, and tighten overly long Google headlines so pages read clearly for both search engines and people.
     </p>
 
     <article class="sample-card creative-teaser-card">
-      <a href="/demos/pseo-cro-teardown/" class="creative-teaser-thumb" aria-label="Open plausible.io Free-Tool SEO and CRO Teardown">
-        <img src="/images/demos/pseo-cro-preview.webp" alt="plausible.io live SEO and CRO wireframe teardown and sortable priority matrix" width="1280" height="720" loading="lazy" decoding="async">
+      <a href="/demos/pseo-cro-teardown/" class="creative-teaser-thumb" aria-label="Open the plausible.io website review and page redesign demo">
+        <img src="/images/demos/pseo-cro-preview.webp" alt="Before-and-after page sketch and sortable priority checklist for improving plausible.io" width="1280" height="720" loading="lazy" decoding="async">
       </a>
       <div class="creative-teaser-body">
         <div>
@@ -134,11 +134,11 @@ description: Writing portfolio of Akshat Singh featuring 6 verified live client 
             <span class="pill">plausible.io</span>
           </div>
           <h3><a href="/demos/pseo-cro-teardown/">How I&rsquo;d Improve plausible.io&rsquo;s Key Pages</a></h3>
-          <p>A simple before-and-after sketch of what to fix on their privacy page (too-long Google headline and wrong page label), plus a sortable checklist showing which fixes matter most first.</p>
+          <p>A simple before-and-after sketch of what to fix on their privacy page (shortening the Google headline and description), plus a sortable checklist showing which fixes matter most first.</p>
         </div>
         <div class="card-meta">
-          <span>Interactive HTML Demo</span>
-          <a href="/demos/pseo-cro-teardown/">Open Live Teardown &rarr;</a>
+          <span>Interactive Demo</span>
+          <a href="/demos/pseo-cro-teardown/">Open Live Review &rarr;</a>
         </div>
       </div>
     </article>

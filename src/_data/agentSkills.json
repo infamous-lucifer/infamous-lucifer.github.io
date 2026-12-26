@@ -14,8 +14,8 @@
       "name": "AI Visibility Audit",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "GEO",
-      "summary": "Checks whether ChatGPT, Perplexity, Gemini, Claude, and AI Overviews/AI Mode name your brand for buyer prompts—and who gets cited instead.",
+      "tag": "AI Search",
+      "summary": "Checks if ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews mention your brand when buyers ask questions—and shows which competitors get recommended instead.",
       "path": "skills/seo-and-geo-audits/ai-visibility-audit/SKILL.md"
     },
     {
@@ -23,8 +23,8 @@
       "name": "Cannibalization Check",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "SEO",
-      "summary": "Finds your own pages competing for the same query and recommends merge, redirect, re-target, canonical, or keep.",
+      "tag": "Google SEO",
+      "summary": "Spots pages on your own website fighting for the same Google search, then tells you whether to combine them, redirect one, shift the topic, or leave both alone.",
       "path": "skills/seo-and-geo-audits/cannibalization-check/SKILL.md"
     },
     {
@@ -32,8 +32,8 @@
       "name": "Competitor Gap",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "SEO",
-      "summary": "Lines your site up against 3–5 rivals topic by topic—surfacing missing coverage, depth, formats, proof, SERP features, and links.",
+      "tag": "Google SEO",
+      "summary": "Compares your website side by side with 3–5 competitors topic by topic to show missing articles, weaker detail, missing proof, and gaps in search results.",
       "path": "skills/seo-and-geo-audits/competitor-gap/SKILL.md"
     },
     {
@@ -41,8 +41,8 @@
       "name": "Entity Schema",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "JSON-LD",
-      "summary": "Picks the right Schema.org type and writes ready-to-paste JSON-LD so search engines and AI understand the page and author.",
+      "tag": "Page Labels",
+      "summary": "Picks the right label type and writes ready-to-paste code (JSON-LD) behind the scenes so Google and AI tools clearly understand your page and its author.",
       "path": "skills/seo-and-geo-audits/entity-schema/SKILL.md"
     },
     {
@@ -50,8 +50,8 @@
       "name": "GSC Analyst",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "Search Console",
-      "summary": "Reads a raw Google Search Console export or API pull and explains in plain English what is breaking and what to fix first.",
+      "tag": "Search Data",
+      "summary": "Reads your Google Search Console traffic export and explains in plain English which pages are slipping, what is broken, and what to fix first.",
       "path": "skills/seo-and-geo-audits/gsc-analyst/SKILL.md"
     },
     {
@@ -59,8 +59,8 @@
       "name": "Internal Linking",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "Architecture",
-      "summary": "Finds orphan pages, missing hub/spoke links, and buried money pages, then prescribes exact anchor-level fixes.",
+      "tag": "Site Links",
+      "summary": "Finds lonely pages with no links pointing to them and important sales pages buried too deep, then tells you exactly which pages should link together and what words to link.",
       "path": "skills/seo-and-geo-audits/internal-linking/SKILL.md"
     },
     {
@@ -68,8 +68,8 @@
       "name": "Keyword & Prompt Research",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "SEO + GEO",
-      "summary": "Combines real Google search queries and real AI chatbot prompts grouped by intent and topic cluster.",
+      "tag": "Google + AI",
+      "summary": "Collects what real people type into Google and ask AI chatbots, grouped by topic and by whether they are just learning or ready to buy.",
       "path": "skills/seo-and-geo-audits/keyword-prompt-research/SKILL.md"
     },
     {
@@ -77,8 +77,8 @@
       "name": "Mention Outreach",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "GEO",
-      "summary": "Finds pages cited by AI answers that mention competitors but skip you, then builds a weekly citation-gap outreach list.",
+      "tag": "AI Search",
+      "summary": "Finds articles that AI answers rely on which mention your competitors but leave you out, then builds a weekly list of writers and sites worth pitching.",
       "path": "skills/seo-and-geo-audits/mention-outreach/SKILL.md"
     },
     {
@@ -86,8 +86,8 @@
       "name": "Opportunity Scoring",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "Prioritization",
-      "summary": "Scores SEO/GEO opportunities 0–100 on buyer intent, demand, ease, and AI gap so revenue pages ship first.",
+      "tag": "Priorities",
+      "summary": "Scores each search and AI-answer idea from 0 to 100 based on buyer interest, demand, effort, and competition so you work on the pages most likely to bring customers first.",
       "path": "skills/seo-and-geo-audits/opportunity-scoring/SKILL.md"
     },
     {
@@ -95,8 +95,8 @@
       "name": "Rank & Citation Tracker",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "SEO + GEO",
-      "summary": "Tracks Google rankings and AI citations side by side each week, flagging real movers tied to leads and revenue.",
+      "tag": "Google + AI",
+      "summary": "Tracks where you appear in Google and inside AI answers side by side each week, highlighting meaningful changes connected to real leads and sales.",
       "path": "skills/seo-and-geo-audits/rank-citation-tracker/SKILL.md"
     },
     {
@@ -104,8 +104,8 @@
       "name": "Technical Audit",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "Tech SEO",
-      "summary": "Diagnoses crawl, index, rendering, speed, and AI-crawler issues—ranked by damage with plain-English fixes.",
+      "tag": "Site Health",
+      "summary": "Finds technical problems stopping Google and AI bots from reading your site—like slow pages, broken links, or blocked pages—sorted by urgency with plain-English fixes.",
       "path": "skills/seo-and-geo-audits/technical-audit/SKILL.md"
     },
     {
@@ -113,8 +113,8 @@
       "name": "Topical Map",
       "category": "seo-and-geo-audits",
       "categoryLabel": "SEO & GEO Audits",
-      "tag": "Strategy",
-      "summary": "Maps pillars, clusters, thin pages, and missing content needed to become the obvious answer in a category.",
+      "tag": "Content Plan",
+      "summary": "Plans out your main topic guides, supporting articles, weak pages to improve, and missing pieces so your site becomes the go-to resource in your field.",
       "path": "skills/seo-and-geo-audits/topical-map/SKILL.md"
     },
     {
@@ -122,8 +122,8 @@
       "name": "Brief Writer",
       "category": "content-writing",
       "categoryLabel": "Content Writing",
-      "tag": "Briefs",
-      "summary": "Produces SEO/GEO content briefs with search intent, competitor gaps, H2/H3 word budgets, and quotable answer blocks.",
+      "tag": "Outlines",
+      "summary": "Builds a clear article outline before you write, covering what readers want, what competitors miss, section-by-section lengths, and short answers AI tools can quote.",
       "path": "skills/content-writing/brief-writer/SKILL.md"
     },
     {
@@ -131,8 +131,8 @@
       "name": "Client Blog Pipeline",
       "category": "content-writing",
       "categoryLabel": "Content Writing",
-      "tag": "Pipeline + Scripts",
-      "summary": "End-to-end blog production workflow with reusable _template/ config, research prompts, QA scripts, and Doc handoff.",
+      "tag": "Workflow + Checks",
+      "summary": "Step-by-step system for taking a blog post from topic research to final Google Doc, complete with reusable setup templates and automatic quality checks.",
       "path": "skills/content-writing/client-blog-pipeline/SKILL.md"
     },
     {
@@ -140,8 +140,8 @@
       "name": "Content Refresh",
       "category": "content-writing",
       "categoryLabel": "Content Writing",
-      "tag": "Optimization",
-      "summary": "Audits decaying pages and plans exact keep, cut, rewrite, and expand edits instead of publishing net-new bloat.",
+      "tag": "Updates",
+      "summary": "Reviews older articles losing traffic and tells you exactly what to keep, cut, rewrite, or expand—so you fix what you have instead of publishing filler.",
       "path": "skills/content-writing/content-refresh/SKILL.md"
     },
     {
@@ -149,8 +149,8 @@
       "name": "SEO Content Pipeline",
       "category": "content-writing",
       "categoryLabel": "Content Writing",
-      "tag": "Pipeline + QA",
-      "summary": "Full research, drafting, fact-checking, and formatted .docx deliverable pipeline with editorial rubrics.",
+      "tag": "Writing + Checks",
+      "summary": "Guides an article from research through writing, fact-checking, and grading, finishing with a cleanly formatted Word document ready to review.",
       "path": "skills/content-writing/seo-content-pipeline/SKILL.md"
     },
     {
@@ -158,8 +158,8 @@
       "name": "SEO Evidence Rules",
       "category": "content-writing",
       "categoryLabel": "Content Writing",
-      "tag": "Guardrails",
-      "summary": "Accuracy and citation rules enforced across Search Console analysis, audits, briefs, drafts, schema, and links.",
+      "tag": "Accuracy Rules",
+      "summary": "Sets strict honesty and source-checking rules across every audit, outline, draft, and report so AI assistants never invent stats, quotes, or claims.",
       "path": "skills/content-writing/seo-evidence-rules/SKILL.md"
     },
     {
@@ -167,8 +167,8 @@
       "name": "Audience Persona Builder",
       "category": "reporting",
       "categoryLabel": "Reporting",
-      "tag": "XLSX Output",
-      "summary": "Researches a brand and topic list to generate structured audience personas and content asset maps as Excel workbooks.",
+      "tag": "Excel Output",
+      "summary": "Researches a business and its topics to build clear profiles of who your readers are and what content they need, delivered as an organized Excel spreadsheet.",
       "path": "skills/reporting/audience-persona-builder/SKILL.md"
     },
     {
@@ -176,8 +176,8 @@
       "name": "Client Report Builder",
       "category": "reporting",
       "categoryLabel": "Reporting",
-      "tag": "DOCX Output",
-      "summary": "Turns spreadsheet/CSV metrics or executive notes into polished monthly performance reports with QA validation scripts.",
+      "tag": "Word Output",
+      "summary": "Turns raw spreadsheets or quick notes into clean monthly client reports, complete with built-in checks to make sure the numbers add up.",
       "path": "skills/reporting/client-report-builder/SKILL.md"
     },
     {
@@ -185,8 +185,8 @@
       "name": "Weekly Report",
       "category": "reporting",
       "categoryLabel": "Reporting",
-      "tag": "Executive",
-      "summary": "Condenses weekly SEO and AI-visibility numbers into a crisp executive email update tied to leads and revenue.",
+      "tag": "Weekly Update",
+      "summary": "Summarizes weekly Google and AI-search results into a short, readable email update focused on leads, sales, and next steps.",
       "path": "skills/reporting/weekly-report/SKILL.md"
     },
     {
@@ -194,8 +194,8 @@
       "name": "Content Industry Radar",
       "category": "research-and-planning",
       "categoryLabel": "Research & Planning",
-      "tag": "Research",
-      "summary": "On-demand intelligence analyst tracking shifts in SEO, content marketing, GEO, newsletters, and distribution.",
+      "tag": "Trend Watch",
+      "summary": "Summarizes the latest changes in Google search, AI answers, content marketing, and newsletters whenever you need a quick briefing.",
       "path": "skills/research-and-planning/content-industry-radar/SKILL.md"
     },
     {
@@ -203,8 +203,8 @@
       "name": "Interactive Mind Map",
       "category": "research-and-planning",
       "categoryLabel": "Research & Planning",
-      "tag": "HTML Output",
-      "summary": "Generates standalone interactive HTML mind maps for site architecture, topic maps, and planning workshops.",
+      "tag": "Interactive Map",
+      "summary": "Builds a clickable, drag-and-zoom mind map you can open right in your browser to visualize website layouts, article ideas, or planning sessions.",
       "path": "skills/research-and-planning/mindmap/SKILL.md"
     },
     {
@@ -212,8 +212,8 @@
       "name": "Tech & Dev Radar",
       "category": "research-and-planning",
       "categoryLabel": "Research & Planning",
-      "tag": "Research",
-      "summary": "Tracks web dev, CMS, AI models, cloud/DevOps, and tooling updates mapped cleanly to buyer personas.",
+      "tag": "Tech Watch",
+      "summary": "Tracks important updates in websites, AI tools, and cloud software—and explains why each change matters to different types of customers.",
       "path": "skills/research-and-planning/tech-dev-radar/SKILL.md"
     },
     {
@@ -221,8 +221,8 @@
       "name": "Universal Project Lifecycle",
       "category": "research-and-planning",
       "categoryLabel": "Research & Planning",
-      "tag": "SOP",
-      "summary": "Kickoff, onboarding, and pre-delivery checklist framework for any content, code, design, or reporting deliverable.",
+      "tag": "Checklist",
+      "summary": "Gives you a simple kickoff, setup, and final-check routine so any writing, design, website, or reporting project finishes cleanly.",
       "path": "skills/research-and-planning/universal-project-lifecycle/SKILL.md"
     }
   ]

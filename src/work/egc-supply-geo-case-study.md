@@ -2,8 +2,7 @@
 order: 1
 title: "EGC Supply: +312% AI Search Citations in Industrial Supply"
 metaTitle: "EGC Supply AI Search Case Study (+312% Citations)"
-description: "Case study I wrote for WebSpero (campaign and results delivered by the WebSpero team): how detailed product-spec content grew EGC Supply from 25 to 103 AI search citations (+312%) and 89 cited pages in 6 months."  </ul>
-client: "EGC Supply (via WebSpero)"
+description: "Case study I wrote for WebSpero (campaign and results delivered by the WebSpero team): how detailed product-spec content grew EGC Supply from 25 to 103 AI search citations (+312%) and 89 cited pages in 6 months." 
 format: "AI Search Case Study"
 industry: "Industrial Supply (B2B)"
 objective: "Document how EGC Supply came to show up inside AI answers when industrial buyers compare suppliers"
@@ -47,7 +46,8 @@ visualSvg: |
     <li><strong>Built around real buying behavior:</strong> Focused on showing up inside AI answers (like ChatGPT, Perplexity, and Google AI Overviews) when industrial buyers shortlist suppliers before visiting websites.</li>
     <li><strong>Starting-to-ending numbers side by side:</strong> Tied every reported percentage from this published WebSpero case study (+312% citations, +304% cited pages, +43% AI brand mentions) directly to raw starting and ending counts.</li>
     <li><strong>Specific product details over filler:</strong> Built the story around exact specification accuracy and content organized by buyer questions rather than vague marketing copy.</li>
-</div>
+  </ul>
+  </div>
 
 ## The Problem This Case Study Needed to Prove
 

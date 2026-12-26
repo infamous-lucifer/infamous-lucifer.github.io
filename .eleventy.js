@@ -18,6 +18,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/demos");
   eleventyConfig.addPassthroughCopy("src/favicon.svg");
+  // IndexNow key file (must be served at site root)
+  eleventyConfig.addPassthroughCopy("src/d0abafe3e611436798b37db945a4aa3b.txt");
 
   // Auto cache-bust stylesheet hash from current CSS content
   eleventyConfig.addGlobalData("cssHash", () => {

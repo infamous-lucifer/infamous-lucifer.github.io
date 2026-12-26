@@ -1,0 +1,1505 @@
+{
+  "pillar": "pr-outreach",
+  "questions": [
+    {
+      "id": "PR001",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Journalist Pitch Emails",
+      "q": "A SaaS company has a new churn report for a B2B reporter who receives 120 pitches a day. Which subject line earns the open?",
+      "o": [
+        "Data: 41% of SMB cancellations start during week-two onboarding",
+        "Exciting news from our customer success research team today",
+        "Quick question about your latest column on software startups",
+        "Must-read 2026 churn report now available for immediate cover"
+      ],
+      "a": 0,
+      "e": "Leading with one crisp, specific finding lets a busy reporter judge news value in two seconds. Vague teasers like 'exciting news' or 'quick question' read as mass mail-merge spam."
+    },
+    {
+      "id": "PR002",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Journalist Pitch Emails",
+      "q": "How long should the body of a cold journalist pitch email typically be for a data-backed story?",
+      "o": [
+        "A 500-word draft article ready to paste in CMS",
+        "Roughly 100 to 150 words: hook, key stat, link",
+        "One brief line requesting a 20-minute intro call",
+        "Three paragraphs on history before the finding"
+      ],
+      "a": 1,
+      "e": "A tight 100-to-150-word pitch gives enough concrete news value to decide whether to reply without burying the hook. Asking for an intro call first adds friction when you have no relationship yet."
+    },
+    {
+      "id": "PR003",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Journalist Pitch Emails",
+      "q": "You want to personalize a pitch to a tech reporter. Which opener proves you actually read their beat?",
+      "o": [
+        "Congrats on your recent article; I loved your sharp writing style",
+        "Your piece on cloud egress fees missed one SMB pricing trend we saw",
+        "I hope this Tuesday finds you well and your week is going smoothly",
+        "As someone following your feed closely, I knew you would love this"
+      ],
+      "a": 1,
+      "e": "Connecting your news directly to a concrete angle from a recent article shows real beat awareness. Generic compliments ('loved your sharp writing') are easily spotted as automated merge fields."
+    },
+    {
+      "id": "PR004",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Journalist Pitch Emails",
+      "q": "Should you attach a 4 MB PDF report directly to a cold pitch email?",
+      "o": [
+        "Yes, attachments confirm the research team finished the final PDF",
+        "Yes, if you also compress the PDF below 2 MB for mobile preview",
+        "No, send a plain link plus a short email with zero file attachments",
+        "No, link only after the journalist replies confirming NDA consent"
+      ],
+      "a": 2,
+      "e": "Cold attachments trigger spam filters, clog mobile inboxes, and slow triage for journalists scanning dozens of emails. Putting two key stats in the email body with a clean URL removes friction."
+    },
+    {
+      "id": "PR005",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Journalist Pitch Emails",
+      "q": "A trade reporter covers supply-chain logistics, not consumer apps. Your client sells warehouse sensors. How do you pitch them?",
+      "o": [
+        "Explain the sensor firmware specs and full engineering changelog",
+        "Lead with the startup's recent seed round and advisor credentials",
+        "Show how downtime data cuts cold-chain spoilage cost",
+        "Pitch the consumer delivery angle since readers shop online daily"
+      ],
+      "a": 2,
+      "e": "Framing the story around industry impact—spoilage cost—matches the reporter's readers directly. Firmware specs and funding bios read like product brochures unless tied to broader stakes."
+    },
+    {
+      "id": "PR006",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Journalist Pitch Emails",
+      "q": "What is the main downside of sending one identical BCC blast to 80 journalists at the same time?",
+      "o": [
+        "Mail servers reject every BCC message when counts exceed 25 names",
+        "Email clients automatically strip outbound source links from BCC",
+        "Journalists cannot reply individually when recipients sit in BCC",
+        "Reporters notice missing beat fit, generic hooks, and rival overlap"
+      ],
+      "a": 3,
+      "e": "Even though BCC hides addresses, reporters instantly spot off-beat blasts and refuse to run the exact same angle as competitors. Smaller, beat-matched lists earn higher reply rates and protect your reputation."
+    },
+    {
+      "id": "PR007",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Journalist Pitch Emails",
+      "q": "Which sign-off makes it easiest for a journalist on deadline to act on your pitch?",
+      "o": [
+        "Let me know whenever you find a spare window soon",
+        "Book a discovery slot on my calendar link anytime",
+        "Would love to explore a partner feature together",
+        "Offer raw CSV data or an analyst within two hours"
+      ],
+      "a": 3,
+      "e": "Offering specific next-step assets—raw data or a fast expert intro—matches deadline reality without forcing a meeting. Vague calendar links or 'explore a partnership' push work back onto the reporter."
+    },
+    {
+      "id": "PR008",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Journalist Pitch Emails",
+      "q": "Your data pitch involves three different angles: remote work, wage gaps, and city taxes. How should you send it to a tax reporter?",
+      "o": [
+        "Lead with the city-tax finding and mention the others in one line",
+        "List all ten survey charts evenly so the reporter picks a favorite",
+        "Open with remote-work culture before adding city-tax figures last",
+        "Send three separate cold emails the same morning, one per angle"
+      ],
+      "a": 0,
+      "e": "Leading with the tax finding respects the reporter's exact beat while briefly signaling broader depth if they want it. Sending three cold emails the same morning looks disorganized and risks getting muted."
+    },
+    {
+      "id": "PR009",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Journalist Pitch Emails",
+      "q": "Why should you send pitches from a named individual address rather than press@company.com?",
+      "o": [
+        "Named senders raise journalist trust and show real accountability",
+        "Google blocks corporate role aliases from reaching media domains",
+        "Role aliases strip reply-to headers inside newsroom ticketing apps",
+        "Individual accounts receive priority inbox placement on Gmail Pro"
+      ],
+      "a": 0,
+      "e": "Journalists prefer knowing which actual human stands behind a claim, quote, or embargo. Role addresses like press@ signal automated blasts and lower reply rates."
+    },
+    {
+      "id": "PR010",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Journalist Pitch Emails",
+      "q": "A reporter replies saying 'Not a fit for me, try our retail desk.' What is the best move?",
+      "o": [
+        "Forward the reply verbatim and ask why it missed their coverage",
+        "Send a short thank-you note, then pitch the retail editor cleanly",
+        "CC the retail editor on your next three product launch bulletins",
+        "Ask the first reporter to write an intro pitch explaining your data"
+      ],
+      "a": 1,
+      "e": "A brief thank-you builds goodwill and keeps future doors open, while tailoring a clean pitch to the retail editor respects both inboxes. Asking the first reporter to sell your story oversteps."
+    },
+    {
+      "id": "PR011",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "Which of these company announcements is genuinely newsworthy for independent business media without a broader angle?",
+      "o": [
+        "Publishing a redesigned homepage with faster mobile menu icons",
+        "Hiring a regional sales manager who joined from a mid-size firm",
+        "Acquiring a major rival that reshapes pricing across the category",
+        "Launching a new brand tagline developed across a six-month sprint"
+      ],
+      "a": 2,
+      "e": "A category-shaping acquisition affects customers, competitors, and pricing—real external news. Homepage redesigns and routine taglines belong on your blog or LinkedIn, not in newsroom pitches."
+    },
+    {
+      "id": "PR012",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "How does the inverted pyramid structure guide the first paragraph of a press release?",
+      "o": [
+        "Build suspense with customer backstory before announcing the news",
+        "Put the executive vision statement first, then technical details",
+        "Save the launch date and pricing tier for the closing boilerplate",
+        "Pack the who, what, when, where, and why into the opening lead"
+      ],
+      "a": 3,
+      "e": "Editors cut releases from the bottom up, so the opening lead must deliver core facts immediately. Backstory openings risk losing readers before they learn what actually happened."
+    },
+    {
+      "id": "PR013",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "Which press release headline reads like news rather than promotional fluff?",
+      "o": [
+        "Acme Unveils Groundbreaking AI Platform to Transform Global Work",
+        "Acme Leads the Future With Best-in-Class Next-Gen Billing Tools",
+        "Acme Celebrates Exciting Next Chapter in Revolutionary Healthcare",
+        "Acme Cuts Average Invoice Errors 38% Across 400 Hospitals Study"
+      ],
+      "a": 3,
+      "e": "Concrete numbers and clear scope ('38% across 400 hospitals') give reporters verifiable substance to evaluate. Unproven adjectives like 'groundbreaking' and 'revolutionary' get cut on sight."
+    },
+    {
+      "id": "PR014",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "What actually belongs inside the closing boilerplate section of a press release?",
+      "o": [
+        "A concise factual blurb on what the firm does",
+        "Three glowing quotes praising onboarding speed",
+        "Full legal terms, cookies, and refund clauses",
+        "A fresh paragraph repeating lead headline stats"
+      ],
+      "a": 0,
+      "e": "The boilerplate is a standardized 60-to-100-word company fact box covering mission, scale, headquarters, and URL. Customer quotes and fresh news belong earlier in the body."
+    },
+    {
+      "id": "PR015",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "A founder insists on buying a $1,200 wire distribution mainly to earn SEO backlinks. What should you tell them?",
+      "o": [
+        "Paid wire links are typically nofollow/sponsored, so value is PR",
+        "Wire links carry heavy domain weight that boosts competitive terms",
+        "Pick two wires in the same week to double followed anchor velocity",
+        "Add exact-match keyword anchors inside the boilerplate for rankings"
+      ],
+      "a": 0,
+      "e": "Syndicated press release wires rarely pass PageRank because links are qualified as nofollow/sponsored and duplicated across outlets. Wires serve disclosure and search presence, not link-equity growth."
+    },
+    {
+      "id": "PR016",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "Which quote would an editor actually keep in a published story about a product outage fix?",
+      "o": [
+        "'We are thrilled to deliver an innovative, seamless uptime patch.'",
+        "'We fixed the queue leak in 18 minutes and added auto-failover.'",
+        "'Our world-class engineers care deeply about customer excellence.'",
+        "'Today marks a proud milestone for our resilient cloud community.'"
+      ],
+      "a": 1,
+      "e": "Editors keep quotes that add facts, accountability, or clear human judgment—like exact fix time and prevention steps. Hollow corporate praise gets deleted or paraphrased out."
+    },
+    {
+      "id": "PR017",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "A small company launches a minor dashboard update. Instead of a wire release, what is usually smarter?",
+      "o": [
+        "Send a full formal press release to national business journalists",
+        "Publish a changelog post, email customers, and share short clips",
+        "Pay for syndicated distribution with added executive stock photos",
+        "Declare the update an exclusive embargo for five niche trade blogs"
+      ],
+      "a": 1,
+      "e": "Minor updates matter to existing users, not newsrooms—owned channels like changelogs and email deliver higher ROI without spending PR goodwill. Over-pitching small releases hurts future open rates."
+    },
+    {
+      "id": "PR018",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "Which detail belongs in the dateline at the top of a standard press release?",
+      "o": [
+        "The PR agency invoice code and target syndication regions list",
+        "A bulleted summary of three rival brands facing similar issues",
+        "City, state or country, and publication date before body text",
+        "The spokesperson's direct mobile number and personal LinkedIn URL"
+      ],
+      "a": 2,
+      "e": "Datelines establish place and timing (e.g., 'AUSTIN, Texas — May 4, 2026') so editors know immediately how fresh and local the announcement is. Media contact details sit separately at the end."
+    },
+    {
+      "id": "PR019",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "What should sit in the media-contact block at the bottom of a press release?",
+      "o": [
+        "An auto-responder email address shared across customer billing help",
+        "A generic contact-form URL asking reporters to list project budget",
+        "Named contact, role, direct email, phone, and media-kit page link",
+        "Only the CEO's assistant calendar link with no email or phone info"
+      ],
+      "a": 2,
+      "e": "Reporters facing hourly deadlines need one responsive human contact with email, phone, and high-res assets immediately. Contact forms and billing queues guarantee missed stories."
+    },
+    {
+      "id": "PR020",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Press Releases & Newsworthiness",
+      "q": "How do you decide whether to include a third-party customer quote inside a release?",
+      "o": [
+        "Wait until after publication before clearing the legal quote draft",
+        "Add anonymous rave praise to avoid delaying launch day approvals",
+        "Use a short quote from an internal intern posing as a beta user",
+        "Include it only if it names concrete impact and has sign-off"
+      ],
+      "a": 3,
+      "e": "Named, approved customer quotes with real outcomes carry real third-party weight. Anonymous praise adds little credibility, and publishing before sign-off risks forced retractions."
+    },
+    {
+      "id": "PR021",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "Your client is a home-insurance brand wanting links from national news sites. Which digital PR angle performs strongest?",
+      "o": [
+        "County-level storm-claim delays mapped from five years of filings",
+        "Ten reasons why homeowners should compare insurance quotes yearly",
+        "A seasonal checklist reminding families to clean gutters in autumn",
+        "An infographic summarizing how deductibles work inside policy PDFs"
+      ],
+      "a": 0,
+      "e": "Original regional data mapped over five years gives local and national journalists fresh, verifiable stories tied to their readers' zip codes. Generic checklists are already on every competitor blog."
+    },
+    {
+      "id": "PR022",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "What makes a campaign 'newsjacking' angle work instead of feeling opportunistic?",
+      "o": [
+        "Attach your brand logo to a viral celebrity meme",
+        "Add useful data or context tied directly to news",
+        "Post commentary three weeks after news cools off",
+        "Pitch a promo code framed as breaking-news relief"
+      ],
+      "a": 1,
+      "e": "Effective newsjacking moves fast with relevant expertise or data that genuinely helps explain the story. Forced meme tie-ins or promo codes during sensitive news backfire publicly."
+    },
+    {
+      "id": "PR023",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "You want one national dataset to earn coverage across 30 city newspapers. How should you slice the hook?",
+      "o": [
+        "Lead with the national average alone so wording stays uniform",
+        "Pull each metro's local rank, trend shift, and nearby comparison",
+        "Send identical rankings highlighting the top-five wealthiest cities",
+        "Focus the headline exclusively on the company's headquarters city"
+      ],
+      "a": 1,
+      "e": "Local desks care how their own city ranks and changed against neighboring metros, turning one study into 30 distinct stories. National averages rarely win local front-page space."
+    },
+    {
+      "id": "PR024",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "Which seasonal PR calendar planning mistake causes great campaigns to miss peak coverage?",
+      "o": [
+        "Pitching monthly print magazines four months ahead of cover date",
+        "Preparing evergreen housing datasets before spring buying peaks",
+        "Pitching holiday gift guides to print editors in early December",
+        "Checking publication editorial calendars two quarters in advance"
+      ],
+      "a": 2,
+      "e": "Print magazines lock holiday gift guides months early, so pitching in December misses deadlines completely (only last-minute digital updates remain open). Lead times must match the outlet format."
+    },
+    {
+      "id": "PR025",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "A cybersecurity tool wants links from business media without fear-mongering. Which angle hits both relevance and trust?",
+      "o": [
+        "Warning that 99% of unpatched laptops face imminent ruin tonight",
+        "Publishing a glossary defining phishing, spoofing, and malware",
+        "Analyzing leaked credential trends and realistic SMB patch gaps",
+        "Offering reporters free annual enterprise seats for honest reviews"
+      ],
+      "a": 2,
+      "e": "Grounded trend data paired with practical remediation advice earns sober business coverage and brand trust. Hyperbolic scare claims look sensationalist and get ignored by credible editors."
+    },
+    {
+      "id": "PR026",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "Your brainstorm produces an edgy meme study unrelated to your B2B accounting product. What is the key risk?",
+      "o": [
+        "Links from entertainment outlets break XML sitemap validation",
+        "Meme campaigns take twice as long to index inside Search Console",
+        "Google treats unrelated lifestyle coverage as manual-action spam",
+        "Off-topic links add weak relevance and confuse brand positioning"
+      ],
+      "a": 3,
+      "e": "While unrelated PR coverage won't trigger a manual penalty automatically, it rarely builds topical authority, buyer trust, or referral leads. Tie digital PR ideas back to your category."
+    },
+    {
+      "id": "PR027",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "Before commissioning a full digital PR study, what is the smartest sanity check?",
+      "o": [
+        "Confirm designers picked matching brand gradients for the charts",
+        "Ask internal executives whether they personally enjoy the concept",
+        "Count how many social hashtags match the working campaign title",
+        "Write three mock headlines and confirm target beats cover them"
+      ],
+      "a": 3,
+      "e": "If you can't write three credible headlines matching real publications' recent stories, the hook is too weak to fund production. Testing headlines first saves weeks of wasted design and research."
+    },
+    {
+      "id": "PR028",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "What turns an internal support-ticket trend into a strong B2B digital PR hook?",
+      "o": [
+        "Aggregating anonymized patterns that expose a wider industry flaw",
+        "Sharing raw customer ticket screenshots with names blurred poorly",
+        "Listing how quickly your help desk closes standard billing emails",
+        "Quoting one angry user complaining loudly about a rival vendor"
+      ],
+      "a": 0,
+      "e": "Aggregated, anonymized patterns reveal industry-wide friction reporters can cite safely—like rising failed-payment rates across SaaS. Single rants or sloppy screenshots invite legal and privacy issues."
+    },
+    {
+      "id": "PR029",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "Your campaign's main finding turns out to be flat—no surprising gap appeared in the data. What is the honest call?",
+      "o": [
+        "Reframe the real finding around stability or kill the weak pitch",
+        "Cherry-pick one tiny sub-group of 12 people to create drama",
+        "Round percentages up carefully so the gap looks sharper in charts",
+        "Publish the weak headline anyway and omit sample caveats quietly"
+      ],
+      "a": 0,
+      "e": "Either find an honest newsworthy story inside the null result (e.g., expectations didn't match reality) or shelve the study. Cherry-picking tiny slices damages press credibility permanently."
+    },
+    {
+      "id": "PR030",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Digital PR Angles & Campaign Hooks",
+      "q": "Why do interactive calculators or public benchmark indexes often earn repeat passive links?",
+      "o": [
+        "Search engines boost calculator URLs automatically in Discover",
+        "Writers link back routinely whenever they cite updated benchmarks",
+        "Interactive widgets block competitors from publishing static blogs",
+        "Calculators guarantee instant placement inside Google News cards"
+      ],
+      "a": 1,
+      "e": "Journalists and bloggers keep linking to living benchmark pages because numbers stay useful beyond one news cycle. Static one-off studies spike briefly and decay unless updated annually."
+    },
+    {
+      "id": "PR031",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "You answer a journalist query on Featured or Qwoted asking for '3 tips to cut cloud costs.' Which response wins placement?",
+      "o": [
+        "A warm intro bio offering details on a quick call",
+        "A sales paragraph pitching your cloud-audit tool",
+        "Three tight steps with one real dollar or % stat",
+        "Generic reminders to monitor bills and cut waste"
+      ],
+      "a": 2,
+      "e": "Reporters copy-paste quotable, specific insights directly into drafts—numbers and clear mechanisms stand out immediately. Generic reminders and sales pitches get skipped every time."
+    },
+    {
+      "id": "PR032",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "How quickly should you respond to an urgent reactive journalist request with a tight deadline?",
+      "o": [
+        "Wait three days until legal drafts a polished multi-page response",
+        "Send a brief holding note now and full quote after deadline passes",
+        "Schedule a reminder to send feedback right after the next morning",
+        "Reply within the first few hours with complete, attributed quotes"
+      ],
+      "a": 3,
+      "e": "Writers often close reactive slots once they have 3 to 5 strong quotes—sometimes within hours. A polished, attributed response sent quickly beats a perfect essay arriving after draft lock."
+    },
+    {
+      "id": "PR033",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "A reporter requests quotes from 'licensed CPAs on small-business tax audits.' Your client is a marketing coach. What should you do?",
+      "o": [
+        "Submit a general cash-flow quote anyway to keep link momentum up",
+        "Have the coach summarize IRS guidelines without stating credentials",
+        "Pitch the coach's nephew who studied accounting three years ago",
+        "Pass on the query and wait for topics matching verified expertise"
+      ],
+      "a": 3,
+      "e": "Ignoring explicit credential requirements wastes journalists' time and risks getting your domain blacklisted from future calls. Credible reactive PR matches verified expertise to the prompt."
+    },
+    {
+      "id": "PR034",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "What should you include right under an expert's reactive quote to speed editorial clearance?",
+      "o": [
+        "Name, role, company, URL, and one-line proof",
+        "A required follow-link anchor before go-live",
+        "Four paragraphs listing awards and milestones",
+        "A note asking to rewrite the article pre-print"
+      ],
+      "a": 0,
+      "e": "Giving ready-to-publish attribution plus credentials lets reporters verify authority and credit accurately without email back-and-forth. Demanding follow anchors or pre-publish rewrites gets replies rejected."
+    },
+    {
+      "id": "PR035",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "Why do journalists routinely reject obviously AI-generated HARO/Featured quote submissions?",
+      "o": [
+        "AI drafts rely on flat clichés lacking lived detail or real stance",
+        "Submission portals run mandatory blocks against concise bullet lists",
+        "Search engines penalize articles containing any AI-edited sentence",
+        "Journalists reject quotes shorter than 250 words as thin content"
+      ],
+      "a": 0,
+      "e": "Generic AI replies repeat the same safe phrasing ('In today's fast-paced landscape') across dozens of pitches. Reporters pick human experts who share sharp trade-offs, firsthand examples, or real numbers."
+    },
+    {
+      "id": "PR036",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "If a reactive pitch platform awards a quote placement without linking your site, how should you respond?",
+      "o": [
+        "Send a stern email demanding removal unless a dofollow link appears",
+        "Celebrate the brand mention or politely share one helpful source link",
+        "Leave a public negative comment under the article noting the miss",
+        "Block the publication from every future press release distribution"
+      ],
+      "a": 1,
+      "e": "Editorial mentions build authority and trust even without a link; politely pointing to a relevant resource URL is fine once, whereas aggressive demands burn journalist relationships fast."
+    },
+    {
+      "id": "PR037",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "What is the best length for a single reactive expert quote submitted via email?",
+      "o": [
+        "One short 6-word slogan that fits inside an X repost card",
+        "Around 70 to 130 crisp words making one focused, quotable point",
+        "Roughly 600 words covering every edge case and historical caveat",
+        "Ten nested bullet headings covering five separate industry topics"
+      ],
+      "a": 1,
+      "e": "Most articles slot 2 to 4 concise sentences per expert source; 70 to 130 tight words give reporters clean options to quote or trim without wading through an essay."
+    },
+    {
+      "id": "PR038",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "When pitching a contrarian reactive comment, what keeps it credible rather than clickbait?",
+      "o": [
+        "Insulting well-known competitors by name to spark quote tweets",
+        "Claiming mainstream industry best practices fail in every setting",
+        "Backing the sharp stance with specific data, caveats, or trade-offs",
+        "Refusing to explain when the standard approach still works well"
+      ],
+      "a": 2,
+      "e": "Journalists love clear points of view grounded in real conditions and evidence—not baseless attacks. Naming where common advice breaks down makes a quote stand out without losing rigor."
+    },
+    {
+      "id": "PR039",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "Your spokesperson has not reviewed your drafted reactive quote yet, and the deadline is in 20 minutes. What do you do?",
+      "o": [
+        "Send it anyway under their name since you know their general views",
+        "Attribute the quote anonymously as 'a senior insider at Acme Corp'",
+        "Get fast Slack/SMS sign-off or skip this query to protect trust",
+        "Swap in another team member's photo while keeping the CEO's title"
+      ],
+      "a": 2,
+      "e": "Never publish words under an executive's name without their approval—one inaccurate or off-tone claim risks reputational damage. Fast async approval works; otherwise, let the single deadline pass."
+    },
+    {
+      "id": "PR040",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Reactive & Expert Quote Pitching",
+      "q": "Which follow-up approach is right after submitting a reactive quote through a journalist portal?",
+      "o": [
+        "Follow up every morning asking whether the article went live yet",
+        "Email the editor-in-chief requesting feedback on the unused quote",
+        "Track down the reporter's personal SMS to confirm email receipt",
+        "Track the query silently and pitch fresh value without nagging"
+      ],
+      "a": 3,
+      "e": "Reporters receive dozens of submissions per story and can't reply to every unused pitch. Quietly tracking mentions or setting alerts respects their time and preserves future consideration."
+    },
+    {
+      "id": "PR041",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "You ran a survey of 250 software buyers. Which headline description stays honest and defensible?",
+      "o": [
+        "Survey of 250 software buyers shows consolidation trends",
+        "Global survey proves nearly all enterprises cut tool budgets now",
+        "Definitive census confirms SaaS renewals fell sharply across sectors",
+        "New poll shows 100% of Fortune 500 leaders distrust legacy vendors"
+      ],
+      "a": 0,
+      "e": "A 250-respondent sample cannot justify 'global proof' or 'definitive census'—stating the actual group and count builds reporter confidence. Overstating scope gets studies torn apart in edits."
+    },
+    {
+      "id": "PR042",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "What should a public data-study methodology note always disclose?",
+      "o": [
+        "Private email addresses of panelists so readers verify identities",
+        "Exact respondent count, dates fielded, sourcing, and limitations",
+        "Full agency billing hours and creative vendor contract totals",
+        "Internal Slack debate logs from selecting the study title options"
+      ],
+      "a": 1,
+      "e": "Credible journalists check sample size, collection window, recruitment method, and key caveats before citing stats. Hiding methodology immediately raises suspicion of biased or fabricated polling."
+    },
+    {
+      "id": "PR043",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "An observational study finds teams using spreadsheets churn 12% more often. How should your pitch phrase it?",
+      "o": [
+        "Spreadsheets directly cause 12% higher customer churn across SaaS",
+        "Teams using spreadsheets reported 12% higher churn in our sample",
+        "Switching off spreadsheets guarantees a 12% boost in retention",
+        "Spreadsheet workflows eliminate growth opportunities for B2B firms"
+      ],
+      "a": 1,
+      "e": "Correlation does not prove causation—company size or budget could explain both choices. Stating what respondents reported keeps the claim accurate and survives fact-checking."
+    },
+    {
+      "id": "PR044",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "Why should you link the primary public dataset (e.g., Census, BLS, CrUX) inside a secondary PR analysis?",
+      "o": [
+        "Google treats outbound government links as direct ranking boosts",
+        "Public agencies require mutual backlink exchanges for every chart",
+        "It lets journalists verify raw figures and boosts editorial trust",
+        "Linking raw tables hides your own methodology gaps from Scrutiny"
+      ],
+      "a": 2,
+      "e": "Easy source verification helps journalists clear desk fact-checks rapidly, raising odds of publication. It isn't a hidden ranking trick or legal backlink swap requirement."
+    },
+    {
+      "id": "PR045",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "Your raw metric jumped from 2% to 4% year over year. Which phrasing avoids misleading readers?",
+      "o": [
+        "Say rates climbed 200% to emphasize momentum in the main subject",
+        "Report only a 100% surge without showing the 2% starting baseline",
+        "State a 2-percentage-point rise (from 2% to 4%, doubling the rate)",
+        "Average the two years quietly and report steady 3% growth instead"
+      ],
+      "a": 2,
+      "e": "Showing both percentage points and baseline rates prevents sensationalist confusion—'2% to 4%' is a 2-point / 100% relative rise, never 200%. Journalists catch vague relative jumps fast."
+    },
+    {
+      "id": "PR046",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "When pulling salary stats with a few extreme executive outliers, which summary number represents a typical worker best?",
+      "o": [
+        "Mean average alone because higher numbers look bolder in pitches",
+        "Trimmed total payroll divided evenly across all listed countries",
+        "Range ceiling showing only the highest-paid respondent's income",
+        "Median value plus sample size, noting any extreme skews"
+      ],
+      "a": 3,
+      "e": "Outliers drag the mean upward and distort reality in skewed data like salaries or revenue. Leading with the median—plus noting skew—produces far more accurate headlines."
+    },
+    {
+      "id": "PR047",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "A client's internal platform data excludes small firms under 20 seats. How do you handle that inside the PR report?",
+      "o": [
+        "Rename the sample 'all global startups' to widen press appeal",
+        "Omit the floor quietly so the headline reads like the full market",
+        "Extrapolate micro-business estimates without noting the model used",
+        "State upfront the dataset covers 20+ seat companies specifically"
+      ],
+      "a": 3,
+      "e": "Explicitly scoping findings to 20+ seat firms protects credibility and even makes the pitch sharper for mid-market reporters. Hiding exclusions risks embarrassing corrections later."
+    },
+    {
+      "id": "PR048",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "Why should chart axes in a PR data graphic start at zero for bar charts?",
+      "o": [
+        "Truncated bar axes exaggerate tiny gaps and read as manipulative",
+        "Zero baselines reduce PNG file sizes during responsive compression",
+        "SVG charts fail accessibility contrast rules with non-zero starts",
+        "Journalists cannot embed charts unless Y-axes end at exact 100%"
+      ],
+      "a": 0,
+      "e": "Because bar length represents magnitude, cutting off the bottom axis visually blows small differences out of proportion. Sharp data editors spot truncated bar charts immediately and reject the graphic."
+    },
+    {
+      "id": "PR049",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "A client wants to pitch a 'Best Cities' index weighted heavily toward a factor their product solves. What keeps it defensible?",
+      "o": [
+        "Publish transparent weights, formulas, and raw ranked city scores",
+        "Hide the weighting sheet as proprietary secret IP to spark intrigue",
+        "Change weights after seeing results until target cities rank top",
+        "Label the index an independent academic study with no brand tie"
+      ],
+      "a": 0,
+      "e": "Full transparency on scoring weights lets editors judge fairness and defend citing your brand. Secret or reverse-engineered weights read as pay-to-play marketing spin."
+    },
+    {
+      "id": "PR050",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Data-Story Framing & Methodology",
+      "q": "When should you include a short 'Download chart + CSV' option on a campaign landing page?",
+      "o": [
+        "Gate it behind a mandatory five-field sales form to log press leads",
+        "Keep charts and summary CSV open so reporters embed with credit",
+        "Block right-click downloads so editors must email for low-res art",
+        "Upload raw spreadsheets only inside password-protected folders"
+      ],
+      "a": 1,
+      "e": "Removing friction—open high-res charts, alt text, and clean CSV tables—turns curious reporters into published links. Form gates drive busy journalists on deadline straight to competing studies."
+    },
+    {
+      "id": "PR051",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "What is the critical difference between pitching an 'exclusive' versus pitching 'under embargo'?",
+      "o": [
+        "Both terms mean reporters must clear final headlines before launch",
+        "Embargo lets one outlet own the scoop; exclusive hits everyone",
+        "Exclusive gives one outlet first run; embargo shares a timed lift",
+        "Exclusive waives factual attribution while embargo keeps brand tags"
+      ],
+      "a": 2,
+      "e": "An exclusive promises a single reporter sole initial access; an embargo lets multiple outlets prepare stories simultaneously for one agreed lift time. Mixing them up breaks reporter trust instantly."
+    },
+    {
+      "id": "PR052",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "You offer an 'exclusive' funding scoop to 12 reporters at once and the first to reply gets it. Why is that bad practice?",
+      "o": [
+        "Press wires block companies that contact over 10 reporters daily",
+        "Exclusives expire automatically unless accepted within two hours",
+        "SEC filings restrict offering funding numbers to digital publications",
+        "If two accept, you burn at least one journalist for future pitches"
+      ],
+      "a": 3,
+      "e": "An exclusive must go to one reporter at a time with a clear expiration window (e.g., 24 to 48 hours). Double-booking an exclusive burns credibility across an entire newsroom."
+    },
+    {
+      "id": "PR053",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "What should you do BEFORE sending sensitive embargoed details inside a cold pitch email?",
+      "o": [
+        "Drop the embargoed launch stats first and write 'DO NOT PUBLISH'",
+        "Attach a locked ZIP file and send the password two days afterward",
+        "Require a notarized legal NDA for any routine product launch note",
+        "Ask if they accept the embargo date and time before sending facts"
+      ],
+      "a": 3,
+      "e": "An embargo is an agreed-upon gentleman's pact, not binding until the journalist agrees—dumping details cold without consent leaves you exposed. Routine announcements rarely warrant formal NDAs."
+    },
+    {
+      "id": "PR054",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "You sent a thoughtful cold pitch with zero reply. When and how should you follow up?",
+      "o": [
+        "Wait 3 to 5 business days and add one brief value line once",
+        "Send a nudge every morning for five business days until answered",
+        "Call the reporter's newsroom desk hourly to confirm email opening",
+        "Reply to your own thread asking 'Did you read my earlier email?'"
+      ],
+      "a": 0,
+      "e": "One polite nudge 3 to 5 business days later—ideally adding a fresh stat or local angle—respects busy schedules. Daily bumps or guilt-trip phrasing ('Did you read?') get senders blocked."
+    },
+    {
+      "id": "PR055",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "One outlet accidentally breaks an embargo four hours early. What is the calm, fair move?",
+      "o": [
+        "Lift the embargo for all participating outlets and update them fast",
+        "Demand an apology tweet and threaten legal escalation right away",
+        "Stay silent so other reporters discover the scoop separately later",
+        "Pull the press release offline and reschedule launch for next month"
+      ],
+      "a": 0,
+      "e": "Once news is live publicly, holding other outlets back penalizes the reporters who followed your rules. Immediately notifying everyone that the embargo has lifted protects long-term trust."
+    },
+    {
+      "id": "PR056",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "How should embargo lift times be written so international newsrooms avoid publishing early by mistake?",
+      "o": [
+        "Say Tuesday morning for local newsroom clocks",
+        "Exact date, time, and timezone (e.g., 9 a.m. ET)",
+        "Note 48 hours after receipt of this pitch email",
+        "List only the agency city clock without timezone"
+      ],
+      "a": 1,
+      "e": "Stating an unambiguous timestamp plus timezone (and UTC for global lists) eliminates accidental early publishes across London, New York, and Mumbai."
+    },
+    {
+      "id": "PR057",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "An exclusive reporter hasn't answered after your stated 48-hour hold window expires. What is the clean next step?",
+      "o": [
+        "Pitch rival outlets silently without closing the first email thread",
+        "Send a polite note releasing the exclusive before pitching elsewhere",
+        "Wait two extra weeks in case they meant to reply after vacation",
+        "Assume silence equals agreement and send a press release draft now"
+      ],
+      "a": 1,
+      "e": "Sending a courteous note ('Since I haven't heard back, I'm sharing this more broadly now') prevents awkward collisions if they were just circling back. Moving on silently risks burning them."
+    },
+    {
+      "id": "PR058",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "You follow up on a pitch you sent two days ago and notice the journalist just published a related story citing someone else. What now?",
+      "o": [
+        "Reproach them gently for missing your stronger client stats first",
+        "Resend the exact same pitch word-for-word with 'URGENT' added",
+        "Pitch an angle expanding their piece or save data for next time",
+        "Ask them to swap the rival source quote out for your executive's"
+      ],
+      "a": 2,
+      "e": "Once a piece is live, writers rarely swap out cited sources; offering a sharp follow-up angle or shelving your data for their next cycle keeps you useful instead of pushy."
+    },
+    {
+      "id": "PR059",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "Why should you avoid pitching major evergreen studies during a breaking global news crisis?",
+      "o": [
+        "Google pauses organic indexing across news domains during crises",
+        "Press release syndication wires double prices during heavy news",
+        "Newsrooms shift bandwidth fast, and off-topic pitches seem tone-deaf",
+        "PR tracking tools fail to detect outbound links on crisis days"
+      ],
+      "a": 2,
+      "e": "Editors reallocate desks to major breaking events, burying unrelated brand studies while risking an insensitive impression. Holding non-urgent campaigns a few days yields far better pickup."
+    },
+    {
+      "id": "PR060",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Embargo, Exclusive & Follow-Up Etiquette",
+      "q": "A reporter asks to jump off an embargo so they can publish their independently reported angle right away. How do you handle it?",
+      "o": [
+        "Cancel the product launch and ask the reporter to delete notes",
+        "Send a formal cease-and-desist letter to their legal counsel now",
+        "Cut off access to future interviews across all company staff permanently",
+        "Remind them calmly of agreed scope, or expect independent news"
+      ],
+      "a": 3,
+      "e": "Independent reporting isn't owned by your embargo—only materials you shared under agreed terms. Clarify boundaries calmly; threats escalate disputes and poison media perception."
+    },
+    {
+      "id": "PR061",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "What is the biggest difference between a quote drafted for a blog post and a quote ready for a reporter?",
+      "o": [
+        "Press quotes stay brief, punchy, and free of product pitch jargon",
+        "Blog quotes require named statistics while press quotes stay vague",
+        "Press quotes should span 150 words covering multiple product lines",
+        "Spoken press quotes should avoid strong verbs or clear stances"
+      ],
+      "a": 0,
+      "e": "Journalists want crisp, vivid one-or-two-sentence insights a real person would actually say—not bloated marketing paragraphs packed with feature names."
+    },
+    {
+      "id": "PR062",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "What is the single most useful item inside a 1-page spokesperson media briefing sheet?",
+      "o": [
+        "A verbatim 1,200-word script the executive must recite word-for-word",
+        "Three core messages, hard proof points, and likely tough questions",
+        "A full history timeline starting from the founders' college years",
+        "Ten competitor weaknesses phrased as sharp quotable attack lines"
+      ],
+      "a": 1,
+      "e": "Three anchored talking points with evidence and tough Q&A prep keep spokespeople calm, natural, and accurate. Word-for-word scripts make interviews sound stiff and robotic."
+    },
+    {
+      "id": "PR063",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "Your CEO tells a reporter 'off the record' after already answering a question. What is the real rule of 'off the record'?",
+      "o": [
+        "It applies retroactively to every remark from that same meeting",
+        "It holds only when the reporter agrees BEFORE you share the detail",
+        "It is enforceable in civil court if the story prints anyway",
+        "It automatically blocks publication for 30 days pending review"
+      ],
+      "a": 1,
+      "e": "You cannot retroactively pull quotes back off the record; ground rules must be explicitly agreed upon beforehand. Always coach executives never to say anything sensitive unless terms are set."
+    },
+    {
+      "id": "PR064",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "How does the 'bridging' technique help a spokesperson handle an off-topic or loaded interview question?",
+      "o": [
+        "Ignore the question completely and repeat your headline slogan",
+        "Challenge the reporter's bias directly before answering anything",
+        "Acknowledge the prompt briefly, then pivot cleanly to a core fact",
+        "Request a short pause so PR staff can answer the reporter instead"
+      ],
+      "a": 2,
+      "e": "Good bridging ('That's a fair concern—what we're actually seeing in claims is...') stays respectful and responsive while guiding the conversation back to grounded messages."
+    },
+    {
+      "id": "PR065",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "A reporter asks a spokesperson a factual figure they aren't sure about. What should they say?",
+      "o": [
+        "Give a rough confident estimate so the interview flow stays brisk",
+        "Deflect to a different market metric without noting the switch",
+        "Say 'I'll check that exact figure and send it right after this call'",
+        "Say 'no comment' immediately so legal doesn't need to review it"
+      ],
+      "a": 2,
+      "e": "Promising a fast exact follow-up beats guessing wrong and risking a public correction or mistrust. 'No comment' sounds evasive when applied to routine operational figures."
+    },
+    {
+      "id": "PR066",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "What makes a pre-interview written quote read like a stiff press-release robot?",
+      "o": [
+        "Using contractions, short sentences, and plain concrete nouns",
+        "Naming the practical user cost a feature actually saves per week",
+        "Sharing one honest lesson learned from an earlier launch setback",
+        "Stacking abstractions like 'synergistic end-to-end transformation'"
+      ],
+      "a": 3,
+      "e": "No human talks in buzzword strings like 'synergistic transformation'—try reading drafts aloud first. Concrete nouns and natural cadence make quotes printable."
+    },
+    {
+      "id": "PR067",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "A journalist says 'we don't send full draft articles for approval.' How should you prep your executive?",
+      "o": [
+        "Pull out of the interview unless editorial review rights are signed",
+        "Offer ad spend in exchange for reviewing quotes before print time",
+        "Demand headline approval specifically while skipping body text",
+        "Expect that norm; ask only to verify factual figures if needed"
+      ],
+      "a": 3,
+      "e": "Independent publications almost never grant copy approval—that protects newsroom ethics. Preparing spokespeople thoroughly and offering factual check-ins keeps relationships healthy."
+    },
+    {
+      "id": "PR068",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "What is the practical meaning of 'on background' in a press interview?",
+      "o": [
+        "Reporter can use the facts without naming the speaker directly",
+        "Reporter cannot quote or publish any facts mentioned in the chat",
+        "Reporter must publish the speaker's full bio and headshot inline",
+        "Reporter agrees to verify the story only with two rivals first"
+      ],
+      "a": 0,
+      "e": "'On background' usually permits citing facts with a generic label (e.g., 'a company spokesperson'), though exact terms should always be confirmed aloud before speaking."
+    },
+    {
+      "id": "PR069",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "Why should technical founders avoid assuming journalists know niche industry acronyms?",
+      "o": [
+        "Reporters rewrite jargon in plain words, risking subtle errors",
+        "Newsrooms restrict acronym usage to under two per printed column",
+        "Acronyms fail automated SEO metadata parsers on news websites",
+        "Editors automatically treat acronym-heavy pitches as paid ads"
+      ],
+      "a": 0,
+      "e": "When a spokesperson speaks in dense acronyms, reporters either drop the quote or paraphrase it inaccurately for general readers. Plain-English analogies survive edits intact."
+    },
+    {
+      "id": "PR070",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Spokesperson Prep & Quote Craft",
+      "q": "When is a junior technical lead a better spokesperson than the CEO?",
+      "o": [
+        "When the story covers company-wide M&A, pricing, or layoff news",
+        "When the reporter wants hands-on system detail the CEO won't hold",
+        "When the journalist specifically requested a founder outlook quote",
+        "When the announcement reshapes board structure or investor plans"
+      ],
+      "a": 1,
+      "e": "Matching the spokesperson to the reporter's depth beats defaulting to the highest title. Engineers or product leads explain architecture cleanly, while execs handle strategy and accountability."
+    },
+    {
+      "id": "PR071",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "An article gets a material fact wrong about your product—saying it costs $500/mo when it costs $50/mo. What is the best correction email?",
+      "o": [
+        "A long promotional thread pitching an unrelated Q4 product launch",
+        "A sharp complaint accusing the reporter of negligent fact-checking",
+        "A short, polite note quoting the line, real fact, and source proof",
+        "A public comment demanding an apology before sending pricing proof"
+      ],
+      "a": 2,
+      "e": "Brief, calm, evidence-backed notes get fixed fastest because editors want accurate facts too. Defensive accusations slow cooperation and leave wrong pricing live longer."
+    },
+    {
+      "id": "PR072",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "A journalist gives you a 4-hour 'right of reply' before publishing a critical piece. What is the smartest immediate action?",
+      "o": [
+        "Ignore the email so you avoid giving their critical story attention",
+        "Send an angry public thread debunking their premise before print",
+        "Reply asking them to kill the piece and run a case study instead",
+        "Engage legal/leadership fast and send a factual, calm response"
+      ],
+      "a": 3,
+      "e": "Skipping right-of-reply ensures only critics appear in the headline ('declined to comment'). Responding factually on deadline puts your context on the record."
+    },
+    {
+      "id": "PR073",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "In a data-incident holding statement published within the first hour, what must it state honestly?",
+      "o": [
+        "Speculative guesses about attackers and a firm recovery guarantee",
+        "Minimal silence until every forensic log finishes three weeks out",
+        "Long legal disclaimers blaming downstream cloud providers first",
+        "What happened so far, actions taken, and when the next update lands"
+      ],
+      "a": 3,
+      "e": "Calm holding statements acknowledge confirmed facts, active containment steps, and a concrete update timestamp. Premature speculation breaks credibility once facts shift."
+    },
+    {
+      "id": "PR074",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "When should you email an outlet's editor to request a correction versus emailing the reporter directly?",
+      "o": [
+        "Email the reporter first; escalate politely if no fix after follow-up",
+        "Always copy the publisher and legal team on the very first email",
+        "Post publicly tagging the editor immediately without emailing first",
+        "Skip the reporter and submit a complaint to social media platforms"
+      ],
+      "a": 0,
+      "e": "Reporters fix honest typos and pricing errors gladly when approached directly without public shaming. Escalate to the corrections desk or editor only if there's no reply."
+    },
+    {
+      "id": "PR075",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "Why does issuing a correction notice transparently on your own blog outperform silently editing a flawed PR study?",
+      "o": [
+        "Transparent logs preserve reader and reporter trust long term",
+        "Google rewards dated correction blocks with richer SERP badges",
+        "Quiet edits automatically break canonical links across Google News",
+        "Syndicated outlets automatically re-crawl and erase silent edits"
+      ],
+      "a": 0,
+      "e": "Journalists and readers notice stealth edits—logging what changed and why shows editorial integrity and helps citing outlets update their stories cleanly."
+    },
+    {
+      "id": "PR076",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "Which crisis apology phrasing actually restores trust with affected customers?",
+      "o": [
+        "'We regret if anyone felt inconvenienced by unexpected shifts.'",
+        "'We broke billing exports for 4 hours; here is the fix and credit.'",
+        "'Due to industry headwinds, certain users saw minor friction.'",
+        "'Our team remains passionately devoted to seamless service daily.'"
+      ],
+      "a": 1,
+      "e": "Non-apologies ('if anyone felt inconvenienced') dodge ownership and inflame anger. Naming the exact failure, impact, remediation, and prevention step earns real credibility."
+    },
+    {
+      "id": "PR077",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "Your company discovers it misstated a minor metric in a study pitched to 50 reporters yesterday. What should you do?",
+      "o": [
+        "Wait quietly to see which outlets publish the wrong stat first",
+        "Send a short correction update to everyone pitched before print",
+        "Delete the study URL entirely and hope search caches expire fast",
+        "Blame the survey panel vendor inside a fresh press pitch tomorrow"
+      ],
+      "a": 1,
+      "e": "Proactively correcting reporters before they publish saves them from printing an error—making you far more trustworthy than teams that hide mistakes until caught."
+    },
+    {
+      "id": "PR078",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "What is the 'Streisand effect' risk when responding to minor unfair criticism online?",
+      "o": [
+        "Calm private notes accidentally lower Search Console impressions",
+        "Posting factual FAQs causes Wikipedia editors to lock your page",
+        "Aggressive escalation amplifies a tiny post into a bigger story",
+        "Ignoring verified outages helps newsrooms forget them in a day"
+      ],
+      "a": 2,
+      "e": "Threatening letters or loud defensive replies draw massive attention to obscure posts that almost nobody saw. Distinguish minor noise from real factual harm before reacting publicly."
+    },
+    {
+      "id": "PR079",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "What belongs in the difference between a factual error and an unflattering opinion when seeking a correction?",
+      "o": [
+        "Outlets treat critical adjectives as factual libel by default",
+        "Both deserve immediate legal retraction demands to the publisher",
+        "Errors verify as demonstrably false; opinions warrant calm context",
+        "Only numeric typos qualify; wrong product features stay unedited"
+      ],
+      "a": 2,
+      "e": "Editors correct provable inaccuracies (wrong prices, dates, features), not negative framing or opinion. Asking to scrub fair criticism undermines your plea on genuine errors."
+    },
+    {
+      "id": "PR080",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Crisis, Corrections & Right of Reply",
+      "q": "During an active outage, why should PR pause scheduled promotional tweets and outreach pitches?",
+      "o": [
+        "Social algorithms penalize promo links while status pages update",
+        "Pausing queues protects domain rating from temporary 5xx hits",
+        "Outreach emails risk bouncing off corporate DNS during downtime",
+        "Automated upbeat posts look tone-deaf while users cannot log in"
+      ],
+      "a": 3,
+      "e": "Seeing cheerful promo messages scheduled mid-outage frustrates affected customers and hands critics an easy screenshot. Pausing promo queues lets updates stay focused and empathetic."
+    },
+    {
+      "id": "PR081",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "Which assets make a company `/press/` or media-kit page genuinely useful to reporters on deadline?",
+      "o": [
+        "SVG/PNG logos, exec headshots, fact sheet, and direct press email",
+        "Embedded 45-minute keynote videos plus a gated brand PDF booklet",
+        "Investor pitch slides packed with confidential churn projections",
+        "A newsletter signup modal blocking all photos behind email entry"
+      ],
+      "a": 0,
+      "e": "Journalists need high-res visual assets, crisp facts, approved bios, and fast contact info with zero form friction. Gates and heavy embeds make writers source outdated logos from random sites."
+    },
+    {
+      "id": "PR082",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "Why should a media kit offer both light and dark logo variants with transparent backgrounds?",
+      "o": [
+        "Google Images favors pages supplying four duplicate logo formats",
+        "Outlets run light headers, dark cards, and video overlays alike",
+        "Dark variants are legally required under international press laws",
+        "Transparent PNGs cut article crawl depth inside Google News bots"
+      ],
+      "a": 1,
+      "e": "Designers and video editors place brand marks across varied backgrounds; offering light/dark transparent SVG and PNG files prevents ugly white boxes or illegible crops."
+    },
+    {
+      "id": "PR083",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "How should an executive bio inside a media kit be written?",
+      "o": [
+        "First-person manifesto packed with personal childhood inspirations",
+        "Third-person, crisp facts covering role, background, and key proof",
+        "A 1,200-word chronological resume listing every summer internship",
+        "Vague praise calling the founder a visionary thought leader daily"
+      ],
+      "a": 1,
+      "e": "Third-person factual bios (50-word short + 150-word full versions) drop straight into podcast intros, articles, and event programs without heavy rewriting."
+    },
+    {
+      "id": "PR084",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "What belongs on a 1-page company 'fact sheet' inside the newsroom?",
+      "o": [
+        "Internal employee salary bands and draft quarterly roadmaps",
+        "Full unverified competitor comparisons and aggressive ad claims",
+        "Founded year, HQ, headcount range, core product, and public stats",
+        "Rotating seasonal coupon banners targeted at bargain shoppers"
+      ],
+      "a": 2,
+      "e": "A quick-scan fact sheet prevents reporters from printing stale headcounts, wrong headquarters, or misnamed products. Keep every figure dated so editors know how fresh it is."
+    },
+    {
+      "id": "PR085",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "Why should product screenshots in a media kit use clean demo data rather than blank states or fake gibberish?",
+      "o": [
+        "Real customer emails inside screenshots make stories more vivid",
+        "Gibberish placeholder names trigger Google manual spam penalties",
+        "Blank screens show no context and look broken in published stories",
+        "High-contrast demo labels lower screenshot pixel weight slightly"
+      ],
+      "a": 2,
+      "e": "Realistic anonymized demo data illustrates how the tool works cleanly without exposing customer info or printing embarrassing 'Lorem ipsum' copy inside national coverage."
+    },
+    {
+      "id": "PR086",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "What should you write in the 'Pronunciation & Naming' line of a startup media kit when the brand name is unusual?",
+      "o": [
+        "Three alternate slang nicknames reporters may swap in for variety",
+        "A humorous origin essay explaining the founders' dog's nickname",
+        "Trademark legal threats warning against lowercase blog mentions",
+        "Phonetic guide plus exact capitalization (e.g., Acmify, not ACMIFY)"
+      ],
+      "a": 3,
+      "e": "Podcast hosts, video anchors, and copy editors rely on quick phonetic and casing notes to pronounce and spell brand names right on the first publish."
+    },
+    {
+      "id": "PR087",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "Why should a press page display the 'Last updated' date alongside company stats?",
+      "o": [
+        "Updating dates weekly triggers instant journalist alert digests",
+        "Schema markup requires daily date updates to keep pages indexed",
+        "Google News removes press pages older than 90 days automatically",
+        "Newsrooms treat stale 2021 numbers as unreliable without freshness"
+      ],
+      "a": 3,
+      "e": "Reporters verify whether customer counts or funding totals reflect current reality; a clear update stamp avoids accidental printing of outdated figures."
+    },
+    {
+      "id": "PR088",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "When should you link a press-kit page inside your site's footer and pitch emails?",
+      "o": [
+        "Include a clean Press link in the footer and pitch signature line",
+        "Hide the page with noindex and only DM URLs after phone vetting",
+        "Place the media kit inside your checkout upsell funnel sequence",
+        "Keep it off the main domain to preserve crawl budget for blogs"
+      ],
+      "a": 0,
+      "e": "A discoverable footer Press link serves inbound journalists searching organically after hours, while a subtle signature link makes cold pitches easy to fact-check."
+    },
+    {
+      "id": "PR089",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "Your newsroom includes a 'Selected Coverage' section. What strengthens credibility most?",
+      "o": [
+        "Direct links to real earned articles with dates and clear titles",
+        "Paid advertorials labeled as 'Featured In' beside real news logos",
+        "Self-published wire pickups listed under major news mastheads",
+        "Cropped homepage screenshots omitting headline text and dates"
+      ],
+      "a": 0,
+      "e": "Linking verifiable earned stories proves legitimacy immediately. Passing off paid advertorials or wire syndication as earned Tier-1 press erodes trust the moment an editor clicks through."
+    },
+    {
+      "id": "PR090",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Media Kit & Newsroom Copy",
+      "q": "What photo spec works best for downloadable exec headshots in a newsroom?",
+      "o": [
+        "Tiny 250px avatars cropped tight into round social-media circles",
+        "High-res horizontal and vertical portraits with simple neutral crop",
+        "Heavy 45 MB unedited RAW camera files requiring specialized tools",
+        "Dark moody silhouette shots where facial details sit in shadow"
+      ],
+      "a": 1,
+      "e": "Editors need crisp web-ready JPG/PNG portraits in both landscape and portrait framing so headlines, thumbnails, and author boxes crop cleanly without distortion."
+    },
+    {
+      "id": "PR091",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "An editor publishes a great story citing your study with a brand mention, but no hyperlink. How do you ask for a link?",
+      "o": [
+        "Offer $150 via PayPal if they update the anchor to a follow link",
+        "Ask them to swap your brand name for an exact-match money keyword",
+        "Politely thank them, then note the study URL helps readers verify",
+        "CC their managing editor accusing them of stealing your research"
+      ],
+      "a": 2,
+      "e": "Framing the request around helping readers check source methodology is respectful and often works; paying for editorial links or demanding exact-match anchors violates spam policy and press norms."
+    },
+    {
+      "id": "PR092",
+      "sub": "pr-outreach",
+      "set": 1,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "Under Google spam policy and FTC rules, how must a paid sponsored article's brand link be handled?",
+      "o": [
+        "Tagged with rel='ugc' to reflect contributing sponsor authorship",
+        "Left as a standard dofollow link with one faint footer disclaimer",
+        "Routed via a chained 302 redirect so crawlers skip link signals",
+        "Qualified with rel='sponsored' (or nofollow) plus clear disclosure"
+      ],
+      "a": 3,
+      "e": "Compensated placements require both clear audience disclosure and `rel=\"sponsored\"` (or `nofollow` fallback). Hiding paid intent or swapping in `ugc` violates link-spam guidelines."
+    },
+    {
+      "id": "PR093",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "How do experienced digital PR leads evaluate a campaign beyond raw link count?",
+      "o": [
+        "Exact-match anchor share across paid press-release pickups only",
+        "Raw DR average across all syndication mirrors and coupon sites",
+        "Total cold emails blasted multiplied by open-pixel load events",
+        "Referral traffic, brand mentions, AI citations, and relevant press"
+      ],
+      "a": 3,
+      "e": "Meaningful coverage drives buyer awareness, referral sessions, authoritative mentions, and relevant links. High open counts or mirror DR averages hide zero business impact."
+    },
+    {
+      "id": "PR094",
+      "sub": "pr-outreach",
+      "set": 2,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "An outreach freelancer suggests pitching journalists under a fake persona ('Senior Research Fellow') to raise reply rates. What is your call?",
+      "o": [
+        "Reject it; fake personas ruin brand trust and breach press ethics",
+        "Test it on small niche blogs first before scaling to major media",
+        "Approve it if the persona uses a real Gmail photo and bio page",
+        "Use it only for reactive quote portals outside national outlets"
+      ],
+      "a": 0,
+      "e": "Journalists routinely verify expert identities—fabricated personas spark public exposés that damage the brand far worse than a slower outreach reply rate."
+    },
+    {
+      "id": "PR095",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "A publication covers your study using a `nofollow` editorial link. Is that coverage a failure for SEO & GEO?",
+      "o": [
+        "No, trusted press drives referrals, brand trust, and AI discovery",
+        "Yes, Google ignores every brand reference sitting on nofollow URLs",
+        "Yes, nofollow press links hurt domain rating inside audit suites",
+        "No, only because nofollow automatically flips to dofollow at day 30"
+      ],
+      "a": 0,
+      "e": "Earned coverage in respected publications strengthens brand awareness, referral traffic, and unlinked entity signals—all valuable even with `nofollow`. It never automatically converts to dofollow."
+    },
+    {
+      "id": "PR096",
+      "sub": "pr-outreach",
+      "set": 3,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "When reporting earned press results to leadership, why keep unlinked mentions separate from linked placements?",
+      "o": [
+        "Search Console merges unlinked text into standard organic clicks",
+        "They carry different SEO, traffic, and attribution outcomes clearly",
+        "Unlinked mentions violate FTC disclosure rules unless separated",
+        "Linked placements count only if anchor text equals the homepage"
+      ],
+      "a": 1,
+      "e": "Separating followed links, nofollow/sponsored links, and unlinked brand mentions prevents inflating SEO impact while still valuing legitimate media reach honestly."
+    },
+    {
+      "id": "PR097",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "Which outreach reply indicates a journalist expects payment for editorial coverage (a pay-to-play site)?",
+      "o": [
+        "Asking for raw survey counts and respondent recruitment timing",
+        "Sharing a '$450 insertion fee' rate card to publish your link live",
+        "Requesting a high-res headshot and approved two-line expert bio",
+        "Checking whether the data study sits open without a login gate"
+      ],
+      "a": 1,
+      "e": "A rate card charging insertion fees for guaranteed links is paid advertising, not earned editorial PR. Legitimate journalists ask for verification, data, and visual assets."
+    },
+    {
+      "id": "PR098",
+      "sub": "pr-outreach",
+      "set": 4,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "How should outreach teams handle a journalist who explicitly replies 'Please remove me from your list'?",
+      "o": [
+        "Reply asking which alternate beats they prefer pitched instead",
+        "Keep them off product launches, but still send data studies later",
+        "Tag them opted-out permanently across every active campaign tool",
+        "Wait six months and pitch from a teammate's inbox with new angle"
+      ],
+      "a": 2,
+      "e": "Honoring opt-outs immediately across all team sheets respects privacy laws (like CAN-SPAM/GDPR) and prevents spam complaints that hurt domain deliverability."
+    },
+    {
+      "id": "PR099",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "Your boss wants a 'guaranteed 15 Tier-1 links this month' SLA from a digital PR campaign. How do you respond honestly?",
+      "o": [
+        "Accept the SLA and quietly buy guest-post slots to hit the quota",
+        "Promise 15 placements on wire syndication sites labeled Tier-1",
+        "Explain earned media isn't guaranteed; tie KPIs to quality output",
+        "Guarantee counts if target outlets include unvetted news blogs"
+      ],
+      "a": 2,
+      "e": "Independent editors decide what runs, so guaranteeing exact Tier-1 earned links pushes teams toward shady paid placements. Smart SLAs commit to vetted campaigns, outreach quality, and honest tracking."
+    },
+    {
+      "id": "PR100",
+      "sub": "pr-outreach",
+      "set": 5,
+      "topic": "Attribution, Links & Outreach Ethics",
+      "q": "Why does keeping a clean press-outreach CRM log (angles pitched, replies, beats) pay off over a year?",
+      "o": [
+        "It forces email providers to mark every outbound pitch Primary",
+        "Media platforms grant verified newsroom badges to CRM account IDs",
+        "It automates identical BCC bursts to 1,000 reporters per morning",
+        "It prevents double-pitching, tracks real beats, and builds recall"
+      ],
+      "a": 3,
+      "e": "A tidy outreach log stops two teammates from spamming the same reporter twice, captures what angles landed, and turns cold contacts into warm relationships over time."
+    }
+  ]
+}

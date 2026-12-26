@@ -1,0 +1,3005 @@
+{
+  "pillar": "analytics",
+  "questions": [
+    {
+      "id": "GS001",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Property Setup & Verification",
+      "q": "How does a 'Domain' property differ from a 'URL-prefix' property in Google Search Console?",
+      "o": [
+        "URL-prefix merges HTTP and HTTPS; Domain separates www from non-www hosts",
+        "Domain aggregates all protocols and subdomains; URL-prefix tracks one exact prefix",
+        "Domain permits HTML file verification; URL-prefix restricts owners to DNS records",
+        "URL-prefix exports 25,000 UI rows; Domain caps table exports at 1,000 rows"
+      ],
+      "a": 1,
+      "e": "A Domain property combines HTTP, HTTPS, `www`, non-`www`, and all subdomains into one view, while URL-prefix isolates a single protocol and path. HTML file verification is URL-prefix-only, not Domain."
+    },
+    {
+      "id": "GS002",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Property Setup & Verification",
+      "q": "Which verification method is required to verify a 'Domain' property in GSC?",
+      "o": [
+        "Uploading an HTML verification file to the site root directory",
+        "Pasting a `<meta>` verification tag inside the homepage `<head>`",
+        "Adding a DNS TXT or CNAME record at your domain registrar or host",
+        "Linking an active Google Analytics 4 or Tag Manager container ID"
+      ],
+      "a": 2,
+      "e": "Domain properties require DNS-level TXT or CNAME records because they cover every protocol and subdomain across the domain. HTML files, meta tags, GA4, and GTM only verify URL-prefix properties."
+    },
+    {
+      "id": "GS003",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Property Setup & Verification",
+      "q": "Why do SEOs still add subfolder URL-prefix properties (such as `https://example.com/blog/`) alongside a root Domain property?",
+      "o": [
+        "To slice sections, split 1,000-row caps, and use prefix-only tools",
+        "Because XML sitemaps cannot be submitted inside a root Domain property",
+        "Because the Change of Address tool only works on URL-prefix properties",
+        "Because Discover and News tabs only populate on URL-prefix properties"
+      ],
+      "a": 0,
+      "e": "Each URL-prefix property gives a section its own 1,000-row UI slice and unlocks prefix-only tools such as Disavow Links. Sitemaps, Change of Address, and Discover all work inside Domain properties."
+    },
+    {
+      "id": "GS004",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Property Setup & Verification",
+      "q": "What happens if you remove your own HTML verification tag or DNS TXT record after verifying a site in GSC?",
+      "o": [
+        "Google deletes all 16 months of stored Performance history immediately",
+        "Other verified co-owners lose their property access at the same time",
+        "You stay permanently verified, though sitemaps stop processing new URLs",
+        "GSC revokes your access during its next periodic verification re-check"
+      ],
+      "a": 3,
+      "e": "GSC periodically re-checks verification tokens and revokes access for any owner whose token disappears. Other owners with valid independent tokens keep access, and historical property data remains intact."
+    },
+    {
+      "id": "GS005",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Property Setup & Verification",
+      "q": "What distinguishes 'Full' users from 'Restricted' users in Google Search Console?",
+      "o": [
+        "Full users can add or remove owners; Restricted users only view Performance",
+        "Full users submit removals and sitemaps; Restricted users are view-only",
+        "Full users access raw BigQuery exports; Restricted users see only sampled UI data",
+        "Full users see 16 months of history; Restricted users see the trailing 28 days"
+      ],
+      "a": 1,
+      "e": "Full users can view all data and run actions such as submitting sitemaps, validating fixes, or requesting removals, whereas Restricted users are read-only. Only verified Owners can manage user permissions."
+    },
+    {
+      "id": "GS006",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Property Setup & Verification",
+      "q": "After migrating from `http://` to `https://` with proper 301 redirects, what appears if you inspect only the old `http://` URL-prefix property?",
+      "o": [
+        "Combined HTTP and HTTPS traffic merged inside the old `http://` view",
+        "Double-counted impressions logged for each redirect hop during recrawls",
+        "Impressions and clicks falling toward zero even while HTTPS traffic grows",
+        "A manual action alert flagging the protocol mismatch as a soft redirect"
+      ],
+      "a": 2,
+      "e": "URL-prefix properties are strictly bound to one protocol, so redirected HTTPS clicks move out of the `http://` property rather than merging into it. Always monitor the live HTTPS prefix or a Domain property."
+    },
+    {
+      "id": "GS007",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Property Setup & Verification",
+      "q": "Does verifying a website in Google Search Console directly improve its organic rankings?",
+      "o": [
+        "No; GSC is a reporting and diagnostic tool, not a ranking signal",
+        "Yes; DNS-verified Domain properties receive modest trust priority",
+        "Yes, once the property is linked to an active GA4 data stream",
+        "Yes, for newly launched domains in their first 90 days online"
+      ],
+      "a": 0,
+      "e": "Verification grants diagnostic visibility and indexing alerts but carries zero ranking weight. Neither DNS verification nor GA4 linking boosts organic positions directly."
+    },
+    {
+      "id": "GS008",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Property Setup & Verification",
+      "q": "What is the primary analytical benefit of linking GSC to a GA4 property?",
+      "o": [
+        "It forces GA4 organic sessions and GSC clicks to reconcile one-to-one",
+        "It extends GSC's native historical retention window beyond 16 months",
+        "It reveals anonymized long-tail queries inside GA4 exploration tables",
+        "It adds GSC Queries and Organic Traffic reports paired with engagement"
+      ],
+      "a": 3,
+      "e": "Linking adds two Search Console reports to GA4 so you can evaluate organic queries and landing pages beside post-click engagement and key events. Sessions and clicks still diverge, and anonymized queries stay hidden."
+    },
+    {
+      "id": "GS009",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Property Setup & Verification",
+      "q": "How do you fully revoke an ex-agency still listed as a verified 'Owner' in GSC Settings?",
+      "o": [
+        "Downgrade their role from Owner to Restricted inside the Users table",
+        "Click Remove access in Settings without modifying live site tokens",
+        "Delete their verification token first, then remove their Owner entry",
+        "Remove the property from your account and re-verify under a new tag"
+      ],
+      "a": 2,
+      "e": "You must delete the ex-agency's underlying DNS record, HTML file, or meta tag before revoking them; otherwise GSC lets them re-verify automatically. Deleting your own property leaves their ownership untouched."
+    },
+    {
+      "id": "GS010",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Property Setup & Verification",
+      "q": "Which events trigger automated email alerts from Google Search Console?",
+      "o": [
+        "Every single URL losing more than 10% click-through rate week over week",
+        "Manual actions, security issues, and newly detected indexing/CWV problems",
+        "Core algorithm rollouts the hour Google begins deploying ranking updates",
+        "New competitor pages overtaking your primary keyword inside top results"
+      ],
+      "a": 1,
+      "e": "GSC sends alerts for critical issues such as malware, manual actions, sudden indexing/crawl errors, and new enhancement failures. It does not email routine CTR fluctuations or core update start times."
+    },
+    {
+      "id": "GS011",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Performance Report & Metrics",
+      "q": "How much historical Performance data does Google Search Console retain natively?",
+      "o": [
+        "Trailing 12 months",
+        "Trailing 24 months",
+        "Trailing 36 months",
+        "Trailing 16 months"
+      ],
+      "a": 3,
+      "e": "GSC natively keeps 16 months of Search Performance history; long-term archives require BigQuery Bulk Data Export or API storage. Thinking it retains 24 months causes unexpected gaps in two-year audits."
+    },
+    {
+      "id": "GS012",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Performance Report & Metrics",
+      "q": "How does GSC count an 'Impression' for a standard paginated organic web result?",
+      "o": [
+        "When the result link appears on a SERP page a user opens",
+        "When a user scrolls the link directly into the active viewport",
+        "When the listing ranks inside positions one through ten",
+        "Whenever Googlebot fetches and renders the page HTML snippet"
+      ],
+      "a": 0,
+      "e": "On standard paginated web SERPs, opening that results page logs an impression even if the link sits below the fold. Scroll-into-view rules apply to elements like carousels, not ordinary blue links."
+    },
+    {
+      "id": "GS013",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Performance Report & Metrics",
+      "q": "When your site shows two listings on one SERP (positions 2 and 7), how does GSC record property-level Average Position?",
+      "o": [
+        "It averages both ranks together and logs position 4.5 for that query",
+        "It logs two impressions so each listing tracks its own exact rank",
+        "It records position 2, the topmost rank your site held on that SERP",
+        "It logs position 7 to report the conservative lower-bound visibility"
+      ],
+      "a": 2,
+      "e": "Property-level aggregation records only the highest (topmost) rank your site occupied on that SERP, giving position 2 here. Recording separate rows per listing describes URL-level impression tables, not property totals."
+    },
+    {
+      "id": "GS014",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Performance Report & Metrics",
+      "q": "Why can overall 'Average Position' look worse right after a site starts ranking for 500 new keywords on page 5?",
+      "o": [
+        "New page-5 terms trigger a mild dampening adjustment on head keywords",
+        "New impressions at positions 40–50 pull the weighted mean rank downward",
+        "GSC switches property totals to URL-level counting during expansion spikes",
+        "Low CTR from newly discovered queries drags existing URL rankings lower"
+      ],
+      "a": 1,
+      "e": "Because Average Position averages every impression, gaining new page-5 visibility drags the headline number down even when clicks grow. Analysts who mistake this mix shift for a penalty misdiagnose healthy growth."
+    },
+    {
+      "id": "GS015",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Performance Report & Metrics",
+      "q": "Why does summing clicks in the 'Queries' table usually produce a smaller number than the top Performance total card?",
+      "o": [
+        "The total card adds Discover and Google News clicks to Web totals",
+        "The total card double-counts sitelinks when two URLs share one SERP",
+        "The Queries table excludes mobile voice and app-browser clicks by default",
+        "GSC filters anonymized rare queries from the table but keeps them in totals"
+      ],
+      "a": 3,
+      "e": "Privacy thresholds hide rare or anonymized queries from the Queries breakdown while preserving them in property totals (plus the 1,000-row UI cap adds further gap). Summing query rows undercounts true organic clicks."
+    },
+    {
+      "id": "GS016",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Performance Report & Metrics",
+      "q": "How is 'CTR' (Click-Through Rate) calculated in GSC Performance?",
+      "o": [
+        "Total clicks divided by total impressions as a percentage",
+        "Engaged organic sessions divided by total impressions",
+        "Total clicks divided by submitted sitemap landing pages",
+        "Key events divided by organic search clicks as a percentage"
+      ],
+      "a": 0,
+      "e": "CTR equals `(Clicks / Impressions) * 100` across the filtered slice. Dividing by sessions or key events mixes in GA4 metrics that GSC Performance does not measure."
+    },
+    {
+      "id": "GS017",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Performance Report & Metrics",
+      "q": "Which four Search Types can you switch between inside GSC's Search results Performance report?",
+      "o": [
+        "Web, Image, Discover, and News",
+        "Web, Mobile, Video, and Image",
+        "Web, Image, Video, and News",
+        "Web, Local, Image, and Video"
+      ],
+      "a": 2,
+      "e": "The Search Type selector filters Search results across Web, Image, Video, and News. Discover is its own separate sidebar report rather than a Search Type toggle."
+    },
+    {
+      "id": "GS018",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Performance Report & Metrics",
+      "q": "Where do Google Discover and Google News performance metrics appear in GSC?",
+      "o": [
+        "Inside the Web Search results chart with no dedicated filter toggle",
+        "In separate sidebar Performance reports once traffic meets thresholds",
+        "Under Search Type inside Search results alongside Image and Video",
+        "Inside Search Console Insights cards rather than Performance reports"
+      ],
+      "a": 1,
+      "e": "GSC unlocks dedicated Discover and Google News reports in the sidebar once a site earns sufficient impressions there. Neither feed rolls into standard Web Search totals (distinct from the News Search Type tab)."
+    },
+    {
+      "id": "GS019",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Performance Report & Metrics",
+      "q": "Why should seasonal businesses compare 'Last 28 days vs. Previous year' instead of relying solely on 'Previous period'?",
+      "o": [
+        "Year-over-year views eliminate anonymized query filtering in exports",
+        "Previous-period comparisons exclude preliminary fresh-data hours by default",
+        "Year-over-year comparisons expand the UI table cap above 1,000 rows",
+        "Year-over-year views isolate real growth from recurring seasonal demand"
+      ],
+      "a": 3,
+      "e": "Holiday or weather demand shifts make healthy seasonal dips look like SEO losses month-over-month. YoY views do not remove privacy filtering or the 1,000-row UI cap."
+    },
+    {
+      "id": "GS020",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Performance Report & Metrics",
+      "q": "What is the maximum number of rows displayed or exported per table inside the GSC web UI?",
+      "o": [
+        "1,000 rows per table",
+        "25,000 rows per table",
+        "10,000 rows per table",
+        "5,000 rows per table"
+      ],
+      "a": 0,
+      "e": "The GSC web interface caps every table export at 1,000 rows; 25,000 is the per-request limit of the Search Analytics API, not the UI. Use the API or BigQuery Bulk Export for complete datasets."
+    },
+    {
+      "id": "GS021",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Query & Page Filtering",
+      "q": "Why do analysts exclude branded queries via regex when evaluating organic SEO growth?",
+      "o": [
+        "To remove anonymized rare queries that distort click totals",
+        "To stop Discover clicks from inflating non-brand Web trends",
+        "To separate new SEO demand capture from existing brand awareness",
+        "To ensure UI table exports reflect URL-level impression totals"
+      ],
+      "a": 2,
+      "e": "Excluding brand terms isolates traffic earned from non-branded search intent rather than PR, offline ads, or word-of-mouth awareness. Regex query filters actually exclude anonymized queries as a side effect rather than removing noise."
+    },
+    {
+      "id": "GS022",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Query & Page Filtering",
+      "q": "Which GSC RE2 regex reliably matches question-phrased queries (not just single question words)?",
+      "o": [
+        "`^(who|what|where|when|why|how|can|does|is)$`",
+        "`^.*(question|faq|guide|tutorial|help).*$`",
+        "`.*\\?(who|what|where|when|why|how).*`",
+        "`^(who|what|where|when|why|how|can|does|is)\\b`"
+      ],
+      "a": 3,
+      "e": "Anchoring leading question words with `^` and a word boundary `\\b` captures full questions like 'how to audit gsc'. Adding `$` matches only single-word queries, and users rarely type leading question marks."
+    },
+    {
+      "id": "GS023",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Query & Page Filtering",
+      "q": "Which GSC filter setup best surfaces 'striking distance' SEO opportunities?",
+      "o": [
+        "Branded queries with under 100 impressions and Average Position 11–20",
+        "Non-branded queries with high impressions and Average Position 4–15",
+        "Queries at Average Position 1–2 sorted by lowest impression count first",
+        "Pages under Search Appearance rich results sorted by highest CTR first"
+      ],
+      "a": 1,
+      "e": "Non-branded terms in positions 4–15 already hold topical relevance and strong demand, making snippet, content, and internal-link updates high-leverage. Position 1–2 queries have limited headroom for rank gains."
+    },
+    {
+      "id": "GS024",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Query & Page Filtering",
+      "q": "How do you diagnose suspected keyword cannibalization for one exact query inside GSC?",
+      "o": [
+        "Filter by that exact query and inspect the Pages tab for competing URLs",
+        "Check 'Duplicate without user-selected canonical' under Page Indexing",
+        "Filter by Device = Mobile and compare Country splits for impression drops",
+        "Open Crawl Stats and check Discovery versus Refresh requests for the slug"
+      ],
+      "a": 0,
+      "e": "Filtering Performance to a single query and viewing the Pages tab exposes immediately when two or more URLs split impressions or trade positions. Canonical reports flag duplicate URLs, not distinct articles competing for one term."
+    },
+    {
+      "id": "GS025",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Query & Page Filtering",
+      "q": "What does the 'Search Appearance' tab in GSC Performance measure?",
+      "o": [
+        "Position distributions segmented by desktop, tablet, and phone screens",
+        "Clicks and impressions broken out by queries triggering AI Overviews",
+        "Performance grouped by rich results and SERP features your site earned",
+        "Which competing domains ranked directly above or below your rich snippets"
+      ],
+      "a": 2,
+      "e": "Search Appearance breaks down clicks and impressions by enhancements such as Product snippets, Videos, Merchant listings, or Translated results. It does not isolate competitor listings or break out AI Overviews separately."
+    },
+    {
+      "id": "GS026",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Query & Page Filtering",
+      "q": "Which filter isolates organic traffic strictly to URLs inside your `/blog/` subfolder in GSC Performance?",
+      "o": [
+        "Query filter set to Queries containing the exact word `blog`",
+        "Page filter set to URLs containing `/blog/` inside Performance",
+        "Search Type switch from Web to News inside the Performance bar",
+        "Sitemap dropdown switched to `All submitted pages` in Indexing"
+      ],
+      "a": 1,
+      "e": "A Page filter matching `/blog/` captures every URL inside that directory accurately. Filtering Query for 'blog' catches unrelated queries mentioning blogging while missing most actual blog post visits."
+    },
+    {
+      "id": "GS027",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Query & Page Filtering",
+      "q": "A regional service business sees a sudden spike in impressions paired with 0.1% CTR. Why check the 'Countries' tab first?",
+      "o": [
+        "International impressions trigger an automatic sitewide CTR reassessment",
+        "GSC aggregates clicks only from the single country with top volume",
+        "Countries identifies which CDN edge server delivered slow cached pages",
+        "Irrelevant foreign impressions may be inflating totals with zero buyers"
+      ],
+      "a": 3,
+      "e": "Global informational queries often inflate impressions outside a business's service area, crushing aggregate CTR. Filtering to the target country separates real local demand from foreign noise without implying any penalty."
+    },
+    {
+      "id": "GS028",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Query & Page Filtering",
+      "q": "A commercial page logs 5,000 impressions and 0.4% CTR at Average Position 2.5. What should you inspect first?",
+      "o": [
+        "Check the live SERP for ads, snippets, or AI Overviews plus your title",
+        "Check Crawl Stats to confirm Googlebot did not hit slow TTFB spikes",
+        "Expand the page word count substantially to capture more query breadth",
+        "Switch the URL slug to remove stop words and redirect the legacy path"
+      ],
+      "a": 0,
+      "e": "Low CTR at position 2.5 usually stems from SERP crowding (ads, local packs, AI Overviews, featured snippets) or uncompelling title/meta copy. Changing slugs or adding fluff risks hurting an already high-ranking page."
+    },
+    {
+      "id": "GS029",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Query & Page Filtering",
+      "q": "In GSC's 'Custom (regex)' filter, how does Google's RE2 engine match patterns by default?",
+      "o": [
+        "Case-insensitive full-string match unless anchored by brackets",
+        "Wildcard glob matching where `*` substitutes for any characters",
+        "Case-sensitive substring match unless anchored by `^` and `$`",
+        "Case-insensitive substring match using SQL-style `%` wildcard tokens"
+      ],
+      "a": 2,
+      "e": "GSC RE2 regex performs case-sensitive partial matches by default, so add `(?i)` for case-insensitivity and `^`/`$` for exact boundaries. Assuming full-string matching or glob `*` syntax silently misses or mis-matches queries."
+    },
+    {
+      "id": "GS030",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Query & Page Filtering",
+      "q": "Which GSC workflow surfaces decaying blog posts fastest?",
+      "o": [
+        "Open Links -> Top linked pages and sort by lowest internal link count",
+        "Compare 3 months vs. prior year and sort Pages by Clicks Difference",
+        "Compare 24 hours vs. prior day and sort Queries by Position Difference",
+        "Open Crawl Stats and inspect URLs moving from Refresh to Discovery"
+      ],
+      "a": 1,
+      "e": "Sorting Pages by largest negative click difference over a YoY 3-month window immediately reveals evergreen posts losing meaningful traffic. A 24-hour comparison is far too noisy and unfinalized to diagnose content decay."
+    },
+    {
+      "id": "GS031",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "What does 'Alternate page with proper canonical tag' typically indicate in GSC Page Indexing?",
+      "o": [
+        "An expected duplicate or variant URL cleanly honoring your canonical",
+        "A redirect loop requiring immediate removal of the target canonical",
+        "A canonical mismatch where Google overrode your declared master URL",
+        "A blocked resource warning preventing Googlebot from rendering CSS"
+      ],
+      "a": 0,
+      "e": "This status normally confirms healthy deduplication (parameters, AMP, trailing variants) pointing to your master URL. Only investigate if primary commercial pages accidentally appear in the sample list."
+    },
+    {
+      "id": "GS032",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "What does 'Duplicate, Google chose different canonical than user' signal?",
+      "o": [
+        "Duplicate URLs exist with zero canonical tag inside the HTML `<head>`",
+        "Googlebot encountered a `robots.txt` block while following the canonical",
+        "Multiple self-referencing canonical tags conflict inside the same URL",
+        "You declared a canonical URL, but Google selected a different master URL"
+      ],
+      "a": 3,
+      "e": "This means Google ignored your explicit canonical hint and chose another URL based on internal links, sitemaps, redirects, or similarity. Missing canonical tags appear under 'Duplicate without user-selected canonical' instead."
+    },
+    {
+      "id": "GS033",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "What does 'Indexed, though blocked by robots.txt' mean in Page Indexing?",
+      "o": [
+        "Google ignored `robots.txt` and crawled the full rendered HTML body",
+        "Google returned a `noindex` header override directly inside the SERP",
+        "Indexed from external links without crawling its HTML content",
+        "The URL returns both a 301 redirect and a soft 404 on mobile crawls"
+      ],
+      "a": 2,
+      "e": "Because `robots.txt` blocks crawling rather than indexing, strongly linked URLs can still index with blank snippets. To remove them from Search, allow crawling so Googlebot can read a `noindex` directive."
+    },
+    {
+      "id": "GS034",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "Is a large count of 'Not indexed' URLs in GSC Page Indexing inherently a technical failure?",
+      "o": [
+        "No; redirects, canonicals, and `noindex` URLs belong there",
+        "Yes; healthy domains keep 'Not indexed' under 10% of known URLs",
+        "Yes; high exclusion ratios lower crawl priority on indexed pages",
+        "No, provided every excluded URL appears inside your XML sitemap"
+      ],
+      "a": 0,
+      "e": "Total exclusions normally include valid redirects, parameter canonicals, and intentional `noindex` utility pages. Filter by 'All submitted pages' instead, since XML sitemaps should contain only indexable canonical URLs."
+    },
+    {
+      "id": "GS035",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "Why should you switch Page Indexing from 'All known pages' to 'All submitted pages' during a technical audit?",
+      "o": [
+        "It removes soft 404s and server errors so crawl budgets stay visible",
+        "It isolates indexing status strictly to URLs listed in XML sitemaps",
+        "It displays only canonical URLs that earned organic clicks this month",
+        "It triggers priority recrawling across every submitted sitemap URL"
+      ],
+      "a": 1,
+      "e": "Filtering to submitted sitemap URLs removes parameter/utility noise so you see immediately whether pages you intend to rank are blocked or excluded. It does not filter out real errors on sitemap URLs or boost recrawls."
+    },
+    {
+      "id": "GS036",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "How does 'Crawled - currently not indexed' most commonly differ from 'Discovered - currently not indexed'?",
+      "o": [
+        "Crawled means `robots.txt` blocked access; Discovered means `noindex` fired",
+        "Crawled flags server 5xx errors; Discovered flags missing XML sitemap tags",
+        "Crawled points to crawl-budget limits; Discovered proves thin content quality",
+        "Crawled: fetched, held on quality; Discovered: queued, not yet crawled"
+      ],
+      "a": 3,
+      "e": "'Crawled - currently not indexed' shows Googlebot read the page and declined to index it (often thin, near-duplicate, or weak value). Analysts frequently reverse this with 'Discovered', which usually signals crawl capacity or prioritization delays."
+    },
+    {
+      "id": "GS037",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "What does 'Page with redirect' inside the Not Indexed table normally signify?",
+      "o": [
+        "The destination URL returned a 5xx error during mobile rendering",
+        "Googlebot refused to pass link signals across a 301 redirect chain",
+        "The URL redirected elsewhere, so Google skipped indexing the source",
+        "A canonical tag conflicts with a temporary 302 redirect destination"
+      ],
+      "a": 2,
+      "e": "Source URLs that redirect belong in 'Page with redirect' because Google indexes the target instead. Only act if those redirecting URLs remain inside your XML sitemaps or internal links."
+    },
+    {
+      "id": "GS038",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "What does 'Excluded by noindex tag' confirm about a URL?",
+      "o": [
+        "Google crawled it, saw a `noindex` meta or HTTP header, and honored it",
+        "Google blocked the URL in `robots.txt` prior to downloading the HTML",
+        "The URL returned a 404 or 410 status code across consecutive crawls",
+        "The Removals tool temporarily suppressed the URL for six months"
+      ],
+      "a": 0,
+      "e": "For Google to detect and obey `noindex`, the URL must be crawlable first—unlike `robots.txt` blocks, which stop crawling before HTML or headers are read. Verify no priority landing page received `noindex` accidentally."
+    },
+    {
+      "id": "GS039",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "What does 'Duplicate without user-selected canonical' tell you?",
+      "o": [
+        "The URL contained two conflicting canonical tags on the same page",
+        "Google saw duplicates with no declared canonical and picked one itself",
+        "Google ignored your valid canonical tag and chose a competing domain",
+        "The page is unique but missing a trailing slash inside its sitemap"
+      ],
+      "a": 1,
+      "e": "Without an explicit canonical tag, Google clusters duplicate URLs automatically and chooses which one to index. Add self-referencing canonicals or 301-consolidate duplicates instead of mistaking this for a canonical override."
+    },
+    {
+      "id": "GS040",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Page Indexing & Coverage Statuses",
+      "q": "What actually happens after clicking 'Validate Fix' on a Page Indexing issue?",
+      "o": [
+        "Google recrawls every affected URL immediately within a few hours",
+        "GSC resets the error chart to zero until the next monthly report",
+        "Google tests a sample of affected URLs and tracks progress over time",
+        "Google applies temporary indexing while awaiting sitemap confirmation"
+      ],
+      "a": 2,
+      "e": "Validate Fix only initiates asynchronous verification checks on a sample of URLs after you deploy a real fix. Expect validation to take days to weeks, and never click it before deploying the fix."
+    },
+    {
+      "id": "GS041",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "URL Inspection & Live Test",
+      "q": "How does the default URL Inspection view differ from clicking 'Test Live URL'?",
+      "o": [
+        "Default inspects desktop rendering; Live Test inspects smartphone crawl",
+        "Default reads live server headers; Live Test checks Google's cache only",
+        "Default uses the Inspect API limit; Live Test bypasses all daily quotas",
+        "Default shows the stored index snapshot; Live Test fetches live right now"
+      ],
+      "a": 3,
+      "e": "The initial screen reflects Google's last stored crawl/index state, whereas 'Test Live URL' fetches and renders the live page on demand to verify recent fixes. Reversing these causes teams to miss newly deployed bugs or fixes."
+    },
+    {
+      "id": "GS042",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "URL Inspection & Live Test",
+      "q": "Under Discovery in URL Inspection, what does 'Referring page' identify?",
+      "o": [
+        "The canonical master URL Google assigned to duplicate page clusters",
+        "An example URL where Googlebot discovered a link pointing to this page",
+        "The highest-authority external domain currently linking in the Links tab",
+        "The top internal landing page driving referral clicks inside GA4 reports"
+      ],
+      "a": 1,
+      "e": "Referring page surfaces a sample source where Googlebot found a link to the inspected URL, making it ideal for tracing rogue parameter links. It is not a full backlink list or canonical selector."
+    },
+    {
+      "id": "GS043",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "URL Inspection & Live Test",
+      "q": "Which key diagnostic asset is available in 'View Tested Page' (Live Test) but NOT in 'View Crawled Page' (indexed view)?",
+      "o": [
+        "A rendered mobile screenshot of how Googlebot loaded the live page",
+        "The raw HTML returned when Googlebot fetched the document body",
+        "A list of blocked JavaScript and CSS resources affecting page load",
+        "The HTTP response headers recorded during the Googlebot fetch attempt"
+      ],
+      "a": 0,
+      "e": "GSC shows screenshots only after running a live test ('View Tested Page'); the stored indexed view omits screenshots while keeping HTML, headers, and resource logs. Checking 'View Crawled Page' for a visual preview wastes debugging time."
+    },
+    {
+      "id": "GS044",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "URL Inspection & Live Test",
+      "q": "Why does clicking 'Request Indexing' fail to index a URL blocked by `noindex` or `robots.txt`?",
+      "o": [
+        "Request Indexing works only on sitemap URLs submitted within 24 hours",
+        "Request Indexing skips any URL hosted inside a Domain-level property",
+        "It only queues a crawl; active blockers still stop Google indexing it",
+        "It clears `robots.txt` blocks once a seven-day review window closes"
+      ],
+      "a": 2,
+      "e": "Request Indexing submits a URL to the crawl queue without overriding technical directives like `noindex` or `robots.txt`. Clear the blocker and verify eligibility via Test Live URL before requesting indexing."
+    },
+    {
+      "id": "GS045",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "URL Inspection & Live Test",
+      "q": "URL Inspection shows 'User-declared canonical: Page A' and 'Google-selected canonical: Page B'. What happened?",
+      "o": [
+        "Both Page A and Page B remain independently indexed for identical terms",
+        "Google overrode your canonical hint and selected Page B as canonical",
+        "Page A returned a soft 404 while Page B served a temporary 302 header",
+        "Page B linked to Page A using a disallowed parameter inside `robots.txt`"
+      ],
+      "a": 1,
+      "e": "A mismatch confirms Google chose Page B over your declared Page A, consolidating indexing signals there. Audit internal links, sitemaps, redirects, and content similarity to understand why Page B out-weighted Page A."
+    },
+    {
+      "id": "GS046",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "URL Inspection & Live Test",
+      "q": "Does clicking 'Request Indexing' five times in a row for the same URL speed up indexing?",
+      "o": [
+        "Yes; each submission advances the URL higher in Googlebot's crawl queue",
+        "No; duplicate requests trigger an automatic 14-day crawl hold on the URL",
+        "Yes, provided you trigger 'Test Live URL' between every repeat submission",
+        "No; repeated requests for one URL do not boost priority or crawl speed"
+      ],
+      "a": 3,
+      "e": "Submit a URL once after a real publish or fix; extra clicks do not jump the queue and only burn your daily quota. Repeated submissions neither accelerate indexing nor trigger a 14-day ban."
+    },
+    {
+      "id": "GS047",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "URL Inspection & Live Test",
+      "q": "What does 'Crawled as: Googlebot smartphone' confirm in URL Inspection?",
+      "o": [
+        "The site is evaluated via mobile-first indexing using smartphone Googlebot",
+        "Desktop search results are suppressing the URL due to mobile layout shifts",
+        "The site serves dynamic AMP markup across desktop and mobile viewports",
+        "Core Web Vitals failed on mobile, disabling standard desktop crawling"
+      ],
+      "a": 0,
+      "e": "Smartphone Googlebot is the primary crawler under mobile-first indexing, evaluating mobile HTML and content for both desktop and mobile rankings. It does not signal AMP usage or a desktop penalty."
+    },
+    {
+      "id": "GS048",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "URL Inspection & Live Test",
+      "q": "If 'Test Live URL' reports 'URL is available to Google', is indexing guaranteed?",
+      "o": [
+        "Yes, provided the URL is also listed inside an active XML sitemap",
+        "Yes, because Live Test confirms Googlebot accepts the content quality",
+        "No; it verifies technical eligibility only, not quality or duplication",
+        "No, because Test Live URL ignores `noindex` tags and canonical headers"
+      ],
+      "a": 2,
+      "e": "Availability confirms the page is technically crawlable and indexable (200 OK, no `noindex`), not that Google's quality or duplication systems will index it. Live Test does evaluate `noindex` directives."
+    },
+    {
+      "id": "GS049",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "URL Inspection & Live Test",
+      "q": "In 'View Tested Page -> More Info -> Page resources', 12 JS/CSS files show 'Blocked by robots.txt'. What should you inspect first?",
+      "o": [
+        "Whether your XML sitemap lists those JS/CSS URLs as canonical pages",
+        "Whether own-host or CDN rules block files needed to render page content",
+        "Whether GA4 or Tag Manager blocks Googlebot from firing page_view hits",
+        "Whether your property uses DNS verification instead of an HTML file"
+      ],
+      "a": 1,
+      "e": "Blocked third-party trackers are usually harmless, whereas blocked first-party or CDN CSS/JS files can break rendering and hide content from Googlebot. Check which blocked hosts control layout and main content."
+    },
+    {
+      "id": "GS050",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "URL Inspection & Live Test",
+      "q": "Why can't you inspect `https://blog.example.com/post/` inside the `https://www.example.com/` URL-prefix property?",
+      "o": [
+        "Subdomain URLs require verification through a GA4 property link instead",
+        "URL Inspection only supports root homepages inside URL-prefix views",
+        "URL Inspection enforces the exact host and protocol scope of its property",
+        "GSC restricts live subdomain crawling solely to Search Console API calls"
+      ],
+      "a": 2,
+      "e": "Every inspection must belong to the active property's exact protocol and subdomain scope. Open a Domain property or the `https://blog.example.com/` URL-prefix property to inspect that post."
+    },
+    {
+      "id": "GS051",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "Where in Google Search Console can you inspect Googlebot response times, request volume, and HTTP status breakdowns?",
+      "o": [
+        "Settings -> Crawl Stats",
+        "Indexing -> Page Indexing",
+        "Removals -> Temporary hide",
+        "Links -> Top linked pages"
+      ],
+      "a": 0,
+      "e": "Crawl Stats under Settings logs daily crawl requests, bytes downloaded, response times, crawl purpose, and HTTP status codes. Page Indexing shows final index states rather than raw fetch logs."
+    },
+    {
+      "id": "GS052",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "In GSC Crawl Stats, which 'Average response time (ms)' trend indicates a risk of Googlebot throttling?",
+      "o": [
+        "Steady baseline response times consistently around 150–300 ms",
+        "Response time falling from 600 ms to 200 ms after CDN caching",
+        "Brief single-hour spikes returning quickly to a 200 ms baseline",
+        "A sustained jump from 250 ms up past 1,200 ms across days"
+      ],
+      "a": 3,
+      "e": "Sustained high server latency causes Googlebot to back off crawling to avoid overloading your origin host. Dropping latency or maintaining a flat 150–300 ms baseline signals healthy crawl responsiveness."
+    },
+    {
+      "id": "GS053",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "What does 'Couldn't fetch' next to a newly submitted XML sitemap in GSC commonly mean?",
+      "o": [
+        "The sitemap exceeded Google's 500-URL cap for single XML files",
+        "It is still pending processing, or blocked by firewall or syntax",
+        "Google issued a manual penalty disabling XML sitemap discovery",
+        "The domain lacks enough backlinks to qualify for sitemap reads"
+      ],
+      "a": 1,
+      "e": "GSC frequently shows 'Couldn't fetch' briefly while a new sitemap queues, though 403 WAF blocks, bad XML syntax, or wrong content-types cause persistent errors. Single XML sitemaps support up to 50,000 URLs, not 500."
+    },
+    {
+      "id": "GS054",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "In Crawl Stats, how does 'Refresh' crawl purpose differ from 'Discovery' crawl purpose?",
+      "o": [
+        "Refresh fetches new URLs first; Discovery rechecks canonical tags",
+        "Discovery crawls desktop pages; Refresh crawls smartphone pages",
+        "Refresh recrawls known URLs; Discovery fetches unseen URLs",
+        "Discovery checks XML sitemaps; Refresh only checks `robots.txt`"
+      ],
+      "a": 2,
+      "e": "Refresh revisits URLs Google already knows, whereas Discovery fetches URLs crawled for the first time. A sudden Discovery spike on a static site often flags an unintended parameter trap."
+    },
+    {
+      "id": "GS055",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "Crawl Stats shows 40% of Googlebot requests returning `404` or `5xx` responses. What is the right analyst action?",
+      "o": [
+        "Audit internal links, server logs, and unstable endpoints",
+        "Submit old `404` paths inside the GSC Disavow Links tool",
+        "Add all `404` URLs into the temporary Removals dashboard",
+        "Submit those failing endpoints inside a new XML sitemap"
+      ],
+      "a": 0,
+      "e": "High `4xx`/`5xx` crawl ratios waste crawl capacity and signal broken navigation or server instability, requiring log and internal-link audits. Disavow affects backlinks only, and Removals hides Search snippets rather than fixing fetches."
+    },
+    {
+      "id": "GS056",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "In Crawl Stats 'By file type', 60% of fetches hit JS, CSS, and JSON endpoints on a small brochure site. What does that point to?",
+      "o": [
+        "Googlebot preferring to index raw JSON instead of HTML templates",
+        "An XML sitemap mistakenly referencing static stylesheet URLs",
+        "A mobile-first switch disabling HTML crawling for six months",
+        "Uncacheable assets or heavy client-side scripts eating fetches"
+      ],
+      "a": 3,
+      "e": "Cache-busting query strings or heavy API-driven rendering force Googlebot to repeatedly fetch JS, CSS, and JSON assets. That pattern drains crawl activity without indicating any desire to index JSON over HTML."
+    },
+    {
+      "id": "GS057",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "After submitting `/sitemap_index.xml` in GSC, must you also submit each child sitemap individually?",
+      "o": [
+        "Yes, because GSC ignores nested child files inside index files",
+        "No, though listing child files aids quick per-section tracking",
+        "No, because duplicate child listings trigger indexing penalties",
+        "Yes, whenever child sitemaps contain over 1,000 indexed URLs"
+      ],
+      "a": 1,
+      "e": "Submitting the sitemap index lets Google automatically discover every child sitemap listed inside it. Adding key child sitemaps separately carries no penalty and makes section-level filtering faster."
+    },
+    {
+      "id": "GS058",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "What infrastructure condition does 'Host status' in GSC Crawl Stats monitor?",
+      "o": [
+        "Monthly CDN bandwidth caps and origin disk utilization alerts",
+        "TLS certificate issuer ratings and upcoming expiry timestamps",
+        "DNS, server connectivity, and `robots.txt` fetch failures",
+        "Total co-hosted domains sharing your server IP address range"
+      ],
+      "a": 2,
+      "e": "Host status flags critical connectivity issues—DNS resolution timeouts, unreachable servers, and `robots.txt` fetch errors—that can stall crawling entirely. It does not monitor billing quotas or TLS expiry dates."
+    },
+    {
+      "id": "GS059",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "Why can a valid XML sitemap with 500 links show '0 discovered pages' right after submission in GSC?",
+      "o": [
+        "Processing is async, or URLs were already discovered elsewhere",
+        "Missing `<priority>` and `<changefreq>` tags hid every entry",
+        "Trailing slashes on canonical links invalidate sitemap counts",
+        "GSC counts sitemap links only after each page earns ten clicks"
+      ],
+      "a": 0,
+      "e": "Sitemap counts lag asynchronously after submission, and Google ignores `<priority>` and `<changefreq>` tags completely. Confirm status reads 'Success' and spot-check individual URLs inside URL Inspection."
+    },
+    {
+      "id": "GS060",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Sitemaps & Crawl Stats",
+      "q": "Why do SEOs temporarily keep an `old-urls-sitemap.xml` submitted during a major URL migration?",
+      "o": [
+        "To skip submitting the Change of Address tool on domain moves",
+        "To retain old URLs indexed alongside new URLs for 90 days",
+        "To clear legacy `404` URLs from Crawl Stats within days",
+        "To help Googlebot recrawl old URLs and process 301 redirects"
+      ],
+      "a": 3,
+      "e": "Listing legacy URLs briefly prompts Googlebot to revisit them faster and discover your 301 redirects, accelerating consolidation. Remove the temporary sitemap once redirects settle and old URLs drop out."
+    },
+    {
+      "id": "GS061",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "Which data source powers GSC's Core Web Vitals report?",
+      "o": [
+        "Synthetic Lighthouse runs executed weekly by Googlebot",
+        "28-day real-user Chrome field data pulled from CrUX",
+        "Average origin TTFB logs aggregated inside Crawl Stats",
+        "Client-side page timing beacons forwarded out of GA4"
+      ],
+      "a": 1,
+      "e": "GSC Core Web Vitals reports 28-day rolling field metrics from the Chrome User Experience Report (CrUX), segmented into Mobile and Desktop. Synthetic Lighthouse lab scores explain causes but do not populate GSC status."
+    },
+    {
+      "id": "GS062",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "Why does GSC Core Web Vitals group URLs together instead of charting every individual URL?",
+      "o": [
+        "To suppress failing blog posts so sitewide averages stay green",
+        "To cap storage at five representative template URLs per domain",
+        "To group low-traffic templates into reliable CrUX signals",
+        "To mirror GA4 landing-page channel groupings inside GSC"
+      ],
+      "a": 2,
+      "e": "Grouping similar templates lets lower-traffic URLs share reliable 28-day CrUX signals and points developers to single template fixes affecting hundreds of pages. It does not hide failing pages."
+    },
+    {
+      "id": "GS063",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "If a URL group passes LCP and CLS but fails INP, how does GSC classify that group overall?",
+      "o": [
+        "Poor or Needs Improvement, driven by the failing INP metric",
+        "Good, because two of three core metrics met target thresholds",
+        "Excluded from Search results until INP drops below 200 ms",
+        "Pending until lab Lighthouse runs confirm the field failure"
+      ],
+      "a": 0,
+      "e": "Overall CWV status equals the worst-performing metric among LCP, INP, and CLS, so failing INP alone fails the group. Poor CWV does not exclude pages from Search indexing."
+    },
+    {
+      "id": "GS064",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "How long does GSC's 'Validate Fix' monitoring window run for Core Web Vitals issues?",
+      "o": [
+        "24 hours of live synthetic Lighthouse verification tests",
+        "7 days following the next Googlebot smartphone recrawl",
+        "90 days spanning three consecutive calendar CrUX updates",
+        "28 days tracking rolling real-user CrUX field metrics"
+      ],
+      "a": 3,
+      "e": "Because CrUX aggregates a trailing 28-day window of real Chrome visits, CWV validation waits up to 28 days to confirm the fix holds in field data. Lab Lighthouse checks alone cannot close CWV validation."
+    },
+    {
+      "id": "GS065",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "What does GSC's 'HTTPS' report under Experience measure?",
+      "o": [
+        "Whether your CDN serves HTTP/3 and HSTS preload headers",
+        "How many indexed URLs use HTTPS versus insecure HTTP",
+        "Median TLS handshake latency measured by Chrome users",
+        "Upcoming SSL certificate expiration dates per subdomain"
+      ],
+      "a": 1,
+      "e": "The HTTPS report counts indexed HTTPS URLs versus non-HTTPS URLs so you catch stray `http://` pages missing redirects or canonicals. It does not track HTTP/3 negotiation or SSL expiry."
+    },
+    {
+      "id": "GS066",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "What happened to the standalone 'Mobile Usability' report inside GSC?",
+      "o": [
+        "It merged into Performance under the Device = Mobile tab",
+        "It moved into the HTTPS Experience card during 2024",
+        "Google retired it in late 2023 in favor of Lighthouse tools",
+        "It now reports viewport failures only on iOS Safari traffic"
+      ],
+      "a": 2,
+      "e": "Google retired GSC's standalone Mobile Usability report in December 2023, directing developers to Lighthouse, Chrome DevTools, and PageSpeed Insights for responsive layout diagnostics."
+    },
+    {
+      "id": "GS067",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "Why does a newly launched site with 20 visitors per day show an empty Core Web Vitals report in GSC?",
+      "o": [
+        "Insufficient real Chrome visits to populate CrUX field data",
+        "GSC holds back CWV dashboards during a domain's first year",
+        "The site lacks `WebSite` structured data inside its homepage",
+        "Missing GA4 linking prevents CrUX from reading page timing"
+      ],
+      "a": 0,
+      "e": "CrUX needs enough eligible real-world Chrome visits before publishing field metrics. Use PageSpeed Insights lab runs or real-user monitoring (RUM) until traffic crosses that threshold."
+    },
+    {
+      "id": "GS068",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "When investigating an 'LCP issue: longer than 2.5s (mobile)' group in GSC, what is your best immediate step?",
+      "o": [
+        "Click 'Validate Fix' right away to trigger fresh CrUX sampling",
+        "Switch from a Domain property to a URL-prefix property view",
+        "Apply `noindex` temporarily so the warning leaves the chart",
+        "Test example URLs in PageSpeed Insights to trace LCP sub-parts"
+      ],
+      "a": 3,
+      "e": "Opening sample URLs in PSI or DevTools identifies the exact LCP element and bottleneck (TTFB, lazy-loaded hero image, render-blocking CSS) before fixing the template. Validating prior to deployment fails after 28 days."
+    },
+    {
+      "id": "GS069",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "Desktop CWV shows 100% 'Good' while Mobile CWV shows 80% 'Poor'. Why fix Mobile first?",
+      "o": [
+        "Desktop CrUX data relies on synthetic Lighthouse simulations",
+        "Mobile drives most visits and reflects mobile-first indexing",
+        "Google ignores Desktop CWV unless Mobile reaches 100% Good",
+        "Optimizing Desktop LCP regularly breaks Mobile INP timings"
+      ],
+      "a": 1,
+      "e": "Mobile users typically face tighter CPU and network limits and align directly with Google's mobile-first indexing focus. Desktop CrUX is still real field data, not simulated Lighthouse data."
+    },
+    {
+      "id": "GS070",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Core Web Vitals & Experience Reports",
+      "q": "What does 'Not enough usage data' mean next to a URL group inside GSC Core Web Vitals?",
+      "o": [
+        "JavaScript execution errors halted Chrome timing beacons",
+        "Those URLs earned zero organic clicks in Performance reports",
+        "Too few recent Chrome visits met CrUX privacy thresholds",
+        "The URL template returned intermittent 5xx server timeouts"
+      ],
+      "a": 2,
+      "e": "CrUX requires minimum anonymized Chrome visit volume before publishing URL-group scores. Zero organic clicks alone does not suppress CrUX if direct, referral, or paid Chrome traffic is sufficient."
+    },
+    {
+      "id": "GS071",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Removals & Temporary Hiding",
+      "q": "How long does GSC's 'Temporarily remove URL' tool hide a page from Google Search?",
+      "o": [
+        "Roughly 6 months; permanent removal needs `noindex`, 404/410, or auth",
+        "Roughly 30 days, after which Googlebot re-evaluates `robots.txt` rules",
+        "Indefinitely, until a verified owner cancels the request inside GSC",
+        "Roughly 14 days, giving teams time to submit a replacement sitemap"
+      ],
+      "a": 0,
+      "e": "Removals is a temporary emergency hide (~6 months) that expires automatically unless backed by `noindex`, `404`/`410`, or authentication. Assuming it lasts indefinitely causes sensitive pages to resurface."
+    },
+    {
+      "id": "GS072",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Removals & Temporary Hiding",
+      "q": "Which scenario genuinely calls for using GSC's Removals tool?",
+      "o": [
+        "Quarterly pruning of low-traffic blog posts slated for deletion",
+        "Resolving keyword cannibalization between two similar guides",
+        "Hiding legacy `301` URLs immediately after a domain migration",
+        "Urgently hiding leaked staging URLs during a permanent fix"
+      ],
+      "a": 3,
+      "e": "Use Removals strictly for urgent exposures—such as leaked PII or indexed staging subdomains—alongside permanent removal directives. For routine pruning or migrations, use `404`/`410`, `noindex`, or `301` redirects."
+    },
+    {
+      "id": "GS073",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Removals & Temporary Hiding",
+      "q": "How does 'Temporarily remove URL' differ from 'Clear cached URL' inside GSC Removals?",
+      "o": [
+        "Remove drops images only; Clear cached drops text snippets only",
+        "Remove hides the URL ~6 months; Clear cached resets snippet only",
+        "Both options hide the URL completely from Search for 6 months",
+        "Clear cached removes the live HTML snapshot off your origin host"
+      ],
+      "a": 1,
+      "e": "'Temporarily remove URL' suppresses the listing for roughly six months, whereas 'Clear cached URL' only wipes Google's stored snippet/cache until recrawl while keeping the URL ranked."
+    },
+    {
+      "id": "GS074",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Removals & Temporary Hiding",
+      "q": "What happens if someone submits `https://example.com/` using 'Remove all URLs with this prefix'?",
+      "o": [
+        "The entire site disappears from Search results within hours",
+        "GSC blocks root-prefix removals with an immediate validation error",
+        "The homepage disappears while nested subfolders remain visible",
+        "The homepage meta snippet refreshes during the next crawl pass"
+      ],
+      "a": 0,
+      "e": "Every URL under that prefix matches the rule, hiding the whole site until canceled. GSC does not block root-domain prefix submissions, so verify exact-URL versus prefix scope before submitting."
+    },
+    {
+      "id": "GS075",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Removals & Temporary Hiding",
+      "q": "Why is submitting old `301`-redirected URLs to GSC Removals after a migration counterproductive?",
+      "o": [
+        "It drops destination URLs from the index on the new host",
+        "It disables server-side 301 headers inside Apache or Nginx",
+        "It triggers an automatic manual spam penalty during migrations",
+        "It fails to speed consolidation and may disrupt canonicalization"
+      ],
+      "a": 3,
+      "e": "Hiding redirecting source URLs slows down signal handoff instead of letting Googlebot follow `301` redirects naturally. Reserve Removals for sensitive URLs that must vanish from SERPs immediately."
+    },
+    {
+      "id": "GS076",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Removals & Temporary Hiding",
+      "q": "What appears inside the 'Outdated Content' tab of GSC Removals?",
+      "o": [
+        "Blog articles on your site older than twenty-four months",
+        "URLs whose last-modified sitemap date fell out of sync",
+        "Public requests sent via Google's Outdated Content tool",
+        "Indexed pages that lost Core Web Vitals Good status"
+      ],
+      "a": 2,
+      "e": "That tab lists external requests filed through Google's public Remove Outdated Content tool asking Google to refresh changed or deleted snippets. It does not flag aging blog posts."
+    },
+    {
+      "id": "GS077",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Removals & Temporary Hiding",
+      "q": "What does the 'SafeSearch filtering' tab inside GSC Removals report?",
+      "o": [
+        "Site URLs flagged by users as adult or explicit content",
+        "Mixed-content HTTPS alerts reported by Chrome browsers",
+        "Long-tail queries suppressed under GSC privacy filtering",
+        "Toxic backlink domains flagged for manual review checks"
+      ],
+      "a": 0,
+      "e": "SafeSearch filtering logs URLs reported as explicit so owners can spot and appeal misclassified legitimate pages. Privacy-filtered queries and HTTPS issues appear elsewhere."
+    },
+    {
+      "id": "GS078",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Removals & Temporary Hiding",
+      "q": "Does submitting a URL in GSC Removals prevent Googlebot from crawling it?",
+      "o": [
+        "Yes, because GSC injects a temporary `Disallow` directive",
+        "Yes, stopping Googlebot fetches on that path for six months",
+        "If you select 'Clear cached URL' alongside removal mode",
+        "No; it hides Search display only, not underlying crawling"
+      ],
+      "a": 3,
+      "e": "Removals filters the URL out of Search results without blocking crawlers; Googlebot can still fetch the URL unless you return `404`/`410`, authenticate it, or disallow crawling."
+    },
+    {
+      "id": "GS079",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Removals & Temporary Hiding",
+      "q": "If an important live page is submitted to GSC Removals by mistake, can you reverse it?",
+      "o": [
+        "No; the URL stays suppressed until six full months elapse",
+        "Yes; click 'Cancel request' inside the Removals table",
+        "You must redirect the page to a newly created URL slug",
+        "You must escalate the request through Search Relations"
+      ],
+      "a": 1,
+      "e": "Temporary removal entries can be canceled directly in GSC's Removals table, restoring Search eligibility shortly afterward without changing URLs or waiting six months."
+    },
+    {
+      "id": "GS080",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Removals & Temporary Hiding",
+      "q": "Why must you enter exact URL casing inside GSC Removals?",
+      "o": [
+        "GSC normalizes submitted removal paths to uppercase strings",
+        "Mixed-case paths expand into prefix-wide site removals",
+        "`/Page` and `/page` count as separate URLs under standards",
+        "Case sensitivity applies exclusively to `.pdf` asset paths"
+      ],
+      "a": 2,
+      "e": "URL paths are case-sensitive under web standards, so removing `/page` leaves `/Page` visible if that is the indexed variant. Match the exact casing displayed in Google Search results."
+    },
+    {
+      "id": "GS081",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Manual Actions & Security",
+      "q": "How does a GSC 'Manual Action' differ from an algorithmic core update drop?",
+      "o": [
+        "A human reviewer issued a spam-policy action inside GSC",
+        "Any traffic drop past 30% triggers a fresh GSC action",
+        "Core updates display temporary warnings in Manual Actions",
+        "Manual Actions limit Google Ads visibility, not organic"
+      ],
+      "a": 0,
+      "e": "Manual Actions reflect explicit human enforcement of Google spam policies, whereas algorithmic updates never appear in that tab. Clean up the flagged violation and file a Reconsideration Request."
+    },
+    {
+      "id": "GS082",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Manual Actions & Security",
+      "q": "What is the proper recovery workflow after receiving a Manual Action in GSC?",
+      "o": [
+        "Wait 30 days for automated spam re-evaluation to clear it",
+        "Verify a brand-new URL-prefix property to reset the domain",
+        "Disavow internal links and resubmit every XML sitemap file",
+        "Fix violations, document work, and appeal for review"
+      ],
+      "a": 3,
+      "e": "Human reviewers check Reconsideration Requests, so full cleanup plus clear documentation of what changed and how recurrence is prevented is mandatory. Creating a new property never clears domain enforcement."
+    },
+    {
+      "id": "GS083",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Manual Actions & Security",
+      "q": "Which issue commonly triggers a Manual Action in Google Search Console?",
+      "o": [
+        "High counts of 'Alternate page with proper canonical tag'",
+        "Unnatural links, cloaking, sneaky redirects, or spam schema",
+        "Mobile LCP above 2.5 seconds on product category templates",
+        "Publishing infrequent editorial posts across several months"
+      ],
+      "a": 1,
+      "e": "Manual Actions target deliberate spam-policy violations like unnatural links, cloaking, or deceptive markup. Slow CWV scores or valid canonicalized duplicates do not cause manual penalties."
+    },
+    {
+      "id": "GS084",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Manual Actions & Security",
+      "q": "In Manual Actions, how does a 'Partial match' differ from a 'Site-wide match'?",
+      "o": [
+        "Partial caps rankings by half; Site-wide removes all pages",
+        "Partial flags desktop only; Site-wide hits mobile as well",
+        "Partial targets specific URLs/sections; Site-wide hits host",
+        "Partial is advisory only; Site-wide blocks crawling robots"
+      ],
+      "a": 2,
+      "e": "Partial matches isolate enforcement to particular subfolders, URL patterns, or structured data types, whereas site-wide actions apply across the entire domain. Neither blocks Googlebot from crawling."
+    },
+    {
+      "id": "GS085",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Manual Actions & Security",
+      "q": "Which threats are reported inside GSC's 'Security Issues' tab?",
+      "o": [
+        "Hacked spam pages, malware, phishing, and unwanted software",
+        "Outdated CMS plugin versions and weak administrator passwords",
+        "Missing HSTS headers and weak TLS cipher suite selections",
+        "Expired SSL certificates reported on third-party link hosts"
+      ],
+      "a": 0,
+      "e": "Security Issues flags active compromises such as malware, phishing, injected spam, and unwanted downloads that can trigger browser warnings. It is not a preventive CMS patch scanner."
+    },
+    {
+      "id": "GS086",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Manual Actions & Security",
+      "q": "What is the 'Japanese keyword hack' commonly caught via GSC indexing and security checks?",
+      "o": [
+        "A character-encoding defect inside UTF-8 `robots.txt` rules",
+        "An international hreflang misconfiguration pointing to Japan",
+        "A known Search Console display glitch in translated snippets",
+        "Injected auto-generated Japanese spam URLs on a hacked site"
+      ],
+      "a": 3,
+      "e": "Attackers exploit compromised sites to generate thousands of Japanese spam URLs that suddenly appear in GSC Performance and Indexing. Patch the breach, return `404`/`410` on spam URLs, and request review."
+    },
+    {
+      "id": "GS087",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Manual Actions & Security",
+      "q": "Manual Actions reads 'No issues detected', yet organic clicks plunged 45% in one week. What is the likeliest explanation?",
+      "o": [
+        "A hidden Manual Action awaiting weekly GSC dashboard refresh",
+        "An algorithm shift, technical bug, SERP change, or GA4 outage",
+        "Normal weekly variance in 28-day CrUX real-user metrics",
+        "An expired secondary HTML verification token in GSC Settings"
+      ],
+      "a": 1,
+      "e": "When Manual Actions is clean, investigate recent core updates, accidental `noindex`/canonical changes, SERP layout shifts, or measurement bugs. Expired secondary tokens revoke access rather than dropping rankings."
+    },
+    {
+      "id": "GS088",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Manual Actions & Security",
+      "q": "What happens to a site issued a 'Structured data issue' Manual Action?",
+      "o": [
+        "Googlebot skips rendering JSON-LD blocks across the whole site",
+        "All organic clicks stop logging inside Performance reports",
+        "Google disables rich result eligibility on affected URLs",
+        "Affected pages get deindexed alongside normal web blue links"
+      ],
+      "a": 2,
+      "e": "A structured-data manual action strips rich result enhancements (stars, FAQ, product snippets) until spammy or misleading markup is fixed and reconsidered. Standard organic blue links typically remain eligible."
+    },
+    {
+      "id": "GS089",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Manual Actions & Security",
+      "q": "After removing malware and backdoors flagged in Security Issues, what is the required next step in GSC?",
+      "o": [
+        "Verify full cleanup and submit 'Request a Review' in GSC",
+        "Submit every cleaned landing page to Temporary Removals",
+        "Wait six months for Chrome warning banners to auto-expire",
+        "Switch hosting to plain HTTP so Google re-scans raw code"
+      ],
+      "a": 0,
+      "e": "Requesting a review triggers Google to re-scan the remediated site and lift Chrome/Search warning banners once verified clean. Temporary Removals would mistakenly hide your legitimate pages."
+    },
+    {
+      "id": "GS090",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Manual Actions & Security",
+      "q": "When is using Google's Disavow Links tool (on a URL-prefix property) actually warranted?",
+      "o": [
+        "Monthly hygiene to drop random low-authority scraper links",
+        "Clearing broken internal `404` anchors inside Crawl Stats",
+        "Whenever a competitor gains backlinks faster in Ahrefs",
+        "Fixing unnatural-link manual actions or paid link schemes"
+      ],
+      "a": 3,
+      "e": "Google ignores routine low-quality scraper links automatically, and Disavow requires a URL-prefix property because Domain properties are unsupported. Restrict disavows to unnatural-link penalties or serious paid link cleanup."
+    },
+    {
+      "id": "GS091",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "Which four summary tables appear inside GSC's 'Links' report?",
+      "o": [
+        "Follow links, nofollow links, sponsored links, and UGC links",
+        "External linked pages, linking sites, link text, internal pages",
+        "Broken `404` links, redirect chains, orphan URLs, and sitemaps",
+        "Domain Rating, Spam Score, referring IPs, and anchor toxicity"
+      ],
+      "a": 1,
+      "e": "GSC Links summarizes external top-linked pages, top linking sites, top linking text, and internal top-linked pages. Attributes like `nofollow`/`UGC` and proprietary scores (Domain Rating) are not reported there."
+    },
+    {
+      "id": "GS092",
+      "sub": "gsc",
+      "set": 1,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "Why do backlink totals in GSC's Links report differ sharply from Ahrefs or Semrush?",
+      "o": [
+        "GSC tracks only `nofollow` links; third-party tools crawl `dofollow`",
+        "GSC refreshes links live hourly while crawlers run quarterly",
+        "GSC exposes a Google sample; third-party tools run own crawlers",
+        "Ahrefs mirrors raw GSC links directly but skips canonicals"
+      ],
+      "a": 2,
+      "e": "Every tool uses distinct crawl indexes, update schedules, and sampling—GSC displays a representative sample of links Google discovered, not an exhaustive dump. Pair GSC with independent crawlers for competitive depth."
+    },
+    {
+      "id": "GS093",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "How does GSC's 'Internal Links -> Top linked pages' help during an SEO architecture audit?",
+      "o": [
+        "It shows whether key pages earn strong internal links",
+        "It enumerates every zero-link orphan page inside the site",
+        "It exposes Google's exact internal PageRank integer per URL",
+        "It highlights broken anchor text inside header navigation"
+      ],
+      "a": 0,
+      "e": "Comparing internal link counts exposes imbalances—like utility pages holding 500 internal links while money pages have 4. Because only linked pages appear, finding orphan pages requires crawling against sitemaps."
+    },
+    {
+      "id": "GS094",
+      "sub": "gsc",
+      "set": 2,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "How can a team retain more than 16 months of GSC Performance history indefinitely?",
+      "o": [
+        "Switch property type from URL-prefix to a root Domain view",
+        "Turn on the 5-year archive toggle inside GSC Property Settings",
+        "Download weekly UI CSV exports covering all un-capped rows",
+        "Enable BigQuery Bulk Data Export or archive via Search API"
+      ],
+      "a": 3,
+      "e": "Native BigQuery Bulk Data Export streams daily Search Console data into your warehouse permanently without the 16-month expiry. UI CSV exports stay capped at 1,000 rows, and no 5-year toggle exists."
+    },
+    {
+      "id": "GS095",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "Beyond multi-year retention, what is a key advantage of GSC's BigQuery Bulk Data Export?",
+      "o": [
+        "It exposes anonymized privacy-filtered queries in plain text",
+        "It bypasses the 1,000-row UI cap for full query-page joins",
+        "It logs competitor impression and CTR benchmarks per keyword",
+        "It eliminates the 1–3 day finalization lag on search metrics"
+      ],
+      "a": 1,
+      "e": "BigQuery exports full daily tables free of the 1,000-row UI cap, letting analysts run SQL joins across queries and URLs at scale. Anonymized queries stay masked (`is_anonymized_query = TRUE`), not exposed."
+    },
+    {
+      "id": "GS096",
+      "sub": "gsc",
+      "set": 3,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "In GSC Performance, what happens when you stack both a Query filter and a Page filter together?",
+      "o": [
+        "GSC keeps only the newest filter and ignores the earlier one",
+        "Totals double-count impressions that satisfy both conditions",
+        "Totals show only data matching both rules, minus rare queries",
+        "GSC reverts totals to property-level figures across 28 days"
+      ],
+      "a": 2,
+      "e": "Stacked filters intersect logically (`AND`), returning only traffic matching both criteria. Adding any Query filter also drops anonymized queries from the displayed slice, lowering totals compared to unfiltered views."
+    },
+    {
+      "id": "GS097",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "Why do the most recent GSC Performance hours show a dotted line and take 1–3 days to finalize?",
+      "o": [
+        "Google deduplicates, filters, and processes raw logs first",
+        "GSC waits for linked GA4 sessions to close before finalizing",
+        "Web servers upload crawl summaries to Google every 48 hours",
+        "CrUX 28-day field samples update Search clicks twice weekly"
+      ],
+      "a": 0,
+      "e": "Preliminary 'fresh' data (marked with a dotted line in the 24-hour view) updates within hours but fluctuates slightly until Google completes log processing and spam/bot deduplication. GA4 session state has no role."
+    },
+    {
+      "id": "GS098",
+      "sub": "gsc",
+      "set": 4,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "What is 'Search Console Insights' designed to give publishers and site owners?",
+      "o": [
+        "Raw server log streams listing verified Googlebot IP ranges",
+        "Automated keyword-density scoring for CMS editorial drafts",
+        "A full Search Analytics API explorer bypassing row caps",
+        "A simplified view of top, new, and trending pages and queries"
+      ],
+      "a": 3,
+      "e": "Search Console Insights surfaces quick editorial takeaways—top pages, rising queries, and trending content—optionally enriched by GA4 engagement. Raw bot logs and full API exports require server access or BigQuery."
+    },
+    {
+      "id": "GS099",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "Your GSC 'Top linking sites' export reveals several spammy directory domains you never built, with no Manual Action. What should you do?",
+      "o": [
+        "Upload every low-authority domain into a weekly disavow file",
+        "Leave them alone unless a Manual Action targets unnatural links",
+        "Block those referring domains inside your own `robots.txt` file",
+        "Submit your homepage to Removals until Google drops the links"
+      ],
+      "a": 1,
+      "e": "Google's spam algorithms routinely neutralize random scraper and directory links without manual disavows. Blocking domains in `robots.txt` cannot prevent third-party sites from linking to you."
+    },
+    {
+      "id": "GS100",
+      "sub": "gsc",
+      "set": 5,
+      "topic": "Links Report & Data Retention/Exports",
+      "q": "In Looker Studio's native GSC connector, how does 'Site Impression' differ from 'URL Impression'?",
+      "o": [
+        "Site Impression retains 36 months; URL Impression retains 16",
+        "URL Impression counts Discover clicks; Site Impression omits them",
+        "Site Impression drops mobile clicks; URL Impression keeps all",
+        "Site Impression rolls up by property; URL Impression by page"
+      ],
+      "a": 3,
+      "e": "Site Impression aggregates one row per property/query/SERP (avoiding multi-URL double-counting), while URL Impression reports per-URL rows for page-level charts. Retention stays 16 months on both tables."
+    },
+    {
+      "id": "GA001",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "GA4 Event & Session Model",
+      "q": "How does Google Analytics 4's core data model differ from legacy Universal Analytics (UA)?",
+      "o": [
+        "It records every interaction as an event carrying parameters",
+        "It groups interactions under session-scoped hit types like UA",
+        "It separates pageviews and events into distinct hit pipelines",
+        "It logs interactions as goals attached to unique browser cookies"
+      ],
+      "a": 0,
+      "e": "GA4 uses a unified event-plus-parameter schema for `page_view`, `scroll`, `click`, and `purchase`. Legacy UA separated pageview, event, timing, and transaction hit types inside a session-centric model."
+    },
+    {
+      "id": "GA002",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "GA4 Event & Session Model",
+      "q": "By default in GA4, how long does a session remain active before timing out due to inactivity?",
+      "o": [
+        "30 minutes, splitting automatically at midnight",
+        "30 minutes, resetting on new campaign UTMs",
+        "30 minutes, without midnight or campaign splits",
+        "60 minutes, matching default checkout cookies"
+      ],
+      "a": 2,
+      "e": "GA4 keeps the 30-minute inactivity timeout (adjustable up to 7 hours 55 minutes) but does not break sessions at midnight or on mid-session campaign changes. Those automatic splits were legacy Universal Analytics behaviors."
+    },
+    {
+      "id": "GA003",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "GA4 Event & Session Model",
+      "q": "Which set of interactions can GA4 Enhanced Measurement capture automatically without extra GTM tags?",
+      "o": [
+        "Page views, 25/50/75% scrolls, phone clicks, and SPA hashes",
+        "Page views, 90% scrolls, form errors, and revenue transactions",
+        "Page views, site search, outbound clicks, and coupon redemptions",
+        "Page views, 90% scrolls, outbound clicks, and file downloads"
+      ],
+      "a": 3,
+      "e": "Enhanced Measurement covers page views, 90% scroll depth, outbound clicks, site search, video engagement, file downloads, and basic form interactions. Granular scroll quartiles, custom `tel:` clicks, validation errors, and purchases still require custom tracking."
+    },
+    {
+      "id": "GA004",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "GA4 Event & Session Model",
+      "q": "In GA4 standard reports, how does 'Active Users' (shown as 'Users') differ from 'Total Users'?",
+      "o": [
+        "Active Users fired any event; Total Users had an engaged hit",
+        "Active Users engaged or visited first; Total Users logged any hit",
+        "Active Users returned in 7 days; Total Users visited within 28 days",
+        "Active Users accepted cookies; Total Users include cookieless pings"
+      ],
+      "a": 1,
+      "e": "Active Users counts visitors with an engaged session or `first_visit`/`engagement_time_msec` (`first_open` on apps), whereas Total Users counts every unique user who logged any event. Swapping the two makes single-hit bounce users appear to vanish."
+    },
+    {
+      "id": "GA005",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "GA4 Event & Session Model",
+      "q": "A visitor opens a blog post, immediately switches away to another tab for 20 minutes, and closes it without returning. How does GA4 record engagement time?",
+      "o": [
+        "GA4 logs 20 minutes until the 30-minute timeout fires",
+        "GA4 caps the foreground reading timer at 10 minutes",
+        "GA4 counts active foreground focus, not idle tabs",
+        "GA4 splits the idle tab into two 10-minute sessions"
+      ],
+      "a": 2,
+      "e": "`engagement_time_msec` accumulates only while the page is visible and focused in the foreground. Leaving an unread tab open in the background does not inflate average engagement time."
+    },
+    {
+      "id": "GA006",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "GA4 Event & Session Model",
+      "q": "What is the primary purpose of `GA4 DebugView` during a tracking implementation audit?",
+      "o": [
+        "Inspecting live event payloads from debug-enabled devices",
+        "Monitoring real-time traffic across all global site visitors",
+        "Retroactively reclassifying malformed historical event names",
+        "Testing regex rules for custom channel group modifications"
+      ],
+      "a": 0,
+      "e": "DebugView surfaces events, parameters, and user properties in near real time from sessions running GTM Preview, GA Debugger, or `debug_mode=true`. Global live traffic belongs in the Realtime report, not DebugView."
+    },
+    {
+      "id": "GA007",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "GA4 Event & Session Model",
+      "q": "Why must you register a custom event parameter like `author_name` as a Custom Dimension in GA4 Admin?",
+      "o": [
+        "Unregistered parameters drop out of BigQuery exports completely",
+        "Unregistered parameters stay hidden in GA4 UI and Explorations",
+        "Registering retroactively populates historical UI reports back 14 months",
+        "Registering prevents high-cardinality values from hitting `(other)`"
+      ],
+      "a": 1,
+      "e": "GA4 UI reports and Explorations only expose custom parameters registered as custom dimensions or metrics, and registration applies strictly forward from creation time. BigQuery still captures unregistered `event_params`, though cardinality limits remain unaffected."
+    },
+    {
+      "id": "GA008",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "GA4 Event & Session Model",
+      "q": "Pageviews suddenly double overnight and Bounce Rate plunges from 48% to 3% with no UX changes. Which root cause fits best?",
+      "o": [
+        "Switching the engaged-session timer down from 30s to 10s",
+        "Changing Reporting Identity from Blended to Device-based",
+        "Enabling Enhanced Measurement scroll tracking on article pages",
+        "Firing both hardcoded `gtag.js` and a GTM GA4 config tag"
+      ],
+      "a": 3,
+      "e": "Duplicate GA4 tags emit two `page_view` events per load, doubling views and satisfying the 2+ pageview rule for an engaged session immediately. Scroll tracking and timer tweaks do not double `page_view` counts."
+    },
+    {
+      "id": "GA009",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "GA4 Event & Session Model",
+      "q": "How does GA4's `Views` metric differ from `Sessions` in the Pages and screens report?",
+      "o": [
+        "`Views` excludes repeat reloads within the same visit",
+        "`Views` counts all page and screen loads, plus reloads",
+        "`Views` mirrors legacy UA Unique Pageviews across sessions",
+        "`Views` counts only organic landing hits on the entry URL"
+      ],
+      "a": 1,
+      "e": "GA4 `Views` totals every `page_view` and `screen_view` event, including repeat reloads in one visit. There is no built-in legacy UA Unique Pageviews metric in standard GA4 UI reports."
+    },
+    {
+      "id": "GA010",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "GA4 Event & Session Model",
+      "q": "What does setting the `content_group` parameter achieve for an enterprise SEO reporting setup?",
+      "o": [
+        "It consolidates trailing-slash duplicates across landing reports",
+        "It raises the property's standard data retention past 14 months",
+        "It groups templates (Blog, Service, Product) for rollups",
+        "It maps page paths directly onto GSC property-level query data"
+      ],
+      "a": 2,
+      "e": "Sending `content_group` lets analysts compare acquisition and key events by template or funnel stage without fragile regex filters. It does not normalize duplicate URLs or join GSC queries."
+    },
+    {
+      "id": "GA011",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "Under GA4 default settings, which condition alone qualifies a visit as an 'Engaged Session'?",
+      "o": [
+        "Scrolling past 90% depth on any single article page",
+        "Clicking one outbound link or downloading a PDF file",
+        "Spending over 10 seconds with 2+ views AND a key event",
+        ">10s active, OR 1+ key event, OR 2+ page/screen views"
+      ],
+      "a": 3,
+      "e": "GA4 treats a session as engaged when ANY one of three thresholds is met: >10 seconds of foreground engagement, at least 1 key event, or 2+ page/screen views. Enhanced Measurement `scroll` or `click` alone does not qualify unless marked as a key event."
+    },
+    {
+      "id": "GA012",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "How is 'Bounce Rate' calculated in GA4 compared with legacy Universal Analytics?",
+      "o": [
+        "Percentage of sessions that failed engaged-session rules",
+        "Percentage of single-page visits with no interaction hit",
+        "Percentage of exits occurring within the first 10 seconds",
+        "Percentage of sessions with zero scroll or outbound clicks"
+      ],
+      "a": 0,
+      "e": "GA4 Bounce Rate is strictly `100% - Engagement Rate`, i.e., non-engaged sessions divided by total sessions. A single-page read lasting 30 seconds with no extra hits is engaged in GA4, whereas UA counted it as a bounce."
+    },
+    {
+      "id": "GA013",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "Why does GA4 Engagement Rate reflect editorial SEO content quality better than legacy UA Bounce Rate?",
+      "o": [
+        "It ignores visits arriving from branded navigational queries",
+        "It averages active scroll velocity against article word count",
+        "It credits single-page readers who stay past 10 seconds",
+        "It filters out visitors leaving before their first click back"
+      ],
+      "a": 2,
+      "e": "Informational articles frequently satisfy intent in one page load; GA4 recognizes >10s foreground reading as engaged. Legacy UA labeled every single-page read a 100% bounce unless extra event hits fired."
+    },
+    {
+      "id": "GA014",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "A high-traffic SEO guide reports 24% Engagement Rate and 4s average engagement time from Organic Search. What should you inspect first?",
+      "o": [
+        "Data retention length in Admin (2 months vs. 14 months)",
+        "Intent mismatch, misleading snippet, slow load, or pop-ups",
+        "Reporting Identity switching from Observed to Device-based",
+        "Whether custom `scroll` events are registered as dimensions"
+      ],
+      "a": 1,
+      "e": "A 24% engagement rate and 4-second dwell point to organic clickers bouncing fast because the page disappoints SERP intent, loads slowly, or blocks content. Retention limits and custom dimension registration do not depress engagement rates."
+    },
+    {
+      "id": "GA015",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "Where and how far can an admin raise GA4's default 10-second engaged-session timer?",
+      "o": [
+        "Property Admin Settings, anywhere between 5 and 120 seconds",
+        "GTM GA4 Config Tag fields, set via custom millisecond variable",
+        "Google Analytics 360 only, unlocked with BigQuery streaming",
+        "Web Data Stream tag settings, up to 60s in 10s increments"
+      ],
+      "a": 3,
+      "e": "In Web Data Stream tag settings ('Adjust session timeout'), standard and 360 admins alike can extend the engaged-session timer from 10s up to 60s in 10-second steps. Setting 20s or 30s tightens content quality benchmarks, though it is not retroactive."
+    },
+    {
+      "id": "GA016",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "How is 'Average engagement time per session' calculated in GA4?",
+      "o": [
+        "Total foreground engagement duration divided by total sessions",
+        "Total foreground engagement duration divided by active users",
+        "Total foreground engagement duration divided by engaged sessions",
+        "Median wall-clock time from `session_start` to final page exit"
+      ],
+      "a": 0,
+      "e": "Average engagement time per session divides summed foreground focus duration by total sessions. Dividing by active users yields the separate 'Average engagement time' metric seen in User reports, which runs higher when users have multiple sessions."
+    },
+    {
+      "id": "GA017",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "A local clinic's hours-and-phone page shows 32% Engagement Rate and 7s average engagement time. Why may it still be succeeding?",
+      "o": [
+        "Local pages are excluded from `engagement_time_msec` timers",
+        "Returning visitors suppress engaged-session counting automatically",
+        "Visitors get the phone or address fast and convert offline",
+        "Mobile Safari strips foreground focus duration from `tel:` clicks"
+      ],
+      "a": 2,
+      "e": "Fast task completion on utility pages (hours, address, phone) satisfies intent in under 10 seconds without a second view. Tracking `tel:` and directions clicks as events separates fast wins from real bounces."
+    },
+    {
+      "id": "GA018",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "High engagement time (2m 40s) paired with low `Views per session` (1.1) on a SaaS blog most likely indicates what?",
+      "o": [
+        "Readers bounce immediately due to slow mobile LCP loading",
+        "Readers consume the article deeply but miss internal CTA links",
+        "A duplicate `page_view` tag is firing twice on every load",
+        "GA4 is failing to record session-scoped `page_referrer` values"
+      ],
+      "a": 1,
+      "e": "Long active time confirms strong reading intent, while 1.1 views per session reveals readers finish and exit rather than progressing to product or demo pages. Duplicate tags would push views per session above 2.0, not keep it near 1.1."
+    },
+    {
+      "id": "GA019",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "Engagement Rate jumps from 56% to 99% overnight while sessions stay flat and no site redesign shipped. What should you audit first?",
+      "o": [
+        "Seasonal branded traffic replacing non-branded search queries",
+        "CDN caching reducing Time to First Byte across core templates",
+        "A reporting switch from Last-Click to Data-Driven attribution",
+        "Duplicate pageviews or a passive event marked as a Key Event"
+      ],
+      "a": 3,
+      "e": "Near-100% engagement overnight almost always stems from a double-fired `page_view` tag or a misfired Key Event (like `scroll` or `view_item` on load). Every Key Event automatically qualifies its session as engaged."
+    },
+    {
+      "id": "GA020",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Engagement Rate & Bounce Rate",
+      "q": "What happens to GA4 reporting if you mark `scroll` (90%) or `page_view` as a Key Event?",
+      "o": [
+        "It forces engaged sessions upward and corrupts conversion rate",
+        "It leaves Engagement Rate unchanged while inflating lead counts",
+        "It only affects Google Ads bidding if auto-tagging is paused",
+        "It caps all other Key Events at once-per-session counting"
+      ],
+      "a": 0,
+      "e": "Because ANY key event triggers engaged-session status, marking passive hits like `page_view` drives Bounce Rate near 0% and inflates aggregate Key Event totals. Even without Google Ads import, your SEO ROI metrics become unusable."
+    },
+    {
+      "id": "GA021",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Traffic & User Acquisition",
+      "q": "What is the key scoping difference between GA4's 'User acquisition' and 'Traffic acquisition' reports?",
+      "o": [
+        "User acquisition uses last non-direct click; Traffic uses first click",
+        "User acquisition counts engaged users; Traffic counts total clicks",
+        "User acquisition tracks signed-in IDs; Traffic tracks anonymous cookies",
+        "User acquisition uses `First user` source; Traffic uses `Session` source"
+      ],
+      "a": 3,
+      "e": "User acquisition permanently ties visitors to their original `First user` acquisition dimensions, while Traffic acquisition reports the `Session` source driving each visit. Neither report restricts itself to signed-in users."
+    },
+    {
+      "id": "GA022",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Traffic & User Acquisition",
+      "q": "In GA4 Traffic Acquisition, which `Session source / medium` value represents unpaid Google Search traffic?",
+      "o": [
+        "`google.com / referral`",
+        "`google / organic`",
+        "`google / search`",
+        "`(direct) / (none)`"
+      ],
+      "a": 1,
+      "e": "Unpaid Google SERP clicks classify as `google / organic`. Seeing `google.com / referral` usually points to non-search Google properties, while `google / search` is not GA4's default organic medium."
+    },
+    {
+      "id": "GA023",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Traffic & User Acquisition",
+      "q": "Why does `Session default channel group = Organic Search` report more sessions than `google / organic`?",
+      "o": [
+        "It aggregates Bing, DuckDuckGo, Yahoo, and other engines with Google",
+        "It adds `(direct) / (none)` returns from earlier organic visitors",
+        "It merges `google / cpc` branded clicks into organic totals",
+        "It counts Google Discover referrals alongside standard web search"
+      ],
+      "a": 0,
+      "e": "Organic Search groups all recognized search engines together (`google`, `bing`, `duckduckgo`, `yahoo`, `ecosia`, etc.). Paid `cpc` belongs in Paid Search, and Direct returns stay out of `Organic Search` unless attributed by last non-direct click—which applies equally to `google / organic`."
+    },
+    {
+      "id": "GA024",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Traffic & User Acquisition",
+      "q": "What traffic belongs inside `(direct) / (none)` in GA4's Traffic Acquisition report?",
+      "o": [
+        "Only visitors typing your exact domain URL into the browser bar",
+        "All returning visitors whose previous session timed out past 30m",
+        "Typed/bookmarked hits plus visits missing referrer or UTM data",
+        "Unpaid clicks from privacy browsers that block third-party cookies"
+      ],
+      "a": 2,
+      "e": "`(direct) / (none)` captures typed URLs, bookmarks, and stripped-referrer traffic (dark social apps, PDFs, HTTPS-to-HTTP hops, untagged email) when no prior non-direct source exists. Returning visitors still inherit their prior non-direct source within the lookback window."
+    },
+    {
+      "id": "GA025",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Traffic & User Acquisition",
+      "q": "A visitor arrives via `google / organic` on Monday and returns via bookmark on Wednesday to submit a lead form. Which source credits Wednesday in each report?",
+      "o": [
+        "UA: `(direct) / (none)`; TA: `google / organic`",
+        "UA: `google / organic`; TA: `google / organic`",
+        "UA: `google / organic`; TA: `(direct) / (none)`",
+        "UA: `(direct) / (none)`; TA: `(direct) / (none)`"
+      ],
+      "a": 1,
+      "e": "Watch the GA4 trap: Traffic Acquisition uses last non-direct click attribution, so Wednesday's direct bookmark return is overridden by Monday's `google / organic` session source (unless it falls outside the lookback window or cookies cleared). User acquisition also keeps `First user = google / organic`."
+    },
+    {
+      "id": "GA026",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Traffic & User Acquisition",
+      "q": "What most commonly causes `(not set)` to appear in GA4's Landing Page report?",
+      "o": [
+        "Organic search visitors blocking cookies under GDPR banners",
+        "High-cardinality URLs overflowing the daily table row limit",
+        "Measurement hits routed through Google Tag Manager server containers",
+        "Sessions resuming after timeout or events firing without `page_view`"
+      ],
+      "a": 3,
+      "e": "Landing page `(not set)` typically occurs when an event (e.g., `user_engagement` or `scroll`) fires in a new session after a 30-minute timeout without a fresh `page_view` or `page_location`, or during processing lag. Cardinality overflow produces `(other)`, not `(not set)`."
+    },
+    {
+      "id": "GA027",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Traffic & User Acquisition",
+      "q": "Seeing `yourdomain.com / referral` or `checkout.stripe.com / referral` in Traffic Acquisition signals what issue?",
+      "o": [
+        "Missing cross-domain or unwanted referral exclusions",
+        "Normal internal linking tracked by Enhanced Measurement",
+        "Googlebot crawling pages through staging subdomains",
+        "Duplicate GA4 configuration tags firing on checkout"
+      ],
+      "a": 0,
+      "e": "Self-referrals happen when cross-domain linker settings miss a hop, an intermediate subdomain lacks your GA4 tag, or payment gateways aren't listed under 'List unwanted referrals'. Duplicate tags inflate views rather than rewrite referrers to Stripe or your own domain."
+    },
+    {
+      "id": "GA028",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Traffic & User Acquisition",
+      "q": "Where do untagged visits from `chatgpt.com` or `perplexity.ai` appear by default in GA4?",
+      "o": [
+        "Under `Organic Search` alongside `google` and `bing`",
+        "Under `(direct) / (none)` even with referrer headers",
+        "Under `Referral` (or a custom AI channel group)",
+        "Under `Unassigned` until manually mapped in Admin"
+      ],
+      "a": 2,
+      "e": "When AI assistants send HTTP referrers, GA4 routes them to `Referral` under `Session source / medium` (e.g., `chatgpt.com / referral`), unless app contexts strip the referrer into Direct. Creating a Custom Channel Group isolates them cleanly from generic referral sites."
+    },
+    {
+      "id": "GA029",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Traffic & User Acquisition",
+      "q": "During an SEO drop investigation, why should you plot `Direct` alongside `Organic Search`?",
+      "o": [
+        "GA4 shifts organic sessions into Direct after 30 days",
+        "Opposite swings signal lost referrers or tag breaks",
+        "Search Console bundles Direct clicks into Impressions",
+        "Brand searches report in Direct, not Organic Search"
+      ],
+      "a": 1,
+      "e": "An Organic drop mirrored by an equal Direct surge usually signals broken redirects, stripped referrers, or consent-tag regressions rather than lost rankings. Branded Google clicks still belong to Organic Search."
+    },
+    {
+      "id": "GA030",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Traffic & User Acquisition",
+      "q": "What puts a session into `Unassigned` inside GA4's Default Channel Group?",
+      "o": [
+        "Source/medium values matching none of GA4's channel regex rules",
+        "Missing HTTP referrer headers from native mobile email apps",
+        "Visitors declining analytics cookies via Consent Mode v2",
+        "Sessions timing out with zero `page_view` event recorded"
+      ],
+      "a": 0,
+      "e": "`Unassigned` occurs whenever `source` and `medium` (often bespoke UTMs like `newsletter / blast`) fail to match any built-in channel rule, or during 24–48h processing delays. Stripped referrers classify as `Direct`, not `Unassigned`."
+    },
+    {
+      "id": "GA031",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Default Channel Groupings",
+      "q": "Which `utm_medium` value maps directly into GA4's default `Email` channel group?",
+      "o": [
+        "`newsletter`",
+        "`emailblast`",
+        "`e-mail`",
+        "`drip-seq`"
+      ],
+      "a": 2,
+      "e": "GA4's default `Email` rule matches `source` OR `medium` strictly equal to `email`, `e-mail`, `e_mail`, or `e mail` (case-insensitive). Custom tags like `newsletter`, `email-blast`, or `drip` fail the exact match and fall into `Unassigned` unless the source matches."
+    },
+    {
+      "id": "GA032",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Default Channel Groupings",
+      "q": "What combination classifies a session as `Paid Search` in GA4's Default Channel Group?",
+      "o": [
+        "Any recognized source paired with `utm_medium=cpc` or `ppc`",
+        "Search source + `cpc`, `ppc`, `paid*`, or `retargeting`",
+        "Any session carrying a query string starting with `?utm_term=`",
+        "Recognized search source paired with `utm_medium=search_ad`"
+      ],
+      "a": 1,
+      "e": "`Paid Search` requires BOTH a recognized search-engine source AND a medium matching `^(.*cp.*|ppc|retargeting|paid.*)$` (or Google Ads auto-tagging). A non-search source with `cpc` goes to `Paid Social` or `Paid Other`, while `search_ad` misses the medium regex."
+    },
+    {
+      "id": "GA033",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Default Channel Groupings",
+      "q": "Which capability makes a GA4 Custom Channel Group practical for reporting AI Search referrals?",
+      "o": [
+        "It automatically classifies dark-social app visits missing referrers",
+        "It overrides the read-only Default group for every property user",
+        "It syncs custom channel names directly into Google Search Console",
+        "It applies retroactively so historical AI referrals regroup cleanly"
+      ],
+      "a": 3,
+      "e": "Custom Channel Groups evaluate retroactively against historical GA4 source/medium data, letting teams split `chatgpt.com` or `perplexity.ai` into an AI Search channel without losing past trends. Visits missing referrers remain Direct."
+    },
+    {
+      "id": "GA034",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Default Channel Groupings",
+      "q": "Where do untagged clicks from a regular LinkedIn post or Reddit thread normally classify in GA4?",
+      "o": [
+        "`Organic Social`",
+        "`Referral`",
+        "`Unassigned`",
+        "`Paid Social`"
+      ],
+      "a": 0,
+      "e": "LinkedIn and Reddit sit on GA4's recognized social-site source list, so untagged referrer traffic lands in `Organic Social`. Only unknown social domains fall into generic `Referral`, and `Social Network` is not a default GA4 channel name."
+    },
+    {
+      "id": "GA035",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Default Channel Groupings",
+      "q": "A paid Meta ad uses `utm_source=facebook` and `utm_medium=social_ad`. Where does GA4 place it by default?",
+      "o": [
+        "`Unassigned`, because `social_ad` misses paid rules",
+        "`Paid Social`, because `facebook` signals ad traffic",
+        "`Organic Social`, matching the social source list",
+        "`Paid Other`, because `social_ad` contains the word `ad`"
+      ],
+      "a": 2,
+      "e": "This is a classic GA4 channel trap: `social_ad` fails the `Paid Social` medium regex (`^(.*cp.*|ppc|retargeting|paid.*)$`), yet `Organic Social` checks `Source IN social list OR Medium matches social`, so `facebook` pulls paid clicks into `Organic Social` instead of `Unassigned` or `Paid Social`."
+    },
+    {
+      "id": "GA036",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Default Channel Groupings",
+      "q": "What is the proper way to customize channel classification rules inside GA4 Admin?",
+      "o": [
+        "Edit the Default Channel Group rules directly as an Administrator",
+        "Overwrite built-in regex patterns via GTM Server-Side templates",
+        "Switch Reporting Identity so custom dimensions replace defaults",
+        "Copy the Default Channel Group into a new Custom Channel Group"
+      ],
+      "a": 3,
+      "e": "GA4's Default Channel Group is read-only for all roles. You duplicate it into a Custom Channel Group, add or reorder rules (e.g., AI Search or SMS partners), and select it as the dimension in reports and Explorations."
+    },
+    {
+      "id": "GA037",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Default Channel Groupings",
+      "q": "Where does an untagged click from an external industry blog linking to your study normally land?",
+      "o": [
+        "`Organic Search`",
+        "`Referral`",
+        "`Cross-network`",
+        "`Direct`"
+      ],
+      "a": 1,
+      "e": "Editorial backlinks from non-search, non-social websites send an HTTP referrer that maps to `Referral` with the referring domain as source. `Cross-network` is reserved for multi-network Google Ads campaigns like Performance Max."
+    },
+    {
+      "id": "GA038",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Default Channel Groupings",
+      "q": "Which traffic populates the `Cross-network` default channel in GA4?",
+      "o": [
+        "Multi-network Google Ads campaigns like Performance Max",
+        "Users switching between mobile cellular and Wi-Fi mid-visit",
+        "Subdomain hops across checkout and marketing hostnames",
+        "Display retargeting campaigns using `utm_medium=banner`"
+      ],
+      "a": 0,
+      "e": "`Cross-network` captures Google Ads campaigns whose inventory spans Search, Display, YouTube, and Discover (Performance Max and Demand Gen). Display banners classify under `Display`, not `Cross-network`."
+    },
+    {
+      "id": "GA039",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Default Channel Groupings",
+      "q": "Why should an SEO performance report isolate `Organic Search` instead of leading with total sitewide sessions?",
+      "o": [
+        "Total sessions double-count `Direct` and `Referral` returns",
+        "Sitewide metrics exclude key events from non-search channels",
+        "Total sessions mix paid, email, and PR surges into SEO results",
+        "Sitewide tables hit GA4 cardinality limits faster than filtered ones"
+      ],
+      "a": 2,
+      "e": "Blended sitewide totals credit SEO for paid ad launches, email blasts, and PR spikes—or hide organic declines behind paid spend. Filtering to `Organic Search` (and `google / organic` when reconciling GSC) isolates real SEO movement."
+    },
+    {
+      "id": "GA040",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Default Channel Groupings",
+      "q": "A 301 redirect from `/guide` to `/guide/` accidentally drops URL query strings. What happens to paid and email campaign attribution?",
+      "o": [
+        "GA4 reads UTMs from the browser's `document.referrer` header instead",
+        "Links auto-classify as `Unassigned` with blank source and medium",
+        "Google Ads `gclid` persists via cookies while UTMs are discarded",
+        "UTMs and `gclid` vanish before GA4 fires, skewing visits to Direct"
+      ],
+      "a": 3,
+      "e": "Redirects run before GA4 tags execute, so stripping query parameters destroys both `utm_*` tags and `gclid` before capture. Visitors then drop into `Direct` (or `Referral`) instead of their tagged campaign channel."
+    },
+    {
+      "id": "GA041",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "What happens when you put `?utm_source=homepage&utm_medium=banner` on an internal website link?",
+      "o": [
+        "GA4 ignores internal UTMs automatically when hostnames match",
+        "It overwrites the session source with `homepage / banner`",
+        "It doubles `page_view` hits without changing the channel group",
+        "It creates a self-referral row showing `yourdomain.com / referral`"
+      ],
+      "a": 1,
+      "e": "Internal UTMs replace the visitor's real session source (e.g., `google / organic` or `google / cpc`) with `homepage / banner`, corrupting channel ROI reporting. GA4 does not strip internal UTMs automatically."
+    },
+    {
+      "id": "GA042",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "Which three UTM parameters form the minimum baseline for clean campaign channel classification?",
+      "o": [
+        "`utm_source`, `utm_medium`, `utm_campaign`",
+        "`utm_source`, `utm_content`, `utm_campaign`",
+        "`utm_source`, `utm_medium`, `utm_term`",
+        "`utm_channel`, `utm_medium`, `utm_campaign`"
+      ],
+      "a": 0,
+      "e": "`utm_source` (origin), `utm_medium` (channel rule trigger), and `utm_campaign` (initiative name) form the standard trio; `utm_channel` is not a recognized GA4 parameter, and omitting `utm_medium` breaks Default Channel Grouping rules."
+    },
+    {
+      "id": "GA043",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "Why should teams standardize UTMs in lowercase (e.g., `linkedin` instead of `LinkedIn` and `LINKEDIN`)?",
+      "o": [
+        "Uppercase mediums trigger `Unassigned` channel mismatches",
+        "Uppercase strings fail to pass through 301 redirect rules",
+        "Browser privacy modes automatically drop uppercase query keys",
+        "Source and campaign rows are case-sensitive and split"
+      ],
+      "a": 3,
+      "e": "While Default Channel Group regex matching is case-insensitive, raw `Session source` and `Session campaign` rows stay case-sensitive—splitting `LinkedIn`, `linkedin`, and `LINKEDIN` into three separate rows and hurting reporting rollups."
+    },
+    {
+      "id": "GA044",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "Which URL placement is a recommended best practice for UTM tagging in SEO?",
+      "o": [
+        "Internal header promo banners linking to `/pricing/`",
+        "XML sitemap `<loc>` entries submitted to Search Console",
+        "Google Business Profile link with `utm_medium=organic`",
+        "Author bio links pointing across internal blog categories"
+      ],
+      "a": 2,
+      "e": "Tagging your Google Business Profile link with `utm_source=google&utm_medium=organic&utm_campaign=gbp` separates GBP clicks cleanly while keeping them inside `Organic Search`. Internal banners and sitemaps should never carry UTMs."
+    },
+    {
+      "id": "GA045",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "External email links carry `?utm_source=newsletter` and get crawled by Googlebot. What protects SEO indexation cleanly?",
+      "o": [
+        "A self-referencing canonical tag pointing to the clean base URL",
+        "A `robots.txt` `Disallow: /*?utm_` rule blocking parameter crawling",
+        "A `301` redirect stripping every `?utm_` parameter before page load",
+        "A `noindex` meta tag added conditionally only to UTM URLs"
+      ],
+      "a": 0,
+      "e": "A self-referencing canonical keeps the clean URL indexed without breaking attribution. Stripping UTMs via 301 wipes out GA4 campaign data, and blocking crawls via `robots.txt` prevents Google from seeing the canonical signal."
+    },
+    {
+      "id": "GA046",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "Why must email addresses, names, or phone numbers never appear inside UTM query parameters?",
+      "o": [
+        "GA4 automatically rejects any event URL containing `@` characters",
+        "Passing PII in URLs violates GA4 Terms of Service and privacy laws",
+        "URL-encoded PII forces GA4 to roll the row into `(not set)`",
+        "PII parameters inflate cardinality past standard Looker Studio limits"
+      ],
+      "a": 1,
+      "e": "GA4 does not auto-reject `@` emails—it ingests them, exposing PII in logs, referrers, and reports in breach of Google's TOS and regulations like GDPR. Use opaque numeric CRM IDs if non-PII keying is needed."
+    },
+    {
+      "id": "GA047",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "What are the distinct roles of `utm_content` and `utm_term` in clean campaign tagging?",
+      "o": [
+        "`utm_content` names the campaign; `utm_term` tracks placement",
+        "`utm_content` sets channel groups; `utm_term` captures cookie age",
+        "`utm_content` replaces `utm_source`; `utm_term` replaces `gclid`",
+        "`utm_content` separates link variants; `utm_term` tracks keywords"
+      ],
+      "a": 3,
+      "e": "`utm_content` separates creative or placement variants inside one campaign (e.g., `hero_cta` vs. `footer_link`), while `utm_term` stores keyword/targeting detail. Neither replaces `utm_source`, `utm_medium`, or Google Ads `gclid`."
+    },
+    {
+      "id": "GA048",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "Which attribution model does GA4 apply by default in the Advertising workspace vs. standard Traffic Acquisition?",
+      "o": [
+        "Advertising uses Last Click; Traffic Acquisition uses First Click",
+        "Both workspaces default strictly to Data-driven attribution",
+        "Ads uses Data-driven; Traffic uses session last non-direct",
+        "Advertising uses Linear; Traffic Acquisition uses Last Click"
+      ],
+      "a": 2,
+      "e": "Key Event attribution reports inside Advertising default to Data-Driven Attribution (crediting multiple touchpoints), whereas standard Traffic Acquisition reports remain session-scoped using paid/organic last non-direct click. Comparing the two explains minor channel deltas."
+    },
+    {
+      "id": "GA049",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "How does 'last non-direct click' attribution treat a returning visitor who arrives via bookmark after an earlier Organic click?",
+      "o": [
+        "It credits `(direct) / (none)` and ignores the earlier visit",
+        "It carries forward `google / organic` within the lookback window",
+        "It splits conversion credit 50/50 between Organic and Direct",
+        "It assigns the session to `Unassigned` until a referrer returns"
+      ],
+      "a": 1,
+      "e": "Direct visits do not overwrite a previously recorded non-direct campaign/channel inside the property's lookback window (default 90 days for other key events, 30 days for acquisition). True direct attribution only applies if no prior non-direct touchpoint exists."
+    },
+    {
+      "id": "GA050",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "UTM Tagging & Attribution Hygiene",
+      "q": "What is the right way to measure clicks on internal promo banners without breaking GA4 attribution?",
+      "o": [
+        "Fire a custom `cta_click` event with location data",
+        "Append `?utm_campaign=promo` using JavaScript on click",
+        "Use `utm_content` without `utm_source` or `utm_medium`",
+        "Route clicks through a short-link domain carrying fresh UTMs"
+      ],
+      "a": 0,
+      "e": "Tracking internal promos via custom GA4 events (e.g., `cta_click` or `select_promotion` with `promotion_id`) records engagement cleanly while preserving the visitor's acquisition source. Any UTM or short-link redirect overwrites session attribution."
+    },
+    {
+      "id": "GA051",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "Why did Google rename GA4 'Conversions' to 'Key Events' in 2024?",
+      "o": [
+        "To retire session-scoped conversion rates from GA4 Explore",
+        "To separate standard web events from BigQuery export schemas",
+        "To distinguish GA4 outcomes from Google Ads 'Conversions'",
+        "To cap each property at five tracked lead actions per month"
+      ],
+      "a": 2,
+      "e": "Google renamed GA4 conversions to 'Key Events' so analytics outcomes stop conflicting with Google Ads 'Conversions', which remain strictly tied to Ads bidding imports. Key event counts and rates still operate in Explorations and BigQuery."
+    },
+    {
+      "id": "GA052",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "Which trigger tracks B2B contact form submissions as a Key Event most reliably?",
+      "o": [
+        "Any click event on the form's Submit button element",
+        "Any `page_view` recorded on the `/contact/` page URL",
+        "Enhanced Measurement `scroll` firing at 90% page depth",
+        "A `generate_lead` event fired after confirmed submission"
+      ],
+      "a": 3,
+      "e": "Firing `generate_lead` on a confirmed server response or dedicated confirmation state excludes failed validation clicks and simple page visits to `/contact/`. Button-click triggers frequently overcount empty or bot-rejected attempts."
+    },
+    {
+      "id": "GA053",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "How do 'Once per event' and 'Once per session' counting methods differ for a GA4 Key Event?",
+      "o": [
+        "'Once per event' logs every fire; 'Once per session' deduplicates per visit",
+        "'Once per event' works for ads only; 'Once per session' works for organic",
+        "'Once per event' caps counts at 24h; 'Once per session' resets at midnight",
+        "'Once per event' tracks leads best; 'Once per session' tracks repeat orders"
+      ],
+      "a": 0,
+      "e": "Use 'Once per event' for purchases where two orders in one visit both matter, and 'Once per session' for leads so refreshing `/thank-you/` does not double-count one inquiry. The counting toggle applies across all channels."
+    },
+    {
+      "id": "GA054",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "A visitor enters on `/blog/seo-guide/` from Organic Search and submits a form later on `/contact/` in the same session. Where does GA4 credit the entry post?",
+      "o": [
+        "Pages and screens filtered to `Page path = /contact/`",
+        "Landing page filtered to `Organic Search` with `Key events`",
+        "Traffic acquisition grouped by `Session source / medium`",
+        "User acquisition grouped by `First user campaign` only"
+      ],
+      "a": 1,
+      "e": "The Landing page report attributes same-session key events back to the entry URL (`/blog/seo-guide/`) that initiated the visit. Filtering Pages and screens to `/contact/` hides which content actually opened the converting session."
+    },
+    {
+      "id": "GA055",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "How does `Session key event rate` differ mathematically from `User key event rate` in GA4?",
+      "o": [
+        "Session rate divides total key events by sessions; User rate by views",
+        "Session rate excludes direct returns; User rate includes all visits",
+        "Session rate counts converting sessions/sessions; User rate users/users",
+        "Session rate counts paid clicks only; User rate counts organic users"
+      ],
+      "a": 2,
+      "e": "Session key event rate divides sessions containing the key event by total sessions (bounded at 100%), while User key event rate divides converting users by total users. Dividing total key event fires by sessions would overstate repeat conversions."
+    },
+    {
+      "id": "GA056",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "In GA4 Explore, what analytical question is a **Funnel Exploration** built to answer?",
+      "o": [
+        "Which landing pages earn the highest organic SERP click-through rate",
+        "Which arbitrary page sequences visitors browse after reading a guide",
+        "Which source/medium channels split fractional Data-Driven credit",
+        "Where visitors drop off step-by-step across a defined conversion flow"
+      ],
+      "a": 3,
+      "e": "Funnel Explorations measure ordered step completion and abandonment (e.g., landing -> pricing -> form -> submit) with open or closed rules. Open-ended browsing paths belong in Path Exploration, while CTR lives in GSC."
+    },
+    {
+      "id": "GA057",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "Why should local service and B2B sites track `click_phone` or `mailto:` clicks alongside form submissions?",
+      "o": [
+        "High-intent buyers often call or email directly, bypassing web forms",
+        "GA4 excludes form-submit key events unless paired with phone clicks",
+        "Call and email taps automatically capture offline CRM deal revenue",
+        "Google Search Console aggregates `tel:` link clicks into CTR metrics"
+      ],
+      "a": 0,
+      "e": "Omitting phone, email, and booking-link events underreports SEO lead volume when prospects prefer calling directly. These clicks remain behavioral micro-signals rather than verified CRM sales revenue."
+    },
+    {
+      "id": "GA058",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "You fire a Key Event on every view of `/thank-you/`, and that URL gets indexed in Google. What data risk follows?",
+      "o": [
+        "GSC starts hiding impressions for the linked `/contact/` page URL",
+        "Organic clicks landing directly on `/thank-you/` log fake key events",
+        "GA4 switches the event from `Once per session` to `Once per event`",
+        "Internal referrer headers convert those visits into self-referrals"
+      ],
+      "a": 1,
+      "e": "Indexing a confirmation URL lets searchers load `/thank-you/` without ever submitting a form, inflating organic Key Events. Always apply `noindex` (and ideally fire a form-success event instead of a URL-only trigger)."
+    },
+    {
+      "id": "GA059",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "Which insight does a GA4 **Path Exploration** reveal most effectively for content strategists?",
+      "o": [
+        "Exact completion rates across a rigid five-step checkout sequence",
+        "Estimated search demand for next quarter's unranked target topics",
+        "Which redirect chains triggered 404 responses prior to `page_view`",
+        "Which actual next pages visitors open after reading a blog article"
+      ],
+      "a": 3,
+      "e": "Path Exploration branches forward or backward from any starting page or event, exposing whether blog readers click into commercial pages or exit. Strict step-by-step drop-off rates belong in Funnel Exploration."
+    },
+    {
+      "id": "GA060",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Key Events (Conversions) & Funnels",
+      "q": "When assigning monetary values to B2B lead Key Events in GA4, what makes a value defensible?",
+      "o": [
+        "Entering a flat `$100` placeholder required by GA4 schema rules",
+        "Copying average website CPC bids regardless of sales close rates",
+        "Deriving value from verified CRM close rates and average deal size",
+        "Assigning equal value to newsletter signups and demo requests"
+      ],
+      "a": 2,
+      "e": "GA4 allows `$0`/blank values on lead events; invented placeholders distort ROAS and stakeholder trust. Ground lead values in real MQL-to-close rates and average revenue, or report clean lead counts until CRM data connects."
+    },
+    {
+      "id": "GA061",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Landing Page & Content Reports",
+      "q": "How does GA4's **Landing page** report differ from **Pages and screens**?",
+      "o": [
+        "Landing page lists only the session's entry URL; Pages lists all viewed URLs",
+        "Landing page tracks paid entrances only; Pages tracks organic entrances",
+        "Landing page reports unique users only; Pages reports repeat reloads only",
+        "Landing page strips query parameters; Pages preserves full `https://` URLs"
+      ],
+      "a": 0,
+      "e": "Landing page isolates the first `page_view` URL that started each session, making it the primary SEO entry report. Pages and screens tallies every view across the entire journey regardless of entry point."
+    },
+    {
+      "id": "GA062",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Landing Page & Content Reports",
+      "q": "How does `Page path and screen class` differ from `Page path + query string` in GA4?",
+      "o": [
+        "`Page path` includes the full hostname; `+ query string` drops protocol",
+        "`Page path` preserves `?filter=` values; `+ query string` drops `#hashes`",
+        "`Page path` aggregates all variants onto the site's canonical URL tag",
+        "`Page path` strips `?parameters`; `+ query string` splits them per row"
+      ],
+      "a": 3,
+      "e": "`Page path and screen class` drops query strings to consolidate URLs cleanly, while `+ query string` keeps `?utm=`, `?s=`, or filter parameters as separate rows. Neither dimension displays the protocol/hostname (use `Page location` for that)."
+    },
+    {
+      "id": "GA063",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Landing Page & Content Reports",
+      "q": "Which filter cleanly isolates unpaid search engine entrances in the GA4 Landing page report?",
+      "o": [
+        "Compare `First user source` containing the substring `google`",
+        "Filter `Session default channel group` matching `Organic Search`",
+        "Filter `Page referrer` containing the domain `google.com`",
+        "Segment `Session campaign` matching the string `(organic)`"
+      ],
+      "a": 1,
+      "e": "Filtering by `Session default channel group = Organic Search` captures every visit entering from unpaid search engines. Using `First user` mixes later paid/direct visits from originally organic visitors, while `page_referrer` misses non-Google engines."
+    },
+    {
+      "id": "GA064",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Landing Page & Content Reports",
+      "q": "Why does pairing organic `Landing page` rows with `Key events` outperform reporting raw blog `Views` alone?",
+      "o": [
+        "Raw `Views` omit desktop sessions using ad-blocking extensions",
+        "Key events inflate larger totals than raw `Views` for executives",
+        "It ties SEO entry URLs directly to leads, demos, or revenue outcomes",
+        "Raw `Views` cannot be filtered by `Session default channel group`"
+      ],
+      "a": 2,
+      "e": "Leadership funds SEO for commercial impact, not vanity traffic counts. Mapping organic entry pages to same-session Key Events (plus assisted paths) proves which topics produce pipeline."
+    },
+    {
+      "id": "GA065",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Landing Page & Content Reports",
+      "q": "An article earns 3,000 organic landing sessions/month at 76% Engagement Rate but generates 0 Key Events. What is the strongest first diagnosis?",
+      "o": [
+        "Top-of-funnel intent mismatch or weak contextual CTAs to money pages",
+        "GA4's `page_view` tag failing to fire when visitors open the article",
+        "Unregistered `scroll` parameters blocking Key Event collection rules",
+        "High-cardinality URL overflow hiding conversions inside `(other)`"
+      ],
+      "a": 0,
+      "e": "3,000 engaged sessions prove tracking fires and readers stay past 10 seconds, pointing to informational intent or missing conversion paths (mid-article CTAs, lead magnets, internal links). Broken `page_view` tags would depress sessions, not just key events."
+    },
+    {
+      "id": "GA066",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Landing Page & Content Reports",
+      "q": "Why does a single page sometimes split into `/pricing` and `/pricing/` rows inside GA4 Landing page reports?",
+      "o": [
+        "GA4 appends a trailing slash to Paid Search hits for separation",
+        "Google Search Console rewrites canonical URLs with trailing slashes",
+        "Browser privacy modes strip trailing slashes on returning sessions",
+        "Both URL variants resolve live without a consistent 301 normalization"
+      ],
+      "a": 3,
+      "e": "When servers return 200 OK for both slash and non-slash variants, GA4 records two separate `page_location` paths. Normalizing one canonical format via 301 redirect consolidates both SEO equity and GA4 rows."
+    },
+    {
+      "id": "GA067",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Landing Page & Content Reports",
+      "q": "What distinction do the `Entrances` and `Exits` metrics highlight in GA4 Explorations?",
+      "o": [
+        "Inbound referral domains vs. outbound external link click counts",
+        "First-page views starting sessions vs. final-page views ending them",
+        "New-user landing hits vs. returning-user checkout completion hits",
+        "Confirmed HTTP 200 requests vs. dropped 404 navigation responses"
+      ],
+      "a": 1,
+      "e": "`Entrances` counts how often a page began a session, while `Exits` counts how often it was the last page viewed before departure. Spiking exits on pricing or checkout screens pinpoint late-funnel friction."
+    },
+    {
+      "id": "GA068",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Landing Page & Content Reports",
+      "q": "How do you track 25%, 50%, and 75% article scroll depth when Enhanced Measurement only captures 90%?",
+      "o": [
+        "Extend the engaged-session timer from 10s to 60s in Stream settings",
+        "Register `percent_scrolled` as a custom dimension in GA4 Admin",
+        "Add GTM Scroll Depth triggers sending custom threshold events",
+        "Enable Search Console's enhanced page-engagement scroll toggle"
+      ],
+      "a": 2,
+      "e": "Enhanced Measurement fires `scroll` strictly once at 90% depth, so registering `percent_scrolled` alone never generates 25/50/75% events. Custom GTM Scroll Depth triggers emit those quartiles (disable the built-in 90% toggle if avoiding duplicate 90% hits)."
+    },
+    {
+      "id": "GA069",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Landing Page & Content Reports",
+      "q": "Why do SEO teams often report 'Organic Landing Pages excluding `/` (homepage)' alongside sitewide organic totals?",
+      "o": [
+        "Homepage gains skew branded; inner URLs prove non-branded SEO reach",
+        "GA4 counts direct bookmark visits inside the homepage organic row",
+        "Homepage sessions bypass Search Console query impression tracking",
+        "Inner landing pages convert at lower rates under last non-direct rules"
+      ],
+      "a": 0,
+      "e": "Branded queries disproportionately land on the homepage, masking whether blog, category, and service pages actually win new search demand. Breaking out non-homepage organic URLs exposes true editorial and commercial SEO growth."
+    },
+    {
+      "id": "GA070",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Landing Page & Content Reports",
+      "q": "GA4 shows a sudden traffic surge to `Page title = Page not found`. Which diagnostic step identifies the source first?",
+      "o": [
+        "Exclude `/404` inside `robots.txt` to stop crawlers from logging hits",
+        "Mark the 404 page title as a Key Event to trigger GA4 alert emails",
+        "Filter out `Page not found` inside Looker Studio visual tables",
+        "Break down the row by `Page referrer` and `Session source / medium`"
+      ],
+      "a": 3,
+      "e": "Adding `Page referrer` and `Session source / medium` (plus `Page path`) exposes the broken internal link, typo campaign URL, or dead backlink sending users to 404s so you can patch or 301-redirect it. Filtering visuals only hides the bug."
+    },
+    {
+      "id": "GA071",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "Why do Google Search Console Clicks and GA4 `google / organic` Sessions rarely match 1:1?",
+      "o": [
+        "GSC counts unique searchers per day; GA4 counts repeat clicks only",
+        "GSC tracks paid shopping clicks alongside unpaid web search clicks",
+        "GSC logs SERP clicks; GA4 depends on JS, consent, and sessions",
+        "GSC deducts bot traffic while GA4 includes unverified crawler hits"
+      ],
+      "a": 2,
+      "e": "GSC logs clicks directly on Google's SERP before page load, whereas GA4 requires browser JS execution, consent acceptance, and session grouping (which also strips known bots). Expect systematic divergence even on clean setups."
+    },
+    {
+      "id": "GA072",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "Which factor routinely makes GA4 `Organic Search` sessions appear HIGHER than GSC Clicks?",
+      "o": [
+        "GA4 `Organic Search` includes Bing, DuckDuckGo, and Yahoo clicks",
+        "GSC drops web search clicks exceeding 1,000 rows per day in UI",
+        "GSC excludes mobile clicks arriving from Safari and Firefox users",
+        "GA4 adds Google Discover impressions into `Organic Search` sessions"
+      ],
+      "a": 0,
+      "e": "Compare GSC Web Search clicks against `google / organic` rather than all `Organic Search`, because GA4 bundles non-Google engines together. The 1,000-row GSC UI export cap affects row display, not property-total click counts."
+    },
+    {
+      "id": "GA073",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "A site rolls out an EU cookie banner where 45% of visitors click 'Reject All'. How does the GSC-vs-GA4 gap change?",
+      "o": [
+        "GSC and GA4 both drop proportionally by roughly 45% in reports",
+        "GSC logs every SERP click; observed GA4 sessions drop sharply",
+        "GA4 sessions jump because cookieless pings split across visits",
+        "GSC filters out EU impressions until Consent Mode v2 is verified"
+      ],
+      "a": 1,
+      "e": "GSC measures clicks on Google's SERP prior to your site's consent prompt, so unconsented visitors remain counted in GSC while dropping from observed GA4 data (unless partially recovered via Consent Mode behavioral modeling)."
+    },
+    {
+      "id": "GA074",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "A searcher clicks your organic Google listing twice within 15 minutes during the same visit. How do GSC and GA4 count it?",
+      "o": [
+        "GSC logs 1 click; GA4 splits it into 2 separate sessions",
+        "GSC logs 1 click; GA4 records 1 session with 2 engaged hits",
+        "GSC logs 2 clicks; GA4 splits it into 2 sessions by default",
+        "GSC logs 2 clicks; GA4 generally groups it into 1 session"
+      ],
+      "a": 3,
+      "e": "GSC counts every SERP click event independently, whereas GA4 keeps the visitor inside one active session unless the 30-minute inactivity timeout expires. Repeat SERP clicks widen GSC-above-GA4 gaps naturally."
+    },
+    {
+      "id": "GA075",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "Why does poor mobile page speed (slow JS execution) widen the gap where GSC Clicks exceed GA4 Sessions?",
+      "o": [
+        "GSC retries slow navigations and double-counts pending requests",
+        "GA4 discards any session whose LCP exceeds Google's 2.5s budget",
+        "Users press Back before the GA4 JavaScript tag fires a `page_view`",
+        "Slow servers strip `document.referrer` before redirecting to HTTPS"
+      ],
+      "a": 2,
+      "e": "When a mobile user taps a SERP result and abandons within 1–2 seconds before heavy scripts execute, GSC already logged the click, while GA4 never receives the hit. GA4 does not discard slow-LCP sessions."
+    },
+    {
+      "id": "GA076",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "Why can single-day organic spikes appear shifted by one calendar date between GSC and GA4?",
+      "o": [
+        "GSC locks daily totals to PT; GA4 uses your property time zone",
+        "GSC delays weekend clicks into Monday; GA4 logs them immediately",
+        "GSC reports strictly in UTC; GA4 defaults to browser local time",
+        "GA4 aggregates daily charts retroactively on a 48-hour offset"
+      ],
+      "a": 0,
+      "e": "Google Search Console permanently aggregates days in Pacific Time (`America/Los_Angeles`), whereas GA4 uses the configured property time zone (e.g., `IST` or `EST`). Aligning on weekly/monthly windows neutralizes midnight boundary drift."
+    },
+    {
+      "id": "GA077",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "How do canonical tags create page-level mismatches between GSC Performance and GA4 Landing pages?",
+      "o": [
+        "GA4 merges parameter variants onto the HTML `<link rel='canonical'>`",
+        "GSC credits Google's chosen canonical; GA4 logs the resolved browser URL",
+        "GSC splits clicks per raw query string; GA4 consolidates them to `/`",
+        "GA4 pauses tag firing on pages flagged as non-canonical in GSC"
+      ],
+      "a": 1,
+      "e": "GSC aggregates clicks/impressions under the Google-selected canonical URL, while GA4 records whichever URL actually loaded in the user's browser (including redirects or parameter variants). Neither tool suppresses hits on non-canonical pages."
+    },
+    {
+      "id": "GA078",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "GSC shows 1,200 Web clicks while GA4 reports 950 `google / organic` sessions (21% lower). What is the sound executive response?",
+      "o": [
+        "Investigate GSC click spam filters for inflated SERP counts",
+        "Compare GSC clicks against GA4 `Active Users` for a tighter match",
+        "Install a backup `gtag.js` snippet to lift GA4 counts upward",
+        "Explain the normal 15–30% measurement gap and track paired trends"
+      ],
+      "a": 3,
+      "e": "A steady 15–30% shortfall from ad blockers, consent banners, pre-JS bounces, and session grouping is expected. Comparing clicks to GA4 Users usually widens the gap further because one user can generate multiple clicks across days."
+    },
+    {
+      "id": "GA079",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "Which GSC-vs-GA4 pattern signals an urgent tracking outage rather than routine variance?",
+      "o": [
+        "GA4 `google / organic` runs 22% below GSC Web clicks every month",
+        "One holiday peak lands on Nov 28 in GSC and Nov 29 in GA4 reports",
+        "GSC Web clicks remain flat while GA4 organic sessions collapse to zero",
+        "GA4 `Organic Search` exceeds GSC clicks by 12% on a Bing-heavy site"
+      ],
+      "a": 2,
+      "e": "Flat SERP clicks alongside a sudden cliff to zero in GA4 points immediately to a broken tag, GTM publish error, CSP block, or misconfigured consent default. Steady 22% offsets, PT timezone shifts, and Bing traffic are normal."
+    },
+    {
+      "id": "GA080",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "GSC-to-GA4 Discrepancies",
+      "q": "How should an SEO team split source-of-truth responsibilities between GSC and GA4?",
+      "o": [
+        "GSC for queries/impressions/CTR; GA4 for behavior & leads",
+        "GSC for page revenue and assisted paths; GA4 for keyword rankings",
+        "GA4 for query impressions and CTR; GSC for post-click scroll depth",
+        "Looker Studio native connectors replace both APIs' raw metrics"
+      ],
+      "a": 0,
+      "e": "GSC owns pre-click SERP visibility (queries, impressions, average position, CTR), while GA4 owns post-click engagement and key events. Linking GSC to GA4 surfaces query rows inside GA4 but still does not map revenue to individual keywords."
+    },
+    {
+      "id": "GA081",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "What is the practical advantage of an automated Looker Studio dashboard over manual spreadsheet decks?",
+      "o": [
+        "It lifts GSC's native API retention past 16 months automatically",
+        "It connects live GSC/GA4 views with shared rolling filters",
+        "It bypasses GA4 Data API hourly token quotas on free properties",
+        "It unlocks keyword-level key event revenue natively without SQL"
+      ],
+      "a": 1,
+      "e": "Connected dashboards automate date comparisons and eliminate manual screenshot/copy-paste errors so analysts focus on commentary. Native connectors still hit 16-month GSC retention and GA4 API quotas unless backed by BigQuery or Extract Data."
+    },
+    {
+      "id": "GA082",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "Why does blending GSC and GA4 tables directly on `Landing Page` fail silently in Looker Studio?",
+      "o": [
+        "GA4 exports lowercase paths while GSC enforces uppercase paths",
+        "Looker Studio prevents outer joins across two Google connectors",
+        "GSC uses a 28-day window while GA4 blends lock to 7-day rolling",
+        "GSC stores full URLs; GA4 stores relative `/path/` strings"
+      ],
+      "a": 3,
+      "e": "Joining full URLs (`https://site.com/guide/`) against relative GA4 paths (`/guide/`) yields zero matches unless normalized first (plus watching for trailing-slash mismatches and many-to-many join fan-out when query rows duplicate GA4 sessions)."
+    },
+    {
+      "id": "GA083",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "Which KPI set best frames an executive monthly SEO report for a VP of Marketing?",
+      "o": [
+        "Total indexed URLs, crawl requests/day, and HTML byte size",
+        "Sitewide average position across all branded and non-branded terms",
+        "Non-branded organic traffic, qualified key events, and revenue impact",
+        "Published article count, word volume, and total GA4 `scroll` events"
+      ],
+      "a": 2,
+      "e": "Executives tie SEO budgets to non-branded demand, qualified leads, and pipeline movement. Sitewide average position masks big shifts on money keywords, while crawl stats and word counts belong in an operational appendix."
+    },
+    {
+      "id": "GA084",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "Why should an SEO dashboard open with a concise 'What Changed & Next Actions' commentary block?",
+      "o": [
+        "Charts show *what* moved; commentary links causes to next steps",
+        "PDF exports in Looker Studio truncate charts without header text",
+        "Executive viewers need raw GA4 query parameters repeated inline",
+        "Text summaries lower concurrent API token usage across scorecards"
+      ],
+      "a": 0,
+      "e": "A 3–5 bullet takeaway translates chart swings into root causes (e.g., algorithm update, tracking fix, new launch) and immediate owner actions. Text boxes have no effect on PDF rendering or API token quotas."
+    },
+    {
+      "id": "GA085",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "What triggers 'Exhausted concurrent requests / GA4 API quota exceeded' errors inside Looker Studio?",
+      "o": [
+        "Enabling the 14-month Event Data Retention limit in GA4 Admin",
+        "Too many live charts querying GA4's hourly/concurrent token limits",
+        "Linking both URL-prefix and Domain GSC properties simultaneously",
+        "Exceeding 100 rows in a single GSC Search Performance CSV export"
+      ],
+      "a": 1,
+      "e": "Standard GA4 enforces strict concurrent, hourly, and daily Data API token quotas, so dense dashboard pages quickly exhaust limits when viewers filter dates. Fix it with Extract Data snapshots, BigQuery tables, or fewer redundant charts."
+    },
+    {
+      "id": "GA086",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "Why is showing BOTH Month-over-Month (MoM) and Year-over-Year (YoY) deltas stronger than MoM alone?",
+      "o": [
+        "MoM blends Search and Discover; YoY isolates Web Search clicks",
+        "MoM covers desktop sessions; YoY aggregates mobile and tablet",
+        "MoM catches recent drops; YoY accounts for annual seasonality",
+        "MoM displays unconsented modeled users; YoY displays raw cookies"
+      ],
+      "a": 2,
+      "e": "Seasonal industries naturally drop every post-holiday month; MoM alone looks alarming, while YoY confirms whether performance beat last year's baseline. Meanwhile, MoM still catches sudden tag breaks or ranking drops rapidly."
+    },
+    {
+      "id": "GA087",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "When reporting on blog posts launched 3 weeks ago, why highlight impressions and page 2–3 queries as leading indicators?",
+      "o": [
+        "GA4 delays recording Organic clicks on URLs under 30 days old",
+        "Search Console impressions count equally toward pipeline revenue",
+        "New URLs show zero clicks until indexed in XML sitemaps for 90 days",
+        "Indexing, impressions, and early rankings precede steady click growth"
+      ],
+      "a": 3,
+      "e": "New pages typically gain indexation, rising impressions, and page 2–3 rankings weeks before meaningful click volume arrives. Presenting honest leading indicators sets realistic expectations without substituting for eventual leads."
+    },
+    {
+      "id": "GA088",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "Which SEO task commonly uses a Looker Studio **calculated field** with `REGEXP_MATCH`?",
+      "o": [
+        "Classifying GSC queries into Branded vs. Non-Branded buckets",
+        "Normalizing trailing slashes permanently inside GA4 property settings",
+        "Recovering unconsented EU sessions blocked by cookie banners",
+        "Extracting full SQL `event_params` directly from BigQuery arrays"
+      ],
+      "a": 0,
+      "e": "A `CASE WHEN REGEXP_MATCH(Query, '(?i)brand|variant') THEN 'Branded' ELSE 'Non-Branded' END` field separates branded demand cleanly inside dashboards. It cannot alter GA4 settings, recover denied cookies, or unnest BigQuery arrays directly."
+    },
+    {
+      "id": "GA089",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "Why should teams annotate site launches, core updates, and tracking changes directly on SEO trend charts?",
+      "o": [
+        "Annotations keep GA4 Explorations beyond 14 months automatically",
+        "Annotations prevent misreading tracking/launch shifts as SEO swings",
+        "Annotations align GSC Pacific Time dates to GA4 local time zones",
+        "Annotations freeze YoY comparison baselines during site migrations"
+      ],
+      "a": 1,
+      "e": "Six months later, nobody remembers the exact date a consent banner deployed or a redirect broke; chart annotations anchor dips and spikes to real causes. They are purely contextual markers and do not alter retention or time zones."
+    },
+    {
+      "id": "GA090",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Looker Studio & Client Reporting",
+      "q": "In Looker Studio, Jan (10k), Feb (12k), and Mar (11k) `Total Users` don't sum to Q1's scorecard (27k). Why?",
+      "o": [
+        "GA4 caps user counts at a 28-day rolling deduplication window",
+        "Looker Studio averages overlapping months when blending GSC rows",
+        "Users deduplicate over Q1 rather than summing monthly totals",
+        "Unconsented modeled users drop out during quarterly API aggregation"
+      ],
+      "a": 2,
+      "e": "`Users`, `Active Users`, and `Total Users` are non-additive metrics: someone visiting in Jan and Mar counts once in each month but once in Q1. Never sum unique user rows manually in Looker Studio—use a Q1-scoped scorecard."
+    },
+    {
+      "id": "GA091",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "What is the default Event Data Retention in a new standard GA4 property, and its maximum setting?",
+      "o": [
+        "Default 14 months; max 26 months inside Property Settings",
+        "Default 16 months; max 50 months matching Search Console",
+        "Default 6 months; max 14 months with BigQuery linked",
+        "Default 2 months; max 14 months in Admin Data Retention"
+      ],
+      "a": 3,
+      "e": "New standard GA4 properties default to 2 months of event/user data retention and allow raising it to 14 months (GA360 allows up to 50 months). Age, gender, and interest data always remains capped at 2 months."
+    },
+    {
+      "id": "GA092",
+      "sub": "ga4",
+      "set": 1,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "Does switching GA4 Event Data Retention to 14 months prevent standard reports from showing data older than 14 months?",
+      "o": [
+        "Yes, standard Traffic Acquisition tables clear after 14 months",
+        "No, it limits Explorations; standard reports persist longer",
+        "No, retention applies strictly to BigQuery `events_` daily tables",
+        "Yes, unless Search Console is linked to extend report storage"
+      ],
+      "a": 1,
+      "e": "Data Retention governs granular user/event-level queries inside Explorations and custom funnels, whereas standard pre-aggregated reports (like Traffic Acquisition) persist beyond 14 months. BigQuery retention is controlled separately inside GCP."
+    },
+    {
+      "id": "GA093",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "What causes **data thresholding** (the orange warning triangle hiding small rows) in GA4 reports?",
+      "o": [
+        "Privacy hiding of small rows for demographics/identity",
+        "High-cardinality dimensions exceeding 500 unique daily values",
+        "Missing `page_view` hits after a 30-minute session timeout",
+        "Random event sampling triggered past 10 million raw events"
+      ],
+      "a": 0,
+      "e": "Data thresholding hides sparse rows to prevent identifying individuals via demographic/interest/Signals/search data; cardinality causes `(other)`, missing parameters cause `(not set)`, and >10M Exploration events cause sampling."
+    },
+    {
+      "id": "GA094",
+      "sub": "ga4",
+      "set": 2,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "When does **data sampling** typically kick in on a standard (free) GA4 property?",
+      "o": [
+        "On standard Traffic Acquisition reports above 500k monthly sessions",
+        "Whenever Search Console queries blend with GA4 Landing pages",
+        "When Google Signals demographics trigger an orange warning icon",
+        "In custom Explorations exceeding 10 million events per query"
+      ],
+      "a": 3,
+      "e": "Standard aggregated GA4 reports remain unsampled; sampling primarily hits complex custom Explorations past 10M events (1B on GA360). Use the BigQuery export when you need unsampled event-level queries at scale."
+    },
+    {
+      "id": "GA095",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "How does **Advanced** Google Consent Mode v2 differ from **Basic** mode when a user denies analytics cookies?",
+      "o": [
+        "Advanced blocks all GA4 pings entirely until explicit opt-in fires",
+        "Advanced sets temporary first-party cookies that expire in 24 hours",
+        "Advanced sends cookieless pings enabling aggregate behavioral modeling",
+        "Advanced routes denied hits directly into BigQuery without UI counts"
+      ],
+      "a": 2,
+      "e": "In Basic mode, GA4 tags stay completely blocked until consent is granted. In Advanced mode, cookieless denied-state pings fire without reading/writing analytics cookies, letting GA4 model aggregate traffic and conversions when volume thresholds are met."
+    },
+    {
+      "id": "GA096",
+      "sub": "ga4",
+      "set": 3,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "Why should you define internal office/agency IPs and activate the Internal Traffic filter in GA4 Admin?",
+      "o": [
+        "Leaving internal hits unfiltered triggers high-cardinality `(other)` rows",
+        "QA checks, edits, and reloads inflate small-site engagement and CVR",
+        "GA4 charges API token surcharges for internal company `page_view` hits",
+        "Google Search Console drops impressions matching internal office IPs"
+      ],
+      "a": 1,
+      "e": "Repeated staff testing and content edits distort conversion rates, bounce rate, and landing-page winners—especially on B2B sites with low monthly volume. Defining the IP rule alone isn't enough; you must switch the Data Filter from Testing to Active."
+    },
+    {
+      "id": "GA097",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "What key limitation must teams monitor when linking a standard (free) GA4 property to BigQuery daily export?",
+      "o": [
+        "Tables delete automatically after 14 months matching UI retention",
+        "Unregistered custom parameters are omitted from `event_params` arrays",
+        "Daily exports cap at 100k events unless upgraded to Consent Mode v2",
+        "Daily batch `events_YYYYMMDD` exports pause past 1M events per day"
+      ],
+      "a": 3,
+      "e": "Free GA4 exports unsampled raw data (including unregistered `event_params`) with unlimited BigQuery retention, yet daily batch exports cap at 1 million events/day—crossing it pauses exports without backfilling missed days. Exclude noisy events or use paid streaming (`events_intraday_`) if close."
+    },
+    {
+      "id": "GA098",
+      "sub": "ga4",
+      "set": 4,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "What causes the `(other)` rollup row to appear in a GA4 report table?",
+      "o": [
+        "High-cardinality dimensions exceeding daily unique-value table limits",
+        "Small user counts suppressed by privacy-driven data thresholding",
+        "Unrecognized UTM mediums missing all Default Channel Group regex rules",
+        "Events firing without an accompanying `page_view` or `page_location`"
+      ],
+      "a": 0,
+      "e": "High-cardinality dimensions (e.g., unique user/transaction IDs or dirty query strings) push rows past underlying table limits into `(other)`. Contrast that cleanly: thresholding hides small counts, `Unassigned` flags unmatched UTMs, and `(not set)` flags missing values."
+    },
+    {
+      "id": "GA099",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "How do GA4's three Reporting Identity options—Blended, Observed, and Device-based—differ?",
+      "o": [
+        "They permanently alter which raw identifiers export to BigQuery tables",
+        "They toggle User-ID, Device-ID, and modeling non-destructively in UI",
+        "They switch Google Ads conversion windows between 30, 60, and 90 days",
+        "They filter desktop vs. mobile traffic without changing user counts"
+      ],
+      "a": 1,
+      "e": "Blended evaluates User-ID → Device-ID → Modeling; Observed uses User-ID → Device-ID without modeling; Device-based uses Device-ID only. Switching Reporting Identity changes UI display non-destructively and never alters stored or BigQuery raw data."
+    },
+    {
+      "id": "GA100",
+      "sub": "ga4",
+      "set": 5,
+      "topic": "Consent, Sampling & Data Retention",
+      "q": "Before presenting monthly SEO insights to a client, which 3-point GA4 data trust check belongs first?",
+      "o": [
+        "Confirm GA4 sessions equal GSC clicks, retention stays 2m, no filters",
+        "Verify `scroll` is a Key Event, UTMs sit on nav links, and signals run",
+        "Check duplicate tags, verified Key Events, and self-referral/IP noise",
+        "Sum monthly `Total Users` for QTD, drop `(other)`, and lock Blended"
+      ],
+      "a": 2,
+      "e": "Auditing tag firing (no duplicate `page_view`), real Key Event accuracy, and self-referral/internal-IP hygiene ensures strategic recommendations rest on trustworthy data. Expecting GSC parity, keeping 2-month retention, tagging nav UTMs, or summing monthly users all introduce errors."
+    }
+  ]
+}

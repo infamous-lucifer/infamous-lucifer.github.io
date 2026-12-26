@@ -1,0 +1,1505 @@
+{
+  "pillar": "onpage",
+  "questions": [
+    {
+      "id": "OP001",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "A target keyword shows 8 product category pages and 2 buying guides on page one. What is the safest primary page format to build?",
+      "o": [
+        "A comprehensive buying guide with comparison tables",
+        "A single flagship product page targeting the head term",
+        "An editorial hub linking out to existing blog posts",
+        "A commercial category page with filterable listings"
+      ],
+      "a": 3,
+      "e": "With 8 of 10 results being category pages, Google clearly treats the query as commercial browsing intent. A buying guide can still win a secondary spot, but it faces much steeper odds as your primary bet."
+    },
+    {
+      "id": "OP002",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "What does a 'fractured' or 'mixed' intent SERP indicate during keyword research?",
+      "o": [
+        "Rankings are rotating temporarily during a core update rollout",
+        "Google sees multiple distinct user goals behind the query",
+        "Paid SERP features are displacing standard organic page types",
+        "The keyword lacks enough historical clicks to lock one format"
+      ],
+      "a": 1,
+      "e": "Mixed-intent SERPs blend guides, tools, and product pages because searchers split across genuinely different goals. Mistaking that mix for temporary core-update volatility leads teams to chase the wrong page format."
+    },
+    {
+      "id": "OP003",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "Which query most strongly signals commercial investigation intent rather than informational or transactional intent?",
+      "o": [
+        "Best project management tools for small agencies",
+        "Buy project management software annual license",
+        "What is a Gantt chart in project management",
+        "How to set up a kanban sprint board in Trello"
+      ],
+      "a": 0,
+      "e": "'Best X for Y' queries signal active evaluation before buying, which defines commercial investigation intent. 'Buy ... annual license' skips straight past comparison into transactional intent."
+    },
+    {
+      "id": "OP004",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "Why is checking the live SERP more reliable than trusting an SEO tool's automated intent label?",
+      "o": [
+        "Tool labels ignore commercial modifiers like 'price' or 'cost'",
+        "Live SERPs show actual formats and shifts Google rewards now",
+        "Live SERPs reveal exact monthly search volume per city",
+        "Tool labels depend mostly on paid Google Ads bidding data"
+      ],
+      "a": 1,
+      "e": "Third-party intent labels are heuristic classifiers trained on static patterns, whereas live SERPs show the real page types and features ranking today. Paid bidding data helps estimate CPC, not organic format fit."
+    },
+    {
+      "id": "OP005",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "A query like 'asana pricing' or 'hubspot login' represents which primary search intent category?",
+      "o": [
+        "Commercial investigation comparing rival vendors",
+        "Informational research into SaaS billing models",
+        "Transactional checkout for a brand-new subscription",
+        "Navigational intent aimed at a specific brand page"
+      ],
+      "a": 3,
+      "e": "Brand-plus-page queries target one exact destination on a known company's site, making them navigational. Treating 'asana pricing' as open commercial comparison usually fails because users expect Asana's own pricing page."
+    },
+    {
+      "id": "OP006",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "When a SERP is dominated by interactive calculators and free tools, what usually happens to a text-only blog post targeting that keyword?",
+      "o": [
+        "It earns strong positions once word count tops 2,500 words",
+        "It ranks well for desktop users who prefer written formulas",
+        "It wins the featured snippet if paired with FAQPage markup",
+        "It struggles to reach top spots because it lacks utility"
+      ],
+      "a": 3,
+      "e": "When users want to compute or convert an answer immediately, static prose misses the functional intent regardless of length. Adding more words or FAQ markup cannot substitute for an interactive tool."
+    },
+    {
+      "id": "OP007",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "What is 'micro-intent' or secondary intent inside a long-form informational guide?",
+      "o": [
+        "Sub-queries with under 50 monthly searches in GSC",
+        "Follow-up questions users expect answered on the page",
+        "Commercial terms routed to a separate landing page",
+        "Long-tail variants placed inside footer link blocks"
+      ],
+      "a": 1,
+      "e": "Secondary intents are the adjacent needs (costs, caveats, alternatives) that keep a reader from bouncing back to the SERP. Low-volume sub-queries are just keyword size, not intent hierarchy."
+    },
+    {
+      "id": "OP008",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "How should you interpret a SERP where Reddit, Quora, and niche forums hold 4 of the top 10 spots?",
+      "o": [
+        "Domain authority thresholds make blogs uncompetitive there",
+        "Google recently dropped commercial pages for lacking backlinks",
+        "Users want candid peer experiences over polished brand copy",
+        "Structured review schema is missing from existing top results"
+      ],
+      "a": 2,
+      "e": "Heavy forum representation signals strong demand for authentic, firsthand pros and cons rather than sanitized vendor claims. Adding schema or backlinks will not fix content that sounds promotional."
+    },
+    {
+      "id": "OP009",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "Why can targeting a high-volume head term with vague intent hurt conversion rates even if you rank?",
+      "o": [
+        "Head terms inflate bounce rates enough to lower site rankings",
+        "High impressions depress CTR across unrelated brand queries",
+        "Top competitors reserve those SERPs for retargeting ads only",
+        "Broad traffic mixes researchers, students, and non-buyers"
+      ],
+      "a": 3,
+      "e": "Ambiguous head terms draw audiences with mismatched goals, inflating sessions without qualified pipeline. Bounce rate on an informational visit does not tank rankings on unrelated commercial pages."
+    },
+    {
+      "id": "OP010",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Search Intent & SERP Analysis",
+      "q": "If a keyword shifts from informational blogs to e-commerce product grids over a year, what should an SEO team do?",
+      "o": [
+        "Expand the existing blog post with deeper product specs",
+        "Add product schema and pricing tables into the blog URL",
+        "Build a matching page format or pivot to a better query",
+        "Split the article into shorter posts targeting long-tails"
+      ],
+      "a": 2,
+      "e": "Once Google reclassifies a query to transactional grids, retrofitting an article with specs or product schema rarely restores top positions. Either ship a category-style page or redirect effort to an informational variant."
+    },
+    {
+      "id": "OP011",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Titles & Meta Descriptions",
+      "q": "Why do SEOs measure title tag length in pixels (roughly 580-600px on desktop) rather than only counting characters?",
+      "o": [
+        "Pixel counts predict whether Google prefers the H1 instead",
+        "Mobile and desktop share identical character cutoffs at 55",
+        "Google ignores characters past the 60th byte during indexing",
+        "Wide glyphs like W and M take extra horizontal space"
+      ],
+      "a": 3,
+      "e": "SERP truncation depends on rendered font width, so 55 uppercase or wide characters clip sooner than 55 narrow ones. Google still indexes words beyond the visible cutoff rather than dropping them at 60 bytes."
+    },
+    {
+      "id": "OP012",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Titles & Meta Descriptions",
+      "q": "What is the most common reason Google rewrites a page's `<title>` tag in search results?",
+      "o": [
+        "The meta description drifts from the page H1 tag",
+        "The title uses pipes instead of hyphen dividers",
+        "The title clips or drifts from the visible H1 tag",
+        "The page omits matching Open Graph title tags"
+      ],
+      "a": 2,
+      "e": "Google rewrites titles most often when they truncate, repeat boilerplate, or mismatch the visible H1. Separators like pipes or hyphens are largely interchangeable."
+    },
+    {
+      "id": "OP013",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Titles & Meta Descriptions",
+      "q": "How do meta descriptions directly influence organic search performance?",
+      "o": [
+        "They improve click-through rate by clarifying relevance",
+        "They unlock higher rankings on competitive head terms",
+        "They stop Google from rewriting your page title tags",
+        "They pass exact-match relevance signals to the body H1"
+      ],
+      "a": 0,
+      "e": "Meta descriptions are not a direct ranking signal, but clear, query-aligned copy raises CTR and click quality. They do not carry ranking weight for head terms or prevent title rewrites."
+    },
+    {
+      "id": "OP014",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Titles & Meta Descriptions",
+      "q": "What is the main benefit of placing the primary topic near the front of a title tag?",
+      "o": [
+        "It doubles the ranking weight of leading title terms",
+        "It blocks Google from pulling text out of the H1 tag",
+        "It meets the minimum pixel floor required on desktop",
+        "It survives narrow truncation and aids quick scanning"
+      ],
+      "a": 3,
+      "e": "Front-loading keeps the core topic visible on cramped screens and lets searchers confirm relevance in a glance. Leading words help clarity, not an arbitrary double-weight multiplier."
+    },
+    {
+      "id": "OP015",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Titles & Meta Descriptions",
+      "q": "When is it most reasonable to use programmatically templated meta descriptions instead of hand-written ones?",
+      "o": [
+        "On flagship comparison pages driving qualified leads",
+        "On the homepage and core revenue service templates",
+        "On large e-commerce catalogs with thousands of SKUs",
+        "On new case studies reporting unique client metrics"
+      ],
+      "a": 2,
+      "e": "Dynamic attribute templates scale cleanly across huge SKU inventories, where manual editing stalls ROI. Core service and comparison pages justify custom copy because small CTR lifts move real revenue."
+    },
+    {
+      "id": "OP016",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Titles & Meta Descriptions",
+      "q": "Why should two different pages on the same site avoid sharing an identical `<title>` tag?",
+      "o": [
+        "Duplicate titles dilute clicks and URL distinction",
+        "Duplicate titles trigger Google's duplicate-content filter",
+        "Duplicate titles override canonical choices on similar URLs",
+        "Duplicate titles stop Googlebot from crawling the second URL"
+      ],
+      "a": 0,
+      "e": "Unique titles tell searchers and Google what differentiates each URL, lifting CTR and reducing topical ambiguity. They do not automatically trigger crawl blocks, canonical overrides, or sitewide duplicate-content penalties."
+    },
+    {
+      "id": "OP017",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Titles & Meta Descriptions",
+      "q": "Why does Google sometimes pull text from the body copy instead of displaying your written meta description?",
+      "o": [
+        "The meta description fell below Google's 120-character floor",
+        "A specific passage answers the user's query more closely",
+        "Google ignores custom descriptions on most mobile queries",
+        "The written description omitted an exact-match brand suffix"
+      ],
+      "a": 1,
+      "e": "Google swaps in body passages dynamically when a query asks for a detail better summarized by a specific on-page line. There is no rigid 120-character minimum that disables custom descriptions."
+    },
+    {
+      "id": "OP018",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Titles & Meta Descriptions",
+      "q": "What is the main risk of putting the current year (e.g., '2026') in a title tag without refreshing the page body?",
+      "o": [
+        "It resets historical backlink equity when the year rolls over",
+        "It lowers crawl frequency across the entire blog subfolder",
+        "Users lose trust on stale facts and Google may swap titles",
+        "Google drops the page from QDF queries for twelve full months"
+      ],
+      "a": 2,
+      "e": "Claiming freshness in the title while body stats stay outdated drives pogo-sticking and encourages Google to rewrite the title. It does not reset backlinks or erase link equity at year-end."
+    },
+    {
+      "id": "OP019",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Titles & Meta Descriptions",
+      "q": "Where should your brand name typically sit in the title tag of a non-homepage informational article?",
+      "o": [
+        "Removed entirely so crawlers focus solely on topic terms",
+        "Near the end, unless strong brand equity drives clicks",
+        "At the front to reinforce sitewide entity consistency",
+        "Inside the meta description instead of the title tag"
+      ],
+      "a": 1,
+      "e": "Placing the topic first preserves leading pixels for query relevance, while appending the brand keeps recognition intact. Leading with the brand wastes prime space unless your name itself boosts CTR."
+    },
+    {
+      "id": "OP020",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Titles & Meta Descriptions",
+      "q": "Which HTML `<head>` tag has no effect on Google indexing or organic ranking?",
+      "o": [
+        "The `<meta name='viewport'>` mobile rendering tag",
+        "The `<meta name='keywords'>` comma-separated list",
+        "The `<link rel='canonical'>` preference indicator",
+        "The `<meta name='robots'>` directive specification"
+      ],
+      "a": 1,
+      "e": "Google confirmed years ago that `<meta name='keywords'>` carries zero ranking weight. By contrast, `viewport` supports mobile usability and `robots` and `canonical` directly affect crawling and indexing."
+    },
+    {
+      "id": "OP021",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Headings & Content Hierarchy",
+      "q": "What is the primary SEO and UX purpose of heading tags (`<h1>` through `<h6>`)?",
+      "o": [
+        "Establishing content hierarchy for readers and crawlers",
+        "Increasing font contrast to satisfy mobile Core Web Vitals",
+        "Triggering expanded sitelinks directly below the snippet",
+        "Repeating exact-match terms across every page subsection"
+      ],
+      "a": 0,
+      "e": "Semantic headings clarify how the main topic splits into subtopics and supporting details for users, screen readers, and Google. Sitelinks stem from site architecture and internal links, not heading count."
+    },
+    {
+      "id": "OP022",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Headings & Content Hierarchy",
+      "q": "Why is using an `<h3>` for a site logo or sidebar newsletter box considered poor semantic hygiene?",
+      "o": [
+        "It mixes boilerplate UI labels into the topical outline",
+        "It forces Google to drop main body text from passages",
+        "It prevents `<h2>` tags below from mapping subtopics",
+        "It wastes heading weight that should feed the main H1"
+      ],
+      "a": 0,
+      "e": "Wrapping UI chrome like 'Subscribe' or nav logos in heading tags pollutes document structure for assistive tech and page parsing. It does not drain a finite heading-weight pool from the `<h1>`."
+    },
+    {
+      "id": "OP023",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Headings & Content Hierarchy",
+      "q": "How should the `<h1>` relate to the `<title>` tag on a well-optimized page?",
+      "o": [
+        "It should target a distinct secondary term to widen reach",
+        "It should match the `<title>` verbatim word for word",
+        "It should align on core topic with natural phrasing",
+        "It should stay shorter than the `<title>` on every page"
+      ],
+      "a": 2,
+      "e": "Topical alignment prevents user confusion and reduces Google title rewrites while letting the H1 read naturally on-page. Exact 1:1 duplication works, but forcing it gives up useful framing room."
+    },
+    {
+      "id": "OP024",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Headings & Content Hierarchy",
+      "q": "What happens if a page skips heading levels (for example, jumping from `<h1>` straight to `<h4>` for styling)?",
+      "o": [
+        "It prevents Google from indexing text beneath the `<h4>`",
+        "It weakens accessibility and obscures section nesting",
+        "It flags a structured data warning in Search Console",
+        "It reduces passage ranking weight by roughly half"
+      ],
+      "a": 1,
+      "e": "Google still crawls and indexes skipped headings, but jumping levels breaks screen-reader navigation and muddies logical outline depth. Use CSS classes for size rather than picking headings by font scale."
+    },
+    {
+      "id": "OP025",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Headings & Content Hierarchy",
+      "q": "How does phrasing `<h2>` headings as clear descriptive labels rather than vague clever puns help SEO?",
+      "o": [
+        "It qualifies every section directly for FAQ rich results",
+        "It clarifies subtopics for skimmers and passage ranking",
+        "It trims DOM depth enough to speed mobile rendering",
+        "It lets you remove keyword mentions inside body copy"
+      ],
+      "a": 1,
+      "e": "Explicit subheadings ('How 301 Redirects Work' vs. 'Moving House') help readers scan and help Google map passages to long-tail queries. Descriptive H2s do not trigger FAQ rich results on their own."
+    },
+    {
+      "id": "OP026",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Headings & Content Hierarchy",
+      "q": "If a long guide covers 6 distinct steps, what is the cleanest heading structure?",
+      "o": [
+        "One `<h1>` title followed by six sibling `<h2>` steps",
+        "One `<h1>` per step so each receives full heading weight",
+        "Six bold `<p>` lines to keep heading depth minimized",
+        "One `<h2>` wrapper listing all six steps with `<br>` tags"
+      ],
+      "a": 0,
+      "e": "A single page-level `<h1>` with parallel `<h2>` step headings gives users, TOCs, and crawlers a clean outline. Multiple `<h1>` tags are valid HTML5, yet splitting one guide's steps into six `<h1>`s weakens hierarchy."
+    },
+    {
+      "id": "OP027",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Headings & Content Hierarchy",
+      "q": "Why do jump-link Tables of Contents (TOCs) built from `<h2>` anchors often improve SERP visibility?",
+      "o": [
+        "Anchor links distribute extra PageRank to lower sections",
+        "They count as editorial citations to sub-page sections",
+        "Google can show 'Jump to' links right inside the snippet",
+        "They shorten the page's required scroll depth on mobile"
+      ],
+      "a": 2,
+      "e": "Named fragment anchors (`#section-id`) can surface mini jump-links under your result, expanding SERP footprint and CTR. Internal hash links do not mint new PageRank."
+    },
+    {
+      "id": "OP028",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Headings & Content Hierarchy",
+      "q": "What is the main downside of repeating the exact target keyword inside every `<h2>` and `<h3>`?",
+      "o": [
+        "It confuses passage ranking across sibling subsections",
+        "It invalidates semantic HTML5 outlines in Chrome audits",
+        "It triggers a manual spam action for keyword stuffing",
+        "It reads awkwardly and raises over-optimization risk"
+      ],
+      "a": 3,
+      "e": "Forced exact-match repetition hurts readability and looks manipulative without adding real topical depth. Manual actions typically target egregious spam, not mildly repetitive subheads alone."
+    },
+    {
+      "id": "OP029",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Headings & Content Hierarchy",
+      "q": "How does Google's 'passage ranking' system interact with clean section structure?",
+      "o": [
+        "It scores relevant sections separately inside broader pages",
+        "It splits long URLs into multiple indexed sub-URLs",
+        "It swaps `<title>` text with the nearest matching `<h3>`",
+        "It demotes pages lacking jump-link anchor IDs per `<h2>`"
+      ],
+      "a": 0,
+      "e": "Passage ranking lets Google surface a specific, well-scoped answer buried inside a long article without splitting the URL into extra index entries. Clear headings help define where each section starts."
+    },
+    {
+      "id": "OP030",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Headings & Content Hierarchy",
+      "q": "When auditing a CMS template, you find zero `<h1>` tags because the page title is styled as `<div class='hero-title'>`. What should you recommend?",
+      "o": [
+        "Add a visually hidden `<h1>` above `<main>` for crawlers",
+        "Switch the title markup to `<h1>` using the same CSS",
+        "Wrap the headline, intro copy, and CTA inside one `<h1>`",
+        "Leave it as a `<div>` since font size carries equal weight"
+      ],
+      "a": 1,
+      "e": "Swap the visible headline element to `<h1>` while preserving visual styling via CSS for clean semantics. Wrapping an entire hero block inside `<h1>` dilutes heading focus."
+    },
+    {
+      "id": "OP031",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "Why is chasing a fixed 'keyword density percentage' (like 2.5%) considered an outdated SEO practice?",
+      "o": [
+        "Exact-match phrasing only helps inside the `<title>` now",
+        "Modern models reward topical depth and entity context",
+        "Optimal density shifts daily based on competitor averages",
+        "Google evaluates body keywords mainly on the first screen"
+      ],
+      "a": 1,
+      "e": "Modern retrieval weighs topical coverage, entities, and intent fit rather than hitting a literal word-ratio target. Tracking competitor density averages recreates the same brittle mindset."
+    },
+    {
+      "id": "OP032",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "What is the practical value of covering related entities (like 'deductible' and 'adjuster') on a roof insurance page?",
+      "o": [
+        "It offsets weak internal linking from hub categories",
+        "It qualifies the page for multiple glossary snippets",
+        "It lets the URL rank without mentioning the head term",
+        "It signals thorough topic coverage for the subject"
+      ],
+      "a": 3,
+      "e": "Using the vocabulary real practitioners rely on signals thorough topical coverage for both users and semantic retrieval. Related entities complement clear primary-term targeting rather than replacing it."
+    },
+    {
+      "id": "OP033",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "Why does mentioning the core topic naturally in the opening 100 words still matter?",
+      "o": [
+        "It secures higher odds of earning a paragraph snippet",
+        "It aligns with crawl truncation on very long HTML docs",
+        "It raises prominence scores above lower-page mentions",
+        "It confirms relevance quickly for scanners and crawlers"
+      ],
+      "a": 3,
+      "e": "Leading clearly cuts user uncertainty and reassures both readers and crawlers they landed on the right page. Snippets usually pull from direct question-answer blocks, not every intro paragraph."
+    },
+    {
+      "id": "OP034",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "What is the main risk of chasing a '95/100' score inside a third-party NLP content-optimization tool?",
+      "o": [
+        "High tool scores push article lengths past crawl limits",
+        "Suggested terms duplicate competitor wording too closely",
+        "Forced term insertion creates awkward, consensus-heavy copy",
+        "Google treats third-party TF-IDF ratios as spam cues"
+      ],
+      "a": 2,
+      "e": "Content-scoring tools flag topical gaps, yet blindly chasing top scores breeds stilted phrasing that adds little beyond existing results. HTML crawl limits are megabytes large, rarely hit by prose length."
+    },
+    {
+      "id": "OP035",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "How should you handle close keyword variants like 'crm for real estate' and 'real estate crm software'?",
+      "o": [
+        "Publish two pages with swapped `<title>` word order",
+        "Target one in the URL slug and one inside the `<h1>`",
+        "Pick only the higher-volume phrase and omit the other",
+        "Cover both naturally on one consolidated landing page"
+      ],
+      "a": 3,
+      "e": "When variants share identical intent and SERPs, one strong page captures both without splitting links or authority. Splitting word-order swaps onto two URLs invites keyword cannibalization."
+    },
+    {
+      "id": "OP036",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "What does 'information gain' mean in modern SEO content strategy?",
+      "o": [
+        "Exceeding the average competitor word count by roughly half",
+        "Adding original data, examples, or insights others omit",
+        "Consolidating three ranking URLs into one pillar guide",
+        "Refreshing publication timestamps ahead of peak demand"
+      ],
+      "a": 1,
+      "e": "Information gain measures fresh value a page contributes beyond repeating consensus summaries already on page one. Higher word count alone adds filler rather than distinct insight."
+    },
+    {
+      "id": "OP037",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "How do you decide whether two related keywords deserve one combined page or two separate pages?",
+      "o": [
+        "Compare search volume and split terms over 500/month",
+        "Separate plural and singular queries onto unique URLs",
+        "Group terms whenever they share the same root noun",
+        "Check SERP overlap: high favors one page, low favors two"
+      ],
+      "a": 3,
+      "e": "If Google returns mostly the same URLs for both queries, one page can satisfy both; divergent SERPs mean separate intents. Volume thresholds and root nouns frequently group incompatible intents."
+    },
+    {
+      "id": "OP038",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "Why is defining jargon briefly in plain English helpful on technical B2B pages?",
+      "o": [
+        "It keeps non-specialist buyers engaged while anchoring terms",
+        "It keeps reading level low enough to satisfy Google guidelines",
+        "It routinely earns Google dictionary-box featured snippets",
+        "It offsets thin technical depth without citing primary docs"
+      ],
+      "a": 0,
+      "e": "Inline definitions serve executive and technical evaluators together while reinforcing accurate domain terms. Google imposes no fixed reading-grade rule for B2B content."
+    },
+    {
+      "id": "OP039",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "What typically happens when one page targets three conflicting intents (pricing, history, and troubleshooting)?",
+      "o": [
+        "Google ranks the single URL across three distinct SERP slots",
+        "Focused competitors outrank it because intent clarity blurs",
+        "Internal link consolidation lifts all three target queries",
+        "Lower crawl load outweighs the drop in topic specificity"
+      ],
+      "a": 1,
+      "e": "Blending conflicting intents weakens relevance against dedicated pricing, guide, and support pages built for each task. Consolidation only helps when the queries share the same intent."
+    },
+    {
+      "id": "OP040",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Keyword Placement & Semantic Relevance",
+      "q": "Which pair of on-page elements sends the strongest direct topical signal alongside substantive body copy?",
+      "o": [
+        "The URL slug and the `<meta>` description summary",
+        "The `<nav>` breadcrumb and Article schema headline",
+        "The `<img>` alt text and top caption above the fold",
+        "The `<title>` tag and primary `<h1>` aligned on topic"
+      ],
+      "a": 3,
+      "e": "An aligned `<title>` and primary `<h1>` reinforce the page's core subject far more strongly than URL slugs or meta descriptions alone. Meta descriptions primarily influence CTR, not ranking relevance."
+    },
+    {
+      "id": "OP041",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Cannibalization & Consolidation",
+      "q": "What actually defines harmful keyword cannibalization on a website?",
+      "o": [
+        "Two URLs stably holding spots #1 and #2 for one query",
+        "Two pages referencing the same broad industry noun",
+        "Multiple URLs chasing one intent and hurting rankings",
+        "A category and product page linking with shared anchors"
+      ],
+      "a": 2,
+      "e": "Harmful cannibalization happens when competing pages chase the same intent and split signals or fluctuate beneath potential. Holding #1 and #2 stably is a SERP share advantage, not a problem to fix."
+    },
+    {
+      "id": "OP042",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Cannibalization & Consolidation",
+      "q": "How does keyword cannibalization differ from duplicate content?",
+      "o": [
+        "Cannibalization splits intent across unique copy; duplicate repeats text",
+        "Duplicate content triggers manual penalties; cannibalization drops CTR",
+        "Cannibalization involves internal links; duplicate affects backlinks",
+        "Duplicate content affects blog posts; cannibalization hits money pages"
+      ],
+      "a": 0,
+      "e": "Even 100% original articles can cannibalize each other by targeting the same intent, whereas duplicate content is identical or near-identical text. Neither automatically triggers a manual penalty for unintentional internal overlap."
+    },
+    {
+      "id": "OP043",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Cannibalization & Consolidation",
+      "q": "In Google Search Console, what is the clearest symptom of active keyword cannibalization?",
+      "o": [
+        "One URL earning impressions across 300 varied queries",
+        "Two URLs swapping impressions and rank for one query",
+        "Two URLs dropping together after a core algorithm shift",
+        "A page sitting flat at position 18 for over six months"
+      ],
+      "a": 1,
+      "e": "URL flip-flopping for the same query shows Google is uncertain which page belongs in the SERP. Simultaneous drops across a core update usually point to broader quality or intent issues instead."
+    },
+    {
+      "id": "OP044",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Cannibalization & Consolidation",
+      "q": "When two overlapping blog posts cannibalize each other, what is usually the strongest fix?",
+      "o": [
+        "Noindex the weaker post while keeping both URLs live",
+        "Merge into the stronger URL and 301 redirect the other",
+        "Redirect the weaker URL with a temporary 302 rule",
+        "Remove the weaker post and serve a 410 status code"
+      ],
+      "a": 1,
+      "e": "Combining the best content on the stronger URL and 301 redirecting the retired one consolidates links, history, and relevance. Temporary 302s or leaving a noindexed page live fail to give a clean permanent consolidation signal."
+    },
+    {
+      "id": "OP045",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Cannibalization & Consolidation",
+      "q": "When choosing which URL to keep during a cannibalization merge, which factor set should carry the most weight?",
+      "o": [
+        "Recent publish date, word count, and author bio",
+        "Exact-match slug, short path, and social shares",
+        "Fast mobile LCP, low CLS, and smaller HTML size",
+        "External links, steady traffic, and conversions"
+      ],
+      "a": 3,
+      "e": "Preserve the URL carrying external links, proven traffic or conversions, and an evergreen slug, then fold newer sections into it. Picking purely by publish date risks discarding years of accumulated link equity."
+    },
+    {
+      "id": "OP046",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Cannibalization & Consolidation",
+      "q": "If two competing pages actually serve distinct user needs (e.g., an informational guide vs. a service page), how should you fix overlap?",
+      "o": [
+        "Add a canonical tag from the guide to the service page",
+        "Sharpen each page's intent, headings, and link anchors",
+        "301 redirect the guide straight into the service page",
+        "Deindex the guide so only the commercial URL competes"
+      ],
+      "a": 1,
+      "e": "When both pages serve valid separate intents, clarify titles, content angles, and internal anchor text instead of deleting one. Redirecting or canonicalizing an informational guide to a service page mismatches user expectations."
+    },
+    {
+      "id": "OP047",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Cannibalization & Consolidation",
+      "q": "Why is fixing cannibalization with a `rel='canonical'` tag often inferior to a 301 redirect when retiring a redundant post?",
+      "o": [
+        "Google treats canonicals on blog posts as weak errors",
+        "Canonicals block crawlers from fetching updated copy",
+        "Canonicals are hints and keep redundant URLs live",
+        "Canonicals fail to pass any historical link equity"
+      ],
+      "a": 2,
+      "e": "A canonical tag is only a hint and leaves the obsolete page accessible to visitors and internal links, whereas a 301 cleanly retires it. Canonicals can still consolidate link signals when pages are truly near-duplicates."
+    },
+    {
+      "id": "OP048",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Cannibalization & Consolidation",
+      "q": "After merging Page B into Page A via a 301 redirect, what internal cleanup step do teams frequently forget?",
+      "o": [
+        "Submitting Page B inside the GSC URL Removals tool",
+        "Setting a temporary noindex directive on Page A",
+        "Removing Page A from XML sitemaps for two weeks",
+        "Repointing internal links straight to Page A directly"
+      ],
+      "a": 3,
+      "e": "Updating internal links avoids redirect hops and reinforces Page A as the sole canonical URL immediately. Using GSC URL Removals hides Page B temporarily instead of helping Google process the 301."
+    },
+    {
+      "id": "OP049",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Cannibalization & Consolidation",
+      "q": "A site ranks #1 and #2 for a high-value query with a category page and a comparison guide, and traffic is stable. What should you do?",
+      "o": [
+        "Noindex the #2 guide to route clicks to position #1",
+        "Redirect the guide into the category to merge links",
+        "Leave both live since two top spots lift SERP share",
+        "Canonicalize the #2 guide back to the category URL"
+      ],
+      "a": 2,
+      "e": "Stable double rankings capture extra SERP real estate and let searchers choose between browsing and comparing. Merging or noindexing risks losing total clicks without guaranteeing higher #1 share."
+    },
+    {
+      "id": "OP050",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Cannibalization & Consolidation",
+      "q": "How does maintaining a keyword-to-URL mapping sheet prevent cannibalization at scale?",
+      "o": [
+        "It prevents CMS editors from reusing identical slug text",
+        "It predicts which URLs need canonicals before launch",
+        "It tracks monthly keyword density across blog categories",
+        "It assigns one primary URL owner per target search intent"
+      ],
+      "a": 3,
+      "e": "A central intent map tells writers to refresh an existing owner URL instead of briefing a competing post. Preventing duplicate slugs stops URL collisions, not two unique slugs chasing the same intent."
+    },
+    {
+      "id": "OP051",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "What are the two main functions of contextual internal links inside body content?",
+      "o": [
+        "Preventing crawl depth from exceeding three total clicks",
+        "Passing PageRank equity and clarifying target relevance",
+        "Generating breadcrumb rich results inside Google snippets",
+        "Reducing orphan URLs in XML sitemaps and paid ad groups"
+      ],
+      "a": 1,
+      "e": "Contextual links route link equity toward priority pages and signal their topic through anchor text and surrounding prose. Breadcrumb rich results depend on `BreadcrumbList` markup and hierarchy, not inline body links."
+    },
+    {
+      "id": "OP052",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "Why is descriptive anchor text ('technical SEO audit checklist') better than generic anchor text ('click here')?",
+      "o": [
+        "Generic anchors pass lower PageRank than keyword phrases",
+        "Google ignores internal links under three words in length",
+        "Generic anchors risk algorithmic over-optimization flags",
+        "Descriptive anchors clarify target context for users and search"
+      ],
+      "a": 3,
+      "e": "Descriptive anchor text tells both readers and crawlers what the destination URL covers. Generic text like 'click here' wastes that relevance cue, though it passes PageRank normally and rarely triggers spam flags."
+    },
+    {
+      "id": "OP053",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "What is the main risk of using the exact same anchor text to link to two completely different target URLs?",
+      "o": [
+        "The second URL gets dropped from crawl discovery queues",
+        "Google treats duplicate anchors as a mild link-scheme cue",
+        "Both URLs inherit shared canonical signals in Search Console",
+        "You send conflicting clues on which URL owns that topic"
+      ],
+      "a": 3,
+      "e": "Consistent anchor-to-URL mapping helps Google tie a specific topic phrase to its primary destination page. Reusing identical commercial anchors across unrelated URLs creates topical ambiguity rather than a link-scheme penalty."
+    },
+    {
+      "id": "OP054",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "Why do contextual links inside main body copy typically carry more weight than footer or sidebar links?",
+      "o": [
+        "Boilerplate links in footers carry lower mobile visibility",
+        "Google devalues links inside `<footer>` for crawl priority",
+        "Body links appear in topical prose with clear intent",
+        "Sitewide links dilute crawl budget on large e-commerce sites"
+      ],
+      "a": 2,
+      "e": "Editorial links surrounded by relevant sentences provide far sharper relevance cues than repetitive boilerplate blocks. Footers are still crawled and indexed, just weighted lower for contextual relevance."
+    },
+    {
+      "id": "OP055",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "What is 'click depth' in internal linking architecture?",
+      "o": [
+        "The average scroll length needed to reach an inline CTA",
+        "The total count of internal links pointing to a URL",
+        "The fewest link hops required to reach a page from home",
+        "The median click path length tracked inside GA4 funnels"
+      ],
+      "a": 2,
+      "e": "Click depth measures the shortest path from the homepage (or primary entry) to a URL, with key pages usually kept within 1 to 3 hops. Total inbound link count measures link volume, not architectural distance."
+    },
+    {
+      "id": "OP056",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "Why should newly published blog posts link to relevant hub pages AND receive links from older high-authority posts?",
+      "o": [
+        "Fresh outbound links help keep older posts eligible for QDF",
+        "Mutual links help boost sitemap crawl priority over time",
+        "Bidirectional clusters remove the need for HTML breadcrumbs",
+        "Two-way linking speeds discovery and shares equity"
+      ],
+      "a": 3,
+      "e": "Links from established URLs send crawlers and PageRank to new posts, while return links reinforce the hub page's authority. Breadcrumbs still complement contextual links by exposing parent-child hierarchy."
+    },
+    {
+      "id": "OP057",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "When is adding `rel='nofollow'` to an internal link almost always a mistake?",
+      "o": [
+        "When pointing to paid tracking or affiliate redirect paths",
+        "When trying to 'sculpt PageRank' toward money pages",
+        "When marking links inside open user-comment threads",
+        "When linking out to login portals behind auth walls"
+      ],
+      "a": 1,
+      "e": "Using internal `nofollow` for PageRank sculpting does not funnel saved equity to sibling links and can interfere with crawling. Reserve `nofollow` or `sponsored` for untrusted user links or paid outbound paths."
+    },
+    {
+      "id": "OP058",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "If two links on the same page point to the exact same destination URL, how does Google historically treat their anchor text?",
+      "o": [
+        "It ignores both anchors to discourage duplicate linking",
+        "It prioritizes the first link's anchor text in HTML order",
+        "It merges both anchors into one weighted topical phrase",
+        "It selects whichever anchor sits inside the `<main>` tag"
+      ],
+      "a": 1,
+      "e": "Under Google's classic 'first link priority' behavior, an early generic nav anchor could overshadow a richer body anchor below it. Although modern handling is more flexible, keeping the first or sole anchor descriptive stays safest."
+    },
+    {
+      "id": "OP059",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "How can you quickly find internal linking opportunities for a priority page using Google Search?",
+      "o": [
+        "Search `related:yourdomain.com` for pages with shared topics",
+        "Check Search Console Links report for unlinked brand terms",
+        "Inspect `cache:yourdomain.com` to rank hub page equity",
+        "Run `site:yourdomain.com 'topic'` to spot unlinked mentions"
+      ],
+      "a": 3,
+      "e": "A `site:` query paired with the target topic surfaces indexed pages that already mention the concept. Search Console's Links report only shows existing links, and Google retired `cache:` in 2024."
+    },
+    {
+      "id": "OP060",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Internal Linking & Anchor Strategy",
+      "q": "What is the practical downside of cramming 150+ internal links into a single short article?",
+      "o": [
+        "Each link passes less equity and clutter weakens UX",
+        "Google stops crawling HTML past the 100th link entry",
+        "Heavy internal linking triggers a sitewide link-farm flag",
+        "Excessive links delay mobile hydration past INP budgets"
+      ],
+      "a": 0,
+      "e": "Excessive links divide the page's passable equity across too many targets and overwhelm readers scanning the text. Google retired the strict 100-link crawl guideline years ago, so dilution and UX are the real costs."
+    },
+    {
+      "id": "OP061",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "What does the first 'E' added to Google's E-E-A-T framework stand for?",
+      "o": [
+        "Efficiency (fast mobile load and clean layout stability)",
+        "Engagement (strong scroll depth and return user sessions)",
+        "Editorial rigor (formal fact-checking and update cadences)",
+        "Experience (firsthand, real-world use of the subject)"
+      ],
+      "a": 3,
+      "e": "Google added Experience in late 2022 to capture firsthand familiarity, like actually testing software or visiting a venue. Engagement metrics and Core Web Vitals are separate systems, not the first E."
+    },
+    {
+      "id": "OP062",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "Which statement accurately describes how E-E-A-T works in Google's ranking systems?",
+      "o": [
+        "It is a dedicated 0-100 score tracked inside Search Console",
+        "It is a required `Person` and `Review` schema combination",
+        "It is a quality concept inferred via many sitewide signals",
+        "It is a quality guideline applied mostly to YMYL websites"
+      ],
+      "a": 2,
+      "e": "E-E-A-T is not a direct numeric ranking factor or schema field; algorithms approximate it through dozens of quality, reputation, and authorship cues. It applies across topics, though YMYL pages face the strictest bar."
+    },
+    {
+      "id": "OP063",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "What does 'YMYL' stand for in Google's Search Quality Rater Guidelines?",
+      "o": [
+        "Youth Media & Lifestyle (regulated consumer publishers)",
+        "Your Money or Your Life (high-stakes health or finance)",
+        "Yearly Metrics Yielded Live (recurring annual datasets)",
+        "Your Market, Your Leads (high-intent B2B landing pages)"
+      ],
+      "a": 1,
+      "e": "YMYL stands for 'Your Money or Your Life', covering medical, financial, legal, and safety topics where bad info can cause real harm. That label shapes rater scrutiny, not general B2B lead-gen pages."
+    },
+    {
+      "id": "OP064",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "Which on-page addition best demonstrates real Experience in a software review article?",
+      "o": [
+        "A summary table comparing list prices from vendor sites",
+        "A detailed author bio linking out to a LinkedIn profile",
+        "An aggregated star rating pulled from public G2 reviews",
+        "Original screenshots, test data, and candid flaws found"
+      ],
+      "a": 3,
+      "e": "Original captures, measured benchmarks, and specific workflow tradeoffs prove firsthand usage beyond summarizing vendor claims. Pricing tables and third-party review aggregates help buyers, but they do not prove you ran the tool."
+    },
+    {
+      "id": "OP065",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "Why is linking out to primary authoritative sources (such as official statutes, studies, or docs) beneficial on informational pages?",
+      "o": [
+        "Outbound links raise Domain Rating through topical pairing",
+        "Citing official docs substantiates claims and builds trust",
+        "External links cut bounce risk when readers verify stats",
+        "Google expects `.gov` citations across every YMYL article"
+      ],
+      "a": 1,
+      "e": "Linking directly to primary studies, statutes, or documentation verifies claims for skeptical readers and signals editorial care. It does not boost your site's own Domain Rating or satisfy any mandatory `.gov` quota."
+    },
+    {
+      "id": "OP066",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "Why does adding a fake 'Reviewed by Dr. Smith' badge to a health article backfire?",
+      "o": [
+        "Misleading credentials violate trust and quality checks",
+        "Unverified reviewer schema triggers manual rich-result bans",
+        "Reviewer bylines work only on `.org` or `.gov` health sites",
+        "Reviewer badges count as self-serving `Review` schema markup"
+      ],
+      "a": 0,
+      "e": "Fabricated medical credentials fail quality-rater scrutiny, user scrutiny, and external entity checks, undermining trust across the domain. Google relies on broader reputation cues rather than querying license registries per crawl."
+    },
+    {
+      "id": "OP067",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "What makes an author bio page genuinely useful for E-E-A-T rather than decorative fluff?",
+      "o": [
+        "Real credentials, niche history, clips, and linked profiles",
+        "A single editorial-team page consolidating all site writers",
+        "Consistent target-keyword mentions across published posts",
+        "Schema `Person` markup paired with a high-res headshot photo"
+      ],
+      "a": 0,
+      "e": "Verifiable background, relevant past work, and links to real third-party profiles let readers and algorithms corroborate expertise. Markup alone or one generic team page cannot substitute for verifiable individual credentials."
+    },
+    {
+      "id": "OP068",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "Which sitewide trust elements matter most for a local service or e-commerce business?",
+      "o": [
+        "Frequent blog updates covering current industry headlines",
+        "Schema markup for `Organization` and `SiteNavigationElement`",
+        "Visible contact details, policies, pricing, and reviews",
+        "Fast mobile LCP plus clean HTTPS security headers sitewide"
+      ],
+      "a": 2,
+      "e": "Clear ownership, reachable support, transparent refund or shipping policies, and third-party reviews anchor customer trust. Speed and HTTPS are baseline technical hygiene, not substitutes for business transparency."
+    },
+    {
+      "id": "OP069",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "In E-E-A-T, which single pillar does Google's Quality Rater Guidelines call the most important?",
+      "o": [
+        "Experience, since firsthand stories outweigh formal training",
+        "Trust, since bad pages fail despite strong expertise",
+        "Expertise, since formal degrees govern strict YMYL queries",
+        "Authoritativeness, since backlinks settle most tiebreakers"
+      ],
+      "a": 1,
+      "e": "Google's guidelines place Trust at the center: an inaccurate, deceptive, or unsafe page scores low E-E-A-T regardless of credentials or backlinks. Experience and Expertise only add value when the page is trustworthy."
+    },
+    {
+      "id": "OP070",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "E-E-A-T & Editorial Signals",
+      "q": "When publishing a B2B technical article written by a content writer, how can a team strengthen Expertise signals honestly?",
+      "o": [
+        "Assign the company CEO's name as sole author on the byline",
+        "Publish under a generic brand name without an author bio",
+        "Interview an internal SME and credit their technical review",
+        "Quote respected third-party vendors instead of internal staff"
+      ],
+      "a": 2,
+      "e": "Genuine SME interviews plus credited technical review add real domain insight without misrepresenting who wrote the draft. Slapping an uninvolved executive's byline on ghostwritten content risks credibility errors."
+    },
+    {
+      "id": "OP071",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "How should you format a definition answer to maximize eligibility for a paragraph Featured Snippet?",
+      "o": [
+        "Place a tight 40-60 word answer right below a matching H2",
+        "Lead with a 200-word context paragraph introducing the term",
+        "Wrap the definition inside an expandable FAQ accordion card",
+        "Put the core definition in the meta description for parsing"
+      ],
+      "a": 0,
+      "e": "A concise, standalone 40-60 word block directly beneath a clear heading gives Google a clean excerpt to lift. Meta descriptions are not used as Featured Snippet sources, and long wind-ups bury the answer."
+    },
+    {
+      "id": "OP072",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "When a query shows a numbered list Featured Snippet (e.g., 'how to change a flat tire'), what HTML structure helps you compete?",
+      "o": [
+        "An `<ol>` list or sequential `<h2>` and `<h3>` step tags",
+        "A `HowTo` JSON-LD block paired with compact prose steps",
+        "A semantic `<table>` pairing step numbers with actions",
+        "A `<ul>` bullet list nested beneath a single `<h2>` heading"
+      ],
+      "a": 0,
+      "e": "Ordered HTML lists (`<ol>`) or clearly numbered step headings map cleanly to numbered snippet extraction. Google deprecated HowTo rich results on desktop and mobile in 2023, so schema alone won't win that slot."
+    },
+    {
+      "id": "OP073",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "What is the best way to optimize for 'People Also Ask' (PAA) boxes?",
+      "o": [
+        "Publish separate 150-word Q&A URLs for each PAA question",
+        "Add valid `FAQPage` markup summarizing hidden tab answers",
+        "Answer adjacent questions directly under clear subheadings",
+        "Collect PAA queries into a single sitewide glossary hub"
+      ],
+      "a": 2,
+      "e": "Covering real follow-up questions with crisp, direct answers inside a strong guide captures PAA visibility without fragmenting authority. Separate 150-word pages create thin content and cannibalization risks."
+    },
+    {
+      "id": "OP074",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "What happens if you already hold the Featured Snippet for a query on Google Search?",
+      "o": [
+        "You usually keep both the snippet and a top-three blue link",
+        "Your snippet impressions move into the Rich Results report",
+        "Your standard page-one organic listing is usually deduplicated",
+        "Your page gets prioritized ahead of local pack results too"
+      ],
+      "a": 2,
+      "e": "Since Google's 2020 deduplication update, winning the Featured Snippet serves as your page-one organic result rather than doubling up. Snippet traffic still reports under the main Search Console Performance tab."
+    },
+    {
+      "id": "OP075",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "Which HTML element is most effective for winning table Featured Snippets on comparison or pricing queries?",
+      "o": [
+        "Clean `<dl>` definition lists pairing names with prices",
+        "Responsive CSS Grid divs styled with sticky header rows",
+        "Semantic `<table>` markup with `<thead>` and `<th>` headers",
+        "Nested `<ul>` lists separating plan attributes per bullet"
+      ],
+      "a": 2,
+      "e": "Semantic HTML tables expose explicit rows, columns, and headers that Google parses directly into table snippets. Visual CSS grids built from `<div>` tags lack that tabular relationship in raw markup."
+    },
+    {
+      "id": "OP076",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "Why can winning a Featured Snippet on a simple fact query ('what year was X founded') yield low CTR?",
+      "o": [
+        "Google omits clickable source links on one-line facts",
+        "Search Console counts snippet clicks only on mobile SERPs",
+        "Google rotates snippet sources hourly for simple fact terms",
+        "Searchers get the complete answer without clicking through"
+      ],
+      "a": 3,
+      "e": "Instant factual queries satisfy users right on the SERP, driving zero-click behavior even when you rank #0. Multi-step or comparison snippets earn stronger clicks because users still want deeper context."
+    },
+    {
+      "id": "OP077",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "What does the `data-nosnippet` HTML attribute allow a site owner to control?",
+      "o": [
+        "Blocking specific spans or divs from Google SERP snippets",
+        "Excluding an entire URL from Featured Snippet eligibility",
+        "Preventing Google from swapping out the custom `<title>` tag",
+        "Stopping Googlebot from caching or indexing that section"
+      ],
+      "a": 0,
+      "e": "`data-nosnippet` keeps tagged elements like cookie banners or legal disclaimers out of text snippets without blocking indexing. To cap snippet length pagewide, use the `max-snippet` robots meta directive instead."
+    },
+    {
+      "id": "OP078",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "Which rich result did Google significantly restrict in 2023 so it mostly appears only for authoritative government and health sites?",
+      "o": [
+        "Breadcrumb trail rich results under organic titles",
+        "`HowTo` step-by-step rich results on mobile results",
+        "`Product` price and stock rich results for retailers",
+        "`FAQPage` dropdown rich results in standard listings"
+      ],
+      "a": 3,
+      "e": "In August 2023 Google restricted `FAQPage` rich results primarily to authoritative government and health sites. `HowTo` rich results were deprecated outright across devices in September 2023 rather than restricted to those verticals."
+    },
+    {
+      "id": "OP079",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "How does the `max-snippet:[number]` meta robots directive behave?",
+      "o": [
+        "It caps visible snippet length in characters on SERPs",
+        "It sets minimum length needed for snippet extraction",
+        "It stops Googlebot from parsing words past that limit",
+        "It caps meta description length inside CMS exports"
+      ],
+      "a": 0,
+      "e": "`max-snippet` limits the character length Google may show in a text snippet, while still indexing the full page. Setting it too low or to `0` can opt the page out of Featured Snippets altogether."
+    },
+    {
+      "id": "OP080",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Featured Snippets & SERP Features",
+      "q": "What is the strongest approach to win 'video key moments' on a how-to page where video is prominent?",
+      "o": [
+        "Embed a helpful video with timestamps and `VideoObject`",
+        "Add `VideoObject` markup referencing your YouTube channel",
+        "Link to an external YouTube clip inside the top intro",
+        "Upload short muted MP4 loops beside each step heading"
+      ],
+      "a": 0,
+      "e": "An embedded, relevant video supported by clear chapter timestamps (`Clip` or `SeekToAction`) and valid `VideoObject` markup unlocks key moments. Pointing schema to a channel page or linking externally rarely triggers key-moment extraction on your URL."
+    },
+    {
+      "id": "OP081",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Content Freshness & Pruning",
+      "q": "What is 'Query Deserves Freshness' (QDF) in Google Search?",
+      "o": [
+        "A ranking boost given to all posts updated every quarter",
+        "A system favoring newer pages when topics spike or evolve",
+        "A crawl setting pushing recently edited URLs in sitemaps",
+        "A gradual decay signal applied to pages past 24 months"
+      ],
+      "a": 1,
+      "e": "QDF surfaces fresher results when news, seasonal shifts, or evolving specs drive demand for up-to-date coverage. It does not apply a blanket age penalty to genuinely evergreen pages."
+    },
+    {
+      "id": "OP082",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Content Freshness & Pruning",
+      "q": "Why is changing a post's 'Last Updated' date without making meaningful content improvements bad practice?",
+      "o": [
+        "It lowers crawl frequency when content hashes stay static",
+        "Google detects shallow date edits and users see stale info",
+        "It resets the URL's internal PageRank calculation cycle",
+        "It disqualifies the page from appearing in Discover feeds"
+      ],
+      "a": 1,
+      "e": "Bumping timestamps without real updates erodes reader trust and conflicts with Google's freshness guidance. Unchanged hashes may slow recrawling, yet the core harm is fake freshness signals and stale advice."
+    },
+    {
+      "id": "OP083",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Content Freshness & Pruning",
+      "q": "When auditing an old blog post with declining traffic, what is the first diagnostic check before rewriting?",
+      "o": [
+        "Audit GSC queries and SERPs for intent or rival shifts",
+        "Refresh the publish date and resubmit via URL Inspection",
+        "Expand thin subsections to match top-three word counts",
+        "Build new internal links from top-traffic pillar guides"
+      ],
+      "a": 0,
+      "e": "Diagnose whether decay comes from lost rankings, shifted intent, SERP features, or outdated facts before investing editorial time. Blindly expanding word counts or bumping dates fixes none of those root causes."
+    },
+    {
+      "id": "OP084",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Content Freshness & Pruning",
+      "q": "What is 'content pruning' in an SEO site audit?",
+      "o": [
+        "Cutting older articles down to lean 800-word summaries",
+        "Removing, merging, or noindexing obsolete low-value URLs",
+        "Stripping expired outbound citations from evergreen posts",
+        "Disallowing low-traffic tag archives inside `robots.txt`"
+      ],
+      "a": 1,
+      "e": "Pruning cleans up outdated, thin, or redundant URLs via removal, consolidation, or noindex to focus quality and crawl efficiency. Shortening strong long-form guides or blocking URLs in `robots.txt` misses the strategic goal."
+    },
+    {
+      "id": "OP085",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Content Freshness & Pruning",
+      "q": "Before deleting a zero-traffic old article during content pruning, what should you check first?",
+      "o": [
+        "Whether it has external backlinks or assisted conversions",
+        "Whether it still ranks inside page two for any term",
+        "Whether it uses an evergreen slug free of year numbers",
+        "Whether it carries recent `dateModified` schema tags"
+      ],
+      "a": 0,
+      "e": "A zero-traffic URL with quality backlinks or assisted conversions should be 301 redirected or retained rather than left to 404. Year-free slugs matter when keeping a page, not as the primary gate before deletion."
+    },
+    {
+      "id": "OP086",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Content Freshness & Pruning",
+      "q": "Why should you keep the same URL slug when updating an annual guide (e.g., `/best-crm-software/` instead of `/best-crm-software-2024/`)?",
+      "o": [
+        "Google ranks evergreen slugs higher for generic queries",
+        "Date slugs require canonicals pointing to the newest year",
+        "One evergreen slug retains backlinks and ranking history",
+        "Annual URLs split crawl budget across sitemap subfolders"
+      ],
+      "a": 2,
+      "e": "Keeping one permanent URL accumulates links, history, and bookmarks year after year, whereas dated slugs force annual redirects or link splitting. Adding a year in the slug does not meaningfully affect crawl budget."
+    },
+    {
+      "id": "OP087",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Content Freshness & Pruning",
+      "q": "Which pages are typically the highest-ROI candidates for a content refresh?",
+      "o": [
+        "Pages in positions 4-15 with slipping clicks and high views",
+        "Zero-impression posts published more than four years ago",
+        "High-traffic glossary pages with low direct conversions",
+        "Pages ranking #1 with climbing CTR and steady demand"
+      ],
+      "a": 0,
+      "e": "Striking-distance pages (positions 4-15) and slipping winners already have proven relevance, so targeted updates yield fast rebounds. Zero-impression posts often need repositioning or consolidation rather than a light refresh."
+    },
+    {
+      "id": "OP088",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Content Freshness & Pruning",
+      "q": "How should you handle a seasonal event page (like a Black Friday deals page) after the event ends?",
+      "o": [
+        "Return 404 post-season and relaunch a fresh URL next fall",
+        "Add `noindex` in January and remove the tag in September",
+        "Redirect it to the homepage until the next event opens",
+        "Keep the URL live with an 'updates next season' notice"
+      ],
+      "a": 3,
+      "e": "Leaving the evergreen seasonal URL live preserves links and index history so it ranks fast when demand returns. Rotating 404s or `noindex` tags forces Google to re-evaluate the page every year."
+    },
+    {
+      "id": "OP089",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Content Freshness & Pruning",
+      "q": "What is the best visible date signal to show on a genuinely updated evergreen guide?",
+      "o": [
+        "Only the original publish date to preserve page age",
+        "No visible dates, keeping `datePublished` in schema",
+        "An 'Updated on' date matching `dateModified` schema",
+        "A dynamic date stamp updating on minor CMS edits"
+      ],
+      "a": 2,
+      "e": "An accurate visible update date synced to `dateModified` gives both readers and Google clear, verifiable freshness signals. Hiding dates or bumping them on minor typo fixes invites mistrust and rewrite overrides."
+    },
+    {
+      "id": "OP090",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Content Freshness & Pruning",
+      "q": "When a refresh involves updating facts and adding missing subtopics, what should you do in GSC right after publishing?",
+      "o": [
+        "Submit the URL to Removals so Google drops stale text",
+        "Resubmit the XML sitemap to boost domain crawl priority",
+        "Request indexing via URL Inspection and track queries",
+        "Update `lastmod` only and avoid manual recrawl requests"
+      ],
+      "a": 2,
+      "e": "URL Inspection speeds recrawling on priority refreshes, then monitoring GSC shows whether impressions and CTR rebound. Using Removals pulls the page from search rather than forcing a fresh snippet."
+    },
+    {
+      "id": "OP091",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Image & Media On-Page SEO",
+      "q": "What is the primary purpose of the HTML `alt` attribute on an `<img>` element?",
+      "o": [
+        "Providing a hover tooltip description for desktop browsers",
+        "Adding secondary keyword variants below hero headlines",
+        "Supplying fallback text for accessibility and image context",
+        "Signaling lazy-loading priority to Chrome rendering queues"
+      ],
+      "a": 2,
+      "e": "Alt text serves screen readers, broken-image states, and crawler understanding of what the visual depicts. Desktop tooltips come from the `title` attribute, not `alt`."
+    },
+    {
+      "id": "OP092",
+      "sub": "onpage",
+      "set": 1,
+      "topic": "Image & Media On-Page SEO",
+      "q": "How should you write `alt` text for a purely decorative icon or background divider image?",
+      "o": [
+        "Leave out the `alt` attribute so crawlers ignore it",
+        "Use a brief generic label like 'section divider icon'",
+        "Set an empty `alt=''` so screen readers skip past it",
+        "Describe the icon shape and brand color for clarity"
+      ],
+      "a": 2,
+      "e": "An empty `alt=''` tells assistive technology to ignore the decorative asset silently. Omitting `alt` completely causes some screen readers to announce the raw image filename instead."
+    },
+    {
+      "id": "OP093",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Image & Media On-Page SEO",
+      "q": "Why is naming an image file `utah-hail-damage-shingles.webp` better than `IMG_4928.jpg`?",
+      "o": [
+        "Descriptive slugs give extra image context clues",
+        "Filename keywords outrank `alt` text in Image Search",
+        "Numeric camera names lower crawl rates in Image Search",
+        "Hyphenated names replace the need for full `alt` text"
+      ],
+      "a": 0,
+      "e": "Clean, descriptive filenames supplement alt text and surrounding prose when Google interprets an image. They do not replace `alt` text, which remains mandatory for accessibility and stronger context."
+    },
+    {
+      "id": "OP094",
+      "sub": "onpage",
+      "set": 2,
+      "topic": "Image & Media On-Page SEO",
+      "q": "When an image is wrapped inside an `<a>` hyperlink with no text, what does Google treat as the link's anchor text?",
+      "o": [
+        "The `title` attribute on the enclosing `<a>` wrapper",
+        "The descriptive filename slug inside the `src` path",
+        "The image's `alt` attribute value on the `<img>` tag",
+        "The nearest `<figcaption>` or heading above the link"
+      ],
+      "a": 2,
+      "e": "For linked images without visible anchor text, Google uses the `<img>` `alt` attribute as the link anchor. Leaving `alt` blank loses both accessibility clarity and anchor context."
+    },
+    {
+      "id": "OP095",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Image & Media On-Page SEO",
+      "q": "Which modern image format generally offers the best balance of small file size and broad browser support for web photos?",
+      "o": [
+        "PNG-24 for crisp compression across detailed photography",
+        "WebP, paired optionally with AVIF sources and fallbacks",
+        "SVG wrappers embedding high-resolution raster snapshots",
+        "Progressive JPEG optimized strictly at 95% export quality"
+      ],
+      "a": 1,
+      "e": "WebP balances steep compression with universal modern browser support, while AVIF shrinks payloads further with fallback handling. PNG-24 inflates photo payloads dramatically, and wrapping JPEGs in SVG adds overhead without vector benefits."
+    },
+    {
+      "id": "OP096",
+      "sub": "onpage",
+      "set": 3,
+      "topic": "Image & Media On-Page SEO",
+      "q": "Why is SVG usually the ideal format for simple diagrams, icons, and brand logos on web pages?",
+      "o": [
+        "Vector paths stay sharp at any size with tiny payloads",
+        "SVGs qualify for extra Google Image Search badge slots",
+        "Inline SVGs bypass CLS reservations on responsive grids",
+        "SVGs compress multi-tone gradients better than WebP files"
+      ],
+      "a": 0,
+      "e": "Vector SVGs scale cleanly across retina displays while staying only a few kilobytes for crisp icons and diagrams. Complex photographic gradients still compress far better in WebP or AVIF."
+    },
+    {
+      "id": "OP097",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Image & Media On-Page SEO",
+      "q": "Why should critical text (like pricing tables or key takeaways) NOT be trapped solely inside JPEG/PNG images?",
+      "o": [
+        "Text in raster images limits indexing, copy, and access",
+        "Text-heavy images cannot render crisp fonts inside WebP",
+        "Google ignores image-only pricing tables on mobile SERPs",
+        "Embedded text inflates page DOM depth and slows parsing"
+      ],
+      "a": 0,
+      "e": "Native HTML text stays crawlable, responsive, copyable, and readable by screen readers and AI systems without OCR guesswork. Raster images do not add DOM nodes, so parsing overhead is not the core flaw."
+    },
+    {
+      "id": "OP098",
+      "sub": "onpage",
+      "set": 4,
+      "topic": "Image & Media On-Page SEO",
+      "q": "How do surrounding text and image captions affect Google Image Search visibility?",
+      "o": [
+        "Only `<figcaption>` text carries weight outside `alt` tags",
+        "Nearby headings, captions, and prose supply key context",
+        "EXIF camera metadata drives most Image Search relevance",
+        "Google maps visual relevance primarily from filename terms"
+      ],
+      "a": 1,
+      "e": "Google combines alt text, captions, filenames, and surrounding headings or paragraphs to understand an image. EXIF metadata is rarely used for ranking relevance compared to visible on-page context."
+    },
+    {
+      "id": "OP099",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Image & Media On-Page SEO",
+      "q": "Why should you avoid embedding a 4000px-wide raw photo into a 700px-wide blog column?",
+      "o": [
+        "Oversized files hurt LCP and waste mobile bandwidth",
+        "Image Search discounts photos wider than 2500 pixels",
+        "Oversized dimensions increase CLS even when sized right",
+        "Responsive CSS scaling breaks `<picture>` fallback sets"
+      ],
+      "a": 0,
+      "e": "Serving huge files forces mobile devices to download megabytes they never display, slowing LCP and wasting data. CLS comes from missing width/height reservations, not high source pixel dimensions alone."
+    },
+    {
+      "id": "OP100",
+      "sub": "onpage",
+      "set": 5,
+      "topic": "Image & Media On-Page SEO",
+      "q": "What is the SEO risk of hotlinking images directly from another website's server?",
+      "o": [
+        "Third-party origins lose Image Search indexing rights",
+        "Hotlinked assets pass your site's PageRank to that host",
+        "Google flags cross-origin image URLs as thin duplicate copy",
+        "Assets can break, lag, or create legal and trust issues"
+      ],
+      "a": 3,
+      "e": "External servers can delete, throttle, or swap hotlinked files at any time, harming UX, LCP, and copyright compliance. Hosting licensed assets on your own domain or CDN avoids those failures."
+    }
+  ]
+}

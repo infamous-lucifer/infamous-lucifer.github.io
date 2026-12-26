@@ -1,0 +1,1505 @@
+{
+  "pillar": "ghostwriting-media",
+  "questions": [
+    {
+      "id": "GM001",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "You are onboarding a busy SaaS founder for LinkedIn ghostwriting. Which asset captures their authentic voice fastest?",
+      "o": [
+        "Recorded 20-minute voice notes or raw call transcripts of real stories",
+        "A 1-page slide listing adjectives like bold, visionary, and concise",
+        "Five viral posts from unrelated SaaS founders they happen to admire",
+        "Their polished press release boilerplate drafted by an external agency"
+      ],
+      "a": 0,
+      "e": "Unscripted speech captures a founder's actual phrasing, skepticism, sentence rhythm, and pet peeves. Corporate boilerplates and adjective slides flatten everyone into the same generic tone."
+    },
+    {
+      "id": "GM002",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "Why should a ghostwriter maintain a 'Phrases They Say / Phrases They Hate' sheet for every client?",
+      "o": [
+        "Social algorithms penalize posts repeating identical words twice",
+        "It blocks clichés like 'game-changer' and preserves natural cadence",
+        "Clients require banned-word sheets for corporate trademark audits",
+        "Search crawlers use voice sheets to rank personal LinkedIn profiles"
+      ],
+      "a": 1,
+      "e": "One cringey phrase ('let's double-click on that' or 'humbled to share') destroys an executive's credibility with peers instantly. Logging real tics and dislikes keeps drafts sounding genuinely theirs."
+    },
+    {
+      "id": "GM003",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "A client keeps rewriting your clean LinkedIn drafts because 'it sounds too polite.' What is your best diagnostic step?",
+      "o": [
+        "Add extra exclamation points and upbeat emojis inside hook lines",
+        "Diff your drafts against their edits to log phrasing rules",
+        "Shorten every paragraph down to four words separated by line breaks",
+        "Ask them to supply polished final drafts and only fix small typos"
+      ],
+      "a": 1,
+      "e": "Diffing the executive's own redlines reveals exactly where they cut hedging words, sharpen verbs, or state blunt trade-offs—turning guesswork into a repeatable voice guide."
+    },
+    {
+      "id": "GM004",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "When capturing a technical CTO's voice vs. a consumer brand CEO's voice, what should differ most?",
+      "o": [
+        "Basic readability rules around breaking up dense 12-line paragraphs",
+        "Whether you keep spelling consistent across adjacent sentences",
+        "Evidence density, tolerance for nuance, and how claims get hedged",
+        "Whether every factual metric cited inside posts matches real data"
+      ],
+      "a": 2,
+      "e": "Both executives need clean structure and accurate facts, yet a CTO earns trust with crisp caveats and architecture trade-offs while a consumer CEO leans into vivid stories and product feel."
+    },
+    {
+      "id": "GM005",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "Which style-guide rule helps keep multiple ghostwriters aligned on an executive's tone?",
+      "o": [
+        "Requiring identical 14-word sentence lengths in every single draft",
+        "Attaching a 25-page slide deck detailing brand archetype theory",
+        "Pairing three 'Do / Don't' rewritten lines drawn from actual posts",
+        "Listing five buzzwords writers should drop into closing questions"
+      ],
+      "a": 2,
+      "e": "Side-by-side 'Instead of X, write Y' examples calibrated to real client copy teach rhythm and attitude far faster than abstract personality frameworks."
+    },
+    {
+      "id": "GM006",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "An executive sends you raw Slack rants full of useful opinions, but rough phrasing. How should you adapt them?",
+      "o": [
+        "Replace their argument with a softer viral template from last week",
+        "Sand off the strong opinion into safe neutral consensus advice",
+        "Paste the raw rant verbatim complete with typos and internal names",
+        "Keep the core stance and blunt insight while smoothing clarity gently"
+      ],
+      "a": 3,
+      "e": "Good ghostwriting preserves the edge and point of view while protecting confidentiality and readability. Over-polishing kills what makes the executive worth following."
+    },
+    {
+      "id": "GM007",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "Why should you capture a client's 'Anti-Goals' (topics they refuse to touch) before writing?",
+      "o": [
+        "Anti-goals automate scheduling queues across calendar platforms",
+        "Social platforms restrict posts exceeding three broad niche topics",
+        "Excluding topics lifts organic newsletter open rates by default",
+        "It prevents awkward drafts about politics, rivals, or sensitive deals"
+      ],
+      "a": 3,
+      "e": "Clear guardrails (e.g., no naming former employers, no partisan takes, no unannounced pricing) save wasted draft cycles and protect executive reputation."
+    },
+    {
+      "id": "GM008",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "What is the biggest warning sign that an executive's posts are starting to sound like generic AI ghostwriting?",
+      "o": [
+        "Symmetric 'It's not X, it's Y' hooks and zero concrete lived detail",
+        "Using occasional short paragraphs for mobile feed readability",
+        "Opening posts with one specific customer lesson learned recently",
+        "Posting consistently twice a week on the same core industry beat"
+      ],
+      "a": 0,
+      "e": "Overused rhetorical patterns ('In today's fast-paced world', 'It's not X, it's Y') combined with zero specific names, dates, or trade-offs scream synthetic template copy."
+    },
+    {
+      "id": "GM009",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "When should you record a fresh 30-minute voice-calibration interview with a long-term client?",
+      "o": [
+        "Every quarter or when product stage, market, or priorities shift",
+        "Never again once the initial onboarding voice doc is written up",
+        "Only if engagement drops below ten likes on three straight posts",
+        "Daily before drafting each individual social post or newsletter"
+      ],
+      "a": 0,
+      "e": "Executives' views, war stories, and customer conversations evolve quickly—fresh quarterly captures keep content anchored in current lived experience instead of recycled tales."
+    },
+    {
+      "id": "GM010",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Executive Voice Capture & Style Guides",
+      "q": "How do you test whether a drafted ghostwritten post genuinely passes as the client's voice?",
+      "o": [
+        "Check whether readability tools hit exactly Grade 5 across lines",
+        "Read aloud: 'would peers instantly recognize them here?'",
+        "Verify the post mirrors the exact word count of viral peers",
+        "Count whether at least four emojis break up the body text cleanly"
+      ],
+      "a": 1,
+      "e": "The peer-recognition ear test—reading aloud to hear cadence, humor, and word choice—catches stiff phrasing and off-character claims instantly."
+    },
+    {
+      "id": "GM011",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Interview-to-Essay Translation",
+      "q": "You finish a rambling 40-minute executive interview covering 7 topics. What belongs in the final 900-word essay?",
+      "o": [
+        "Verbatim transcript cleanup preserving every tangent and digression",
+        "All seven topics summarized chronologically to keep every point",
+        "One sharp central thesis with the strongest proof and stories",
+        "Half the essay spent introducing the interviewer's warm questions"
+      ],
+      "a": 2,
+      "e": "Great essays distill one memorable argument from sprawling conversation. Saving the remaining six good threads for separate posts yields stronger focus across every piece."
+    },
+    {
+      "id": "GM012",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Interview-to-Essay Translation",
+      "q": "What is the best question to ask an executive who gives flat, textbook answers during an interview?",
+      "o": [
+        "'How would you define leadership in one clear sentence today?'",
+        "'Can you summarize your top three best practices for teams?'",
+        "'What key trends are reshaping your industry moving forward?'",
+        "'Walk me through the exact mistake that taught you this rule.'"
+      ],
+      "a": 3,
+      "e": "Generic prompts elicit canned PR answers. Asking for a specific failure, pushback moment, or exact dollar trade-off unlocks vivid stories nobody else can write."
+    },
+    {
+      "id": "GM013",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Interview-to-Essay Translation",
+      "q": "While transcribing an interview, the executive says 'we cut onboarding time roughly in half—maybe 45%, I forget.' How do you draft it?",
+      "o": [
+        "Drop the example entirely even though it anchored the whole piece",
+        "Print '50% faster onboarding' confidently to sharpen the hook",
+        "Average the two guesses silently and publish '47.5% faster'",
+        "Flag the exact figure for client verification before printing"
+      ],
+      "a": 3,
+      "e": "Never round spoken guesses into hard published metrics without verification. Bracketing `[CONFIRM: exact onboarding reduction]` keeps the draft strong and factually defensible."
+    },
+    {
+      "id": "GM014",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Interview-to-Essay Translation",
+      "q": "When should you cut the transcript's opening five minutes of small talk and warm-up context?",
+      "o": [
+        "Start right at the tension or turning point, trimming warm-up",
+        "Keep warm-up chatter so essays feel authentically conversational",
+        "Summarize the calendar booking process briefly in paragraph one",
+        "Quote the interviewer's pleasantries inside the opening callout"
+      ],
+      "a": 0,
+      "e": "Spoken conversations take minutes to warm up; written essays must hook on line one. Open with the surprising moment or sharpest conviction and backfill context concisely."
+    },
+    {
+      "id": "GM015",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Interview-to-Essay Translation",
+      "q": "Your interview reveals an opinion that contradicts your client's own published help docs. What is the right call?",
+      "o": [
+        "Flag the mismatch before publishing under their name",
+        "Publish the bolder interview stance to stir lively feed debate",
+        "Silently rewrite their opinion so it matches the help doc text",
+        "Blame the old help docs directly inside the opening essay hook"
+      ],
+      "a": 0,
+      "e": "Catching internal contradictions protects both the executive and customer support team. Surface the gap cleanly so leadership decides which position is current."
+    },
+    {
+      "id": "GM016",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Interview-to-Essay Translation",
+      "q": "How do you preserve natural spoken energy when turning speech into structured prose?",
+      "o": [
+        "Keep every 'um', repeated phrase, and half-finished clause intact",
+        "Keep vivid analogies and pacing; cut false starts cleanly",
+        "Rewrite every informal analogy into formal academic terminology",
+        "Convert the full conversation into flat bullet points with colons"
+      ],
+      "a": 1,
+      "e": "Written essays need tighter syntax than raw transcripts, yet stripping out quirky metaphors leaves lifeless prose. Trim filler words while keeping the speaker's vivid mental pictures."
+    },
+    {
+      "id": "GM017",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Interview-to-Essay Translation",
+      "q": "What should you do when an executive tells a great story that happens to expose a weak spot in an old decision?",
+      "o": [
+        "Spin the setback as an intentional genius master plan in hindsight",
+        "Frame the lesson honestly—candor builds real credibility",
+        "Cut every hint of friction so the leader looks flawless always",
+        "Swap the story out for a generic textbook case from a rival firm"
+      ],
+      "a": 1,
+      "e": "Peers immediately tune out flawless victory laps; candidly naming what broke and what changed earns massive trust and real reader shares."
+    },
+    {
+      "id": "GM018",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Interview-to-Essay Translation",
+      "q": "If an interview runs short with thin examples, what beats padding the draft with AI-invented anecdotes?",
+      "o": [
+        "Double the introduction length with broad market stats padding",
+        "Invent one realistic 'hypothetical client' story disguised as real",
+        "Publish tighter length or ask two quick async follow-up notes",
+        "Add five rhetorical questions between paragraphs to reach 1,000w"
+      ],
+      "a": 2,
+      "e": "Fabricating stories under a real executive's byline breaks trust permanently. A tight 500-word essay or two fast Slack questions beats bloated fiction every time."
+    },
+    {
+      "id": "GM019",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Interview-to-Essay Translation",
+      "q": "Why should you capture the executive's exact phrasing for one or two key lines before cleaning the rest?",
+      "o": [
+        "Repeating exact spoken errors proves human authorship to algorithms",
+        "Quote blocks let search bots bypass plagiarism similarity checks",
+        "Signature phrases act as voice anchors keeping the piece unmistakably theirs",
+        "Verbatim lines eliminate the need for final legal or factual sign-off"
+      ],
+      "a": 2,
+      "e": "Keeping a founder's crisp one-liner ('we were building for an imaginary VP') preserves real personality that sanitized rewriting easily erases."
+    },
+    {
+      "id": "GM020",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Interview-to-Essay Translation",
+      "q": "What is the best structure for closing an executive thought-leadership essay?",
+      "o": [
+        "Three unrelated product changelog links pasted below the sign-off",
+        "A hard demo-booking pitch repeating hero landing page slogans",
+        "A 120-word paragraph reciting every subheading word for word",
+        "One memorable takeaway or honest open trade-off—not a sales pitch"
+      ],
+      "a": 3,
+      "e": "Thought leadership earns authority when the final line leaves readers thinking—not recoiling from an abrupt sales trap. Subtle next links belong in a quiet bio or footer note."
+    },
+    {
+      "id": "GM021",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "Which LinkedIn opening line outperforms 'Today I want to share 5 lessons on hiring' above the 'See more' fold?",
+      "o": [
+        "'We fired two top engineers last quarter—our spec failed.'",
+        "'Hiring great talent is honestly harder than ever in today's market.'",
+        "'I've been reflecting deeply about culture and growth this week.'",
+        "'Here is a quick framework every ambitious founder needs to read.'"
+      ],
+      "a": 0,
+      "e": "Concrete stakes and tension in line one earn the tap on 'See more.' Broad reflections and 'Today I want to share' formulas blend straight into feed noise."
+    },
+    {
+      "id": "GM022",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "What separates crisp LinkedIn readability from cringe 'broetry'?",
+      "o": [
+        "Splitting every single clause onto its own line with double blanks",
+        "Varied sentences with substance, not 1-word dramatic gaps",
+        "Ending every line with a cliffhanger teaser urging likes or comments",
+        "Removing all paragraphs above eight words to force vertical scrolling"
+      ],
+      "a": 1,
+      "e": "Mobile-friendly pacing uses short paragraphs where they earn clarity—mixing 1-line punchy beats with 2–3-sentence explanations feels adult and credible rather than manipulative."
+    },
+    {
+      "id": "GM023",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "Why should an X (Twitter) thread lead tweet stand fully on its own without forcing a click?",
+      "o": [
+        "Thread replies truncate past 20 words inside desktop home timelines",
+        "Readers judge value on tweet one and share standalone clarity most",
+        "X disables bookmarking on threads that include numbered indicators",
+        "External profile cards load faster when threads stay under 3 tweets"
+      ],
+      "a": 1,
+      "e": "If tweet one holds the core thesis or payoff crisply—no vague 'Thread:' tease—it earns trust, bookmarks, and reads down the stack."
+    },
+    {
+      "id": "GM024",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "Which LinkedIn post angle builds real authority among peers rather than vanity impressions?",
+      "o": [
+        "Asking generic poll questions like 'Remote or office? Comment below!'",
+        "Posting inspirational Monday quotes overlaid on sunny coffee photos",
+        "Sharing a concrete trade-off, real data, or post-mortem from work",
+        "Rephrasing trending news headlines with 'Agree?' tacked at the end"
+      ],
+      "a": 2,
+      "e": "Buyers and senior peers respect hard-won lessons and clear point-of-view trade-offs far more than low-effort engagement bait."
+    },
+    {
+      "id": "GM025",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "You need to share an article link on LinkedIn without hurting organic feed reach too much. What is common practice?",
+      "o": [
+        "Stack five tracking redirects inside the opening line above fold",
+        "Post just the raw bare URL with zero framing summary or takeaway",
+        "Give full core value inside the post; link quietly in copy or comments",
+        "Replace every noun in the post with hashtags to boost link clicks"
+      ],
+      "a": 2,
+      "e": "Native posts that deliver genuine standalone insight hold attention in-feed and still invite motivated readers to click through when they want the full artifact."
+    },
+    {
+      "id": "GM026",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "What kills a promising X thread halfway through tweet 4?",
+      "o": [
+        "Using numbered steps when walking through a sequential process",
+        "Dropping a sharp chart screenshot showing real before/after shifts",
+        "Ending each tweet cleanly with one self-contained concrete insight",
+        "Filler recap tweets repeating the same point with zero new proof"
+      ],
+      "a": 3,
+      "e": "Thread readers skim impatiently; if tweet 4 restates tweet 1 in fancier words, they bail instantly. Every post in the chain must earn its slot with a fresh point or example."
+    },
+    {
+      "id": "GM027",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "When an executive drafts a hot take criticizing a common tactic, what makes it smart rather than reckless?",
+      "o": [
+        "Hiding behind sarcastic phrasing so critics cannot pin their claim",
+        "Tagging three named competitors aggressively to spark quote replies",
+        "Stating sweeping absolutes with zero edge cases or real caveats",
+        "Critiquing the tactic and naming when it still works—not mocking people"
+      ],
+      "a": 3,
+      "e": "Attacking flawed methods while acknowledging nuance signals seasoned judgment and invites high-quality debate instead of petty pile-ons."
+    },
+    {
+      "id": "GM028",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "What makes a closing question on LinkedIn actually spark thoughtful peer comments?",
+      "o": [
+        "A specific lived prompt ('What metric fooled you first this year?')",
+        "A lazy one-word prompt like 'Thoughts?' or 'Agree? Drop a YES!'",
+        "A four-part essay prompt requiring ten minutes to answer well",
+        "Asking readers to tag three colleagues who need your product now"
+      ],
+      "a": 0,
+      "e": "Specific, low-ego prompts invite real stories from peers—turning the comment thread into added value instead of hollow 'Great post!' filler."
+    },
+    {
+      "id": "GM029",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "Why should ghostwriters write one clear idea per LinkedIn post instead of squeezing three mini-essays together?",
+      "o": [
+        "One crisp thesis stays memorable, scannable, and easy to reshare",
+        "LinkedIn hides posts containing more than two subtopic nouns",
+        "Multi-topic posts lose carousel formatting rights permanently",
+        "Single-idea posts bypass manual spam moderation review queues"
+      ],
+      "a": 0,
+      "e": "Mixing pricing, hiring, and AI tooling in one post blurs the takeaway so nobody remembers or reshares it. One focused angle per post builds a sharp week-long cadence."
+    },
+    {
+      "id": "GM030",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "LinkedIn & X POV Structure",
+      "q": "How do carousels (document slides) differ structurally from plain text posts on LinkedIn?",
+      "o": [
+        "Carousels perform best by pasting 200-word blog paragraphs per slide",
+        "Each slide needs one punchy beat driving curiosity to the next swipe",
+        "Slide 1 should stay blank white holding just the company logo mark",
+        "Repeating the exact plain-text post verbatim on slides lifts saves"
+      ],
+      "a": 1,
+      "e": "Document carousels work like mini visual decks: big readable headline, 1 sharp point per card, strong narrative progression, and a clean summary slide worth bookmarking."
+    },
+    {
+      "id": "GM031",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "Which newsletter subject line builds steady long-term opens without feeling clickbaity?",
+      "o": [
+        "Generic recurring label ('Weekly Newsletter Issue #42 — May')",
+        "Vague ALL-CAPS urgency ('OPEN NOW BEFORE THIS VANISHES!!!')",
+        "Specific curiosity with payoff ('Why our $9 tier flopped')",
+        "Bait-and-switch promise unrelated to the actual issue body copy"
+      ],
+      "a": 2,
+      "e": "Specific, honest tension earns opens while delivering what it promised keeps subscribers opening Issue #43 and beyond. Bait-and-switch kills sender trust fast."
+    },
+    {
+      "id": "GM032",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "Why does preview text (preheader) deserve as much editing care as the newsletter subject line?",
+      "o": [
+        "Empty preview fields remove unsubscribe links on Apple Mail",
+        "Search crawlers index preview text as the main page meta H1",
+        "Strong preview text overrides spam authentication DNS failures",
+        "Inboxes show it right beside the subject—it completes the hook"
+      ],
+      "a": 3,
+      "e": "Leaving preview text blank pulls messy clutter like 'View in browser | Unsubscribe' right beside your subject line. Treat it as line two of the pitch."
+    },
+    {
+      "id": "GM033",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "What turns a forgettable company newsletter into one readers actually forward to colleagues?",
+      "o": [
+        "Sending solely whenever leadership wants to promote a webinar",
+        "Pasting full press releases chronologically inside one digest",
+        "Stacking 28 unfiltered links with zero note on why each matters",
+        "A consistent editorial POV, real curation, and zero sales stuffing"
+      ],
+      "a": 3,
+      "e": "People subscribe to editors, not link dumps or promo calendars. Curated picks plus sharp 2-line commentary save readers time and make issues forward-worthy."
+    },
+    {
+      "id": "GM034",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "Why should a founder newsletter welcome email ask readers one simple reply question ('What's your #1 challenge right now?')?",
+      "o": [
+        "Replies boost inbox trust and surface future topic gold",
+        "Auto-replies double newsletter referral fees across ad networks",
+        "Asking questions lowers required unsubscribe button visibility",
+        "ESP tools grant verified badges to issues logging ten replies"
+      ],
+      "a": 0,
+      "e": "Two-way replies tell Gmail/Outlook readers genuinely want your mail while handing the ghostwriter exact subscriber vocabulary for future issues."
+    },
+    {
+      "id": "GM035",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "When should you write a recurring newsletter structure (e.g., 1 deep essay + 3 links + 1 tool)?",
+      "o": [
+        "Right away—predictable rhythm builds reading habit and cuts friction",
+        "Never, because readers grow bored unless format flips every week",
+        "Only after hitting 100,000 paid subscribers with dedicated staff",
+        "Only when sending automated transactional payment receipts out"
+      ],
+      "a": 0,
+      "e": "Predictable anatomy ('oh, 3-minute Monday read') makes busy subscribers keep opening week after week while streamlining editorial production."
+    },
+    {
+      "id": "GM036",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "Why is 'one clear primary link' better in a focused essay newsletter than ten competing CTAs?",
+      "o": [
+        "Mail providers reject emails holding over three outbound links",
+        "Competing calls split attention and lower clicks on the main asset",
+        "Single links bypass GDPR marketing-consent laws across Europe",
+        "Extra links slow mobile image rendering inside Outlook desktop"
+      ],
+      "a": 1,
+      "e": "When a newsletter is built around one story or release, giving readers one crisp next step avoids paradox-of-choice fatigue (save multi-link sections for clearly labeled link roundups)."
+    },
+    {
+      "id": "GM037",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "An email list's open rate stays steady at 42%, yet clicks suddenly plunge by half. What should a writer inspect first?",
+      "o": [
+        "Sender domain SPF records and corporate DMARC alignment rules",
+        "Link framing, buried CTA placement, and topic mismatch",
+        "Whether subject-line emoji count dropped from two down to zero",
+        "If Apple Mail stopped reporting unsubscribe header click logs"
+      ],
+      "a": 1,
+      "e": "Steady opens prove subjects still work; falling clicks mean the body didn't earn the click, the link sat hidden under a wall of text, or the copy answered everything flatly."
+    },
+    {
+      "id": "GM038",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "Why do smart newsletter teams prune cold unengaged subscribers after a respectful re-engagement nudge?",
+      "o": [
+        "Privacy regulators outlaw storing emails unopened for 30 days",
+        "Smaller lists lift paid sponsorship CPM pricing automatically",
+        "Dead emails hurt sender trust and push mail to spam tabs",
+        "Deleting cold rows removes historical open-rate charts forever"
+      ],
+      "a": 2,
+      "e": "Keeping thousands of zero-open addresses signals mailbox providers your content is unwanted, pulling down inbox placement for loyal readers who actually want it."
+    },
+    {
+      "id": "GM039",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "How should you handle writing an ad read or sponsor slot inside an intimate founder newsletter?",
+      "o": [
+        "Paste raw advertiser banner copy full of jarring hype adjectives",
+        "Blend sponsor claims silently into prose disguised as neutral tips",
+        "Label it clearly, write in the host voice, and vouch only for fits",
+        "Bury 'Sponsored' wording inside 8px light-grey footer text only"
+      ],
+      "a": 2,
+      "e": "Readers respect transparent, well-matched sponsorships framed in the newsletter's own plain voice. Disguised ads or off-fit pitches trigger rapid unsubscribes."
+    },
+    {
+      "id": "GM040",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Newsletter Voice & Reader Retention",
+      "q": "Why should plain-text-first formatting often beat heavy image-only newsletter layouts for thought leadership?",
+      "o": [
+        "Plain text strips legal footer requirements automatically worldwide",
+        "Image-only blasts block links from firing inside Apple Watch apps",
+        "Gmail blocks HTML stylesheets entirely on corporate workspaces",
+        "It feels personal, reads cleanly on dark mode, and loads instantly"
+      ],
+      "a": 3,
+      "e": "Clean letter-style layouts resemble a real note from a colleague—avoiding cropped dark-mode images, clipped messages, and promotional-tab bloat."
+    },
+    {
+      "id": "GM041",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "Which opening 10 seconds holds viewers best on a YouTube tutorial titled 'How I Cut Cloud Bills 40%'?",
+      "o": [
+        "Confirm the bill drop onscreen immediately and preview the 3 steps",
+        "Play a 7-second animated logo stinger with upbeat synth music",
+        "Greet viewers casually with 'Hey guys, welcome back to my channel!'",
+        "Recite a 45-second life story covering three earlier job roles"
+      ],
+      "a": 0,
+      "e": "The first seconds must confirm the title and thumbnail promise instantly—showing proof or payoff right away stops early drop-off. Logo stingers and greetings bleed viewers fast."
+    },
+    {
+      "id": "GM042",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "Why do YouTube writers craft the title and thumbnail concept BEFORE writing the full script?",
+      "o": [
+        "YouTube Studio blocks uploads lacking thumbnail titles at setup",
+        "The script must pay off the exact click promise without baiting",
+        "Thumbnail aspect ratios dictate exact spoken word counts yearly",
+        "Pre-written titles unlock automatic monetization on brand channels"
+      ],
+      "a": 1,
+      "e": "Packaging drives the click; retention rewards keeping that promise immediately. Writing the script blind often leads to rambling intros disconnected from the click hook."
+    },
+    {
+      "id": "GM043",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "What is an 'open loop' in YouTube scriptwriting?",
+      "o": [
+        "Leaving videos unfinished with no resolution to force comments",
+        "Raising a concrete question early and paying it off cleanly later",
+        "Looping the same B-roll clip continuously across silent narration",
+        "Repeating the call to subscribe at the start of every single chapter"
+      ],
+      "a": 1,
+      "e": "Teasing a genuine payoff ('Step 3 saved the most—and nearly broke production') keeps curiosity alive across transitions as long as you actually deliver the answer."
+    },
+    {
+      "id": "GM044",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "Why should spoken YouTube scripts be read aloud and written in a 2-column AV format (Visual | Audio)?",
+      "o": [
+        "Two-column layouts reduce MP4 rendering time inside video editors",
+        "Teleprompters reject single-column docs during 4K video export",
+        "Visuals carry half the story—don't repeat them in speech",
+        "Audio tracks sync faster to YouTube captions with wide tables"
+      ],
+      "a": 2,
+      "e": "Pairing what viewers *see* beside what they *hear* catches bloated narration ('as you can see here...') and prevents long static talking-head stretches."
+    },
+    {
+      "id": "GM045",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "Your retention graph shows a sharp cliff at 0:25 right after the hook. What likely caused it?",
+      "o": [
+        "Exporting stereo audio cleanly at standard -14 LUFS loudness",
+        "Missing end-screen video cards placed near the 10-minute mark",
+        "Pivot to long backstory or slow 'before we start, subscribe' plug",
+        "Adding accurate YouTube chapter timestamps inside descriptions"
+      ],
+      "a": 2,
+      "e": "Early cliffs signal momentum loss right after promising value—jumping directly into point one (and moving subscribe asks after real payoff) preserves viewers."
+    },
+    {
+      "id": "GM046",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "When scripting a 10-minute explainer, what keeps mid-video pacing engaging without noisy gimmicks?",
+      "o": [
+        "Inserting five abrupt mid-roll subscribe reminders per chapter",
+        "Screaming louder and speeding voiceover playback to 1.6× speed",
+        "Adding random meme sound effects after every technical term said",
+        "Adding clean pattern interrupts every 60–90s: demos, charts, pivots"
+      ],
+      "a": 3,
+      "e": "Visual shifts tied to the actual explanation—zooming a diagram, showing a real failure case, switching examples—reset attention naturally while elevating clarity."
+    },
+    {
+      "id": "GM047",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "Why is pasting a finished blog article directly into a teleprompter a bad scriptwriting habit?",
+      "o": [
+        "Blogs lack punctuation needed for automated caption timing",
+        "YouTube copyright filters flag text that matches your own blog",
+        "Spoken prose cannot reference technical tools or percentage stats",
+        "Written clauses run too long for breath and natural speech"
+      ],
+      "a": 3,
+      "e": "Reading formal nested sentences sounds robotic on camera and leaves speakers breathless. Spoken scripts favor crisp verbs, contractions, and conversational transitions."
+    },
+    {
+      "id": "GM048",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "Which video outro earns higher session watch time than saying 'Well, that's all for today—thanks for watching!'?",
+      "o": [
+        "Bridge straight into one related next problem and matching video",
+        "Play a 20-second silent fade-out listing every social handle link",
+        "Recap the entire tutorial word-for-word for two full minutes",
+        "List four unrelated playlists leaving viewers to guess the fit"
+      ],
+      "a": 0,
+      "e": "Saying 'thanks for watching' signals viewers to close the tab immediately. Linking naturally to the next logical video ('Now that crawl errors are clear, watch how to fix LCP next') keeps sessions rolling."
+    },
+    {
+      "id": "GM049",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "How many words roughly fit one crisp minute of natural narrated YouTube explanation?",
+      "o": [
+        "Roughly 130 to 160 words, leaving breathing room for visuals",
+        "Around 300 words packed nonstop with zero visual pause beats",
+        "About 45 words stretched slowly across repeated static graphics",
+        "Exactly 250 words required by automated YouTube speech indexing"
+      ],
+      "a": 0,
+      "e": "At ~140–150 wpm, complex ideas stay digestible and editors get natural breathing gaps for charts, zooms, and emphasis without racing."
+    },
+    {
+      "id": "GM050",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "YouTube Retention Hooks & Scripts",
+      "q": "Why should technical scripts cut 'click here, then click this button over here' when describing screen demos?",
+      "o": [
+        "Viewers mute YouTube tutorials during every screen-recording demo",
+        "Show the click; narrate why it matters and what changes",
+        "Naming UI buttons triggers software trademark copyright flags",
+        "Narrating interface steps lowers HD video encoding bitrates"
+      ],
+      "a": 1,
+      "e": "Eyes already track the cursor and zoom callout—narration adds way more value by explaining the decision logic, edge cases, and expected outcome."
+    },
+    {
+      "id": "GM051",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "In a 35-second vertical Short or Reel, what must happen in the first 1.5 to 3 seconds?",
+      "o": [
+        "Greet scrolling viewers warmly and explain your full career bio",
+        "Fade in slowly from black showing the podcast title card first",
+        "Pair a crisp visual cue with one bold spoken or onscreen claim",
+        "Ask people to follow and bookmark before delivering any insight"
+      ],
+      "a": 2,
+      "e": "Vertical feeds swipe past in under two seconds—an immediate visual + spoken hook stops thumbs long enough to earn the rest of the clip."
+    },
+    {
+      "id": "GM052",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "Why should every vertical script assume many viewers watch on mute initially?",
+      "o": [
+        "Caption overlays remove the need for clear spoken voice tracks",
+        "Reels and Shorts strip audio tracks automatically on mobile data",
+        "Silent views count twice inside short-form creator payout pools",
+        "Readable burned captions and visual hooks carry meaning without sound"
+      ],
+      "a": 3,
+      "e": "Commuters and office scrollers often browse muted; concise captions plus strong first-frame text guarantee the hook lands even before audio turns on."
+    },
+    {
+      "id": "GM053",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "How many ideas belong inside a single 45-second TikTok, Reel, or Short?",
+      "o": [
+        "Two contrasting topics leaving viewers to pick one in comments",
+        "All seven tips from a full blog post sped up to fit the clock",
+        "Three unrelated product plugs woven evenly into the final half",
+        "One crisp idea: setup, turn, and a single sharp payoff"
+      ],
+      "a": 3,
+      "e": "Packing seven ideas into 45 seconds leaves viewers retaining none. Cutting ruthlessly to one vivid takeaway drives completions, rewatches, and shares."
+    },
+    {
+      "id": "GM054",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "Where must key captions and text overlays sit inside a 9:16 vertical script layout?",
+      "o": [
+        "Centered safely clear of bottom descriptions and right-edge icons",
+        "Pinned tightly along the bottom 10% edge beneath username tags",
+        "Flush against the far right column beside like and share buttons",
+        "Tucked into the top status bar covering system battery indicators"
+      ],
+      "a": 0,
+      "e": "Platform UI buttons, handles, and captions overlap outer margins on 9:16 feeds—keeping key text inside central safe zones preserves legibility across every app."
+    },
+    {
+      "id": "GM055",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "How does a seamless-loop script boost short-form completion and rewatch metrics cleanly?",
+      "o": [
+        "The final clause flows smoothly back into line one's setup",
+        "Adding a loud glitch sound right before repeating the whole clip",
+        "Cutting mid-sentence aggressively to trick users into rewinding",
+        "Holding a 6-second static logo card after finishing the takeaway"
+      ],
+      "a": 0,
+      "e": "A natural narrative loop (ending right on the lead-in phrase to the opening thought) feels clever and satisfies viewers without cheap clickbait frustration."
+    },
+    {
+      "id": "GM056",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "When pulling a Short from a 60-minute podcast, which moment beats clipping a broad intro greeting?",
+      "o": [
+        "The opening banter introducing sponsor codes and weather chatter",
+        "A self-contained 40-second story or sharp stance needing zero setup",
+        "A vague tease that makes sense only after hearing minutes 10–30",
+        "Two minutes of quiet polite agreement closing out the recording"
+      ],
+      "a": 1,
+      "e": "Cold feed viewers owe the clip zero patience—pick standalone moments with clear premise, tension, and payoff inside 30–60 seconds."
+    },
+    {
+      "id": "GM057",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "Why should short-form scripts avoid cramming a long 'Follow, like, comment, link in bio' stack at the end?",
+      "o": [
+        "Algorithms penalize clips containing more than one verb in CTAs",
+        "Viewers swipe the moment fluff starts—pick one clear next step",
+        "Multi-CTA endings break automated video caption transcripts",
+        "Four calls to action double the upload encoding time in Shorts"
+      ],
+      "a": 1,
+      "e": "Every extra ask signals the video is over and tanks completion rate. End cleanly on the payoff, with at most one natural low-friction action."
+    },
+    {
+      "id": "GM058",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "How do you write visual B-roll cues cleanly inside a short-form talking-head script?",
+      "o": [
+        "Keep one locked wide camera frame uncut from second 0 to end",
+        "Leave every edit note vague like 'insert cool cinematic clips'",
+        "Pair specific proof visuals on key nouns (e.g., chart, UI, quote)",
+        "Change background color flashes randomly every half-second beat"
+      ],
+      "a": 2,
+      "e": "Showing the exact chart or screen right when you say the noun reinforces comprehension and holds visual momentum far better than random filler stock footage."
+    },
+    {
+      "id": "GM059",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "Which spoken phrasing works best for rapid vertical hooks?",
+      "o": [
+        "Long disclaimers covering edge cases before stating the point",
+        "Multi-clause academic setups delaying the verb until word 22",
+        "Short plain sentences naming the surprise or mistake up front",
+        "Stiff third-person summaries reading like legal release notes"
+      ],
+      "a": 2,
+      "e": "Leading directly with the crisp tension ('Most teams waste half their crawl budget here') respects fast feed pacing; nuances fit nicely in seconds 10–30."
+    },
+    {
+      "id": "GM060",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Short-Form Vertical Video Scripts",
+      "q": "What should you do when trimming a 120-word vertical draft down to 85 words for pacing?",
+      "o": [
+        "Drop the payoff twist so the hook fits inside a 15-second clip",
+        "Strip out specific numbers and examples while keeping broad hype",
+        "Keep all 120 words and ask the voice actor to talk 40% faster",
+        "Cut throat-clearing intros and repeat fluff; keep proof"
+      ],
+      "a": 3,
+      "e": "Tightening filler ('so basically what happens is') sharpens energy without forcing rushed speech or sacrificing the concrete proof that makes viewers save the clip."
+    },
+    {
+      "id": "GM061",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "Which podcast cold-open grabs new listeners faster than a 90-second theme song and host bio?",
+      "o": [
+        "A 15-second compelling guest clip, quick promise, and tight intro",
+        "Two minutes reading full guest resume degrees and past awards",
+        "Three stacked sponsor messages played before naming today's topic",
+        "Casual inside-joke banter referencing four older episodes briefly"
+      ],
+      "a": 0,
+      "e": "First-time listeners give audio shows seconds to prove value. Opening with a vivid snippet plus a crisp episode promise earns the full listen."
+    },
+    {
+      "id": "GM062",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "What makes podcast show notes genuinely useful for readers AND organic search?",
+      "o": [
+        "A bloated auto-transcript pasted raw with zero speaker labels",
+        "Clear summary, timestamped chapters, key links, and takeaways",
+        "One short teaser sentence saying 'Tune in to learn cool tips!'",
+        "A dense wall of keyword tags pasted below the guest headshot"
+      ],
+      "a": 1,
+      "e": "Scannable show notes with chapter timestamps and named resources help listeners jump to moments, earn citations, and give search engines rich semantic context."
+    },
+    {
+      "id": "GM063",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "Why do host-read podcast ads usually outperform stiff pre-written agency scripts?",
+      "o": [
+        "Host reads bypass legal FTC sponsorship disclosure guidelines",
+        "Natural host cadence and honest use-case stories hold listener trust",
+        "Agency audio spots play at lower volume limits on Apple Podcasts",
+        "Listeners skip host-read segments less if zero promo codes exist"
+      ],
+      "a": 1,
+      "e": "Adapting sponsor talking points into how the host genuinely talks prevents jarring tone shifts—while keeping disclosures and claims accurate."
+    },
+    {
+      "id": "GM064",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "In a spoken podcast ad read, why simplify promo URLs and codes (like `brand.com/show`) instead of UTM query strings?",
+      "o": [
+        "Short vanity links block competitors from hearing the ad spot",
+        "Podcast RSS players strip URLs containing question-mark strings",
+        "Listeners remember short spoken URLs without pausing or typing junk",
+        "UTM parameters violate Dynamic Ad Insertion audio loudness rules"
+      ],
+      "a": 2,
+      "e": "Audio audiences listen while driving or walking—saying 'slash-podcast' cleanly works on memory alone, while the destination redirect carries UTM tracking silently."
+    },
+    {
+      "id": "GM065",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "How should you prep interview questions for a podcast guest so answers go beyond rehearsed PR lines?",
+      "o": [
+        "Pack ten tiny sub-questions inside one rambling multi-part query",
+        "Send a generic list like 'Tell us your founding story from day 1'",
+        "Ask concrete sequence prompts ('What broke first?')—skip yes/no",
+        "Ask closed trivia prompts expecting one-word factual confirmations"
+      ],
+      "a": 2,
+      "e": "Short, single-focus, story-driven questions spark memorable episodes where guests drop real specifics instead of reciting their standard webinar deck."
+    },
+    {
+      "id": "GM066",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "What differentiates an engaging podcast episode title from a flat internal filing label?",
+      "o": [
+        "Stuffing ten broad topic keywords separated by pipes into titles",
+        "Leading with 'EP #142 — Chat With VP John Smith (Full Audio)'",
+        "Using vague poetic titles hiding the episode's actual topic",
+        "Clear tension or payoff first; episode number and name at end"
+      ],
+      "a": 3,
+      "e": "Most new listeners don't know your guest yet—leading with the concrete topic ('Why B2B Pricing Pages Lose Half Their Leads | Ep. 142') earns plays."
+    },
+    {
+      "id": "GM067",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "Why should podcast writers draft a short spoken guest-bio read rather than reading their LinkedIn profile verbatim?",
+      "o": [
+        "Listening apps mute episode intros running past twenty seconds",
+        "LinkedIn bios prohibit spoken reuse under public API licenses",
+        "Spoken guest reads need exact character caps under 140 symbols",
+        "Written bios pack clunky commas and titles exhausting to hear aloud"
+      ],
+      "a": 3,
+      "e": "Three crisp spoken sentences capturing *why this person matters to today's topic* land far warmer than reading a stiff CV filled with acronyms."
+    },
+    {
+      "id": "GM068",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "Which rule keeps podcast chapter labels useful for skimmers on Spotify and YouTube?",
+      "o": [
+        "Specific topic promises ('Fixing Crawl Traps')—not 'Part 2'",
+        "Funny inside references only repeat listeners understand clearly",
+        "Single broad timestamps dividing one hour into two 30m halves",
+        "Generic markers like 'Intro', 'Chat', 'Deep Dive', 'Wrapping Up'"
+      ],
+      "a": 0,
+      "e": "Descriptive chapter names turn long audio files into jumpable reference assets—serving both impatient listeners and Google Key Moments indexing."
+    },
+    {
+      "id": "GM069",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "When should you lightly edit a raw podcast transcript before publishing it alongside the episode?",
+      "o": [
+        "Fix garbled jargon, speakers, and punctuation; keep intent",
+        "Rewrite weak guest remarks silently into smarter new claims",
+        "Publish raw speech-to-text output including misspelled brand names",
+        "Delete every technical example to keep word counts under 500"
+      ],
+      "a": 0,
+      "e": "Clean transcripts make episodes searchable, accessible, and quotable without distorting what guests actually said."
+    },
+    {
+      "id": "GM070",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Podcast Intros, Show Notes & Ad Reads",
+      "q": "What should a podcast call-to-action at episode end avoid doing?",
+      "o": [
+        "Suggesting one matching next episode or relevant newsletter link",
+        "Stacking five competing asks (rate, share, join Slack, buy, DM)",
+        "Thanking the guest warmly with one clean place to find their work",
+        "Matching the single CTA URL printed prominently in show notes"
+      ],
+      "a": 1,
+      "e": "Audio listeners recall at most one action while finishing an episode. Stacking five asks ensures they complete none."
+    },
+    {
+      "id": "GM071",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "What keeps a 45-minute B2B webinar from turning into a dull disguised product brochure?",
+      "o": [
+        "Read 120 words of dense slide text verbatim while clicking slowly",
+        "Walk through every sidebar settings tab starting on minute three",
+        "Teach a real workflow framework first; tie product demo late",
+        "Save all practical examples for gated email follow-up PDFs only"
+      ],
+      "a": 2,
+      "e": "Attendees give 45 minutes to solve a live job problem. Delivering genuine standalone teaching earns trust—making a brief, focused product tie-in feel natural instead of ambush selling."
+    },
+    {
+      "id": "GM072",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "Why should presentation slide text stay sparse while speaker notes hold the full narrative?",
+      "o": [
+        "PowerPoint blocks exporting decks containing crowded speaker notes",
+        "Video meeting tools compress small slide paragraphs into pixels",
+        "Sparse slides reduce attendee Q&A submissions by default",
+        "People cannot read crowded slides and listen closely at once"
+      ],
+      "a": 3,
+      "e": "Split attention kills retention: putting one crisp headline + visual cue on-slide lets listeners absorb your spoken story instead of reading silently ahead of you."
+    },
+    {
+      "id": "GM073",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "Which deck outline structure holds executive attention better than a laundry list of features?",
+      "o": [
+        "Unstructured FAQ slides opening before stating the core problem",
+        "Team org chart, founding timeline, 14 feature icons, pricing table",
+        "Twenty stacked customer logos followed by product roadmap bullets",
+        "Costly status quo, what changed, proof, plan, and clear decision"
+      ],
+      "a": 3,
+      "e": "A tension-to-decision arc anchors *why act now* before walking into how the solution works—keeping senior rooms engaged from slide one."
+    },
+    {
+      "id": "GM074",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "When scripting live webinar polls, where do they add the most value?",
+      "o": [
+        "Early to capture audience context and tailor live examples",
+        "Randomly mid-sentence while walking through complex math charts",
+        "Only after the closing Q&A once most attendees have dropped off",
+        "Every three minutes nonstop to maximize click count metrics"
+      ],
+      "a": 0,
+      "e": "An early poll ('How big is your content team?') turns a passive broadcast into a tailored session and hands the speaker instant live transition energy."
+    },
+    {
+      "id": "GM075",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "What is an 'action title' on a consulting or executive presentation slide?",
+      "o": [
+        "A headline stating the slide's takeaway ('Churn fell 18% post-fix')",
+        "A vague category label like 'Q3 Customer Retention Results Overview'",
+        "A decorative quote floating beside unlabeled pie charts cleanly",
+        "A tiny footer caption listing the data export query timestamp"
+      ],
+      "a": 0,
+      "e": "Reading action titles top-to-bottom should tell the whole deck story in 30 seconds—busy executives grasp the conclusion immediately and scan the chart to verify."
+    },
+    {
+      "id": "GM076",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "Why leave explicit buffer time for Q&A inside a webinar script run-of-show?",
+      "o": [
+        "Webinar tools auto-close broadcasts unless Q&A lasts 15 minutes",
+        "Real attendee doubts drive conversions and spark future content",
+        "Empty Q&A blocks hide technical lag in slide deck transitions",
+        "Questions replace the need for follow-up replay email sequences"
+      ],
+      "a": 1,
+      "e": "Live Q&A exposes the exact real-world objections your slides missed—often producing the most memorable moments and sharpest follow-up post ideas."
+    },
+    {
+      "id": "GM077",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "How should you script transitions between co-presenters on a joint webinar?",
+      "o": [
+        "Improvise silently leaving five awkward seconds on muted mics",
+        "Write explicit handoff lines naming the next speaker and topic",
+        "Have the second host re-introduce their full career bio midway",
+        "Close the screen share completely between every single speaker"
+      ],
+      "a": 1,
+      "e": "Crisp scripted handoffs ('That covers audit fixes—Priya, walk us through how your team ships them') keep energy seamless and professional."
+    },
+    {
+      "id": "GM078",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "What should you do when turning a live webinar deck into an emailed leave-behind PDF?",
+      "o": [
+        "Strip out source links and dates to keep PDF sizes ultra-tiny",
+        "Send ultra-sparse slides holding just two mysterious words each",
+        "Add short context notes so visuals make sense without voiceover",
+        "Replace executive charts with stock photos to lighten density"
+      ],
+      "a": 2,
+      "e": "Live slides rely on speech to fill gaps; standalone leave-behinds forwarded to bosses need crisp annotations so takeaways stand cleanly alone."
+    },
+    {
+      "id": "GM079",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "Why should a webinar registration page mirror the exact problem promise opened on slide 1?",
+      "o": [
+        "Registration keywords dictate automated recording caption quality",
+        "Matching text boosts Zoom video bitrate during heavy screenshare",
+        "Broken expectations cause fast minute-2 exits and poor trust",
+        "Aligned copy removes the need for calendar invite reminder notes"
+      ],
+      "a": 2,
+      "e": "If the invite promised 'Live GA4 debugging' and slide 1 opens with brand history, attendees close the tab feeling baited. Start immediately on the promised job."
+    },
+    {
+      "id": "GM080",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Webinar & Deck Narrative Scripting",
+      "q": "What makes a backup 'seed question' smart to keep in the webinar host's speaker notes?",
+      "o": [
+        "A secret announcement leaking unapproved Q4 pricing tiers early",
+        "A rigged glowing compliment praising the host's slide templates",
+        "An unrelated trivia quiz filling dead air after time runs over",
+        "A real common objection ready if live chat stays quiet at first"
+      ],
+      "a": 3,
+      "e": "Cold webinar rooms take 30 seconds to type the first question. Addressing one genuinely frequent question breaks the ice and gets real attendees posting fast."
+    },
+    {
+      "id": "GM081",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "You're turning one 2,000-word research essay into LinkedIn, X, newsletter, and Short assets. What separates native repurposing from lazy cloning?",
+      "o": [
+        "Pulling distinct hooks, proof, and pacing shaped to each channel",
+        "Pasting identical intro paragraphs across all four apps same day",
+        "Running one generic prompt asking AI to 'shorten this 4 times'",
+        "Posting exact URLs everywhere with zero standalone value given"
+      ],
+      "a": 0,
+      "e": "One anchor asset can feed a sharp visual carousel, a blunt LinkedIn hot take, a curated newsletter letter, and a 40s Short—each feeling native rather than copy-pasted."
+    },
+    {
+      "id": "GM082",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "Why should you stagger repurposed posts from one pillar asset across days/weeks rather than dumping all channels at once?",
+      "o": [
+        "Publishing same-day posts triggers cross-platform duplicate bans",
+        "Audiences overlap—staggering avoids fatigue and tests fresh angles",
+        "Staggering doubles canonical link equity passed to the essay",
+        "Analytics platforms fail to log UTM traffic sent the same hour"
+      ],
+      "a": 1,
+      "e": "People following you across X, LinkedIn, and email get bored seeing the exact same takeaway three times before lunch. Spacing angles extends asset lifespan cleanly."
+    },
+    {
+      "id": "GM083",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "What is the biggest giveaway when teams repurpose a podcast exclusively through raw AI summaries?",
+      "o": [
+        "Using bullet lists inside companion newsletter recap sections",
+        "Flat generic takeaways stripped of quirks, tension, and real quotes",
+        "Linking directly to episode chapter timestamps for quick access",
+        "Editing minor speech typos inside pulled guest pull-quotes"
+      ],
+      "a": 1,
+      "e": "AI summarizers sand off every spicy detail into bland abstractions ('communication matters'). Human editors pull the exact memorable tension and quotable lines."
+    },
+    {
+      "id": "GM084",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "Which part of a long case study makes the sharpest standalone short-form visual graphic?",
+      "o": [
+        "The standard company logo lockup beside 'Read Our Case Study!'",
+        "A dense screenshot of all 1,800 words shrunk to fit one square",
+        "One crisp before-and-after workflow shift or counterintuitive metric",
+        "The closing boilerplate biography summarizing founding milestones"
+      ],
+      "a": 2,
+      "e": "Visual feeds stop on instant clarity—one clean diagram or delta card tells a complete micro-story without squinting."
+    },
+    {
+      "id": "GM085",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "When should you skip repurposing a channel asset into another format altogether?",
+      "o": [
+        "Whenever the first channel's post beats average engagement rates",
+        "Never—every internal memo must ship across all five social feeds",
+        "When the piece lacks a real native hook for that channel's users",
+        "Only if graphic designers run out of matching template borders"
+      ],
+      "a": 2,
+      "e": "Forcing a hyper-niche changelog onto Instagram or TikTok wastes effort and dilutes brand focus. Repurpose high-signal insights where the audience actually lives."
+    },
+    {
+      "id": "GM086",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "How does maintaining a 'Core Insight Bank' (quotes, charts, mini-stories) speed repurposing without sounding repetitive?",
+      "o": [
+        "It guarantees higher Google rankings across every social profile",
+        "It lets automation bots repost identical text every thirty days",
+        "It replaces the need for ever interviewing clients or SMEs again",
+        "Writers remix verified building blocks into fresh angles each week"
+      ],
+      "a": 3,
+      "e": "Tagging raw proofs, sharp objections, and stats once lets teams craft genuinely distinct channel takes quickly while grounding every claim in verified source material."
+    },
+    {
+      "id": "GM087",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "When turning a customer Q&A webinar into SEO blog content, what crucial edit avoids thin fluff?",
+      "o": [
+        "Publish 15 separate 80-word URLs, one per fleeting Q&A question",
+        "Dump raw dialogue verbatim under one H1 labeled 'Webinar Recap'",
+        "Keep casual mic-check banter intact to preserve live webinar feel",
+        "Cluster answers by search intent, add structure, verify every claim"
+      ],
+      "a": 3,
+      "e": "Searchers don't want a rambling transcript—grouping related questions into focused, well-structured guides creates durable traffic while dodging thin pages."
+    },
+    {
+      "id": "GM088",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "What protects brand consistency when AI assists with resizing one essay into 5 channel drafts?",
+      "o": [
+        "Feed exact voice rules + source facts, then human-edit every hook",
+        "Accept raw first-draft outputs so posting velocity stays maximized",
+        "Ask AI to exaggerate stats slightly to raise feed click-through",
+        "Remove human sign-off once prompt templates hit ten past runs"
+      ],
+      "a": 0,
+      "e": "AI excels at rough structural reshaping when grounded in real facts and client do/don'ts—yet human taste must sharpen hooks, cut clichés, and verify claims."
+    },
+    {
+      "id": "GM089",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "Why should you link a Short or social clip thoughtfully back to the deep source asset only when relevant?",
+      "o": [
+        "Qualified viewers click deeper; forced links hurt watch retention",
+        "Outbound links automatically erase hashtag discoverability daily",
+        "Deep essays lose canonical indexing if social apps link inside",
+        "Unlinked clips legally waive copyright ownership on original ideas"
+      ],
+      "a": 0,
+      "e": "Let short-form clips stand strong on their own; adding subtle paths ('full template linked in pinned comment') catches genuinely motivated buyers without annoying scrollers."
+    },
+    {
+      "id": "GM090",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Cross-Channel Repurposing Without AI Sameness",
+      "q": "Which QA check catches 'cross-channel drift' before launching a repurposed campaign?",
+      "o": [
+        "Ensure every platform copy draft holds the exact same word count",
+        "Verify numbers, dates, and core claims match across every asset",
+        "Confirm hashtags repeat identically across email and video titles",
+        "Check whether each social post closes with identical emojis"
+      ],
+      "a": 1,
+      "e": "During rapid editing, one post often says '38% faster' while the Short says 'almost 50%'—reconciling facts across assets keeps brand credibility rock-solid."
+    },
+    {
+      "id": "GM091",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "You ghostwrote a spicy opinion post under a VP's name. Before scheduling it live, what is mandatory?",
+      "o": [
+        "Peer approval from another writer on your own agency account",
+        "Informal Slack thumbs-up given two weeks earlier on the topic",
+        "Explicit written approval of the exact final text by that VP",
+        "Auto-scheduling silently if no reply arrives within 24 hours"
+      ],
+      "a": 2,
+      "e": "Words under a real person's name carry career, PR, and legal consequences. Never rely on 'silence means approved'—secure clear sign-off on final copy."
+    },
+    {
+      "id": "GM092",
+      "sub": "ghostwriting-media",
+      "set": 1,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "A founder shares confidential customer churn numbers on a recorded call 'just for context.' How do you treat them?",
+      "o": [
+        "Save numbers inside a public portfolio case study once complete",
+        "Anonymize the company name and slip exact figures into a hook",
+        "Paste the transcript into public free chatbots to draft faster",
+        "Keep them completely out of drafts and third-party AI prompts"
+      ],
+      "a": 3,
+      "e": "Off-limits context must never leak into published posts, portfolios, or external LLM tools without explicit enterprise privacy and client clearance."
+    },
+    {
+      "id": "GM093",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "What should a ghostwriting contract clarify upfront regarding portfolio samples and bylines?",
+      "o": [
+        "Mandatory emoji density guidelines for future LinkedIn carousels",
+        "Exact social platform engagement guarantees per quarter minimum",
+        "Personal password sharing rules for corporate banking portals",
+        "Whether work stays confidential, credited, or usable in samples"
+      ],
+      "a": 3,
+      "e": "Agreeing upfront on NDA limits, credit, and anonymized portfolio rights prevents painful disputes when a ghostwriter later looks for new clients."
+    },
+    {
+      "id": "GM094",
+      "sub": "ghostwriting-media",
+      "set": 2,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "A client asks you to include a customer logo and quote inside their keynote deck. What check happens before lock?",
+      "o": [
+        "Confirm active written logo/quote permission in their contract",
+        "Pull the customer's PNG off Google Images if they pay invoices",
+        "Use the quote anonymously while keeping their crisp brand logo",
+        "Publish first and swap the logo later only if legal objects"
+      ],
+      "a": 0,
+      "e": "Paying invoices does not grant automatic marketing publicity rights—written approval protects both brands from contract breaches and awkward takedowns."
+    },
+    {
+      "id": "GM095",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "When citing an outside researcher's framework inside a ghostwritten essay, what keeps attribution clean?",
+      "o": [
+        "Credit the original author and link directly to their source work",
+        "Rename the concept slightly so it appears invented by your client",
+        "Paraphrase every step closely without mentioning where it began",
+        "Cite a random blog roundup that loosely summarized the study"
+      ],
+      "a": 0,
+      "e": "Crediting primary thinkers earns respect from sharp peers and avoids reputational blowback from perceived plagiarism."
+    },
+    {
+      "id": "GM096",
+      "sub": "ghostwriting-media",
+      "set": 3,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "Which approval workflow avoids endless back-and-forth Slack chaos for a busy executive?",
+      "o": [
+        "Pinging individual rough lines piecemeal at random evening hours",
+        "One weekly review doc with status tags, deadlines, and inline notes",
+        "Sending 12 separate Google Docs with mismatched sharing rights",
+        "Publishing drafts first and emailing links for retroactive tweaks"
+      ],
+      "a": 1,
+      "e": "Batching finalized drafts in one clean weekly sheet with exact publish dates lets executives review 4 posts in 10 focused minutes cleanly."
+    },
+    {
+      "id": "GM097",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "A client wants to publicly boast about 'fastest tool in the market' inside a video ad. What protects both of you?",
+      "o": [
+        "Ship the claim loudly and rely on tiny illegible disclaimer text",
+        "Ask for verifiable benchmark data or soften to a provable claim",
+        "Swap 'fastest' for 'guaranteed fastest' to look more decisive",
+        "Publish unchanged because spoken ads bypass advertising rules"
+      ],
+      "a": 1,
+      "e": "Unsubstantiated comparative superlatives trigger ad-platform rejections, competitor disputes, and FTC issues—spoken video claims face the exact same rigor as written ads."
+    },
+    {
+      "id": "GM098",
+      "sub": "ghostwriting-media",
+      "set": 4,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "How should a ghostwriter leave an executive's account cleanly after a retainer wraps?",
+      "o": [
+        "Post a public farewell thread on the executive's own LinkedIn feed",
+        "Keep admin passwords logged locally in case future work resumes",
+        "Hand back voice docs, drafts, and revoke account/token access fast",
+        "Reclaim earlier client-paid drafts onto your personal Medium blog"
+      ],
+      "a": 2,
+      "e": "Clean offboarding—returning assets, revoking delegated access, and honoring IP transfer—marks true professionalism and preserves long-term referrals."
+    },
+    {
+      "id": "GM099",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "Why should you link source footnotes privately in the review doc even when LinkedIn posts omit inline links?",
+      "o": [
+        "Hidden source lists extend video caption lengths automatically",
+        "LinkedIn reads private Google Docs links for search ranking trust",
+        "Reviewers and legal verify every number in seconds before launch",
+        "Footnotes remove the need for executive approval of bold claims"
+      ],
+      "a": 2,
+      "e": "Keeping source links beside each claim inside the review doc makes fact-checking effortless while letting final social copy stay clean and native."
+    },
+    {
+      "id": "GM100",
+      "sub": "ghostwriting-media",
+      "set": 5,
+      "topic": "Client Sign-Off, NDA & Fact Attribution",
+      "q": "If a ghostwritten post goes live with an accidental factual error, what is the cleanest fix?",
+      "o": [
+        "Blame the client publicly inside the comments for missed review",
+        "Delete the post silently hoping screenshots never circulate online",
+        "Leave the wrong stat live so edit history avoids losing feed reach",
+        "Notify the client fast, fix cleanly, and log the change"
+      ],
+      "a": 3,
+      "e": "Owning mistakes swiftly—alerting the client, fixing the exact error, and noting the correction if material—protects trust far better than stealth edits or blame."
+    }
+  ]
+}

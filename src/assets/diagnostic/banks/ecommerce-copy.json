@@ -1,0 +1,1505 @@
+{
+  "pillar": "ecommerce-copy",
+  "questions": [
+    {
+      "id": "EC001",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "A running-shoe PDP currently reads 'CloudStride v4'. Which title helps both searchers and buyers fastest?",
+      "o": [
+        "CloudStride v4 Men's Waterproof Trail Running Shoe",
+        "CloudStride v4 Premium Next-Gen Athletic Footwear Collection",
+        "CloudStride v4 — Built for Every Bold Outdoor Runner Today",
+        "SKU-88412 CloudStride v4 Official Store Product Page Online"
+      ],
+      "a": 0,
+      "e": "Pairing brand model with category, audience, and key attribute ('Waterproof Trail Running Shoe') matches how buyers search and scan cards. Superlatives and internal SKUs waste high-value title space."
+    },
+    {
+      "id": "EC002",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "Which copy block belongs directly below the product title and price above the fold on mobile?",
+      "o": [
+        "Full brand founding story covering three years of prototype sketches",
+        "A 1-to-2-line benefit hook plus key proof (rating or guarantee)",
+        "Complete care washing symbols and warehouse return postal addresses",
+        "A 400-word SEO keyword overview repeating every color SKU variant"
+      ],
+      "a": 1,
+      "e": "Above-the-fold mobile space must confirm fit, core benefit, and buying confidence in seconds. Long history essays and care details push Add to Cart below several thumb scrolls."
+    },
+    {
+      "id": "EC003",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "A cookware brand sells a $240 Dutch oven. Which bullet order respects shopper hierarchy best?",
+      "o": [
+        "Warehouse SKU barcode, carton weight, shipping box dims, pot size",
+        "Cooking payoff first, sizing/heat specs, then warranty and care",
+        "Founding date, factory city, steel alloy codes, enamel glaze temp",
+        "Full list of seasonal shades, gift-card note, oven FAQ, cooking tip"
+      ],
+      "a": 1,
+      "e": "Shoppers decide emotionally on payoff (even searing, dishwasher-easy) before verifying practical fit, heat ratings, and warranty. Carton barcodes and kiln temps belong lower down in specs."
+    },
+    {
+      "id": "EC004",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "Why should color or model differentiators sit clearly inside PDP subheadings when selling 4 similar backpacks?",
+      "o": [
+        "Color words raise checkout tax calculation accuracy on Stripe",
+        "Unique headings remove the need for product photography alt text",
+        "Duplicate generic titles hurt both user comparison and search",
+        "Subheadings automatically lower Meta catalog product rejection risk"
+      ],
+      "a": 2,
+      "e": "If four bags share identical copy, shoppers flip tabs guessing differences and Google struggles to distinguish URLs. Explicit capacity and use-case labels speed product selection."
+    },
+    {
+      "id": "EC005",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "A skincare PDP leads with 'Experience luminous radiance reimagined.' What is the sharper rewrite?",
+      "o": [
+        "Rediscover your natural daily glow with elevated clean care",
+        "The finest luxury facial treatment crafted for radiant skin",
+        "10% niacinamide serum that visibly calms redness in 4 weeks",
+        "Innovative dermatological luxury designed to brighten faces"
+      ],
+      "a": 2,
+      "e": "Naming the active ingredient, target issue, and typical timeline gives cautious skincare buyers something concrete to evaluate. Poetic abstractions sound identical across every competing bottle."
+    },
+    {
+      "id": "EC006",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "When should you drop vague buzzwords like 'premium quality' from a product bullet?",
+      "o": [
+        "Swap it for 'luxury grade' to signal stronger margin positioning",
+        "Keep it unless competitor ads already use the exact same phrase",
+        "Capitalize it cleanly so mobile readers notice quality signals",
+        "Replace it with a verifiable material, test, or warranty claim"
+      ],
+      "a": 3,
+      "e": "'Premium quality' proves nothing because cheap goods claim it too. Specific facts like 'full-grain vegetable-tanned leather' or '300-wash seam tested' earn instant credibility."
+    },
+    {
+      "id": "EC007",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "A hardware PDP lists 18 technical bullet items in one wall. How should a writer tighten it?",
+      "o": [
+        "Convert all 18 bullets into one smooth narrative paragraph block",
+        "Delete minor dimensions completely so shoppers email live support",
+        "Keep all 18 bullets at the top and reduce body font size to 11px",
+        "Move low-signal specs to a table; keep 4–5 outcome bullets on top"
+      ],
+      "a": 3,
+      "e": "Highlighting 4 to 5 deciding benefits upfront while neatly grouping full specs in an accordion or table helps both quick scanners and technical buyers finish fast."
+    },
+    {
+      "id": "EC008",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "Your PDP headline exceeds 95 characters on mobile and pushes the price below the fold. What is the clean fix?",
+      "o": [
+        "Trim filler modifiers so title, rating, and price sit in view",
+        "Shrink title text size to 13px so all 95 chars fit on two lines",
+        "Hide the price until shoppers select a color swatch option first",
+        "Remove the product rating badge to reclaim vertical hero padding"
+      ],
+      "a": 0,
+      "e": "Concise titles keep the core anchor items—product name, star proof, and price—visible together on first load. Hiding price or shrinking type breaks usability and trust."
+    },
+    {
+      "id": "EC009",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "When should you include 'Best for:' line copy right under a product summary?",
+      "o": [
+        "When shoppers pick between similar SKUs with distinct use cases",
+        "Only inside paid email blasts after visitors abandon checkout",
+        "Never, because naming one group blocks unrelated impulse buyers",
+        "Inside footer links to raise internal anchor count on collections"
+      ],
+      "a": 0,
+      "e": "A crisp 'Best for: 2-day carry-on trips' label helps buyers self-select confidently across multi-SKU catalogs, lowering returns and decision paralysis."
+    },
+    {
+      "id": "EC010",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "PDP Titles & Benefit Hierarchy",
+      "q": "What makes a PDP's 'In the Box' list valuable on electronics or kit products?",
+      "o": [
+        "It raises word count to compete with long editorial review blogs",
+        "It removes doubt about extra cables, adapters, or hidden add-ons",
+        "It replaces the need for warranty terms inside checkout policies",
+        "It guarantees automatic Google Merchant free-shipping badge tags"
+      ],
+      "a": 1,
+      "e": "Buyers hesitate on kits when unsure whether power bricks or mounts are included. Clear itemization prevents pre-purchase support tickets and 'missing cable' returns."
+    },
+    {
+      "id": "EC011",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "A sleeping-bag spec sheet says '800-fill hydrophobic down, 18 oz.' Which line translates spec into outcome best?",
+      "o": [
+        "Engineered with advanced moisture-resistant lofted down fill",
+        "Contains 800-fill premium hydrophobic feathers for outdoor sports",
+        "Packs smaller than a water bottle and stays warm even if damp",
+        "Eighteen ounces of ultralight insulated backpacking technology"
+      ],
+      "a": 2,
+      "e": "Backpackers care what 800-fill and hydrophobic actually feel like on trail—less pack bulk and warmth in damp weather. Repeating jargon fails non-expert shoppers."
+    },
+    {
+      "id": "EC012",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "A power bank lists '20,000 mAh, 65W USB-C PD.' Which benefit phrasing earns instant comprehension?",
+      "o": [
+        "Dual-stage 65-watt lithium polymer discharge delivery module",
+        "Universal Type-C Power Delivery voltage-regulated travel pack",
+        "High-capacity 20,000 milliamp-hour portable charging brick",
+        "Charges a laptop once or your phone 4 times on a flight"
+      ],
+      "a": 3,
+      "e": "Translating mAh and watts into real charge counts lets travelers understand immediately whether it covers a long flight without doing battery math."
+    },
+    {
+      "id": "EC013",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "A vacuum cites '60 dB operating volume.' Which copy makes that number meaningful to apartment buyers?",
+      "o": [
+        "Built with whisper-tuned brushless suction acoustic insulation",
+        "Produces 72 dB suction metrics audited in standard lab booths",
+        "Operates seamlessly inside our low-noise acoustic spec envelope",
+        "Runs at 60 decibels—about the level of normal conversation"
+      ],
+      "a": 3,
+      "e": "Anchoring 60 dB to an everyday sound (normal conversation) makes acoustic specs tangible for parents or pet owners cleaning around naps. Technical lab phrasing alone leaves buyers guessing."
+    },
+    {
+      "id": "EC014",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "You're translating 'IP68 water resistance' for a rugged speaker. Which statement avoids legal overclaiming?",
+      "o": [
+        "Dust-tight and handles brief freshwater dunks up to rated depth",
+        "Completely waterproof forever in oceans, pools, and steam saunas",
+        "Submerge safely during deep diving or hot-tub trips every week",
+        "Guaranteed indestructible against saltwater spray and pool shocks"
+      ],
+      "a": 0,
+      "e": "IP68 lab ratings specify freshwater depth/duration limits—not saltwater, saunas, or permanent submersion. Accurate framing avoids warranty disputes and angry 1-star reviews."
+    },
+    {
+      "id": "EC015",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "Which rule keeps the 'feature + proof + so-what' pattern credible on technical gear PDPs?",
+      "o": [
+        "Pair the exact spec with what it helps the buyer do or avoid",
+        "Lead with vague emotional hype and hide the raw numeric spec",
+        "Keep manufacturer codes verbatim because experts hate plain text",
+        "List every raw metric twice using both metric and imperial prose"
+      ],
+      "a": 0,
+      "e": "Pairing real data with practical payoff ('3-layer GORE-TEX shell — stays dry in steady mountain rain') serves both technical buyers and newcomers cleanly."
+    },
+    {
+      "id": "EC016",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "A monitor lists '99% sRGB, 300 nits brightness.' Why shouldn't you drop the raw numbers after rewriting benefits?",
+      "o": [
+        "Google Merchant feeds reject PDPs missing brightness word strings",
+        "Creative pros still verify exact specs before finalizing a cart",
+        "Raw percentages keep checkout taxes synced with regional rates",
+        "Omitting digits increases bounce rates across mobile hero video"
+      ],
+      "a": 1,
+      "e": "Translating specs into plain outcomes wins casual buyers, while keeping exact numbers visible satisfies photographers and designers verifying workflow compatibility."
+    },
+    {
+      "id": "EC017",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "A standing desk boasts 'dual brushless motors, 265 lb lift.' Which benefit line sells better to home-office buyers?",
+      "o": [
+        "Dual-shaft motorized aluminum frame engineered for sturdy power",
+        "Lifts heavy dual-monitor setups quietly without wobble mid-call",
+        "Two brushless actuators rated to 265 lbs vertical load capacity",
+        "Heavy-duty mechanical desk chassis built for enterprise offices"
+      ],
+      "a": 1,
+      "e": "Remote workers actually worry about noise on Zoom calls and wobble under monitors—connecting motors and load rating to stability and quiet shifts answers the real objection."
+    },
+    {
+      "id": "EC018",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "An apparel brand resells supplier jackets with a bland factory spec blurb. Why rewrite it instead of pasting verbatim?",
+      "o": [
+        "Duplicate text triggers immediate sitewide domain deindexing",
+        "Supplier copy blocks JavaScript cart drawers from loading fast",
+        "Pasted specs duplicate rival stores and miss real buyer voice",
+        "Factory blurbs violate international trademark licensing codes"
+      ],
+      "a": 2,
+      "e": "Dozens of retailers paste identical manufacturer copy, giving search engines no reason to rank you and buyers no reason to trust your expertise or buy from your store."
+    },
+    {
+      "id": "EC019",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "A coffee grinder highlights '40 mm stainless conical burrs.' How do you translate that for a beginner brewer?",
+      "o": [
+        "Forty-millimeter stainless burrs crafted for true coffee passion",
+        "Precision-machined steel teeth delivering authentic artisan roasts",
+        "Consistent grounds for richer flavor from espresso to French press",
+        "Conical geometry built using calibrated industrial cutting specs"
+      ],
+      "a": 2,
+      "e": "Beginners don't know burr geometry—they care about even grind size, cleaner taste, and covering multiple brewing methods without buying two grinders."
+    },
+    {
+      "id": "EC020",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Specs-to-Outcomes Translation",
+      "q": "When is keeping a dry spec table BELOW narrative copy smarter than forcing every spec into prose?",
+      "o": [
+        "Never, because tables cannot be indexed by Google search crawlers",
+        "Only when running paid Google Shopping campaigns on holiday weeks",
+        "When brand designers want to remove product images from desktop",
+        "When technical specs run past 10 rows and readers compare numbers"
+      ],
+      "a": 3,
+      "e": "Dense specs like voltage, pin counts, and exact dimensions scan vastly faster in structured rows while prose highlights the 3 to 5 outcomes that drive purchase decisions."
+    },
+    {
+      "id": "EC021",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Category & Collection Copy",
+      "q": "An e-commerce SEO writer puts a 450-word intro essay ABOVE the product grid on `/collections/running-shoes`. What's the risk?",
+      "o": [
+        "Shoppers bounce on mobile before seeing a single actual shoe",
+        "Product prices fail to sync inside Google Merchant XML feeds",
+        "Google strips product rich snippets from long collection URLs",
+        "Filter checkboxes break when placed beneath long H2 headings"
+      ],
+      "a": 0,
+      "e": "Category visitors came to browse items—pushing the product grid down multiple mobile screens tanks engagement and conversion. Keep the top intro to 1–2 crisp lines and move deep guidance below the grid."
+    },
+    {
+      "id": "EC022",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Category & Collection Copy",
+      "q": "What makes the 1-to-2-sentence intro above a collection grid actually helpful instead of filler?",
+      "o": [
+        "Repeat the category keyword four times with slight word swaps",
+        "State who it fits and how to narrow choices quickly",
+        "Summarize the company's warehouse locations and founder story",
+        "Paste seasonal promo terms and full privacy policy disclaimers"
+      ],
+      "a": 1,
+      "e": "A sharp top blurb clarifies range and buying angle ('Road, trail, and race shoes—filter by cushion and terrain') so shoppers start filtering immediately instead of skimming fluff."
+    },
+    {
+      "id": "EC023",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Category & Collection Copy",
+      "q": "Where does an FAQ block explaining 'how to choose a mattress firmness' belong on a collection page?",
+      "o": [
+        "Above the H1 title so search bots crawl answers before products",
+        "Below the product grid where researching buyers scroll deeper",
+        "Hidden inside a checkout tooltip after entering shipping details",
+        "Removed to a separate PDF download gated behind email capture"
+      ],
+      "a": 1,
+      "e": "Placing buying-guide FAQs below the product grid satisfies both SEO topical depth and indecisive shoppers without delaying browse-ready visitors from clicking products."
+    },
+    {
+      "id": "EC024",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Category & Collection Copy",
+      "q": "On product cards inside a collection grid, which text helps buyers click with confidence?",
+      "o": [
+        "SKU number, warehouse stock code, and manufacturer zip code",
+        "Two full paragraphs detailing fabric weaving history per card",
+        "Clear name, price, review stars, and one quick badge or variant",
+        "Five stacked discount tags competing next to 'Free Return' text"
+      ],
+      "a": 2,
+      "e": "Lean cards with name, price, rating, and a crisp differentiator ('Waterproof' / '4 colors') let shoppers compare cleanly at a glance instead of drowning in visual noise."
+    },
+    {
+      "id": "EC025",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Category & Collection Copy",
+      "q": "A store has both `/mens-leather-boots` and `/waterproof-mens-boots`. How should collection copy differentiate them?",
+      "o": [
+        "Mirror identical intros while swapping only one H1 word cleanly",
+        "Copy supplier brand blurbs onto both URLs to save editing time",
+        "Tailor use cases, filtering tips, and links to distinct buyer needs",
+        "Noindex both collections and link every boot only from blogs"
+      ],
+      "a": 2,
+      "e": "Distinct angle copy—dress/care focus for leather vs. weather/traction focus for waterproof—prevents thin near-duplicate category pages and guides buyers to the right shelf."
+    },
+    {
+      "id": "EC026",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Category & Collection Copy",
+      "q": "What should category empty-state copy say when a shopper filters down to 0 matching products?",
+      "o": [
+        "Display '0 results found' alone so shoppers retry manually later",
+        "Show a generic server error notice asking users to refresh tabs",
+        "Redirect automatically to the homepage without showing any note",
+        "Suggest clearing one filter or offer popular close alternatives"
+      ],
+      "a": 3,
+      "e": "Dead-end zero-result views kill buying intent instantly. Naming which filter emptied the shelf and linking one-tap reset or similar bestsellers keeps shoppers browsing."
+    },
+    {
+      "id": "EC027",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Category & Collection Copy",
+      "q": "Why should category micro-links (e.g., 'Wide Fit', 'Waterproof', 'Trail') sit near the top of large collections?",
+      "o": [
+        "They hide out-of-stock SKUs permanently from XML sitemap files",
+        "They replace the need for product titles on desktop grid cards",
+        "Search engines treat stacked pill buttons as stronger than H1s",
+        "They let shoppers jump straight to intent-matched sub-collections"
+      ],
+      "a": 3,
+      "e": "Quick sub-category chips match natural shopper refinement habits while sending clean internal links to valuable niche collection pages."
+    },
+    {
+      "id": "EC028",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Category & Collection Copy",
+      "q": "When writing collection footer copy for SEO, which habit destroys readability and trust?",
+      "o": [
+        "Padding awkward keyword repetitions to hit a 1,000-word quota",
+        "Linking closely related buying guides and care pages naturally",
+        "Highlighting real fit differences between your top three models",
+        "Adding short structured answers to frequent pre-purchase checks"
+      ],
+      "a": 0,
+      "e": "Nobody reads bloated keyword soup bolted under a grid, and modern search systems downgrade unhelpful filler. Concise, buyer-relevant buying help beats word-count quotas every time."
+    },
+    {
+      "id": "EC029",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Category & Collection Copy",
+      "q": "A boutique sells only 3 handcrafted lamps in a category. Should you launch a dedicated 600-word category SEO page?",
+      "o": [
+        "Usually no—expand selection or merge into a richer parent shelf",
+        "Yes, long prose compensates neatly for sparse product inventory",
+        "Yes, if you add 20 generic stock photos next to the three lamps",
+        "Yes, add duplicate listings per bulb wattage to fill three rows"
+      ],
+      "a": 0,
+      "e": "Thin 3-item shelves disappoint shoppers expecting variety. Merging tiny categories into a stronger parent shelf until SKU depth grows improves both UX and ranking odds."
+    },
+    {
+      "id": "EC030",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Category & Collection Copy",
+      "q": "How does filter-label microcopy reduce confusion on technical apparel stores?",
+      "o": [
+        "Keep factory SKU shorthand so repeat merchandisers recognize tags",
+        "Use familiar buyer words like 'Rain' over internal codes like 'L3'",
+        "Sort filter values randomly to expose niche seasonal items first",
+        "Combine fabric, fit, and occasion inside one long multi-select box"
+      ],
+      "a": 1,
+      "e": "Shoppers rarely decode internal warehouse tags like 'L3 Shell.' Everyday filter labels help first-time buyers narrow 80 items down to 6 finalists effortlessly."
+    },
+    {
+      "id": "EC031",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "A brand sells Good / Better / Best espresso machines. What makes the PDP comparison table convert skeptics?",
+      "o": [
+        "Listing only identical checkmark icons with no price or trade-off",
+        "Using 32 technical rows covering bolt diameter and carton sizes",
+        "Showing 5 deciding specs, price, and a plain 'Best for' cue",
+        "Highlighting every competitor flaw while hiding your entry price"
+      ],
+      "a": 2,
+      "e": "Shoppers stuck between three tiers need clear differences—price, heat-up time, milk wand, footprint—and a quick 'Best for' verdict to commit without fear of overpaying."
+    },
+    {
+      "id": "EC032",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "Why should a 'Brand A vs. Brand B' selection guide acknowledge one real scenario where the cheaper rival fits?",
+      "o": [
+        "Hiding weaknesses violates software trademark comparison statutes",
+        "Search guidelines mandate equal positive lines for rival domains",
+        "Naming cheaper options pushes Google Shopping ads higher in bids",
+        "Conceding real trade-offs earns trust across cautious evaluators"
+      ],
+      "a": 3,
+      "e": "One-sided propaganda triggers buyer skepticism immediately. Honestly noting 'Pick Model A if budget tops $150; pick ours if warranty and repairability matter' makes buyers believe every other claim."
+    },
+    {
+      "id": "EC033",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "On mobile screens, what breaks usability fastest in an e-commerce comparison table?",
+      "o": [
+        "Keeping a sticky model-name header and concise cell phrases",
+        "Highlighting the current PDP column softly for orientation",
+        "Limiting comparisons to 3 popular models side by side clearly",
+        "Cramming 7 wide columns that force awkward sideways scrolling"
+      ],
+      "a": 3,
+      "e": "Seven horizontal columns collapse into unreadable slivers on phones. Capping columns at 2–3 models with sticky labels keeps mobile comparison crisp and actionable."
+    },
+    {
+      "id": "EC034",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "What should sit in the CTA button underneath each column of a product-tier comparison table?",
+      "o": [
+        "Model-specific actions naming the product or price tier clearly",
+        "Identical vague 'Learn More' links pointing to the main catalog",
+        "A newsletter popup offering 10% off before showing specs again",
+        "External links to manufacturer datasheet PDFs in separate tabs"
+      ],
+      "a": 0,
+      "e": "Once a shopper spots their winning tier inside the matrix, buttons like 'Shop Pro ($299)' remove extra hops and preserve buying momentum."
+    },
+    {
+      "id": "EC035",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "A mattress brand writes a 'Soft vs. Medium vs. Firm' guide. Which input anchors recommendations best?",
+      "o": [
+        "Sleep position and body-weight support notes for real buyers",
+        "Brand trademark names for each patented foam layer poured inside",
+        "Five poetic adjectives describing cloud-like morning bliss",
+        "Chronological factory milestones since opening the first plant"
+      ],
+      "a": 0,
+      "e": "Mapping firmness directly to side/back/stomach sleepers turns abstract comfort words into clear personal fit guidance, cutting expensive mattress returns."
+    },
+    {
+      "id": "EC036",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "How do you keep a comparison quiz ('Find your match in 3 questions') from annoying high-intent shoppers?",
+      "o": [
+        "Hide the main catalog navigation until visitors finish all steps",
+        "Keep it optional, fast, and free of a forced email gate upfront",
+        "Ask 14 demographic questions before displaying a single model",
+        "Require account login first so quiz choices sync permanently"
+      ],
+      "a": 1,
+      "e": "Forced gates and marathon quizzes chase away ready-to-buy shoppers. A crisp 3-question optional helper that shows matches right away lifts conversion and trust."
+    },
+    {
+      "id": "EC037",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "Why should comparison rows stay phrased identically ('2-year warranty' vs. 'Lifetime frame') instead of mixing vague words?",
+      "o": [
+        "Identical syntax eliminates mobile image lazy-loading delays",
+        "Uniform units let shoppers compare apples to apples in seconds",
+        "Matching row words lets Google merge duplicate SKUs cleanly",
+        "Mixed prose keeps readers on page slightly longer to scan cells"
+      ],
+      "a": 1,
+      "e": "Putting 'Yes' in one row and 'Built to last' in another makes tables impossible to scan fairly. Parallel facts and matching units make trade-offs obvious at a glance."
+    },
+    {
+      "id": "EC038",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "When comparing your product to an older version (v2 vs. v3), what helps existing owners decide fast?",
+      "o": [
+        "Generic upgrade hype claiming v2 suddenly feels outdated today",
+        "A full fresh brochure hiding every spec carried over unchanged",
+        "A concise 'What actually changed — and skip if you already own...'",
+        "Listing internal firmware commit hashes without user impact"
+      ],
+      "a": 2,
+      "e": "Honest delta summaries ('Better battery and USB-C; identical blade — keep v2 if cord works') earn fierce repeat loyalty and prevent buyer's remorse."
+    },
+    {
+      "id": "EC039",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "Which date note belongs on any competitive product comparison page showing prices or features?",
+      "o": [
+        "Leave prices undated so pages read evergreen across future years",
+        "Show only the current year inside the copyright footer line",
+        "Add a 'Checked May 2026' stamp so buyers trust current accuracy",
+        "Note competitor launch dates without listing current retail price"
+      ],
+      "a": 2,
+      "e": "Rival prices and features shift often; a visible verification date signals rigor and warns you to re-check rows regularly before outdated claims spark disputes."
+    },
+    {
+      "id": "EC040",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Comparison Tables & Selection Guides",
+      "q": "Why avoid labeling your own product 'Winner in Every Category' inside a comparison table?",
+      "o": [
+        "Consumer laws ban brands from showing their own column first",
+        "Schema validators strip table snippets containing tie-less rows",
+        "Search crawlers interpret uniform checkmarks as thin doorways",
+        "Readers dismiss stacked checkmarks as biased ads immediately"
+      ],
+      "a": 3,
+      "e": "Credible comparisons reflect real category trade-offs (e.g., heavier build or higher price for longer durability). Zero-flaw tables feel rigged and lose skeptical buyers."
+    },
+    {
+      "id": "EC041",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "A footwear store sees 28% returns citing 'too narrow.' Which PDP copy fix tackles it best?",
+      "o": [
+        "Add plain fit guidance ('Runs narrow; size up 0.5 for wide feet')",
+        "Shrink the return window from 30 days to 7 to deter exchanges",
+        "Remove user fit reviews mentioning tight toe-box discomfort",
+        "Repeat the generic ISO chart table with no practical fit note"
+      ],
+      "a": 0,
+      "e": "Putting honest real-world fit advice right beside size selectors prevents wrong orders before shipping—saving reverse-logistics costs and customer frustration."
+    },
+    {
+      "id": "EC042",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "What detail beside a clothing model photo eliminates the most sizing guesswork?",
+      "o": [
+        "Photographer studio lighting name and camera lens focal length",
+        "Model height, usual measurements, and exact size worn in shot",
+        "A vague phrase noting 'model wears standard comfortable fit'",
+        "Total fabric yardage cut for the seasonal production batch"
+      ],
+      "a": 1,
+      "e": "'Model is 5'10\", 31\" waist, wearing size M (slim fit)' gives shoppers a real human reference point instead of guessing how garments drape."
+    },
+    {
+      "id": "EC043",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "Why should shipping costs, delivery estimates, and return rules appear near Add to Cart rather than only in checkout?",
+      "o": [
+        "Putting delivery copy on PDPs cuts server checkout load times",
+        "Late fees and unclear returns are top cart-drop triggers",
+        "Search ads forbid displaying delivery windows inside checkout",
+        "Early return notes let brands charge lower payment gateway fees"
+      ],
+      "a": 1,
+      "e": "Hidden shipping costs and ambiguous return policies drive huge checkout abandonment. One compact line ('Ships in 24h · Free 30-day returns') clears major hesitation early."
+    },
+    {
+      "id": "EC044",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "A $400 leather bag page faces hesitation around longevity. Which objection-handling copy feels most believable?",
+      "o": [
+        "Claiming the bag will easily look brand-new after 50 hard years",
+        "Adding three exclamation points beside 'Built Tough Forever!'",
+        "Detailing stitching, hardware, care tips, and repair warranty",
+        "Linking a generic Wikipedia article on leather tanning craft"
+      ],
+      "a": 2,
+      "e": "Specific construction details paired with realistic care and warranty coverage justify higher price tags cleanly without impossible promises."
+    },
+    {
+      "id": "EC045",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "How should you answer the common objection 'Will this work with my existing setup?' on a hardware PDP?",
+      "o": [
+        "Leave compatibility buried inside the downloadable manual PDF",
+        "Say 'Works with most popular devices!' to avoid losing clicks",
+        "State a short compatibility list naming both supported and excluded",
+        "Direct shoppers to message Instagram DMs for plug checks"
+      ],
+      "a": 2,
+      "e": "Explicit yes/no compatibility notes ('Works with Mac/Win USB-C; excludes Lightning iPhones') stop costly returns and give buyers instant confidence."
+    },
+    {
+      "id": "EC046",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "A subscription coffee page sees high drop-off over fear of 'getting trapped.' What microcopy relieves that risk?",
+      "o": [
+        "'Flexible terms apply—see Section 14 of our Legal Agreement'",
+        "'Trusted by thousands of dedicated morning coffee fans globally'",
+        "'Lock in your recurring fresh roast rhythm before beans sell out'",
+        "'Cancel or skip in two clicks from your account—zero phone calls'"
+      ],
+      "a": 3,
+      "e": "Directly naming effortless skip/cancel mechanics removes the #1 subscription fear right beside the button. Vague 'flexible terms apply' alerts sound suspicious."
+    },
+    {
+      "id": "EC047",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "When shoppers compare metric vs. imperial dimensions across regions, what is the cleanest size-guide practice?",
+      "o": [
+        "Show inches on desktop and centimeters only inside mobile views",
+        "Round values up to whole inches to simplify short table headers",
+        "List metric figures alone since international standards use cm",
+        "Offer a simple cm/in toggle or print both units clearly side by side"
+      ],
+      "a": 3,
+      "e": "Letting global shoppers read exact measurements in familiar units prevents mental-math errors that lead directly to ill-fitting returns."
+    },
+    {
+      "id": "EC048",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "Which 'honest limitation' note on a PDP can actually LIFT conversions?",
+      "o": [
+        "Clarifying who shouldn't buy so matching buyers feel sure instead",
+        "Warning shoppers the brand lacks phone support during peak hours",
+        "Highlighting unpaid supplier disputes inside the product details",
+        "Admitting packaging frequently arrives crushed with missing parts"
+      ],
+      "a": 0,
+      "e": "Setting realistic expectations ('Not built for freezing alpine nights—ideal down to 40°F') filters out wrong-fit orders while raising buyer trust in your stated specs."
+    },
+    {
+      "id": "EC049",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "A furniture brand sells sofas online. What copy helps ease 'what if it won't fit my doorway?' hesitation?",
+      "o": [
+        "Listing boxed doorway clearance dims plus simple measure tips",
+        "Showing lifestyle photos alone inside massive sunlit loft rooms",
+        "Encouraging shoppers to eyeball sofa width against standard rugs",
+        "Charging restocking fees silently if delivery crews turn back"
+      ],
+      "a": 0,
+      "e": "Boxed width/diagonal clearance measurements plus a 2-line hallway tip prevent disastrous delivery refusals and convert anxious big-ticket buyers."
+    },
+    {
+      "id": "EC050",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Sizing, Fit & Buyer Objections",
+      "q": "How should you order FAQ objections on a high-price product page?",
+      "o": [
+        "Alphabetically by first word so legal teams review sections fast",
+        "Lead with real top blockers from support tickets and sales chats",
+        "Put rare edge-case warranty exceptions first for strict rigor",
+        "Keep FAQs hidden on a separate Help Center subdomain only"
+      ],
+      "a": 1,
+      "e": "Putting the real #1–#3 conversion blockers right up top (shipping, durability, compatibility) clears doubts before shoppers bounce."
+    },
+    {
+      "id": "EC051",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "On Amazon or Flipkart, why is a 190-char comma-stuffed title worse than a structured keyword-rich title?",
+      "o": [
+        "Commas block shoppers from adding items to wishlists on desktop",
+        "Marketplaces charge higher referral fees per extra title word",
+        "Unreadable repetition hurts mobile CTR and risks review",
+        "Short titles earn automatic free sponsored ad placements daily"
+      ],
+      "a": 2,
+      "e": "Buyers scan only the first 60–80 chars on mobile search results. Packing natural Brand + Product + Core Spec + Size beats unreadable keyword soup every time."
+    },
+    {
+      "id": "EC052",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "Why should backend marketplace search terms omit words already placed in your visible listing title and brand?",
+      "o": [
+        "Repeating brand names blocks star ratings from syncing on search",
+        "Duplicate terms trigger instant copyright claims on seller tools",
+        "Marketplaces index visible titles lower if backend fields match",
+        "Repeated terms waste tight byte limits better spent on synonyms"
+      ],
+      "a": 3,
+      "e": "Backend keyword fields carry strict character/byte caps; using them for alternate spellings, Spanish terms, or real use-case synonyms captures incremental queries without repeating title words."
+    },
+    {
+      "id": "EC053",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "Why do structured attribute fields (material, size, wattage, compatibility) matter as much as prose bullets on marketplaces?",
+      "o": [
+        "Attributes stop competitors from bidding on your brand keywords",
+        "Filled attributes replace the need for main product hero images",
+        "Marketplaces ban prose bullets when attribute tables reach 10 rows",
+        "Attributes power filters, comparison cards, and AI search"
+      ],
+      "a": 3,
+      "e": "Blank attributes make products vanish whenever shoppers filter by 'Cotton', 'Wireless', or 'Size L'. Complete structured specs win both filter visibility and automated comparisons."
+    },
+    {
+      "id": "EC054",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "Which marketplace bullet formatting converts mobile scanners best?",
+      "o": [
+        "A short bold benefit lead followed by one specific supporting fact",
+        "Dense 90-word all-caps paragraphs stressing urgency on every line",
+        "Repeated competitor comparisons violating brand-name ad policies",
+        "Short two-word fragments listing raw factory nouns without context"
+      ],
+      "a": 0,
+      "e": "Formatting bullets like 'LEAK-PROOF LID — Triple-seal gasket keeps bags dry during commutes' lets skimmers absorb the hook immediately and verify proof if interested."
+    },
+    {
+      "id": "EC055",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "Should you paste your exact Shopify PDP copy verbatim onto Amazon, Etsy, and Walmart?",
+      "o": [
+        "No—adapt format, tone, compliance rules, and SEO to each channel",
+        "Yes, identical copy prevents confused buyers checking two stores",
+        "Yes, unless SKU prices change across holiday marketplace promos",
+        "No, paste competitor listing bullets verbatim to speed launches"
+      ],
+      "a": 0,
+      "e": "Each marketplace has distinct shopper expectations, prohibited claims, title truncation rules, and structured fields. Tailoring copy lifts conversion and reduces duplication."
+    },
+    {
+      "id": "EC056",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "Which claim in a supplement or wellness marketplace listing risks immediate suppression?",
+      "o": [
+        "Disclosing exact mg per serving alongside third-party test dates",
+        "Claiming the capsules cure insomnia or replace clinical prescriptions",
+        "Noting capsule shell ingredients so vegan shoppers check fit easily",
+        "Recommending checking labels before use during pregnancy safely"
+      ],
+      "a": 1,
+      "e": "Disease-cure or unapproved drug claims violate marketplace rules and regulator standards, triggering rapid listing takedowns and account flags."
+    },
+    {
+      "id": "EC057",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "Why do text-overlay callout images in slots 2–6 of a marketplace gallery drive huge conversion gains?",
+      "o": [
+        "Marketplaces OCR every graphic and rank text higher than titles",
+        "Most shoppers flip photos before reading lower description blocks",
+        "Gallery captions let sellers bypass strict main-image rules",
+        "Infographic slides automatically remove paid return fees on FBA"
+      ],
+      "a": 1,
+      "e": "Because mobile shoppers swipe thumbnails first, clear visual callouts showing dimensions, use-cases, and 'what's inside' answer objections faster than long bottom copy."
+    },
+    {
+      "id": "EC058",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "A seller offers the same bottle in 16 oz, 24 oz, and 32 oz. What mistake ruins variation-picker clarity?",
+      "o": [
+        "Naming variants cleanly by exact ounce volume and lid style",
+        "Matching swatch photos accurately to each bottle proportion",
+        "Using cryptic labels like 'Option A / Std / Pro' with no size cue",
+        "Keeping parent titles clean of single-variant color words"
+      ],
+      "a": 2,
+      "e": "Ambiguous dropdown names force shoppers to flip back and forth reading prices to guess sizes, spiking abandonment and accidental wrong-size orders."
+    },
+    {
+      "id": "EC059",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "What should you write in the 'Gift / Occasion' marketplace copy field when launching a kitchen tool?",
+      "o": [
+        "Unrelated trending search words like 'gaming desk' for reach",
+        "Every calendar holiday stuffed together regardless of product fit",
+        "Natural fits like housewarming, wedding registries, or home cooks",
+        "Internal wholesale terms noting minimum pallet reorder counts"
+      ],
+      "a": 2,
+      "e": "Accurate occasion targeting pulls high-intent shoppers who actually convert, whereas mismatched holiday keywords inflate clicks and drag listing conversion down."
+    },
+    {
+      "id": "EC060",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Marketplace Listings & Attributes",
+      "q": "On Etsy or artisan marketplaces, what distinguishes strong story copy from generic factory listings?",
+      "o": [
+        "Promotional pop-up banners promising instant corporate wholesale",
+        "Three repetitive keyword paragraphs placed above the SKU price",
+        "Copied distributor spec sheets lacking measurements or finish cues",
+        "Process details, materials, maker timeline, and clear care notes"
+      ],
+      "a": 3,
+      "e": "Craft marketplace buyers pay for origin, handmade nuance, and honest sizing/lead times—clear maker context validates pricing and deepens buyer trust."
+    },
+    {
+      "id": "EC061",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "You read 80 customer reviews before rewriting a backpack PDP. What is the single highest-value pattern to extract?",
+      "o": [
+        "Exact phrases describing doubts resolved and unexpected wins",
+        "Total emoji count appearing inside 5-star praise headlines",
+        "Random typos inside negative comments to mock in brand ads",
+        "Average reviewer first-name length across regional cohorts"
+      ],
+      "a": 0,
+      "e": "Real buyer phrasing ('fit under Ryanair seats easily!') mirrors how the next prospect thinks—turning authentic proof into sharper headlines and FAQ copy."
+    },
+    {
+      "id": "EC062",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "Three-star reviews ('Love the mug, wish the handle stayed cooler') are gold for copywriters because they reveal:",
+      "o": [
+        "Fake spam bots trying to drag overall ratings downward fast",
+        "Real trade-offs you should address honestly to avoid returns",
+        "Shipping carrier routes that require higher postage margins",
+        "Which rival product names should be blocked from site search"
+      ],
+      "a": 1,
+      "e": "Balanced 3-star reviews expose specific expectation gaps—clarifying heat or sizing notes on the PDP prevents mismatched buyers from leaving 1-star returns later."
+    },
+    {
+      "id": "EC063",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "You find a great quote inside a verified review, but it contains a mild typo. How should you edit it?",
+      "o": [
+        "Rewrite the quote into polished ad slogans inside quotation marks",
+        "Fix minor typos sparingly with brackets or ask before quoting",
+        "Keep the quote unedited and add a rude '(sic)' after every word",
+        "Blend two separate reviewers' sentences into one composite quote"
+      ],
+      "a": 1,
+      "e": "Never fabricate or splice quotes—preserving intent with light transparent cleanup (or getting quick permission) keeps social proof honest and legally defensible."
+    },
+    {
+      "id": "EC064",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "Where do copywriters often find sharper buyer-language insights than 5-star site reviews alone?",
+      "o": [
+        "Generic adjective clouds exported from brand mood-board PDFs",
+        "Internal pitch decks drafted before talking to real customers",
+        "Pre-purchase chat logs, Reddit threads, and competitor 2-star reviews",
+        "Automated shipping tracking notices sent after package delivery"
+      ],
+      "a": 2,
+      "e": "Support chats and competitor complaints reveal the exact raw fears and frustrations buyers feel *before* picking a brand—ideal inputs for headlines and objection blocks."
+    },
+    {
+      "id": "EC065",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "A store has 100% 5.0-star reviews and deletes every 3-star critique. Why does that actually hurt conversions?",
+      "o": [
+        "Deleting reviews breaks schema validation on category templates",
+        "Google Merchant feeds suspend stores averaging above 4.8 stars",
+        "Perfect 5.0 walls look curated and trigger skepticism on big buys",
+        "Three-star reviews lift email newsletter click rates directly"
+      ],
+      "a": 2,
+      "e": "Shoppers trust ratings around 4.3–4.8 with candid pros/cons far more than spotless 5.0 walls, and suppressing honest critiques breaks platform rules and consumer trust laws."
+    },
+    {
+      "id": "EC066",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "Which post-purchase review-request email earns detailed, usable stories instead of one-word 'Good' replies?",
+      "o": [
+        "Pasting a generic 'Rate us now!' banner with zero timing gap",
+        "Offering a $20 gift card explicitly tied to leaving 5-star praise",
+        "Sending a 12-question survey PDF right after carrier pickup scan",
+        "Asking one concrete question ('What problem did this solve first?')"
+      ],
+      "a": 3,
+      "e": "Timing the ask after real use plus one focused prompt elicits vivid, honest specifics. Tying incentives to *positive* ratings violates FTC and marketplace rules."
+    },
+    {
+      "id": "EC067",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "When pulling customer quotes onto a landing page hero, which attribution tag strengthens trust most?",
+      "o": [
+        "'— Awesome Reviewer' stamped beside unlinked stock headshots",
+        "'— Happy Customer, Verified Purchase' with zero buyer detail",
+        "'— John D.' pulled anonymously with no product or date label",
+        "'— A.S., Verified Buyer (Size M, Trail Runner)' with context"
+      ],
+      "a": 3,
+      "e": "Adding real relevant context (fit, use case, buyer type) helps new shoppers recognize themselves in the reviewer, making the quote feel authentic rather than invented."
+    },
+    {
+      "id": "EC068",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "How should a brand respond publicly to a calm, legitimate 2-star defect review on its PDP?",
+      "o": [
+        "Acknowledge the issue plainly, note the fix offered, stay helpful",
+        "Argue defensively insisting nobody else reported that defect",
+        "Hide the reply behind a login gate so browsers skip the thread",
+        "Copy-paste a robotic 'Thanks for your feedback!' macro reply"
+      ],
+      "a": 0,
+      "e": "Future buyers read negative reviews *and* the brand's reply. A calm, solution-focused response proves strong post-purchase care better than bragging in the hero."
+    },
+    {
+      "id": "EC069",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "Why should Q&A sections on PDPs turn repeated buyer questions straight into permanent page copy?",
+      "o": [
+        "Fixing doubts upfront converts silent browsers who won't ask",
+        "Duplicate Q&A text expands XML sitemap crawl priority faster",
+        "Deleting answered questions keeps checkout pages lightweight",
+        "Copying Q&As into image alt tags boosts Merchant Center bids"
+      ],
+      "a": 0,
+      "e": "If 15 shoppers ask 'is this dishwasher safe?', hundreds more wondered silently and bounced. Promoting repeated answers into main bullets recovers lost orders."
+    },
+    {
+      "id": "EC070",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Review Mining & Voice of Customer",
+      "q": "When summarizing 500 reviews in a short 'What buyers mention most' line, what keeps it honest?",
+      "o": [
+        "Highlight one glowing outlier praise line as the universal theme",
+        "Group real recurring counts (e.g., sizing, battery) without skew",
+        "Hide recurring complaints completely when writing theme tags",
+        "Paraphrase themes into abstract brand adjectives like 'elevated'"
+      ],
+      "a": 1,
+      "e": "Balanced summaries naming both praise and common watch-outs earn credibility rapidly while helping buyers self-qualify before checking out."
+    },
+    {
+      "id": "EC071",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "Which bundle headline converts higher than 'Save 15% Bundle Deal' on a skincare store?",
+      "o": [
+        "Value Bundle Combo SKU #402 Available While Warehouse Stocks",
+        "Discounted Trio Kit Packed With Assorted Essential Products",
+        "The 3-Step Calm Skin Routine — Cleanser, Serum & SPF (Save $24)",
+        "Special Savings Pack Offering Multiple Popular Catalog Goods"
+      ],
+      "a": 2,
+      "e": "Framing a bundle around a complete outcome ('3-Step Calm Skin Routine') plus exact dollar savings shows *why* items belong together instead of pushing random discounted clutter."
+    },
+    {
+      "id": "EC072",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "A shopper adds a $180 tent to their cart. Which cart-drawer cross-sell feels helpful rather than pushy?",
+      "o": [
+        "Four full-screen upsell modals blocking the checkout button",
+        "A second competing $240 family tent popping up above Checkout",
+        "Random clearance sunglasses framed as 'Must-Have Last Chance!'",
+        "Exact-fit tent footprint ($29) noting it protects the floor"
+      ],
+      "a": 3,
+      "e": "Complementary, compatible accessories solve a real next-step need seamlessly. Blocking checkout or pitching random clearance junk frustrates buyers and lowers completed orders."
+    },
+    {
+      "id": "EC073",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "What makes a free-shipping progress bar in a slide-out cart drawer genuinely effective?",
+      "o": [
+        "Hiding shipping totals until the final card-entry screen loads",
+        "A vague banner saying 'Free shipping unlocked on qualifying orders'",
+        "Setting the threshold $300 above average cart size to push AOV",
+        "Clear math ('Add $14 more for free shipping') plus smart picks"
+      ],
+      "a": 3,
+      "e": "Showing the exact dollar gap—paired with 1 or 2 relevant low-cost add-ons—makes hitting free shipping feel effortless instead of confusing."
+    },
+    {
+      "id": "EC074",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "Why should checkout button microcopy say 'Continue to Shipping' or 'Pay $64.00' instead of 'Submit'?",
+      "o": [
+        "Action + exact price clarity lowers click anxiety before payment",
+        "Numeric labels speed up card tokenization on mobile browsers",
+        "Generic Submit text breaks PCI payment security compliance",
+        "Longer button labels automatically lift average order values"
+      ],
+      "a": 0,
+      "e": "Telling shoppers clearly what the next click triggers—especially confirming exact charge before payment—removes hesitation and accidental abandonments."
+    },
+    {
+      "id": "EC075",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "Why is an empty promo-code input box sitting wide open inside checkout sometimes a leak?",
+      "o": [
+        "It pushes shoppers off-site to hunt coupon codes and drop carts",
+        "Empty fields trigger validation errors blocking card payments",
+        "Discount fields hurt page indexing inside Google Search Console",
+        "Open promo inputs expose private customer addresses in logs"
+      ],
+      "a": 0,
+      "e": "Prominent empty coupon boxes spark FOMO—buyers leave to Google 'brand coupon code' and never finish. Tucking it behind a subtle 'Have a code?' link keeps focus on checkout."
+    },
+    {
+      "id": "EC076",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "A cart offers optional shipping protection. Which framing protects buyer trust best?",
+      "o": [
+        "Pre-checked box hidden quietly below the final Pay Now button",
+        "Opt-in unchecked box stating clearly what it covers and costs",
+        "Mandatory unnamed fee tacked on silently as 'Handling Charge'",
+        "Scary red warning claiming uninsured parcels frequently vanish"
+      ],
+      "a": 1,
+      "e": "Sneaky pre-checked add-ons and scare copy provoke chargebacks and angry reviews (and breach drip-pricing rules in many regions). Honest opt-in boxes preserve trust."
+    },
+    {
+      "id": "EC077",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "When explaining 'Subscribe & Save 15%' beside 'One-Time Purchase', what keeps the copy fair and clear?",
+      "o": [
+        "Hide the one-time radio option in tiny grey text under the fold",
+        "Show both unit prices, delivery cadence, and easy pause/skip text",
+        "Default silently to recurring billing without noting frequency",
+        "Advertise the 15% savings alone omitting total renewal price"
+      ],
+      "a": 1,
+      "e": "Transparent cadence, pricing, and easy skip terms win repeat subscribers who stay months—dark-pattern defaults earn refunds and bank disputes."
+    },
+    {
+      "id": "EC078",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "What should an empty cart drawer show instead of just 'Your cart is empty'?",
+      "o": [
+        "A mandatory account signup form before adding single items",
+        "A 300-word explanation outlining warehouse shipping logistics",
+        "One short line plus 2–3 quick links to bestsellers or categories",
+        "Five legal policy notices covering taxes, duties, and cookies"
+      ],
+      "a": 2,
+      "e": "Helpful empty-cart copy points curious visitors straight back to top sellers or a quiz, turning a dead end into effortless browsing."
+    },
+    {
+      "id": "EC079",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "Why should checkout trust microcopy focus on specific guarantees ('2-yr warranty · 30-day returns') over vague badges?",
+      "o": [
+        "Generic padlock icons slow payment gateway APIs noticeably",
+        "Specific text disables SSL encryption checks on mobile phones",
+        "Concrete promises clear buyer risk; generic clip-art feels fake",
+        "Written guarantees bypass required credit-card billing checks"
+      ],
+      "a": 2,
+      "e": "Shoppers tune out cluttered '100% Secure Safe Shop!' stickers. Plain factual coverage right beside the button genuinely reassures first-time buyers."
+    },
+    {
+      "id": "EC080",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Bundles, Cross-Sells & Cart Microcopy",
+      "q": "On a B2C gift-eligible item, where does a small 'Add a gift note at checkout' hint lift conversion cleanly?",
+      "o": [
+        "As a blinking banner stretching across every category photo",
+        "Inside a mandatory checkout step blocking solo buyers too",
+        "Hidden solely inside post-purchase confirmation PDF receipts",
+        "As one quiet line near Add to Cart—skipping extra popups"
+      ],
+      "a": 3,
+      "e": "Reassuring gift buyers early without adding friction for everyday shoppers lifts holiday conversion while keeping checkout sleek."
+    },
+    {
+      "id": "EC081",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "In Email 1 of an abandoned-cart flow (sent 1–2 hours after drop), what usually works best?",
+      "o": [
+        "A helpful reminder showing the cart, clear CTA, and support line",
+        "An aggressive 30% discount code training buyers to wait on sales",
+        "A guilt-tripping subject line asking why they skipped checkout",
+        "A long monthly newsletter packed with ten unrelated blog links"
+      ],
+      "a": 0,
+      "e": "Many early abandons happen from distractions or a quick question—not price. Leading with a calm reminder preserves margin before you ever consider discounting later."
+    },
+    {
+      "id": "EC082",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "Why should Email 2 in a cart-recovery sequence tackle a common objection (returns, sizing, proof) rather than repeating Email 1?",
+      "o": [
+        "Email filters block identical messages sent 24 hours apart",
+        "Repeating identical copy ignores why the shopper stalled",
+        "Different subject lines remove the need for unsubscribe links",
+        "Objection copy lets brands skip sending order receipts later"
+      ],
+      "a": 1,
+      "e": "If a calm reminder didn't move them, hesitation usually remains. Highlighting a top review, fit guarantee, or shipping clarity clears the actual blocker."
+    },
+    {
+      "id": "EC083",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "What differentiates a 'browse abandon' email from an 'abandoned checkout' email?",
+      "o": [
+        "Browse emails should open with urgent checkout-expired alerts",
+        "Browse shoppers showed softer interest—keep tone light and curated",
+        "Both flows should say 'You left items waiting in your checkout!'",
+        "Browse emails legally require a mandatory 20% discount coupon"
+      ],
+      "a": 1,
+      "e": "Claiming someone abandoned a checkout when they only viewed a shoe feels creepy and inaccurate. Keep browse notes low-pressure ('Still looking at trail shoes?')."
+    },
+    {
+      "id": "EC084",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "In an order-confirmation email, which details belong right at the very top?",
+      "o": [
+        "Full company sustainability manifesto spanning four paragraphs",
+        "A giant hero banner pitching a 15% referral code before receipt",
+        "Order number, items, total paid, ship-to address, and ETA",
+        "Three cross-sell product carousels pushing unrelated categories"
+      ],
+      "a": 2,
+      "e": "Order receipts get high opens specifically because anxious buyers verify accuracy immediately. Lead with clear transaction facts; keep referral perks tasteful at the bottom."
+    },
+    {
+      "id": "EC085",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "A brand sells complex skincare or coffee equipment. What makes a post-purchase 'Before it arrives' email valuable?",
+      "o": [
+        "Asking immediately for a public 5-star review pre-delivery",
+        "Upselling three costlier gadgets before the first parcel ships",
+        "Quick setup/usage tips so buyers succeed on day one and keep it",
+        "Repeating the exact payment receipt text with zero new guidance"
+      ],
+      "a": 2,
+      "e": "Proactive setup tips fight buyer's remorse, cut 'how do I use this?' tickets, and ensure customers actually love the product before you ask for reviews."
+    },
+    {
+      "id": "EC086",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "When should you trigger a post-purchase review ask for physical goods?",
+      "o": [
+        "Only if tracking shows the buyer clicked a referral link first",
+        "Ten minutes after payment clears while the order sits unpacked",
+        "Ninety days post-purchase after shoppers forget exact details",
+        "After confirmed delivery plus enough days to actually try it"
+      ],
+      "a": 3,
+      "e": "Asking before delivery irritates customers immediately. Waiting 7–14 days post-delivery (longer for skincare/supplements) captures richer, honest usage feedback."
+    },
+    {
+      "id": "EC087",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "Which shipping-delay email subject line preserves goodwill best during peak holiday backlog?",
+      "o": [
+        "'Shipping status alert: carrier issues notice'",
+        "'Oops! Holidays are crazy — hang tight!'",
+        "'Check out our winter sale while you wait!'",
+        "'Update on order #4821 — new ship date inside'"
+      ],
+      "a": 3,
+      "e": "Specific, accountable subjects quoting the order number calm worried buyers instantly. Pitching a sale mid-delay reads as tone-deaf and sparks cancellation requests."
+    },
+    {
+      "id": "EC088",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "Why should you always stop abandoned-cart emails immediately when a buyer completes an order?",
+      "o": [
+        "Chasing someone who already paid looks sloppy and erodes trust",
+        "Double sends trigger automatic chargebacks from Visa rules",
+        "Duplicate emails double store platform hosting fees monthly",
+        "Email laws impose instant fines for any order confirmation echo"
+      ],
+      "a": 0,
+      "e": "Proper flow exit triggers save brands from awkwardly urging paid customers to 'finish checking out'—or worse, handing them a discount code right after they paid full price."
+    },
+    {
+      "id": "EC089",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "What turns a replenishment email ('Running low on moisturizer?') from spam into a helpful nudge?",
+      "o": [
+        "Timing it to real typical usage cycle with one-tap reorder CTA",
+        "Sending weekly 'Running low!' blasts starting five days post-buy",
+        "Bundling unrelated holiday decor items ahead of the refill link",
+        "Hiding unit price inside the reorder CTA until checkout opens"
+      ],
+      "a": 0,
+      "e": "Accurate cycle timing (e.g., day 45 on a 60-day jar) respects buyers and makes reordering convenient without sounding desperate or inaccurate."
+    },
+    {
+      "id": "EC090",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Abandoned-Cart & Post-Purchase Copy",
+      "q": "In a 90-day win-back email, what should you test besides simply shouting '20% OFF'?",
+      "o": [
+        "A stern reminder that their account expires tomorrow at noon",
+        "What improved since last visit plus a clear low-friction return",
+        "Five dense paragraphs reciting quarterly company press notes",
+        "An identical copy of the cold welcome email they saw first"
+      ],
+      "a": 1,
+      "e": "Highlighting genuinely new shades, upgraded sizing, or popular fixes re-engages lapsed buyers without cheapening brand positioning through endless discounts."
+    },
+    {
+      "id": "EC091",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "A manager wants a looping countdown timer on evergreen PDPs that resets to 2 hours on every page refresh. Your call?",
+      "o": [
+        "Keep the timer running if text reads 'Hurry' rather than 'Sale'",
+        "Run it only on mobile views where shoppers scan faster daily",
+        "Push back—fake urgency destroys trust and breaks consumer rules",
+        "Swap colors from red to navy so urgency looks more premium"
+      ],
+      "a": 2,
+      "e": "Evergreen resetting timers are deceptive dark patterns regulated in the UK/EU/US—and shoppers catch them instantly on reload, poisoning repeat brand trust."
+    },
+    {
+      "id": "EC092",
+      "sub": "ecommerce-copy",
+      "set": 1,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "When IS scarcity messaging ('Only 4 left in size M') genuinely helpful and ethical?",
+      "o": [
+        "On newly launched hero SKUs stocked with 5,000 warehouse units",
+        "Whenever average conversion rates slip below weekly targets",
+        "On made-to-order digital templates with unlimited supply",
+        "When pulled live from real inventory to prevent disappointment"
+      ],
+      "a": 3,
+      "e": "Honest inventory-backed alerts actually help shoppers decide before a real size sells out. Faking scarcity on unlimited goods crosses straight into manipulation."
+    },
+    {
+      "id": "EC093",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "Which Black Friday announcement bar communicates clearly with zero fine-print traps?",
+      "o": [
+        "'Final chance deals live today!' running unchanged for 30 days",
+        "'UP TO 70% OFF EVERYTHING!' (when one sock SKU hits 70% off)",
+        "'Biggest secret flash event ever — ends soon, act right now!'",
+        "'20% off outerwear through Dec 1 — exclusions noted at checkout'"
+      ],
+      "a": 3,
+      "e": "Clear percent, scope, and expiry date let shoppers budget honestly. Bait-and-switch 'Up to 70% off' hooks erode credibility fast when hero items sit at full price."
+    },
+    {
+      "id": "EC094",
+      "sub": "ecommerce-copy",
+      "set": 2,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "Why should seasonal holiday URLs (like `/black-friday-deals/`) stay evergreen rather than adding the year to the slug?",
+      "o": [
+        "Keeping one URL compounds backlinks, authority, and recall yearly",
+        "Dated slugs break credit-card webhooks inside Shopify checkout",
+        "Search engines block year digits inside e-commerce folder paths",
+        "Evergreen URLs remove the need to update discount dates on page"
+      ],
+      "a": 0,
+      "e": "Reusing `/black-friday-deals/` preserves accumulated links and historical authority while letting writers refresh hero copy and dates cleanly each season."
+    },
+    {
+      "id": "EC095",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "A store permanently marks up retail price $100 just to show a fake 'Was $199, Now $99' strikethrough daily. Why avoid it?",
+      "o": [
+        "Deceptive reference pricing violates FTC/CMA rules and kills trust",
+        "Strikethrough tags prevent schema markup from rendering cleanly",
+        "Higher fake MSRPs raise shipping insurance fees automatically",
+        "Browser dark modes hide crossed-out prices from desktop views"
+      ],
+      "a": 0,
+      "e": "Fake anchor pricing risks regulatory fines and makes loyal buyers distrust every future genuine sale. Reference prices must reflect real recent selling history."
+    },
+    {
+      "id": "EC096",
+      "sub": "ecommerce-copy",
+      "set": 3,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "What should an off-season promo landing page show in February (after a December sale ends)?",
+      "o": [
+        "Expired 'Sale ends Dec 1!' copy still live next to dead buttons",
+        "Clear notice the sale ended plus current promos or email notify",
+        "A harsh 404 error dropping accumulated links and organic traffic",
+        "Fake 'Extending by 1 hour!' text recycled from early December"
+      ],
+      "a": 1,
+      "e": "Keeping the live URL updated with an honest '2026 sale closed — join the list for early access' preserves SEO equity and captures high-intent leads year-round."
+    },
+    {
+      "id": "EC097",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "Why should you state explicit promo exclusions ('excludes gift cards & bundle kits') cleanly upfront?",
+      "o": [
+        "Exclusions increase average promo discount depth per checkout",
+        "It stops failed-coupon anger and cart drop-off at checkout",
+        "Search crawlers rank pages higher when footer terms grow long",
+        "Listing exclusions disables cart abandonment email triggers"
+      ],
+      "a": 1,
+      "e": "Nothing frustrates a buyer faster than filling a cart only to hit 'Code invalid' at the finish line. Concise upfront rules save support volume and trust."
+    },
+    {
+      "id": "EC098",
+      "sub": "ecommerce-copy",
+      "set": 4,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "In a holiday gift guide, how do you label sponsored placements or high-margin owned picks transparently?",
+      "o": [
+        "Hide merchant affiliations inside microscopic footer legalese",
+        "Disguise paid entries quietly as unbiased independent testing",
+        "Tag clearly as brand picks or paid spots with buyer cues",
+        "Label every high-margin SKU '#1 Editor Favorite' without proof"
+      ],
+      "a": 2,
+      "e": "Clear curation notes build confidence—buyers don't mind brand-curated gift picks when labeled honestly, whereas disguised ads destroy credibility fast."
+    },
+    {
+      "id": "EC099",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "Why does running 'Last chance — 25% off!' every weekend train customers badly?",
+      "o": [
+        "Frequent promos erase Google Shopping review star histories",
+        "Repeat weekends violate email provider daily sending caps fast",
+        "It teaches buyers never to pay full price and flattens margins",
+        "Weekend codes automatically block abandoned-cart triggers"
+      ],
+      "a": 2,
+      "e": "Constant fake urgency destroys brand equity and trains loyal buyers to wait for the next inevitable code—hurting full-price conversion and profitability."
+    },
+    {
+      "id": "EC100",
+      "sub": "ecommerce-copy",
+      "set": 5,
+      "topic": "Seasonal, Promo & Scarcity Integrity",
+      "q": "Before flipping live a major sitewide sale, which copy QA check catches the costliest mistake?",
+      "o": [
+        "Check blog post publish dates match the start of the quarter",
+        "Confirm brand adjectives read festive across social hashtags",
+        "Ensure every banner uses bold uppercase sans-serif display type",
+        "Verify headline %, expiry timezone, cart math, and exclusions match"
+      ],
+      "a": 3,
+      "e": "Mismatched promo math—a banner saying 25% off while checkout deducts 15%, or missing timezone cutoffs—drives instant support floods and refund demands."
+    }
+  ]
+}

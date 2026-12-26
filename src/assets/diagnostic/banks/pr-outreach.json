@@ -24,7 +24,7 @@
       "q": "How long should the body of a cold journalist pitch email typically be for a data-backed story?",
       "o": [
         "A 500-word draft article ready to paste in CMS",
-        "Roughly 100 to 150 words: hook, key stat, link",
+        "Roughly 100 to 150 words opening with the key stat",
         "One brief line requesting a 20-minute intro call",
         "Three paragraphs on history before the finding"
       ],
@@ -54,9 +54,9 @@
       "q": "Should you attach a 4 MB PDF report directly to a cold pitch email?",
       "o": [
         "Yes, attachments confirm the research team finished the final PDF",
-        "Yes, if you also compress the PDF below 2 MB for mobile preview",
-        "No, send a plain link plus a short email with zero file attachments",
-        "No, link only after the journalist replies confirming NDA consent"
+        "Yes, if you compress the PDF below 2 MB for quick mobile preview",
+        "No. Share a clean link inside a brief email body with zero files",
+        "No. Hold the link only until a reporter signs formal NDA terms"
       ],
       "a": 2,
       "e": "Cold attachments trigger spam filters, clog mobile inboxes, and slow triage for journalists scanning dozens of emails. Putting two key stats in the email body with a clean URL removes friction."
@@ -83,10 +83,10 @@
       "topic": "Journalist Pitch Emails",
       "q": "What is the main downside of sending one identical BCC blast to 80 journalists at the same time?",
       "o": [
-        "Mail servers reject every BCC message when counts exceed 25 names",
-        "Email clients automatically strip outbound source links from BCC",
-        "Journalists cannot reply individually when recipients sit in BCC",
-        "Reporters notice missing beat fit, generic hooks, and rival overlap"
+        "Mail servers reject bulk BCC blasts once counts pass 25 names",
+        "Email clients strip outbound source links from BCC threads",
+        "Journalists cannot reply privately when placed in BCC fields",
+        "Reporters spot off-beat blasts sent identically to rival desks"
       ],
       "a": 3,
       "e": "Even though BCC hides addresses, reporters instantly spot off-beat blasts and refuse to run the exact same angle as competitors. Smaller, beat-matched lists earn higher reply rates and protect your reputation."
@@ -113,7 +113,7 @@
       "topic": "Journalist Pitch Emails",
       "q": "Your data pitch involves three different angles: remote work, wage gaps, and city taxes. How should you send it to a tax reporter?",
       "o": [
-        "Lead with the city-tax finding and mention the others in one line",
+        "Lead with the city-tax finding above one line on other angles",
         "List all ten survey charts evenly so the reporter picks a favorite",
         "Open with remote-work culture before adding city-tax figures last",
         "Send three separate cold emails the same morning, one per angle"
@@ -128,8 +128,8 @@
       "topic": "Journalist Pitch Emails",
       "q": "Why should you send pitches from a named individual address rather than press@company.com?",
       "o": [
-        "Named senders raise journalist trust and show real accountability",
-        "Google blocks corporate role aliases from reaching media domains",
+        "Named senders build journalist trust and direct accountability",
+        "Google blocks corporate role aliases, routing pitches to junk",
         "Role aliases strip reply-to headers inside newsroom ticketing apps",
         "Individual accounts receive priority inbox placement on Gmail Pro"
       ],
@@ -176,7 +176,7 @@
         "Build suspense with customer backstory before announcing the news",
         "Put the executive vision statement first, then technical details",
         "Save the launch date and pricing tier for the closing boilerplate",
-        "Pack the who, what, when, where, and why into the opening lead"
+        "Front-load the core news facts inside the very first paragraph"
       ],
       "a": 3,
       "e": "Editors cut releases from the bottom up, so the opening lead must deliver core facts immediately. Backstory openings risk losing readers before they learn what actually happened."
@@ -218,7 +218,7 @@
       "topic": "Press Releases & Newsworthiness",
       "q": "A founder insists on buying a $1,200 wire distribution mainly to earn SEO backlinks. What should you tell them?",
       "o": [
-        "Paid wire links are typically nofollow/sponsored, so value is PR",
+        "Paid wire links rarely pass equity since most carry nofollow tags",
         "Wire links carry heavy domain weight that boosts competitive terms",
         "Pick two wires in the same week to double followed anchor velocity",
         "Add exact-match keyword anchors inside the boilerplate for rankings"
@@ -235,8 +235,8 @@
       "o": [
         "'We are thrilled to deliver an innovative, seamless uptime patch.'",
         "'We fixed the queue leak in 18 minutes and added auto-failover.'",
-        "'Our world-class engineers care deeply about customer excellence.'",
-        "'Today marks a proud milestone for our resilient cloud community.'"
+        "'Our world-class team stands for quality and customer care.'",
+        "'Today marks a proud, historic milestone for our user base.'"
       ],
       "a": 1,
       "e": "Editors keep quotes that add facts, accountability, or clear human judgment—like exact fix time and prevention steps. Hollow corporate praise gets deleted or paraphrased out."
@@ -248,9 +248,9 @@
       "topic": "Press Releases & Newsworthiness",
       "q": "A small company launches a minor dashboard update. Instead of a wire release, what is usually smarter?",
       "o": [
-        "Send a full formal press release to national business journalists",
+        "Send a formal release, logo kit, and bio to national desks",
         "Publish a changelog post, email customers, and share short clips",
-        "Pay for syndicated distribution with added executive stock photos",
+        "Pay for wire distribution with added photos and quote cards",
         "Declare the update an exclusive embargo for five niche trade blogs"
       ],
       "a": 1,
@@ -278,7 +278,7 @@
       "topic": "Press Releases & Newsworthiness",
       "q": "What should sit in the media-contact block at the bottom of a press release?",
       "o": [
-        "An auto-responder email address shared across customer billing help",
+        "An auto-responder inbox shared across billing, sales, and support",
         "A generic contact-form URL asking reporters to list project budget",
         "Named contact, role, direct email, phone, and media-kit page link",
         "Only the CEO's assistant calendar link with no email or phone info"
@@ -339,8 +339,8 @@
       "q": "You want one national dataset to earn coverage across 30 city newspapers. How should you slice the hook?",
       "o": [
         "Lead with the national average alone so wording stays uniform",
-        "Pull each metro's local rank, trend shift, and nearby comparison",
-        "Send identical rankings highlighting the top-five wealthiest cities",
+        "Customize local metro rankings relative to neighboring cities",
+        "Send identical lists showing the top cities, regions, and states",
         "Focus the headline exclusively on the company's headquarters city"
       ],
       "a": 1,
@@ -399,7 +399,7 @@
       "q": "Before commissioning a full digital PR study, what is the smartest sanity check?",
       "o": [
         "Confirm designers picked matching brand gradients for the charts",
-        "Ask internal executives whether they personally enjoy the concept",
+        "Ask leadership for opinions, edits, and early theme approvals",
         "Count how many social hashtags match the working campaign title",
         "Write three mock headlines and confirm target beats cover them"
       ],
@@ -443,7 +443,7 @@
       "topic": "Digital PR Angles & Campaign Hooks",
       "q": "Why do interactive calculators or public benchmark indexes often earn repeat passive links?",
       "o": [
-        "Search engines boost calculator URLs automatically in Discover",
+        "Search engines give calculator URLs higher baseline Discover rank",
         "Writers link back routinely whenever they cite updated benchmarks",
         "Interactive widgets block competitors from publishing static blogs",
         "Calculators guarantee instant placement inside Google News cards"
@@ -488,7 +488,7 @@
       "topic": "Reactive & Expert Quote Pitching",
       "q": "A reporter requests quotes from 'licensed CPAs on small-business tax audits.' Your client is a marketing coach. What should you do?",
       "o": [
-        "Submit a general cash-flow quote anyway to keep link momentum up",
+        "Submit a general cash-flow quote, bio, and link to keep momentum",
         "Have the coach summarize IRS guidelines without stating credentials",
         "Pitch the coach's nephew who studied accounting three years ago",
         "Pass on the query and wait for topics matching verified expertise"
@@ -503,7 +503,7 @@
       "topic": "Reactive & Expert Quote Pitching",
       "q": "What should you include right under an expert's reactive quote to speed editorial clearance?",
       "o": [
-        "Name, role, company, URL, and one-line proof",
+        "Full attribution line with one-line proof",
         "A required follow-link anchor before go-live",
         "Four paragraphs listing awards and milestones",
         "A note asking to rewrite the article pre-print"
@@ -550,7 +550,7 @@
       "o": [
         "One short 6-word slogan that fits inside an X repost card",
         "Around 70 to 130 crisp words making one focused, quotable point",
-        "Roughly 600 words covering every edge case and historical caveat",
+        "Roughly 600 words detailing edge cases and historical caveats",
         "Ten nested bullet headings covering five separate industry topics"
       ],
       "a": 1,
@@ -580,7 +580,7 @@
       "o": [
         "Send it anyway under their name since you know their general views",
         "Attribute the quote anonymously as 'a senior insider at Acme Corp'",
-        "Get fast Slack/SMS sign-off or skip this query to protect trust",
+        "Get quick Slack or SMS sign-off to protect executive trust",
         "Swap in another team member's photo while keeping the CEO's title"
       ],
       "a": 2,
@@ -593,7 +593,7 @@
       "topic": "Reactive & Expert Quote Pitching",
       "q": "Which follow-up approach is right after submitting a reactive quote through a journalist portal?",
       "o": [
-        "Follow up every morning asking whether the article went live yet",
+        "Send morning bumps daily until the reporter confirms publication",
         "Email the editor-in-chief requesting feedback on the unused quote",
         "Track down the reporter's personal SMS to confirm email receipt",
         "Track the query silently and pitch fresh value without nagging"
@@ -624,7 +624,7 @@
       "q": "What should a public data-study methodology note always disclose?",
       "o": [
         "Private email addresses of panelists so readers verify identities",
-        "Exact respondent count, dates fielded, sourcing, and limitations",
+        "Disclose sample count with fieldwork dates in methodology",
         "Full agency billing hours and creative vendor contract totals",
         "Internal Slack debate logs from selecting the study title options"
       ],
@@ -654,7 +654,7 @@
       "q": "Why should you link the primary public dataset (e.g., Census, BLS, CrUX) inside a secondary PR analysis?",
       "o": [
         "Google treats outbound government links as direct ranking boosts",
-        "Public agencies require mutual backlink exchanges for every chart",
+        "Public agencies expect mutual backlink swaps on hosted charts",
         "It lets journalists verify raw figures and boosts editorial trust",
         "Linking raw tables hides your own methodology gaps from Scrutiny"
       ],
@@ -670,7 +670,7 @@
       "o": [
         "Say rates climbed 200% to emphasize momentum in the main subject",
         "Report only a 100% surge without showing the 2% starting baseline",
-        "State a 2-percentage-point rise (from 2% to 4%, doubling the rate)",
+        "Show the 2-point jump next to the 2% baseline for clarity",
         "Average the two years quietly and report steady 3% growth instead"
       ],
       "a": 2,
@@ -684,9 +684,9 @@
       "q": "When pulling salary stats with a few extreme executive outliers, which summary number represents a typical worker best?",
       "o": [
         "Mean average alone because higher numbers look bolder in pitches",
-        "Trimmed total payroll divided evenly across all listed countries",
-        "Range ceiling showing only the highest-paid respondent's income",
-        "Median value plus sample size, noting any extreme skews"
+        "Trimmed payroll total averaged across listed survey regions",
+        "Ceiling figure spotlighting only the top earner in the dataset",
+        "Median pay figure paired with a clear note on sample skew"
       ],
       "a": 3,
       "e": "Outliers drag the mean upward and distort reality in skewed data like salaries or revenue. Leading with the median—plus noting skew—produces far more accurate headlines."
@@ -714,7 +714,7 @@
       "q": "Why should chart axes in a PR data graphic start at zero for bar charts?",
       "o": [
         "Truncated bar axes exaggerate tiny gaps and read as manipulative",
-        "Zero baselines reduce PNG file sizes during responsive compression",
+        "Zero baselines trim PNG weights, speeding up mobile image loads",
         "SVG charts fail accessibility contrast rules with non-zero starts",
         "Journalists cannot embed charts unless Y-axes end at exact 100%"
       ],
@@ -728,7 +728,7 @@
       "topic": "Data-Story Framing & Methodology",
       "q": "A client wants to pitch a 'Best Cities' index weighted heavily toward a factor their product solves. What keeps it defensible?",
       "o": [
-        "Publish transparent weights, formulas, and raw ranked city scores",
+        "Disclose scoring weights openly beside raw city scores",
         "Hide the weighting sheet as proprietary secret IP to spark intrigue",
         "Change weights after seeing results until target cities rank top",
         "Label the index an independent academic study with no brand tie"
@@ -744,7 +744,7 @@
       "q": "When should you include a short 'Download chart + CSV' option on a campaign landing page?",
       "o": [
         "Gate it behind a mandatory five-field sales form to log press leads",
-        "Keep charts and summary CSV open so reporters embed with credit",
+        "Leave charts open beside summary CSVs for easy desk embeds",
         "Block right-click downloads so editors must email for low-res art",
         "Upload raw spreadsheets only inside password-protected folders"
       ],
@@ -760,7 +760,7 @@
       "o": [
         "Both terms mean reporters must clear final headlines before launch",
         "Embargo lets one outlet own the scoop; exclusive hits everyone",
-        "Exclusive gives one outlet first run; embargo shares a timed lift",
+        "Exclusive gives one outlet first run. Embargo sets a timed lift",
         "Exclusive waives factual attribution while embargo keeps brand tags"
       ],
       "a": 2,
@@ -774,9 +774,9 @@
       "q": "You offer an 'exclusive' funding scoop to 12 reporters at once and the first to reply gets it. Why is that bad practice?",
       "o": [
         "Press wires block companies that contact over 10 reporters daily",
-        "Exclusives expire automatically unless accepted within two hours",
+        "Exclusives lapse by default unless claimed inside two hours",
         "SEC filings restrict offering funding numbers to digital publications",
-        "If two accept, you burn at least one journalist for future pitches"
+        "Accepting two replies burns at least one journalist's trust"
       ],
       "a": 3,
       "e": "An exclusive must go to one reporter at a time with a clear expiration window (e.g., 24 to 48 hours). Double-booking an exclusive burns credibility across an entire newsroom."
@@ -791,7 +791,7 @@
         "Drop the embargoed launch stats first and write 'DO NOT PUBLISH'",
         "Attach a locked ZIP file and send the password two days afterward",
         "Require a notarized legal NDA for any routine product launch note",
-        "Ask if they accept the embargo date and time before sending facts"
+        "Confirm they accept the embargo date and time before sending facts"
       ],
       "a": 3,
       "e": "An embargo is an agreed-upon gentleman's pact, not binding until the journalist agrees—dumping details cold without consent leaves you exposed. Routine announcements rarely warrant formal NDAs."
@@ -803,8 +803,8 @@
       "topic": "Embargo, Exclusive & Follow-Up Etiquette",
       "q": "You sent a thoughtful cold pitch with zero reply. When and how should you follow up?",
       "o": [
-        "Wait 3 to 5 business days and add one brief value line once",
-        "Send a nudge every morning for five business days until answered",
+        "Wait 3 to 5 business days before one brief value-added nudge",
+        "Send polite bumps each morning for a week until answered",
         "Call the reporter's newsroom desk hourly to confirm email opening",
         "Reply to your own thread asking 'Did you read my earlier email?'"
       ],
@@ -818,7 +818,7 @@
       "topic": "Embargo, Exclusive & Follow-Up Etiquette",
       "q": "One outlet accidentally breaks an embargo four hours early. What is the calm, fair move?",
       "o": [
-        "Lift the embargo for all participating outlets and update them fast",
+        "Lift the embargo for all participating outlets with a quick note",
         "Demand an apology tweet and threaten legal escalation right away",
         "Stay silent so other reporters discover the scoop separately later",
         "Pull the press release offline and reschedule launch for next month"
@@ -834,7 +834,7 @@
       "q": "How should embargo lift times be written so international newsrooms avoid publishing early by mistake?",
       "o": [
         "Say Tuesday morning for local newsroom clocks",
-        "Exact date, time, and timezone (e.g., 9 a.m. ET)",
+        "Full date paired with time in a named timezone",
         "Note 48 hours after receipt of this pitch email",
         "List only the agency city clock without timezone"
       ],
@@ -880,7 +880,7 @@
       "o": [
         "Google pauses organic indexing across news domains during crises",
         "Press release syndication wires double prices during heavy news",
-        "Newsrooms shift bandwidth fast, and off-topic pitches seem tone-deaf",
+        "Off-topic brand pitches feel tone-deaf while desks cover crises",
         "PR tracking tools fail to detect outbound links on crisis days"
       ],
       "a": 2,
@@ -895,8 +895,8 @@
       "o": [
         "Cancel the product launch and ask the reporter to delete notes",
         "Send a formal cease-and-desist letter to their legal counsel now",
-        "Cut off access to future interviews across all company staff permanently",
-        "Remind them calmly of agreed scope, or expect independent news"
+        "Revoke future interview access across company staff permanently",
+        "Clarify agreed embargo scope calmly regarding independent facts"
       ],
       "a": 3,
       "e": "Independent reporting isn't owned by your embargo—only materials you shared under agreed terms. Clarify boundaries calmly; threats escalate disputes and poison media perception."
@@ -908,7 +908,7 @@
       "topic": "Spokesperson Prep & Quote Craft",
       "q": "What is the biggest difference between a quote drafted for a blog post and a quote ready for a reporter?",
       "o": [
-        "Press quotes stay brief, punchy, and free of product pitch jargon",
+        "Press quotes stay tight without promotional product pitch jargon",
         "Blog quotes require named statistics while press quotes stay vague",
         "Press quotes should span 150 words covering multiple product lines",
         "Spoken press quotes should avoid strong verbs or clear stances"
@@ -924,9 +924,9 @@
       "q": "What is the single most useful item inside a 1-page spokesperson media briefing sheet?",
       "o": [
         "A verbatim 1,200-word script the executive must recite word-for-word",
-        "Three core messages, hard proof points, and likely tough questions",
+        "Three key messages backed by proof for tough Q&A prep",
         "A full history timeline starting from the founders' college years",
-        "Ten competitor weaknesses phrased as sharp quotable attack lines"
+        "Ten rival weaknesses, sharp comebacks, and aggressive hook lines"
       ],
       "a": 1,
       "e": "Three anchored talking points with evidence and tough Q&A prep keep spokespeople calm, natural, and accurate. Word-for-word scripts make interviews sound stiff and robotic."
@@ -938,10 +938,10 @@
       "topic": "Spokesperson Prep & Quote Craft",
       "q": "Your CEO tells a reporter 'off the record' after already answering a question. What is the real rule of 'off the record'?",
       "o": [
-        "It applies retroactively to every remark from that same meeting",
+        "It applies retroactively to earlier remarks in that same chat",
         "It holds only when the reporter agrees BEFORE you share the detail",
         "It is enforceable in civil court if the story prints anyway",
-        "It automatically blocks publication for 30 days pending review"
+        "It blocks publication for 30 days pending legal fact review"
       ],
       "a": 1,
       "e": "You cannot retroactively pull quotes back off the record; ground rules must be explicitly agreed upon beforehand. Always coach executives never to say anything sensitive unless terms are set."
@@ -968,9 +968,9 @@
       "topic": "Spokesperson Prep & Quote Craft",
       "q": "A reporter asks a spokesperson a factual figure they aren't sure about. What should they say?",
       "o": [
-        "Give a rough confident estimate so the interview flow stays brisk",
+        "Give a confident ballpark, rough range, and move quickly onward",
         "Deflect to a different market metric without noting the switch",
-        "Say 'I'll check that exact figure and send it right after this call'",
+        "Offer to verify the exact figure right after the interview ends",
         "Say 'no comment' immediately so legal doesn't need to review it"
       ],
       "a": 2,
@@ -1001,7 +1001,7 @@
         "Pull out of the interview unless editorial review rights are signed",
         "Offer ad spend in exchange for reviewing quotes before print time",
         "Demand headline approval specifically while skipping body text",
-        "Expect that norm; ask only to verify factual figures if needed"
+        "Expect that norm while asking only to verify key factual figures"
       ],
       "a": 3,
       "e": "Independent publications almost never grant copy approval—that protects newsroom ethics. Preparing spokespeople thoroughly and offering factual check-ins keeps relationships healthy."
@@ -1031,7 +1031,7 @@
         "Reporters rewrite jargon in plain words, risking subtle errors",
         "Newsrooms restrict acronym usage to under two per printed column",
         "Acronyms fail automated SEO metadata parsers on news websites",
-        "Editors automatically treat acronym-heavy pitches as paid ads"
+        "Editors treat acronym-heavy pitches as paid advertorial copy"
       ],
       "a": 0,
       "e": "When a spokesperson speaks in dense acronyms, reporters either drop the quote or paraphrase it inaccurately for general readers. Plain-English analogies survive edits intact."
@@ -1060,7 +1060,7 @@
       "o": [
         "A long promotional thread pitching an unrelated Q4 product launch",
         "A sharp complaint accusing the reporter of negligent fact-checking",
-        "A short, polite note quoting the line, real fact, and source proof",
+        "A short, polite note quoting the line and verified source proof",
         "A public comment demanding an apology before sending pricing proof"
       ],
       "a": 2,
@@ -1076,7 +1076,7 @@
         "Ignore the email so you avoid giving their critical story attention",
         "Send an angry public thread debunking their premise before print",
         "Reply asking them to kill the piece and run a case study instead",
-        "Engage legal/leadership fast and send a factual, calm response"
+        "Brief leadership quickly to send a calm fact-based reply on time"
       ],
       "a": 3,
       "e": "Skipping right-of-reply ensures only critics appear in the headline ('declined to comment'). Responding factually on deadline puts your context on the record."
@@ -1089,9 +1089,9 @@
       "q": "In a data-incident holding statement published within the first hour, what must it state honestly?",
       "o": [
         "Speculative guesses about attackers and a firm recovery guarantee",
-        "Minimal silence until every forensic log finishes three weeks out",
+        "Full silence until forensic logs finish three weeks later",
         "Long legal disclaimers blaming downstream cloud providers first",
-        "What happened so far, actions taken, and when the next update lands"
+        "Confirmed facts so far with next update timing clearly stated"
       ],
       "a": 3,
       "e": "Calm holding statements acknowledge confirmed facts, active containment steps, and a concrete update timestamp. Premature speculation breaks credibility once facts shift."
@@ -1103,8 +1103,8 @@
       "topic": "Crisis, Corrections & Right of Reply",
       "q": "When should you email an outlet's editor to request a correction versus emailing the reporter directly?",
       "o": [
-        "Email the reporter first; escalate politely if no fix after follow-up",
-        "Always copy the publisher and legal team on the very first email",
+        "Email the reporter first before escalating politely if ignored",
+        "Copy the publisher plus legal counsel on the very first message",
         "Post publicly tagging the editor immediately without emailing first",
         "Skip the reporter and submit a complaint to social media platforms"
       ],
@@ -1118,10 +1118,10 @@
       "topic": "Crisis, Corrections & Right of Reply",
       "q": "Why does issuing a correction notice transparently on your own blog outperform silently editing a flawed PR study?",
       "o": [
-        "Transparent logs preserve reader and reporter trust long term",
+        "Dated correction logs protect reporter trust over the long run",
         "Google rewards dated correction blocks with richer SERP badges",
-        "Quiet edits automatically break canonical links across Google News",
-        "Syndicated outlets automatically re-crawl and erase silent edits"
+        "Quiet edits break canonical links across Google News archives",
+        "Syndicated outlets re-crawl pages to erase silent edits soon"
       ],
       "a": 0,
       "e": "Journalists and readers notice stealth edits—logging what changed and why shows editorial integrity and helps citing outlets update their stories cleanly."
@@ -1134,7 +1134,7 @@
       "q": "Which crisis apology phrasing actually restores trust with affected customers?",
       "o": [
         "'We regret if anyone felt inconvenienced by unexpected shifts.'",
-        "'We broke billing exports for 4 hours; here is the fix and credit.'",
+        "'We broke billing exports for 4 hours. Credits go out tonight.'",
         "'Due to industry headwinds, certain users saw minor friction.'",
         "'Our team remains passionately devoted to seamless service daily.'"
       ],
@@ -1180,8 +1180,8 @@
       "o": [
         "Outlets treat critical adjectives as factual libel by default",
         "Both deserve immediate legal retraction demands to the publisher",
-        "Errors verify as demonstrably false; opinions warrant calm context",
-        "Only numeric typos qualify; wrong product features stay unedited"
+        "Errors prove demonstrably false while opinions merit calm context",
+        "Only numeric typos qualify while wrong product specs stay unedited"
       ],
       "a": 2,
       "e": "Editors correct provable inaccuracies (wrong prices, dates, features), not negative framing or opinion. Asking to scrub fair criticism undermines your plea on genuine errors."
@@ -1208,10 +1208,10 @@
       "topic": "Media Kit & Newsroom Copy",
       "q": "Which assets make a company `/press/` or media-kit page genuinely useful to reporters on deadline?",
       "o": [
-        "SVG/PNG logos, exec headshots, fact sheet, and direct press email",
-        "Embedded 45-minute keynote videos plus a gated brand PDF booklet",
-        "Investor pitch slides packed with confidential churn projections",
-        "A newsletter signup modal blocking all photos behind email entry"
+        "SVG logos, exec headshots, fact sheet, and direct press email",
+        "Long keynote videos, slide decks, and a gated brand PDF booklet",
+        "Investor decks, churn tables, and draft product roadmap sheets",
+        "Email gates, signup modals, and watermarked preview thumbnails"
       ],
       "a": 0,
       "e": "Journalists need high-res visual assets, crisp facts, approved bios, and fast contact info with zero form friction. Gates and heavy embeds make writers source outdated logos from random sites."
@@ -1224,7 +1224,7 @@
       "q": "Why should a media kit offer both light and dark logo variants with transparent backgrounds?",
       "o": [
         "Google Images favors pages supplying four duplicate logo formats",
-        "Outlets run light headers, dark cards, and video overlays alike",
+        "Outlets set marks over light headers or dark video frames",
         "Dark variants are legally required under international press laws",
         "Transparent PNGs cut article crawl depth inside Google News bots"
       ],
@@ -1239,8 +1239,8 @@
       "q": "How should an executive bio inside a media kit be written?",
       "o": [
         "First-person manifesto packed with personal childhood inspirations",
-        "Third-person, crisp facts covering role, background, and key proof",
-        "A 1,200-word chronological resume listing every summer internship",
+        "Concise third-person bio covering role with verified proof",
+        "A 1,200-word chronological resume listing past summer jobs",
         "Vague praise calling the founder a visionary thought leader daily"
       ],
       "a": 1,
@@ -1255,7 +1255,7 @@
       "o": [
         "Internal employee salary bands and draft quarterly roadmaps",
         "Full unverified competitor comparisons and aggressive ad claims",
-        "Founded year, HQ, headcount range, core product, and public stats",
+        "Dated basics listing HQ, headcount, key product figures",
         "Rotating seasonal coupon banners targeted at bargain shoppers"
       ],
       "a": 2,
@@ -1286,7 +1286,7 @@
         "Three alternate slang nicknames reporters may swap in for variety",
         "A humorous origin essay explaining the founders' dog's nickname",
         "Trademark legal threats warning against lowercase blog mentions",
-        "Phonetic guide plus exact capitalization (e.g., Acmify, not ACMIFY)"
+        "Phonetic cue with exact brand casing like Acmify over ACMIFY"
       ],
       "a": 3,
       "e": "Podcast hosts, video anchors, and copy editors rely on quick phonetic and casing notes to pronounce and spell brand names right on the first publish."
@@ -1300,7 +1300,7 @@
       "o": [
         "Updating dates weekly triggers instant journalist alert digests",
         "Schema markup requires daily date updates to keep pages indexed",
-        "Google News removes press pages older than 90 days automatically",
+        "Google News drops press pages untouched past 90 days routinely",
         "Newsrooms treat stale 2021 numbers as unreliable without freshness"
       ],
       "a": 3,
@@ -1313,7 +1313,7 @@
       "topic": "Media Kit & Newsroom Copy",
       "q": "When should you link a press-kit page inside your site's footer and pitch emails?",
       "o": [
-        "Include a clean Press link in the footer and pitch signature line",
+        "Place a clean Press link in footers or pitch signatures",
         "Hide the page with noindex and only DM URLs after phone vetting",
         "Place the media kit inside your checkout upsell funnel sequence",
         "Keep it off the main domain to preserve crawl budget for blogs"
@@ -1328,7 +1328,7 @@
       "topic": "Media Kit & Newsroom Copy",
       "q": "Your newsroom includes a 'Selected Coverage' section. What strengthens credibility most?",
       "o": [
-        "Direct links to real earned articles with dates and clear titles",
+        "Direct links to earned stories showing clear titles with dates",
         "Paid advertorials labeled as 'Featured In' beside real news logos",
         "Self-published wire pickups listed under major news mastheads",
         "Cropped homepage screenshots omitting headline text and dates"
@@ -1344,7 +1344,7 @@
       "q": "What photo spec works best for downloadable exec headshots in a newsroom?",
       "o": [
         "Tiny 250px avatars cropped tight into round social-media circles",
-        "High-res horizontal and vertical portraits with simple neutral crop",
+        "Crisp landscape portraits framed over clean neutral backdrops",
         "Heavy 45 MB unedited RAW camera files requiring specialized tools",
         "Dark moody silhouette shots where facial details sit in shadow"
       ],
@@ -1360,7 +1360,7 @@
       "o": [
         "Offer $150 via PayPal if they update the anchor to a follow link",
         "Ask them to swap your brand name for an exact-match money keyword",
-        "Politely thank them, then note the study URL helps readers verify",
+        "Thank them politely before noting the URL aids reader checks",
         "CC their managing editor accusing them of stealing your research"
       ],
       "a": 2,
@@ -1376,7 +1376,7 @@
         "Tagged with rel='ugc' to reflect contributing sponsor authorship",
         "Left as a standard dofollow link with one faint footer disclaimer",
         "Routed via a chained 302 redirect so crawlers skip link signals",
-        "Qualified with rel='sponsored' (or nofollow) plus clear disclosure"
+        "Marked rel='sponsored' with clear paid disclosure shown nearby"
       ],
       "a": 3,
       "e": "Compensated placements require both clear audience disclosure and `rel=\"sponsored\"` (or `nofollow` fallback). Hiding paid intent or swapping in `ugc` violates link-spam guidelines."
@@ -1388,10 +1388,10 @@
       "topic": "Attribution, Links & Outreach Ethics",
       "q": "How do experienced digital PR leads evaluate a campaign beyond raw link count?",
       "o": [
-        "Exact-match anchor share across paid press-release pickups only",
-        "Raw DR average across all syndication mirrors and coupon sites",
+        "Exact-match anchor shares across paid wire pickups alone",
+        "Raw DR averages across syndication mirrors or coupon sites",
         "Total cold emails blasted multiplied by open-pixel load events",
-        "Referral traffic, brand mentions, AI citations, and relevant press"
+        "Referral traffic tied to brand mentions for real press value"
       ],
       "a": 3,
       "e": "Meaningful coverage drives buyer awareness, referral sessions, authoritative mentions, and relevant links. High open counts or mirror DR averages hide zero business impact."
@@ -1403,10 +1403,10 @@
       "topic": "Attribution, Links & Outreach Ethics",
       "q": "An outreach freelancer suggests pitching journalists under a fake persona ('Senior Research Fellow') to raise reply rates. What is your call?",
       "o": [
-        "Reject it; fake personas ruin brand trust and breach press ethics",
+        "Reject it because fake personas break ethics and brand trust",
         "Test it on small niche blogs first before scaling to major media",
         "Approve it if the persona uses a real Gmail photo and bio page",
-        "Use it only for reactive quote portals outside national outlets"
+        "Try it on reactive quote portals outside national outlets"
       ],
       "a": 0,
       "e": "Journalists routinely verify expert identities—fabricated personas spark public exposés that damage the brand far worse than a slower outreach reply rate."
@@ -1418,10 +1418,10 @@
       "topic": "Attribution, Links & Outreach Ethics",
       "q": "A publication covers your study using a `nofollow` editorial link. Is that coverage a failure for SEO & GEO?",
       "o": [
-        "No, trusted press drives referrals, brand trust, and AI discovery",
-        "Yes, Google ignores every brand reference sitting on nofollow URLs",
+        "No. Earned press drives referrals toward AI discovery too",
+        "Yes, Google skips brand mentions sitting on nofollow URLs",
         "Yes, nofollow press links hurt domain rating inside audit suites",
-        "No, only because nofollow automatically flips to dofollow at day 30"
+        "No, since nofollow flips to dofollow links after day 30"
       ],
       "a": 0,
       "e": "Earned coverage in respected publications strengthens brand awareness, referral traffic, and unlinked entity signals—all valuable even with `nofollow`. It never automatically converts to dofollow."
@@ -1434,9 +1434,9 @@
       "q": "When reporting earned press results to leadership, why keep unlinked mentions separate from linked placements?",
       "o": [
         "Search Console merges unlinked text into standard organic clicks",
-        "They carry different SEO, traffic, and attribution outcomes clearly",
+        "Each format drives distinct traffic vs attribution outcomes",
         "Unlinked mentions violate FTC disclosure rules unless separated",
-        "Linked placements count only if anchor text equals the homepage"
+        "Linked mentions count when anchor text matches the homepage"
       ],
       "a": 1,
       "e": "Separating followed links, nofollow/sponsored links, and unlinked brand mentions prevents inflating SEO impact while still valuing legitimate media reach honestly."
@@ -1480,7 +1480,7 @@
       "o": [
         "Accept the SLA and quietly buy guest-post slots to hit the quota",
         "Promise 15 placements on wire syndication sites labeled Tier-1",
-        "Explain earned media isn't guaranteed; tie KPIs to quality output",
+        "Explain earned media is not guaranteed and tie KPIs to output",
         "Guarantee counts if target outlets include unvetted news blogs"
       ],
       "a": 2,
@@ -1493,10 +1493,10 @@
       "topic": "Attribution, Links & Outreach Ethics",
       "q": "Why does keeping a clean press-outreach CRM log (angles pitched, replies, beats) pay off over a year?",
       "o": [
-        "It forces email providers to mark every outbound pitch Primary",
+        "It pushes email providers to place outbound pitches in Primary",
         "Media platforms grant verified newsroom badges to CRM account IDs",
         "It automates identical BCC bursts to 1,000 reporters per morning",
-        "It prevents double-pitching, tracks real beats, and builds recall"
+        "It stops double-pitching by preserving beat recall cleanly"
       ],
       "a": 3,
       "e": "A tidy outreach log stops two teammates from spamming the same reporter twice, captures what angles landed, and turns cold contacts into warm relationships over time."

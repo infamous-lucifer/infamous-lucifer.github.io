@@ -9,7 +9,7 @@
       "q": "Where must a website's `robots.txt` file live for search engines to recognize it?",
       "o": [
         "Inside any subfolder you want to restrict from crawling",
-        "At the root of the host (e.g., `https://example.com/robots.txt`)",
+        "At the origin root path (`https://example.com/robots.txt`)",
         "Declared in the HTML `<head>` via a `<link rel='robots'>` tag",
         "Inside the XML sitemap index directory on the same origin"
       ],
@@ -39,7 +39,7 @@
       "q": "Why is blocking `/wp-content/themes/` or CSS/JS files in `robots.txt` an SEO anti-pattern?",
       "o": [
         "It invalidates the site's HTTP `Link` canonical response headers",
-        "It stops Googlebot from fetching HTML inside nested theme routes",
+        "It stops Googlebot from fetching HTML and nested theme routes",
         "It prevents Googlebot from rendering layout and mobile UX signals",
         "It forces Bing and Google to drop the entire site's XML sitemap"
       ],
@@ -55,7 +55,7 @@
       "o": [
         "Googlebot treats it as a `404` and crawls restricted URLs at once",
         "Googlebot pauses briefly, then uses its cached copy up to 30 days",
-        "Googlebot drops already-indexed pages from Search after 48 hours",
+        "Googlebot pauses briefly, then drops indexed URLs after 48 hours",
         "Googlebot reads `meta robots` on the homepage as the new site rule"
       ],
       "a": 1,
@@ -68,9 +68,9 @@
       "topic": "Crawling & Robots.txt",
       "q": "If `robots.txt` returns a `404 Not Found` status, how does Googlebot respond?",
       "o": [
-        "It pauses crawling until a valid `robots.txt` returns `200 OK`",
+        "It pauses crawling and waits until `robots.txt` returns `200 OK`",
         "It assumes no crawl restrictions and crawls the site normally",
-        "It restricts crawling to URLs listed inside the XML sitemap",
+        "It limits crawling to sitemap URLs and skips deep internal links",
         "It applies the cached `robots.txt` rules from the parent domain"
       ],
       "a": 1,
@@ -83,10 +83,10 @@
       "topic": "Crawling & Robots.txt",
       "q": "Does a `robots.txt` file on `https://example.com` automatically apply to `https://blog.example.com`?",
       "o": [
-        "Yes, root domain rules inherit down to every matching subdomain",
-        "Yes, unless the subdomain serves its own overriding `robots.txt`",
+        "Yes, root domain rules cascade down to every child subdomain",
+        "Yes, unless the subdomain serves its own `robots.txt` and sitemap",
         "No, each host and subdomain needs its own `/robots.txt` file",
-        "No, subdomains only read rules listed in the root sitemap index"
+        "No, subdomains read directives found in the root XML sitemap"
       ],
       "a": 2,
       "e": "`robots.txt` scope is strictly per scheme, host, and port, so `blog.example.com` ignores the root host's file entirely. Inheritance does not apply across subdomains even when no subdomain `robots.txt` exists."
@@ -98,9 +98,9 @@
       "topic": "Crawling & Robots.txt",
       "q": "In `robots.txt`, how does Googlebot handle conflicting `Allow` and `Disallow` rules for the same URL?",
       "o": [
-        "The first matching directive listed in the group takes priority",
-        "The last matching directive listed in the group takes priority",
-        "The `Disallow` directive overrides `Allow` regardless of length",
+        "The first matching rule wins, and `Disallow` breaks ties",
+        "The last matching directive in the group takes priority",
+        "The `Disallow` rule overrides `Allow`, ignoring path length",
         "The longest matching path rule wins, and `Allow` breaks ties"
       ],
       "a": 3,
@@ -114,9 +114,9 @@
       "q": "Why is `Crawl-delay` in `robots.txt` ineffective for controlling Googlebot?",
       "o": [
         "Googlebot ignores `Crawl-delay` and paces crawls dynamically",
-        "Googlebot caps `Crawl-delay` at one request per second max",
-        "Googlebot reads `Crawl-delay` only inside HTTP response headers",
-        "Googlebot honors `Crawl-delay` only for non-HTML asset URLs"
+        "Googlebot caps `Crawl-delay` at one request and logs a warning",
+        "Googlebot reads `Crawl-delay` from HTTP headers and ignores files",
+        "Googlebot honors `Crawl-delay` mainly for non-HTML asset URLs"
       ],
       "a": 0,
       "e": "Bing and some smaller crawlers support `Crawl-delay`, but Googlebot ignores it completely and adjusts crawl rate dynamically based on server responsiveness and `5xx`/`429` signals."
@@ -128,9 +128,9 @@
       "topic": "Crawling & Robots.txt",
       "q": "What does `Disallow: /` under `User-agent: *` do on a live production site?",
       "o": [
-        "It blocks only the homepage while leaving nested paths crawlable",
+        "It blocks the homepage while leaving nested paths crawlable",
         "It blocks compliant bots from crawling every URL on that host",
-        "It removes all previously indexed URLs from Google within days",
+        "It removes previously indexed URLs from Google within days",
         "It blocks HTML pages while leaving images and PDFs crawlable"
       ],
       "a": 1,
@@ -160,7 +160,7 @@
       "o": [
         "`noindex` blocks crawling; `Disallow` drops URLs from the index",
         "`Disallow` blocks crawling; `noindex` drops crawled URLs from search",
-        "`Disallow` applies to HTML only; `noindex` applies to all resources",
+        "`Disallow` targets HTML pages; `noindex` targets media files too",
         "`noindex` removes link equity; `Disallow` consolidates it to canonicals"
       ],
       "a": 1,
@@ -203,8 +203,8 @@
       "topic": "Indexation & Meta Robots",
       "q": "What happens over time if a page stays marked `noindex, follow` for many months?",
       "o": [
-        "It passes full internal PageRank while remaining unindexed",
-        "Google resets `noindex` after six months unless renewed",
+        "It passes full PageRank and stays indexed as a supplemental URL",
+        "Google expires `noindex` after six months and resumes indexing",
         "Google crawls it less and eventually treats it like `nofollow`",
         "Linked target URLs inherit `noindex` through internal equity"
       ],
@@ -218,7 +218,7 @@
       "topic": "Indexation & Meta Robots",
       "q": "When a page has BOTH `<meta name='robots' content='index'>` and `X-Robots-Tag: noindex`, which wins?",
       "o": [
-        "The HTML `<meta>` tag overrides headers inside the document body",
+        "The HTML `<meta>` tag wins and overrides HTTP response headers",
         "The HTTP `X-Robots-Tag` wins only on non-HTML file responses",
         "Google ignores both tags and falls back to the sitemap `<loc>`",
         "Google combines the rules and enforces the stricter `noindex`"
@@ -234,9 +234,9 @@
       "q": "Which pages on a typical business site are smart candidates for `noindex`?",
       "o": [
         "Internal search results, thank-you pages, and thin filter views",
-        "Paginated category pages `/page/2/` listing distinct products",
-        "Canonicalized regional variants targeting separate country SERPs",
-        "Older blog posts that still earn organic impressions and links"
+        "Paginated listings `/page/2/`, archives, and category feeds",
+        "Canonicalized regional variants, localized hubs, and hreflang sets",
+        "Older blog posts earning impressions, clicks, and backlinks"
       ],
       "a": 0,
       "e": "Utility pages such as internal search results and form thank-you pages offer low standalone search value and cause index bloat. Paginated listings and valid regional variants should stay indexable so Google discovers products and local content."
@@ -264,9 +264,9 @@
       "q": "If you accidentally put `noindex` on a key landing page and remove it two days later, how do you speed recovery?",
       "o": [
         "Resubmit the XML sitemap and clear any cached URL in `robots.txt`",
-        "Create a temporary `302` redirect to a new slug until recrawled",
+        "Add a temporary `302` to a new slug and re-submit the sitemap",
         "Verify live indexability and request indexing in URL Inspection",
-        "Submit a removal cancellation notice inside GSC's Security tab"
+        "File a removal cancellation inside GSC and purge CDN cache"
       ],
       "a": 2,
       "e": "Running a Live Test in GSC URL Inspection confirms `noindex` is gone and lets you queue an immediate recrawl. Redirecting the URL to a fresh slug splits history unnecessarily and delays recovery."
@@ -295,7 +295,7 @@
       "o": [
         "Crawled means blocked by `robots.txt`; Discovered means soft 404",
         "Crawled was fetched yet skipped; Discovered has not been crawled",
-        "Discovered comes from sitemaps only; Crawled from internal links",
+        "Discovered stems from sitemaps; Crawled from internal links",
         "Discovered signals a `noindex` tag; Crawled signals canonical drift"
       ],
       "a": 1,
@@ -353,10 +353,10 @@
       "topic": "Canonicals & Duplicate URLs",
       "q": "What happens when you canonicalize Page 2, Page 3, and Page 4 of a paginated blog archive all back to Page 1?",
       "o": [
-        "Google consolidates all paginated items into Page 1's index entry",
+        "Google folds paginated items into Page 1 and merges rankings",
         "Google honors `rel='prev'/'next'` links to keep deeper posts visible",
         "Google may drop deeper archive pages and miss unique posts on them",
-        "Google stops crawling Page 1 after hitting duplicate canonical loops"
+        "Google pauses crawling Page 1 and flags duplicate canonical loops"
       ],
       "a": 2,
       "e": "Because Page 2+ contain different articles or products than Page 1, pointing them to Page 1 sends a false duplicate signal and risks deep items dropping out of crawl discovery. Each paginated URL should self-canonicalize, and Google deprecated `rel='prev'/'next'` years ago."
@@ -383,8 +383,8 @@
       "topic": "Canonicals & Duplicate URLs",
       "q": "You find two `<link rel='canonical'>` tags pointing to different URLs on the same page. How does Google handle it?",
       "o": [
-        "It honors whichever canonical tag appears first in `<head>`",
-        "It honors whichever canonical tag appears last before `</head>`",
+        "It honors the first canonical and ignores later `<head>` tags",
+        "It honors the last canonical tag and ignores earlier ones",
         "It likely ignores both canonical tags and selects its own",
         "It splits link equity evenly between both declared canonicals"
       ],
@@ -414,8 +414,8 @@
       "q": "If `http://`, `https://`, `www`, and non-`www` versions of a site all return `200 OK` without redirecting, what problem arises?",
       "o": [
         "Host variants split crawl focus and ranking signals as duplicates",
-        "Browsers refuse to execute JavaScript across mixed `www` hosts",
-        "Search Console folds duplicate hosts into one URL-prefix path",
+        "Browsers block scripts and cookies across mixed `www` hosts",
+        "Search Console merges duplicate hosts and drops `http://` data",
         "Robots directives on `https://` disable `http://` sitemap access"
       ],
       "a": 0,
@@ -476,7 +476,7 @@
         "404 triggers faster removal; 410 pauses deindexing for retries",
         "410 marks removal as permanent; 404 means currently not found",
         "410 preserves backlink equity to the parent category directory",
-        "404 only removes HTML pages; 410 removes non-HTML assets too"
+        "404 targets HTML pages; 410 removes PDFs and images directly"
       ],
       "a": 1,
       "e": "Both codes eventually drop URLs from Google's index, but `410 Gone` sends an explicit signal of intentional permanent deletion (often dropping slightly sooner than `404`). Neither code preserves link equity like a `301` redirect."
@@ -503,10 +503,10 @@
       "topic": "HTTP Status Codes & Redirects",
       "q": "Why are redirect chains (`A -> B -> C -> D`) harmful to SEO and UX?",
       "o": [
-        "Google refuses to follow redirects longer than two hops total",
-        "Each redirect hop strips canonical signals from HTTP headers",
+        "Google stops at two hops, logs errors, and drops target URLs",
+        "Each hop slows TTFB, strips canonicals, and clears headers",
         "Extra hops slow loads, burn crawl budget, and risk drop-offs",
-        "Chain redirects convert final `200` targets into `302` hops"
+        "Extra hops turn `200` targets into `302`s, breaking sitemaps"
       ],
       "a": 2,
       "e": "Although Google can follow up to roughly 10 redirect hops, every extra hop adds latency for users, consumes crawl requests, and risks crawlers abandoning the chain early. Flattening chains to `A -> D` resolves all three risks."
@@ -533,7 +533,7 @@
       "topic": "HTTP Status Codes & Redirects",
       "q": "Which HTTP status code should a site return during planned short-term maintenance so Google does not drop rankings?",
       "o": [
-        "`302 Found` pointing all URLs to a notice page",
+        "`302 Found` pointing live URLs to a notice page",
         "`200 OK` displaying a short maintenance banner",
         "`404 Not Found` until deployment work finishes",
         "`503 Service Unavailable` with `Retry-After` set"
@@ -549,9 +549,9 @@
       "q": "What is a redirect loop (`A -> B -> A`), and what happens to crawlers and users?",
       "o": [
         "Requests abort on too many redirects, leaving pages unindexed",
-        "Crawlers resolve the loop by indexing the first URL returned as `301`",
-        "Browsers cache the last target while Googlebot ignores both URLs",
-        "CDN edges downgrade the loop into a soft 404 `200 OK` response"
+        "Crawlers break the loop, indexing the first `301` URL seen",
+        "Browsers cache the last target, while bots skip both URLs",
+        "CDN edges catch the cycle, returning a soft 404 response"
       ],
       "a": 0,
       "e": "Neither browsers nor Googlebot can reach content inside an `A -> B -> A` cycle; clients throw `ERR_TOO_MANY_REDIRECTS` and bots drop the URL from indexing. Unlike linear chains, loops never terminate at a valid `200` page."
@@ -579,9 +579,9 @@
       "q": "Do harmless `404` errors on genuinely nonexistent typo URLs hurt your overall site rankings?",
       "o": [
         "Yes, accumulated `404`s erode sitewide crawl quality scoring",
-        "Only when those `404` URLs also appear inside `robots.txt`",
+        "Yes, when `404` URLs also appear inside `robots.txt` and menus",
         "No, true `404`s on nonexistent URLs are normal and expected",
-        "Only if the custom `404` page keeps the global header links"
+        "Yes, if custom `404` pages retain header and footer links"
       ],
       "a": 2,
       "e": "Google confirms that legitimate `404`s on bogus external URLs or typos have no negative ranking impact. You only need to fix broken internal links or reclaim deleted URLs carrying strong external backlinks."
@@ -608,10 +608,10 @@
       "topic": "XML Sitemaps & Discovery",
       "q": "Which URLs belong inside an XML sitemap?",
       "o": [
-        "Every live `200 OK` URL including parameterized filter views",
-        "All `200 OK` pages plus `301` redirects kept for link equity",
+        "Live `200 OK` URLs, including parameterized filter and sort views",
+        "Active `200 OK` pages, `301` redirects, and legacy tracking paths",
         "Only clean, canonical, indexable `200 OK` URLs meant to rank",
-        "Only new URLs published within the past ninety calendar days"
+        "Fresh URLs published recently, drafts, and test staging pages"
       ],
       "a": 2,
       "e": "Sitemaps should list only canonical, indexable `200 OK` URLs you want indexed. Including `301`s, `noindex` pages, or non-canonical parameter URLs wastes crawl budget and sends contradictory canonical signals."
@@ -638,8 +638,8 @@
       "topic": "XML Sitemaps & Discovery",
       "q": "How does Google treat the `<priority>` and `<changefreq>` tags inside XML sitemaps?",
       "o": [
-        "It honors `<priority>` for tie-breaking between duplicate URLs",
-        "It honors `<changefreq>` to schedule recurring recrawl windows",
+        "It honors `<priority>` and uses it to break duplicate ties",
+        "It honors `<changefreq>` and schedules recurring crawl windows",
         "It requires both fields to pass GSC sitemap XML validation",
         "It ignores both tags and relies on `<loc>` and `<lastmod>`"
       ],
@@ -684,9 +684,9 @@
       "q": "When should the `<lastmod>` timestamp in an XML sitemap be updated?",
       "o": [
         "Only when substantive content, links, or schema change",
-        "Whenever global header navigation or footer dates change",
-        "Every time a CDN purge regenerates the cached HTML page",
-        "Keep the original publish date frozen after initial publication"
+        "When global header links, menus, or footer dates change",
+        "Every time a CDN purge, deploy, or rebuild refreshes HTML",
+        "Keep the original publish date, ignoring content rewrites"
       ],
       "a": 0,
       "e": "Google trusts `<lastmod>` only if it reliably reflects meaningful updates to main content, structured data, or key links. Bumping timestamps for minor chrome edits or cache purges causes Google to ignore `<lastmod>` sitewide."
@@ -699,8 +699,8 @@
       "q": "What is the difference between an XML sitemap and an HTML sitemap?",
       "o": [
         "XML feeds bot discovery; HTML aids user browsing and link flow",
-        "XML passes anchor text equity; HTML only serves visual menus",
-        "HTML sitemaps replace XML sitemaps on JavaScript-heavy sites",
+        "XML passes anchor text; HTML serves visual menus and CSS",
+        "HTML sitemaps replace XML sitemaps and feed JS-heavy apps",
         "XML sitemaps support canonical overrides; HTML sitemaps do not"
       ],
       "a": 0,
@@ -713,10 +713,10 @@
       "topic": "XML Sitemaps & Discovery",
       "q": "What happens if an XML sitemap lists `http://` URLs while the live site redirects everything to `https://`?",
       "o": [
-        "Search Console flags all listed entries as soft 404 exclusions",
-        "Google discards the sitemap until every `<loc>` runs on HTTP/2",
+        "Search Console flags listed entries, marking soft 404 errors",
+        "Google discards the sitemap, requiring HTTP/2 on each `<loc>`",
         "Every listed entry hits a redirect, weakening canonical signals",
-        "Googlebot crawls the `http://` versions and skips the redirects"
+        "Googlebot crawls `http://` versions, skipping the `301` hops"
       ],
       "a": 2,
       "e": "Listing redirecting `http://` URLs wastes crawl requests on `301` hops and contradicts your `https://` canonicals. Sitemap `<loc>` tags should always match exact final canonical protocol, host, and trailing-slash format."
@@ -731,7 +731,7 @@
         "No, Google advises omitting sitemaps below 5,000 indexed URLs",
         "Only if the site publishes news content or hosts heavy video files",
         "Yes, it speeds URL discovery and unlocks cleaner GSC reporting",
-        "No, internal linking alone triggers identical GSC coverage filters"
+        "No, internal links unlock identical GSC filters and reports"
       ],
       "a": 2,
       "e": "Even on a 500-page site, an XML sitemap accelerates discovery of newly published or deep URLs and enables sitemap-level filtering inside GSC's Page Indexing report. Internal linking alone does not populate those filtered views."
@@ -773,10 +773,10 @@
       "topic": "Site Architecture & Orphan Pages",
       "q": "How do technical SEOs typically discover orphan pages during a site audit?",
       "o": [
-        "Run a full site crawl filtered to depth greater than four clicks",
-        "Export all `robots.txt` exclusions and check their status codes",
+        "Run a crawl, filter depth over four clicks, and sort links",
+        "Export all `robots.txt` rules, sitemaps, and status codes",
         "Diff crawled URLs against sitemaps, GSC, GA4, and server logs",
-        "Inspect rendered DOM trees inside Lighthouse mobile audit runs"
+        "Inspect rendered DOM trees, CSS paths, and Lighthouse audits"
       ],
       "a": 2,
       "e": "A link crawler only sees connected URLs, so finding orphans requires comparing that crawl list against independent URL sources like XML sitemaps, GSC, GA4, or server logs. Filtering crawl depth alone misses completely unlinked URLs."
@@ -788,9 +788,9 @@
       "topic": "Site Architecture & Orphan Pages",
       "q": "Why is a flat, logical site hierarchy generally preferred over a deep 7-click folder maze?",
       "o": [
-        "Googlebot stops following internal links past three click hops",
+        "Googlebot stops following internal links and drops click depth 4+",
         "Shallow URLs sit closer to authority hubs and get crawled easier",
-        "URLs with four or more slashes lose canonical tag eligibility",
+        "URLs with four or more slashes lose canonicals and breadcrumbs",
         "Deep folder structures raise Core Web Vitals LCP by design"
       ],
       "a": 1,
@@ -803,10 +803,10 @@
       "topic": "Site Architecture & Orphan Pages",
       "q": "What is the SEO benefit of breadcrumb navigation (`Home > Services > Roofing`)?",
       "o": [
-        "It consolidates duplicate query strings back to parent hubs",
-        "It prevents deeper paginated listings from needing self-canonicals",
+        "It merges query strings, trims duplicates, and cleans URLs",
+        "It removes pagination, links deeper posts, and drops self-canonicals",
         "It maps hierarchy, builds upward links, and guides user context",
-        "It replaces `<link rel='canonical'>` on multi-category products"
+        "It replaces canonicals, schema, and `robots.txt` on products"
       ],
       "a": 2,
       "e": "Breadcrumbs reinforce parent-child site taxonomy, pass consistent internal links upward with clean anchor text, and can appear as rich paths in SERPs with `BreadcrumbList` schema. They never replace canonical tags."
@@ -819,8 +819,8 @@
       "q": "Why should URL structures stay clean, lowercase, hyphenated, and free of cryptic IDs when possible?",
       "o": [
         "Hyphens separate words cleanly and cut case-duplication bugs",
-        "Underscores trigger duplicate-content flags against hyphens",
-        "Mixed-case slugs cause instant `500` errors on Apache servers",
+        "Underscores trigger duplicate flags and hurt crawl efficiency",
+        "Mixed-case slugs cause `500` errors and broken Apache routes",
         "Long query strings prevent browsers from caching HTML output"
       ],
       "a": 0,
@@ -851,7 +851,7 @@
         "Google treats non-root trailing slashes as identical by default",
         "XML sitemaps drop non-slash entries as malformed directory links",
         "Crawlers treat the pair as two distinct duplicate page URLs",
-        "Only the root domain treats trailing slashes as optional aliases"
+        "Root domains treat trailing slashes as optional path aliases"
       ],
       "a": 2,
       "e": "Outside the root path (`/`), `/pricing` and `/pricing/` are distinct URLs to search engines and analytics tools. Pick one convention consistently and `301` redirect the alternate form to avoid split signals."
@@ -863,10 +863,10 @@
       "topic": "Site Architecture & Orphan Pages",
       "q": "Why should internal links NOT point to broken `404` or redirecting `301` URLs when you control the source page?",
       "o": [
-        "Each internal `301` loses half its equity compared to direct links",
+        "Each internal `301` halves equity, slows bots, and blurs server logs",
         "Direct `200` targets cut crawl waste, latency, and dead-end clicks",
-        "Internal `404` links suppress adjacent healthy links in navigation",
-        "Googlebot aborts crawling the current folder after hitting ten `404`s"
+        "Internal `404` links suppress neighbors, menus, and anchor text",
+        "Googlebot halts folder crawls, flags errors, and drops XML sitemaps"
       ],
       "a": 1,
       "e": "Updating internal links to point straight to live `200 OK` canonical URLs eliminates unnecessary redirect hops, wasted crawl requests, and broken user journeys. Google has stated `301`s do not lose fixed chunks of PageRank, though chains still waste resources."
@@ -878,10 +878,10 @@
       "topic": "Site Architecture & Orphan Pages",
       "q": "When choosing between a subfolder (`example.com/blog/`) and a subdomain (`blog.example.com`), why do most SEOs prefer a subfolder?",
       "o": [
-        "Google treats subdomain backlinks as unrelated external links",
+        "Google treats subdomain backlinks, anchors, and equity externally",
         "Subfolders unify authority, internal links, and GSC tracking cleanly",
-        "Subdomains cannot share XML sitemaps inside a root sitemap index",
-        "Subfolders inherit `robots.txt` rules without extra host configuration"
+        "Subdomains lack shared sitemaps, GSC links, and `<lastmod>` hints",
+        "Subfolders inherit `robots.txt`, canonicals, and redirects cleanly"
       ],
       "a": 1,
       "e": "Subfolders consolidate internal linking, analytics, and Search Console reporting on one host, whereas subdomains require separate `robots.txt` and property setups (even though Google can associate them). Subdomains can still be referenced via verified cross-host sitemap indexes."
@@ -923,7 +923,7 @@
       "topic": "URL Parameters & Faceted Navigation",
       "q": "How do 'passive' URL parameters (like `?utm_source=email` or `?sort=price`) differ from 'active' parameters (like `?category=shoes`)?",
       "o": [
-        "Passive ones change page H1 titles; active ones alter tracking only",
+        "Passive ones change page H1 titles; active ones handle tracking",
         "Passive ones require `robots.txt` blocks; active ones require `301`s",
         "Active ones bypass canonical tags; passive ones bypass `noindex`",
         "Passive ones keep core content unchanged; active ones filter content"
@@ -938,10 +938,10 @@
       "topic": "URL Parameters & Faceted Navigation",
       "q": "Which filter combinations on an e-commerce site SHOULD be made clean, indexable URLs?",
       "o": [
-        "All single-attribute filters regardless of product inventory count",
-        "Multi-sort combinations combining price order with stock filters",
-        "Every two-attribute filter pair linked via canonicalized parameters",
-        "Proven-demand facets turned into clean static URLs like `/mens-running/`"
+        "Single-attribute filters regardless of product inventory or stock",
+        "Multi-sort combinations pairing price sorting with stock filters",
+        "Every two-attribute pair linked via canonicalized URL parameters",
+        "Proven-demand facets mapped to clean URLs like `/mens-running/`"
       ],
       "a": 3,
       "e": "Index only facet combinations backed by genuine search demand and sufficient inventory, ideally mapped to clean static paths. Opening all single-attribute or sort combinations causes thin-content bloat and wasted crawling."
@@ -970,7 +970,7 @@
       "o": [
         "They trigger soft 404 flags whenever results return more than ten items",
         "They duplicate canonical headers across unrelated category templates",
-        "They spawn thin, unbounded SERP pages open to query-spam injection",
+        "They expose thin unbounded search pages to query-spam injection",
         "They consume double XML sitemap slots whenever linked internally"
       ],
       "a": 2,
@@ -983,9 +983,9 @@
       "topic": "URL Parameters & Faceted Navigation",
       "q": "If a site already has 500,000 unwanted parameter URLs indexed, why is slapping `Disallow: /*?sort=` in `robots.txt` right away tricky?",
       "o": [
-        "Googlebot ignores wildcard `*` syntax when paired with query strings",
+        "Googlebot ignores `*` wildcards and drops query-string rules",
         "It stops crawls so Google cannot fetch and obey `noindex` tags",
-        "Blocking `?sort=` also blocks crawling the clean base URL",
+        "Blocking `?sort=` blocks base URLs and strips canonical tags",
         "It triggers a `5xx` crawl-rate throttle across the main category"
       ],
       "a": 1,
@@ -1043,9 +1043,9 @@
       "topic": "URL Parameters & Faceted Navigation",
       "q": "When a product comes in 6 colors on separate URLs with almost identical descriptions, what is the cleanest canonical approach?",
       "o": [
-        "Apply `noindex, follow` to all six color pages plus the parent",
+        "Apply `noindex, follow` to the six color pages plus the parent",
         "Disallow the color path prefix inside `robots.txt` immediately",
-        "Keep all six colors self-canonicalized with shared H1 and copy",
+        "Keep the six colors self-canonicalized with shared H1 and copy",
         "Canonicalize color variants to one product unless demand exists"
       ],
       "a": 3,
@@ -1073,9 +1073,9 @@
       "topic": "JavaScript Rendering (SEO Side)",
       "q": "Why is Server-Side Rendering (SSR) or Static Site Generation (SSG) generally safer for SEO than pure Client-Side Rendering (CSR)?",
       "o": [
-        "Googlebot cannot execute ES6 modules bundled in CSR apps",
-        "SSR eliminates the need for canonical tags on query URLs",
-        "SSG pages receive priority crawling ahead of SSR templates",
+        "Googlebot drops ES6 modules, bundles, and scripts in CSR apps",
+        "SSR removes canonicals, redirects, and meta tags on queries",
+        "SSG pages earn priority crawls, links, and bonus index slots",
         "Content, links, and metadata ship immediately in raw HTML"
       ],
       "a": 3,
@@ -1103,7 +1103,7 @@
       "topic": "JavaScript Rendering (SEO Side)",
       "q": "Why do `<div onclick='goToPage()'>` navigation elements fail as SEO internal links?",
       "o": [
-        "Googlebot follows links via `<a href>`, not click handlers",
+        "Googlebot extracts `<a href>` URLs rather than running clicks",
         "Chromium drops `onclick` attributes during hydration passes",
         "Screen readers and Google treat `<div>` tags as `nofollow`",
         "Click-handler navigation violates HTTPS referrer policies"
@@ -1135,7 +1135,7 @@
       "o": [
         "Googlebot simulates gradual scrolling to load the full feed",
         "Googlebot auto-generates `?page=` links in the index queue",
-        "Googlebot skips scrolling, leaving deeper products unseen",
+        "Googlebot skips scroll events so deeper products stay unseen",
         "Googlebot ignores the first product row until JS completes"
       ],
       "a": 2,
@@ -1150,8 +1150,8 @@
       "o": [
         "Googlebot keeps both states and alternates indexing daily",
         "Googlebot obeys raw `noindex` and may skip rendering JS",
-        "Client-side JS reliably strips `noindex` before indexing",
-        "The conflicting state becomes a `302` redirect in GSC logs"
+        "Client-side JS strips `noindex` and queues the URL for indexing",
+        "The conflicting state logs a `302` and pauses rendering runs"
       ],
       "a": 1,
       "e": "When Googlebot sees `noindex` in raw HTML, it can honor the directive immediately and bypass the rendering queue altogether—so JS never gets to remove it. Always serve accurate robots directives in the initial response."
@@ -1193,8 +1193,8 @@
       "topic": "JavaScript Rendering (SEO Side)",
       "q": "If a JS script injects a canonical tag that conflicts with a canonical already in the raw HTML, what is the risk?",
       "o": [
-        "The raw HTML canonical is dropped right after initial crawl",
-        "The JS canonical cleanly overrides raw tags during WRS runs",
+        "The raw canonical drops after crawl and logs a soft 404 flag",
+        "The JS canonical overrides raw tags and clears GSC warnings",
         "Conflicting raw and JS canonicals get distrusted or ignored",
         "Google averages both URLs and assigns a soft 404 flag"
       ],
@@ -1223,10 +1223,10 @@
       "topic": "Structured Data & Schema.org",
       "q": "Does adding valid Schema.org markup act as a direct organic ranking boost?",
       "o": [
-        "Yes, valid `Article` schema lifts core ranking weight directly",
-        "Yes, passing Rich Results Test adds a baseline authority bonus",
+        "Yes, valid `Article` schema lifts core rankings and page weight",
+        "Yes, Rich Results validation adds authority and trust bonuses",
         "No, it clarifies entities and unlocks rich results for CTR",
-        "No, Schema.org affects voice assistants and Shopping ads only"
+        "No, Schema.org affects voice assistants and Shopping ads mainly"
       ],
       "a": 2,
       "e": "Structured data is not a direct ranking factor, though clarifying entities and earning rich results (stars, prices, breadcrumbs) can materially improve click-through rate. Its value spans organic SERPs, not just ads."
@@ -1240,8 +1240,8 @@
       "o": [
         "JSON-LD blocks must load from raw HTML rather than JS",
         "Markup must reflect visible content present on that page",
-        "Schema must repeat every target H1 and meta tag verbatim",
-        "Every page must declare an `Organization` plus `FAQPage`"
+        "Schema must mirror every H1 tag and meta copy verbatim",
+        "Content pages must declare `Organization` plus `FAQPage`"
       ],
       "a": 1,
       "e": "Google requires structured data to accurately represent content visible to users on the page itself; hidden or fabricated markup risks a manual action. Google does support JS-injected JSON-LD, though server-rendered is safer."
@@ -1329,9 +1329,9 @@
       "q": "Where in Google Search Console can you monitor sitewide schema validation errors after deployment?",
       "o": [
         "Under Enhancements and Shopping reports, plus URL Inspection",
-        "Under the Page Indexing panel filtered to JSON-LD warnings",
-        "Under Settings inside the Crawl Stats by file-type summary",
-        "Under Core Web Vitals filtered to structured-data failures"
+        "Under Page Indexing, Crawl Stats, and JSON-LD warning logs",
+        "Under Settings, Crawl Stats, and file-type validation tabs",
+        "Under Core Web Vitals, Security, and schema failure panels"
       ],
       "a": 0,
       "e": "GSC groups live rich-result syntax checks inside Enhancements (plus Shopping for product/merchant items), while URL Inspection debugs individual pages. Page Indexing and Crawl Stats track crawl/index status, not schema fields."
@@ -1388,10 +1388,10 @@
       "topic": "Site Migrations & International Hreflang",
       "q": "How long should you keep `301` redirects active after a major site migration?",
       "o": [
-        "Sixty days until XML sitemaps verify full index coverage",
+        "Sixty days until sitemaps and GSC confirm index coverage",
         "Ninety days until GSC Change of Address expires cleanly",
         "Six months until GA4 organic sessions match legacy totals",
-        "At least one full year, and ideally keep them permanently"
+        "At least one full year and ideally kept live permanently"
       ],
       "a": 3,
       "e": "Google advises keeping migration `301` redirects live for at least a year—and ideally indefinitely—so old external links and bookmarks keep resolving cleanly. GSC's Change of Address stays active for 180 days, which is shorter than recommended redirect retention."
@@ -1406,7 +1406,7 @@
         "Check if `robots.txt` or `noindex` flags stayed live by mistake",
         "Wait seven days for GSC Coverage graphs to reflect the launch",
         "Purge the legacy `301` map if core templates return `200 OK`",
-        "Submit every product URL manually via GSC URL Inspection"
+        "Submit every product URL manually via GSC URL Inspection tool"
       ],
       "a": 0,
       "e": "Staging `Disallow: /` or `noindex` directives accidentally carried into production are the most frequent catastrophic launch error and must be checked immediately. Waiting days or removing `301`s compounds losses."
@@ -1433,9 +1433,9 @@
       "topic": "Site Migrations & International Hreflang",
       "q": "What is the 'reciprocity rule' required for `hreflang` tags to work properly?",
       "o": [
-        "Every alternate must canonicalize to the same default URL",
-        "All alternates must share identical slug strings per locale",
-        "If Page A links to Page B via `hreflang`, B must link back",
+        "Every alternate must canonicalize to one default regional URL",
+        "Alternates must reuse identical slug strings across locales",
+        "Page A linking to B via `hreflang` requires a return link",
         "Regional sitemaps must cross-submit via `robots.txt` entries"
       ],
       "a": 2,
@@ -1449,7 +1449,7 @@
       "q": "What does `hreflang='x-default'` specify in an international SEO setup?",
       "o": [
         "The locale excluded from country-specific Search results",
-        "The master canonical URL overriding all regional alternates",
+        "The master canonical URL overriding regional alternate tags",
         "The geo-redirect rule applied to US-based Googlebot crawls",
         "The fallback URL when no listed language or region matches"
       ],
@@ -1479,7 +1479,7 @@
       "q": "Why is canonicalizing `/en-gb/` to `/en-us/` a mistake if you want both UK and US versions to rank in their own countries?",
       "o": [
         "`hreflang` tags disable canonical hints when regions share English",
-        "Google only trusts `hreflang` clusters sharing identical currency",
+        "Google trusts `hreflang` clusters sharing identical currency",
         "Canonical tags prevent `/en-us/` from showing in UK search results",
         "Cross-locale canonicals instruct Google to skip indexing `/en-gb/`"
       ],
@@ -1508,7 +1508,7 @@
       "topic": "LCP Mechanics & Optimization",
       "q": "What does Largest Contentful Paint (LCP) measure, and what is the 'Good' threshold?",
       "o": [
-        "Time until all viewport images and web fonts complete downloading; Good <= 2.5s",
+        "Time until viewport images and web fonts finish downloading; Good <= 2.5s",
         "Time until the first visible text or image paints on screen; Good <= 1.8s",
         "Render time of the largest above-the-fold image or text block; Good <= 2.5s",
         "Total time from navigation start until the load event fires; Good <= 3.0s"
@@ -1524,9 +1524,9 @@
       "q": "Why is adding `loading='lazy'` to the primary above-the-fold hero image an anti-pattern?",
       "o": [
         "It defers fetching until layout runs, delaying LCP discovery and paint",
-        "It strips responsive `srcset` candidates so phones download the largest file",
-        "It forces synchronous image decoding on the main thread before first paint",
-        "It blocks the browser from reusing cached hero bytes across navigations"
+        "It strips responsive `srcset` hints, loading the largest mobile file",
+        "It forces synchronous decoding, stalling main thread and first paint",
+        "It blocks cached hero reuse, delaying repeat visits and back-forward"
       ],
       "a": 0,
       "e": "Lazy-loading holds the image out of the initial preload scan until layout confirms it is in the viewport, inflating LCP load delay; it does not break `srcset` selection or browser caching."
@@ -1541,7 +1541,7 @@
         "Adding `loading='eager'` and `decoding='async'` on the hero `<img>` tag",
         "Adding `rel='prefetch'` for the hero URL at the bottom of `<body>`",
         "Using a CSS `background-image` combined with `decoding='sync'` in HTML",
-        "Adding `fetchpriority='high'` on the hero `<img>`, without lazy-loading"
+        "Adding `fetchpriority='high'` directly on the non-lazy hero `<img>`"
       ],
       "a": 3,
       "e": "`fetchpriority='high'` elevates the hero image in the browser's fetch queue without delaying it; `loading='eager'` is already the default and alone does not outrank competing stylesheets or scripts."
@@ -1553,10 +1553,10 @@
       "topic": "LCP Mechanics & Optimization",
       "q": "Why are CSS `background-image` hero banners often slower for LCP than standard HTML `<img>` elements?",
       "o": [
-        "CSS backgrounds lose HTTP/2 multiplexing when transferring large payloads",
+        "CSS backgrounds lose HTTP/2 multiplexing, slowing large hero transfers",
         "Browsers discover them late, after stylesheets download and match the DOM",
-        "CSS backgrounds bypass CDN edge caching and hit the origin on each load",
-        "Browsers ignore `Accept` header negotiation for WebP or AVIF backgrounds"
+        "CSS backgrounds bypass CDN caching, hitting the origin and raising TTFB",
+        "Browsers skip `Accept` headers, ignoring WebP and AVIF CSS backgrounds"
       ],
       "a": 1,
       "e": "The preload scanner parses `<img>` tags straight from raw HTML, whereas CSS background URLs remain hidden until CSSOM construction and style matching finish; HTTP/2 and CDN caching still work normally."
@@ -1583,10 +1583,10 @@
       "topic": "LCP Mechanics & Optimization",
       "q": "A page's LCP element is an `<h1>` headline rather than an image, yet LCP is still 3.8s. Which bottleneck is most likely?",
       "o": [
-        "Missing `width` and `height` attributes on below-the-fold product images",
+        "Missing `width`, `height`, and aspect ratios on below-the-fold images",
         "An aggressive `loading='lazy'` rule applied to embedded footer videos",
         "High TTFB, render-blocking CSS, or a web font holding text paint back",
-        "Long JavaScript scroll handlers running after the page finishes loading"
+        "Long JS scroll listeners, trackers, and timers firing after load ends"
       ],
       "a": 2,
       "e": "Text LCP waits on initial HTML (TTFB), render-blocking stylesheets, and custom fonts using blocking display behavior; missing dimensions on lower images drive CLS rather than delaying the hero `<h1>`."
@@ -1598,7 +1598,7 @@
       "topic": "LCP Mechanics & Optimization",
       "q": "When should you use `<link rel='preload' as='image' href='hero.webp' fetchpriority='high'>` in `<head>`?",
       "o": [
-        "For every gallery thumbnail so all images finish downloading together",
+        "For every below-fold thumbnail so grids paint together early",
         "When the LCP image is late-discovered via CSS or client-side JavaScript",
         "For an LCP `<img>` that already appears plainly near the top of initial HTML",
         "When you want the browser to cache next-page hero images during idle time"
@@ -1613,9 +1613,9 @@
       "topic": "LCP Mechanics & Optimization",
       "q": "Why can an auto-playing full-screen hero carousel hurt LCP compared to a single static hero image?",
       "o": [
-        "Every carousel slide transition permanently resets the page's LCP timestamp",
-        "CSS animations inside hero regions block the browser's preload scanner",
-        "Carousels force all `<img>` tags on the page to download synchronously",
+        "Each carousel slide transition resets and inflates the LCP timestamp",
+        "CSS animations block preload scanners and delay hero image parsing",
+        "Carousels force below-fold `<img>` tags to download synchronously",
         "Hero slides wait on JS hydration and compete for early bandwidth"
       ],
       "a": 3,
@@ -1659,7 +1659,7 @@
       "q": "What does Interaction to Next Paint (INP) measure, and what is the 'Good' threshold?",
       "o": [
         "Main-thread blocking time between FCP and TTI during page load; Good <= 200ms",
-        "Delay between the first user tap and event handler start only; Good <= 100ms",
+        "Delay between the first user tap and handler start; Good <= 100ms",
         "Visual settle time after smooth scrolling finishes on mobile; Good <= 200ms",
         "Worst-case click/tap/key latency to the next painted frame; Good <= 200ms"
       ],
@@ -1674,7 +1674,7 @@
       "q": "Why did Google replace First Input Delay (FID) with Interaction to Next Paint (INP) in March 2024?",
       "o": [
         "FID counted passive scroll gestures too harshly on long editorial pages",
-        "FID measured the first input delay, missing later interaction lag",
+        "FID measured first-tap delay without later interaction latency",
         "FID failed to report in Chrome on Android and excluded mobile traffic",
         "FID relied on Lighthouse synthetic runs instead of real CrUX user visits"
       ],
@@ -1748,10 +1748,10 @@
       "topic": "INP & Interactivity Basics",
       "q": "Why does an oversized DOM (e.g., 4,000+ deeply nested nodes from a page builder) worsen INP?",
       "o": [
-        "Large DOMs block `defer` scripts from running until scroll starts",
+        "Large DOMs stall `defer` scripts and block early scroll handlers",
         "Style recalculation, layout, and painting stretch presentation time",
         "DOMs over 1,500 nodes drop event listeners under memory pressure",
-        "Oversized DOM trees lengthen server TTFB because CDNs cannot cache them"
+        "Oversized DOMs slow TTFB and CDNs never cache large HTML trees"
       ],
       "a": 1,
       "e": "When a tap mutates classes or visibility in a bloated DOM, recomputing styles and layout across thousands of nodes drives up presentation delay; browsers never disable listeners at 1,500 nodes."
@@ -1765,7 +1765,7 @@
       "o": [
         "CrUX strips INP from mobile devices with less than 4 GB of RAM",
         "Chrome DevTools cannot record event handler durations locally",
-        "Automated lab runs lack human taps, so TBT proxies load blocking",
+        "Automated lab runs skip real taps so TBT proxies load blocking",
         "TBT captures presentation delay better than real-user field INP"
       ],
       "a": 2,
@@ -1778,9 +1778,9 @@
       "topic": "INP & Interactivity Basics",
       "q": "How does pruning unused third-party tags (pixels, heatmaps, chat widgets) usually improve INP?",
       "o": [
-        "It shrinks HTML TTFB by reducing the number of cached CDN edge keys",
+        "It shrinks HTML TTFB and cuts cached CDN edge keys across routes",
         "It trims main-thread JS contention and long tasks competing with user taps",
-        "It removes layout shifts caused by missing dimensions on below-fold images",
+        "It fixes layout shifts and supplies missing below-fold dimensions",
         "It eliminates DNS lookups that block the preload scanner from finding LCP"
       ],
       "a": 1,
@@ -1854,8 +1854,8 @@
       "q": "An FAQ accordion expands smoothly 150ms after a user clicks its toggle button. Does that shift count against CLS?",
       "o": [
         "Yes, unless the container uses CSS `transform` instead of height changes",
-        "Yes, because CLS tracks every layout expansion throughout the whole visit",
-        "Only on mobile viewports, where accordion shifts exceed 25% of the screen",
+        "Yes, because CLS counts layout expansions across the full session",
+        "Yes on mobile viewports, where expansions pass 25% of the screen",
         "No, shifts within 500ms of a qualifying discrete user input are excluded"
       ],
       "a": 3,
@@ -1868,10 +1868,10 @@
       "topic": "CLS & Visual Stability",
       "q": "How do custom web fonts cause a CLS jump during page load?",
       "o": [
-        "Downloading `.woff2` files clears reserved dimensions on nearby `<img>` tags",
-        "Swapping from a mismatched fallback font reflows lines and shifts content below",
-        "Preloading a web font delays TTFB until the entire font file finishes",
-        "Using `font-display: block` shrinks text height to zero after paint settles"
+        "Downloading `.woff2` files clears widths and heights on nearby images",
+        "Swapping mismatched fallback fonts reflows lines and shifts layout",
+        "Preloading a web font delays TTFB until the entire `.woff2` finishes",
+        "Using `font-display: block` shrinks text height and clips lines early"
       ],
       "a": 1,
       "e": "When a web font arrives with different x-height or glyph widths than the fallback, wrapped lines expand or contract (FOUT), shifting elements down; `size-adjust` and metric overrides minimize this."
@@ -1898,7 +1898,7 @@
       "topic": "CLS & Visual Stability",
       "q": "Why are CSS `transform` animations (such as `translateY`) safer for CLS than animating `top` or `margin-top`?",
       "o": [
-        "`transform` runs only after the 500ms post-interaction CLS grace window",
+        "Animations via `transform` wait past the 500ms CLS grace window",
         "`transform` skips layout reflow by animating on the compositor layer",
         "`transform` ignores `hadRecentInput` penalties for overlapping ad banners",
         "`transform` defers paint updates until scrolling stops on mobile devices"
@@ -1928,10 +1928,10 @@
       "topic": "CLS & Visual Stability",
       "q": "How does Chrome group unexpected layout shifts when calculating a page's final CLS score?",
       "o": [
-        "It sums every shift inside the first 3 seconds after `DOMContentLoaded`",
-        "It averages all layout shifts across separate scroll viewports equally",
-        "It measures shifts occurring inside the top viewport height at load only",
-        "It reports the worst session window (<= 5s long, <= 1s gap) in the visit"
+        "It sums shifts inside the first 3 seconds, ignoring later scrolls",
+        "It averages layout shifts across viewports, weighting initial load",
+        "It tracks shifts in the top viewport at load, ignoring deep embeds",
+        "It reports the worst session window (<= 5s, <= 1s gap) in the visit"
       ],
       "a": 3,
       "e": "CLS uses the maximum session window (up to 5 seconds total, with gaps under 1 second between shifts) across the whole page lifespan, so late scroll-triggered ad jumps still count."
@@ -1959,8 +1959,8 @@
       "q": "PSI shows a 3.4s mobile LCP alongside a 2.0s Time to First Byte (TTFB) and a tiny 40 KB hero image. Where should you fix first?",
       "o": [
         "Convert the 40 KB hero image from WebP into AVIF to cut download time",
-        "Improve server response, database speed, or full-page caching to cut TTFB",
-        "Inline all above-the-fold CSS to reduce render-blocking stylesheet cost",
+        "Reduce TTFB via faster PHP queries or full-page server caching",
+        "Inline above-the-fold CSS to reduce render-blocking stylesheet cost",
         "Add `fetchpriority='high'` on the hero image so the browser starts sooner"
       ],
       "a": 1,
@@ -1989,7 +1989,7 @@
       "q": "How does caching HTML and static assets on a CDN primarily reduce TTFB for global visitors?",
       "o": [
         "It shrinks JavaScript execution time by compiling scripts on edge nodes",
-        "It serves responses from nearby edge PoPs, cutting round-trip latency",
+        "It serves cached responses from nearby edge PoPs to cut round trips",
         "It replaces browser `Cache-Control` headers with instant `bfcache` restores",
         "It upgrades client connections directly from Wi-Fi to HTTP/3 QUIC"
       ],
@@ -2004,7 +2004,7 @@
       "q": "Why do redirect chains (`http://example.com -> https://example.com -> https://www.example.com/`) inflate TTFB?",
       "o": [
         "Each hop forces an extra HTTP round trip before the final HTML starts",
-        "Redirect hops invalidate HTTP/2 multiplexing for all subsequent images",
+        "Redirect hops invalidate HTTP/2 multiplexing for subsequent images",
         "Redirect responses prevent browsers from storing static assets in cache",
         "Multiple hops force Brotli-compressed HTML to fall back to plain text"
       ],
@@ -2018,10 +2018,10 @@
       "topic": "TTFB & Server/CDN Basics",
       "q": "Why does an uncached dynamic CMS page (e.g., WordPress) usually post much higher TTFB than a page-cached version?",
       "o": [
-        "Uncached HTML cannot use Brotli compression over modern HTTPS connections",
-        "Uncached responses trigger extra `no-store` delays inside the preload scanner",
-        "Every request runs PHP and database queries before flushing the first byte",
-        "Browsers wait for all `<link>` stylesheets before measuring uncached TTFB"
+        "Uncached HTML drops Brotli compression and uses plain HTTPS streams",
+        "Uncached responses trigger `no-store` waits and stall preload scans",
+        "Every visit runs PHP and DB queries before flushing the first byte",
+        "Browsers wait for `<link>` stylesheets before measuring uncached TTFB"
       ],
       "a": 2,
       "e": "Full-page caching serves pre-built HTML immediately instead of rebuilding templates via PHP and MySQL per visit; TTFB finishes at byte one of the response, well before stylesheet fetches."
@@ -2035,8 +2035,8 @@
       "o": [
         "A replacement for CLS on server-rendered pages without client-side scripts",
         "The fourth Core Web Vital added alongside INP during the March 2024 update",
-        "A lab-only Lighthouse metric excluded from Chrome User Experience reports",
-        "A diagnostic metric that feeds LCP, not one of the three Core Web Vitals"
+        "A lab metric in Lighthouse excluded from Chrome UX field reports",
+        "A supporting diagnostic metric feeding LCP outside the core trio"
       ],
       "a": 3,
       "e": "Only LCP, INP, and CLS are official Core Web Vitals; TTFB is tracked in CrUX as a vital supporting diagnostic because slow TTFB directly bottlenecks LCP and FCP."
@@ -2048,8 +2048,8 @@
       "topic": "TTFB & Server/CDN Basics",
       "q": "An e-commerce site serves US shoppers from a single origin server in Mumbai with no HTML edge caching. What suffers most?",
       "o": [
-        "Presentation delay rises on every cart button click across US devices",
-        "Visual stability degrades because images load out of sequence overseas",
+        "Presentation delay rises on every cart click and scroll event",
+        "Visual stability drops as images and styles arrive out of order",
         "US visitors hit high round-trip latency on TTFB and HTML fetches",
         "Client-side Brotli decompression takes longer over trans-oceanic routes"
       ],
@@ -2066,7 +2066,7 @@
         "Query strings trigger extra `301` redirect hops on CDN edge servers",
         "Default cache keys treat each unique query string as uncached",
         "Chrome drops HTTP/3 connection reuse when tracking parameters appear",
-        "Query parameters force `Cache-Control: no-store` on all inline images"
+        "Query parameters force `Cache-Control: no-store` on inline images"
       ],
       "a": 1,
       "e": "Without stripping or ignoring marketing query parameters in the CDN/page-cache key, every ad click causes a cache miss and hits the origin; parameters do not disable HTTP/3."
@@ -2093,10 +2093,10 @@
       "topic": "TTFB & Server/CDN Basics",
       "q": "A public blog post repeatedly returns `CF-Cache-Status: BYPASS` on anonymous requests. What does that usually mean?",
       "o": [
-        "The CDN served stale edge HTML while revalidating silently in background",
-        "The edge cached the HTML but bypassed Brotli compression for that route",
-        "The origin returned the response faster than the CDN cache lookup threshold",
-        "A cookie, header like `no-store`, or cache rule prevented edge HTML caching"
+        "The CDN served stale edge HTML, then revalidated silently at origin",
+        "The edge cached the HTML, skipping Brotli compression on that route",
+        "The origin answered quickly, outpacing the edge cache lookup window",
+        "A cookie, `no-store` header, or cache rule blocked edge HTML caching"
       ],
       "a": 3,
       "e": "`BYPASS` means the CDN intentionally skipped cache and went to origin (often due to `Set-Cookie`, `private`/`no-store`, or bypass rules); stale background revalidation reports `STALE` or `REVALIDATED`."
@@ -2110,8 +2110,8 @@
       "o": [
         "CrUX aggregates 28-day real Chrome visits; Lighthouse runs one simulated load",
         "Lighthouse aggregates 28-day real visits; CrUX runs one throttled simulation",
-        "CrUX reports desktop-only field metrics; Lighthouse reports mobile-only runs",
-        "Both aggregate real Chrome users, differing only in 7-day vs 90-day windows"
+        "CrUX tracks desktop field metrics; Lighthouse tracks mobile lab runs",
+        "Both aggregate real Chrome visits, differing in 7-day vs 90-day windows"
       ],
       "a": 0,
       "e": "CrUX summarizes anonymized real-world Chrome experiences over a rolling 28 days, whereas Lighthouse executes a single controlled synthetic load with fixed throttling on both mobile and desktop."
@@ -2138,10 +2138,10 @@
       "topic": "Field Data (CrUX) vs Lab Data",
       "q": "Why can a page score 96/100 in Lighthouse lab tests yet still fail Core Web Vitals in CrUX field data?",
       "o": [
-        "Real users hit varied CPUs, cellular latency, uncached URLs, and post-load taps",
-        "Lighthouse omits LCP and CLS when calculating its synthetic mobile score",
-        "CrUX counts only first-time visitors arriving with cold caches from paid ads",
-        "CrUX penalizes pages whenever third-party marketing scripts exist in HTML"
+        "Real users hit slower CPUs, cellular lag, uncached URLs, and taps",
+        "Lighthouse omits LCP, CLS, and interaction metrics in lab runs",
+        "CrUX counts first visits, cold caches, and paid-ad traffic peaks",
+        "CrUX penalizes sites with ads, heatmaps, and third-party scripts"
       ],
       "a": 0,
       "e": "A single lab load misses real device diversity, cache-busting query strings, late-scrolling CLS, and actual INP interactions; Lighthouse does weight LCP and CLS heavily inside its synthetic score."
@@ -2198,10 +2198,10 @@
       "topic": "Field Data (CrUX) vs Lab Data",
       "q": "In a web performance workflow, what is Lighthouse lab data best suited for?",
       "o": [
-        "Predicting exact real-world p75 INP across complex multi-step user flows",
-        "Auditing field-only `bfcache` hit rates across returning Chrome sessions",
-        "Replacing Google Search Console CWV reports for quarterly exec tracking",
-        "Reproducing bottlenecks and verifying optimizations before/after deployment"
+        "Predicting exact p75 INP and CLS across multi-step user journeys",
+        "Auditing real `bfcache` hit rates and returning Chrome sessions",
+        "Replacing Search Console CWV and CrUX reports for exec tracking",
+        "Reproducing bottlenecks and testing fixes before/after deployment"
       ],
       "a": 3,
       "e": "Lighthouse gives deterministic diagnostics and fast pre/post regression checks; real-world INP and `bfcache` hit rates must be tracked in CrUX or first-party RUM."
@@ -2213,10 +2213,10 @@
       "topic": "Field Data (CrUX) vs Lab Data",
       "q": "Why do mobile and desktop CrUX scores often diverge sharply for the very same URL?",
       "o": [
-        "Desktop CrUX strips INP interactions from the 75th percentile calculation",
-        "Mobile CrUX excludes visits served from CDN edge caches and `bfcache`",
+        "Desktop CrUX drops INP, CLS, and slow taps from the 75th percentile",
+        "Mobile CrUX excludes CDN hits, cached HTML, and `bfcache` restores",
         "Mobile users face slower CPUs, cellular latency, and narrower layouts",
-        "Google applies a fixed 1.5-second multiplier to mobile LCP measurements"
+        "Google adds fixed multipliers, latency buffers, and mobile penalties"
       ],
       "a": 2,
       "e": "Weaker mobile processors, high-RTT cellular networks, and cramped viewports magnify JS blocking, image weight, and layout shifts; CrUX measures real mobile timings without artificial multipliers."
@@ -2243,10 +2243,10 @@
       "topic": "Field Data (CrUX) vs Lab Data",
       "q": "What primary advantage does first-party Real User Monitoring (RUM) offer over CrUX?",
       "o": [
-        "It feeds Google's ranking algorithm faster than waiting on Search Console",
-        "It eliminates the need for lab profiling when debugging slow CSS layouts",
-        "It simulates slow Android CPUs synthetically before features hit production",
-        "It captures immediate, granular CWV across browsers and routes in real time"
+        "It feeds rankings faster, bypassing CrUX, GSC, and lab thresholds",
+        "It replaces lab profiles, waterfalls, and CSS layout debug tools",
+        "It simulates Android CPUs, throttling, and cold caches pre-launch",
+        "It gives immediate, granular CWV across browsers and live routes"
       ],
       "a": 3,
       "e": "RUM (e.g., via `web-vitals`) gives instant alerts, URL/interaction attribution, and cross-browser visibility without the 28-day CrUX lag; it never directly feeds Google's ranking systems."
@@ -2258,10 +2258,10 @@
       "topic": "Render-Blocking Resources",
       "q": "What makes a `<link rel='stylesheet'>` or `<script>` resource render-blocking?",
       "o": [
-        "It triggers a cross-origin CORS preflight before the browser caches it",
+        "It forces a CORS preflight and stalls browser resource caching",
         "It sits outside the `<head>` element and delays `DOMContentLoaded` events",
         "It pauses first paint until the browser finishes fetching and parsing it",
-        "It loads over HTTP/1.1 without a `Cache-Control: immutable` header"
+        "It loads on HTTP/1.1 and lacks `Cache-Control: immutable` headers"
       ],
       "a": 2,
       "e": "Synchronous stylesheets and parser-blocking `<script>` tags in `<head>` halt rendering until fetched and processed so the page avoids unstyled flashes; caching headers alone do not remove that block."
@@ -2274,9 +2274,9 @@
       "q": "How does adding the `defer` attribute to an external `<script>` tag affect HTML parsing and execution?",
       "o": [
         "Downloads in parallel and executes in order after HTML parsing completes",
-        "Delays downloading until after the window `load` event finishes firing",
+        "Delays download and waits until the window `load` event fires",
         "Downloads in parallel and runs immediately upon arrival, pausing HTML parsing",
-        "Defers script execution until the user performs a first click or scroll"
+        "Holds download and execution until the first click or scroll"
       ],
       "a": 0,
       "e": "`defer` fetches scripts without blocking parsing and executes them in document order before `DOMContentLoaded`; running immediately upon download out of order describes `async`, not `defer`."
@@ -2288,10 +2288,10 @@
       "topic": "Render-Blocking Resources",
       "q": "How does `async` differ from `defer` on a classic external `<script>` tag?",
       "o": [
-        "`async` keeps document execution order; `defer` executes out of order",
-        "`async` runs immediately when downloaded; `defer` waits and keeps order",
-        "`async` waits until first paint completes; `defer` blocks `<head>` parsing",
-        "`async` applies to inline scripts only; `defer` applies to ES modules only"
+        "`async` keeps script order and `defer` runs scripts out of order",
+        "`async` runs on download; `defer` waits and keeps script order",
+        "`async` waits for first paint and `defer` pauses `<head>` parsing",
+        "`async` targets inline scripts; `defer` targets ES modules mainly"
       ],
       "a": 1,
       "e": "`async` interrupts HTML parsing to execute as soon as downloaded (ideal for standalone analytics), while `defer` preserves script order after parsing; ES modules are deferred automatically."
@@ -2303,10 +2303,10 @@
       "topic": "Render-Blocking Resources",
       "q": "What is 'Critical CSS' extraction in front-end performance tuning?",
       "o": [
-        "Combining every template stylesheet into one cached bundle in `<head>`",
-        "Deferring every stylesheet until `window.load` with zero inline fallback",
-        "Inlining minimal above-the-fold styles and loading the rest asynchronously",
-        "Moving unused media-query rules into a separate `preload` stylesheet tag"
+        "Combining template stylesheets into one cached `<head>` bundle",
+        "Deferring stylesheets until `load` and skipping inline fallback",
+        "Inlining above-the-fold styles and loading the rest asynchronously",
+        "Moving unused media queries into `preload` and `prefetch` tags"
       ],
       "a": 2,
       "e": "Inlining only above-the-fold rules removes render-blocking stylesheet waits for FCP/LCP; deferring all CSS without inline styles causes a severe flash of unstyled content and CLS spikes."
@@ -2318,10 +2318,10 @@
       "topic": "Render-Blocking Resources",
       "q": "Why does removing unused CSS (e.g., store styles loaded on editorial posts) noticeably improve load speed?",
       "o": [
-        "Unused selectors force `preload` scanners to skip discovering hero images",
+        "Unused selectors block `preload` scans and delay hero discovery",
         "Browsers skip caching stylesheets when unused CSS exceeds 50%",
-        "Smaller CSS downloads and parses faster to unblock first paint sooner",
-        "Stripping unused CSS fixes layout shifts inside third-party iframes"
+        "Smaller CSS downloads and parses faster to unblock first paint",
+        "Removing unused CSS trims JS work and fixes iframe layout shifts"
       ],
       "a": 2,
       "e": "Render-blocking stylesheets delay FCP and LCP proportionally to network transfer and style-matching work; unused rules do not break browser caching or block image discovery directly."
@@ -2348,10 +2348,10 @@
       "topic": "Render-Blocking Resources",
       "q": "What is the exact purpose of `<link rel='preconnect' href='https://cdn.example.com'>`?",
       "o": [
-        "Downloads the critical CSS or hero image from that host into browser memory",
-        "Performs early DNS lookup only, leaving TCP and TLS until first fetch",
+        "Downloads critical CSS and hero images directly into disk cache",
+        "Performs DNS lookup early, deferring TCP and TLS until first fetch",
         "Caches future navigation HTML pages from that domain during idle time",
-        "Opens DNS, TCP, and TLS connections early for a critical third-party origin"
+        "Opens DNS, TCP, and TLS early for a critical third-party origin"
       ],
       "a": 3,
       "e": "`preconnect` completes DNS+TCP+TLS ahead of time for 1–3 vital origins; DNS-only warmup is `dns-prefetch`, and fetching specific bytes early is `preload` (current page) or `prefetch` (next page)."
@@ -2364,7 +2364,7 @@
       "q": "Why is aggressively bundling 15 separate CSS/JS files into one mega-bundle often counterproductive on HTTP/2+?",
       "o": [
         "HTTP/2 restricts single responses to 150 KB before forcing redirects",
-        "One-byte edits invalidate the entire bundle cache, despite multiplexing",
+        "One-byte edits bust the entire bundle cache under multiplexing",
         "Browsers cannot run `defer` or `async` on concatenated JavaScript bundles",
         "HTTP/2 strips comments and unused code from separate files on the wire"
       ],
@@ -2378,10 +2378,10 @@
       "topic": "Render-Blocking Resources",
       "q": "What does minifying CSS and JavaScript files accomplish during a build step?",
       "o": [
-        "Drops unused runtime functions via static module-graph tree shaking",
-        "Replaces external stylesheets with inline critical CSS during bundling",
-        "Strips whitespace, comments, and long local identifiers without changing logic",
-        "Re-encodes text payloads with Brotli compression directly inside `.js` files"
+        "Drops unused exports, dead imports, and branches via tree shaking",
+        "Replaces external CSS, fonts, and bundles with inline `<head>` tags",
+        "Strips whitespace, comments, and long names without changing logic",
+        "Re-encodes text assets, scripts, and styles with Brotli in `.js`"
       ],
       "a": 2,
       "e": "Minification removes syntactic overhead so transfer and parse sizes shrink; removing dead exported code is tree shaking, and Brotli compression happens at the HTTP transport layer."
@@ -2408,7 +2408,7 @@
       "topic": "Image & Video Performance",
       "q": "Where SHOULD `loading='lazy'` be applied on a typical article or product category page?",
       "o": [
-        "On every `<img>` tag, including the above-the-fold hero and header logo",
+        "On every `<img>` tag, header logo, and below-fold gallery item",
         "On below-the-fold images so they do not compete with initial LCP bandwidth",
         "On hero images that already carry `fetchpriority='high'` in the markup",
         "On tiny inline SVG icons and background decorative gradients in CSS"
@@ -2438,10 +2438,10 @@
       "topic": "Image & Video Performance",
       "q": "Why does embedding a raw YouTube `<iframe>` directly above the fold often severely hurt page speed?",
       "o": [
-        "It downloads heavy player JS, CSS, and fonts even if nobody clicks play",
-        "It disables browser caching for every stylesheet loaded on the host page",
-        "It blocks the preload scanner from discovering any image inside `<main>`",
-        "It forces the host server to proxy video segments through origin PHP"
+        "It loads heavy player JS, CSS, and fonts before anyone clicks",
+        "It drops caching, compression, and headers on every stylesheet",
+        "It pauses preload scans, fonts, and hero images inside `<main>`",
+        "It forces origin PHP to proxy video segments, audio, and posters"
       ],
       "a": 0,
       "e": "Raw YouTube embeds load hundreds of KB of player JS and spin up main-thread work immediately; a lite-embed facade swaps in the iframe only on click while preserving an instant poster thumbnail."
@@ -2471,7 +2471,7 @@
         "AVIF compresses photos tighter than WebP, with higher decode CPU cost",
         "AVIF decodes faster than JPEG while cutting file sizes roughly in half",
         "AVIF supports vector paths natively, replacing small inline SVG icons",
-        "AVIF replaces lossless PNG only and degrades photographic gradients badly"
+        "AVIF targets lossless PNG charts and degrades photographic gradients"
       ],
       "a": 0,
       "e": "AVIF usually beats WebP and JPEG on byte size for photos (great with WebP/JPEG fallback), though heavier encode/decode complexity means testing hero decode timing on low-end mobile CPUs."
@@ -2499,8 +2499,8 @@
       "q": "Why should you resize and compress 5 MB camera originals before serving them on content pages?",
       "o": [
         "Oversized files blow up LCP load duration and waste CPU decode memory",
-        "Browsers skip applying `loading='lazy'` to images larger than 2 MB",
-        "Large JPEGs disable Brotli compression for the surrounding HTML file",
+        "Browsers skip lazy loading and `srcset` on images over 2 MB",
+        "Large JPEGs disable Brotli and Gzip on surrounding HTML files",
         "Camera originals omit intrinsic dimensions, causing inevitable CLS jumps"
       ],
       "a": 0,
@@ -2528,7 +2528,7 @@
       "topic": "Image & Video Performance",
       "q": "What core workflow does an image CDN (e.g., Cloudflare Images, Imgix, Cloudinary) automate?",
       "o": [
-        "Inlining hero images as Base64 data URIs inside the HTML document",
+        "Inlining hero images as Base64 strings and CSS data URIs in HTML",
         "Resizing, compressing, and serving AVIF/WebP per device at the edge",
         "Removing the need for `srcset`, `sizes`, and `width`/`height` in HTML",
         "Injecting `fetchpriority='high'` onto LCP `<img>` tags at runtime"
@@ -2543,10 +2543,10 @@
       "topic": "Image & Video Performance",
       "q": "Why can embedding a massive inline SVG (e.g., 800 KB with 10,000 vector nodes) degrade performance?",
       "o": [
-        "It bloats HTML transfer size and DOM node count, hurting parsing and INP",
-        "Browsers ignore `Cache-Control` headers for any page containing `<svg>`",
-        "It prevents HTTP/2 from multiplexing stylesheets on the same origin",
-        "Inline SVGs block Brotli compression on the rest of the HTML response"
+        "It bloats HTML bytes and DOM nodes, hurting parsing and INP",
+        "It drops `Cache-Control`, ETags, and CDN caching for SVG pages",
+        "It blocks HTTP/2 multiplexing, framing, and stylesheet priority",
+        "It disables Brotli, Gzip, and chunked encoding on HTML output"
       ],
       "a": 0,
       "e": "Huge inline SVGs cannot be cached separately from HTML and inflate DOM size, raising style-recalc and paint costs; keep inline SVGs minimal and ship complex artwork as external AVIF/WebP or SVG files."
@@ -2559,8 +2559,8 @@
       "q": "What does `font-display: swap;` instruct the browser to do inside `@font-face`?",
       "o": [
         "Wait up to 3 seconds with invisible text before showing a fallback font",
-        "Download the custom font lazily only after the DOM finishes loading",
-        "Use the web font only if cached in ~100ms, otherwise stick with fallback",
+        "Download the custom font lazily after the DOM finishes loading",
+        "Use the web font if cached within ~100ms, else stick to fallback",
         "Show fallback text immediately, then swap in the web font when ready"
       ],
       "a": 3,
@@ -2588,9 +2588,9 @@
       "topic": "Web Fonts & Third-Party Scripts",
       "q": "What is the main downside of preloading *every* font weight and style in `<head>` (e.g., 6–8 `<link rel='preload'>` tags)?",
       "o": [
-        "Preloading fonts disables HTTP/2 multiplexing for same-origin images",
-        "Over-preloading crowds out CSS and the LCP hero image for early bandwidth",
-        "Chrome ignores `font-display: swap` on any preloaded `.woff2` font file",
+        "Preloading fonts disables HTTP/2 and stalls same-origin images",
+        "Over-preloading crowds out CSS and hero images for bandwidth",
+        "Chrome ignores `font-display: swap` and caches on preloaded fonts",
         "Preloaded fonts trigger duplicate CORS downloads unless set to `lazy`"
       ],
       "a": 1,
@@ -2603,7 +2603,7 @@
       "topic": "Web Fonts & Third-Party Scripts",
       "q": "What does 'font subsetting' achieve in a web performance build?",
       "o": [
-        "Strips unused glyph ranges (e.g., unused scripts) to shrink `.woff2` files",
+        "Strips unused Unicode glyph ranges to shrink `.woff2` font files",
         "Converts static font weights into a single variable-axis `.ttf` bundle",
         "Loads italic and bold faces asynchronously after `DOMContentLoaded` fires",
         "Matches fallback font x-height metrics using `size-adjust` declarations"
@@ -2633,10 +2633,10 @@
       "topic": "Web Fonts & Third-Party Scripts",
       "q": "Why is Google Tag Manager (GTM) frequently tied to poor mobile INP and TBT?",
       "o": [
-        "GTM skips CDN edge caching for HTML responses on blog posts",
-        "GTM drops native `loading='lazy'` behavior on below-the-fold images",
-        "GTM itself blocks HTML parsing inside `<head>` until all pixels respond",
-        "Teams stack heavy ad pixels, session replays, and chat tags inside GTM"
+        "GTM skips edge caching, ETags, and compression on HTML posts",
+        "GTM drops `loading='lazy'`, `srcset`, and responsive sizing",
+        "GTM blocks `<head>` parsing, styles, and deferred pixels alike",
+        "Teams stack heavy ad pixels, replays, and chat tags inside GTM"
       ],
       "a": 3,
       "e": "The GTM loader itself is relatively lightweight and async; the real damage comes from dozens of unpruned marketing tags competing on the main thread after injection."
@@ -2649,8 +2649,8 @@
       "q": "Why are live chat widgets commonly initialized on scroll, idle, or click-to-open rather than on initial load?",
       "o": [
         "Their large JS bundles trigger long tasks that hurt TBT and early INP",
-        "Chat scripts insert render-blocking `<link>` tags at the top of `<head>`",
-        "Chat launchers cause browsers to drop `bfcache` on every landing page",
+        "Chat scripts inject blocking `<link>` tags and slow `<head>` CSS",
+        "Chat launchers break `bfcache` and drop history on every visit",
         "Chat iframes override `srcset` attributes on responsive product grids"
       ],
       "a": 0,
@@ -2663,9 +2663,9 @@
       "topic": "Web Fonts & Third-Party Scripts",
       "q": "What performance pitfall do client-side A/B testing tools with anti-flicker snippets commonly create?",
       "o": [
-        "They drop `fetchpriority='high'` on server-rendered LCP images",
-        "They prevent `Cache-Control: immutable` on same-origin hero images",
-        "They force synchronous font blocking regardless of `font-display: swap`",
+        "They drop `fetchpriority='high'`, preloads, and hero hints",
+        "They block `immutable` headers, ETags, and edge image caching",
+        "They force font blocking, FOIT flashes, and late glyph swaps",
         "They hide the page until JS runs, directly inflating FCP and LCP"
       ],
       "a": 3,
@@ -2678,8 +2678,8 @@
       "topic": "Web Fonts & Third-Party Scripts",
       "q": "Which diagnostic best pinpoints the exact third-party script causing long main-thread tasks?",
       "o": [
-        "Checking total transfer bytes inside the Network tab sorted by status",
-        "Inspecting Server Response Time (TTFB) inside PageSpeed Insights logs",
+        "Checking transfer bytes and response status in the Network tab",
+        "Inspecting TTFB and origin latency inside PageSpeed Insights",
         "Auditing `Cache-Control` response headers on first-party CSS assets",
         "Profiling Long Tasks and bottom-up attribution in DevTools Performance"
       ],
@@ -2693,7 +2693,7 @@
       "topic": "Web Fonts & Third-Party Scripts",
       "q": "How does `font-display: optional;` behave compared to `font-display: swap;`?",
       "o": [
-        "Gives a tiny ~100ms block window with no swap, preventing font-induced CLS",
+        "Uses a ~100ms window without late swaps to avoid font-driven CLS",
         "Hides text up to 3 seconds and swaps unconditionally when download ends",
         "Skips downloading the custom font until the visitor taps an element",
         "Shows fallback text immediately and swaps up to 10 seconds after load"
@@ -2753,8 +2753,8 @@
       "topic": "Caching & Compression (SEO View)",
       "q": "How does server/CDN full-page caching differ from browser HTTP caching?",
       "o": [
-        "Browser caching speeds first visits; page caching speeds return visits only",
-        "Page caching optimizes CSS/JS only; browser caching optimizes HTML only",
+        "Browser caching speeds first visits; page caching helps repeats",
+        "Page caching stores CSS/JS assets; browser caching stores HTML",
         "Page caching compresses text bytes; browser caching eliminates TLS latency",
         "Page caching cuts TTFB for all visitors; browser caching aids repeat views"
       ],
@@ -2783,10 +2783,10 @@
       "topic": "Caching & Compression (SEO View)",
       "q": "Why is Brotli usually preferred over Gzip for static HTTPS text assets when both are supported?",
       "o": [
-        "Brotli reduces decompression delays on images compared to Gzip streams",
-        "Brotli eliminates the need for `Vary: Accept-Encoding` on shared CDNs",
-        "Brotli typically compresses HTML, CSS, and JS 15–20% smaller than Gzip",
-        "Gzip requires disabling HTTP/2 multiplexing on modern reverse proxies"
+        "Brotli speeds decoding on photos, vectors, and animated GIFs",
+        "Brotli removes `Vary: Accept-Encoding`, ETags, and cache keys",
+        "Brotli compresses HTML, CSS, and JS 15–20% smaller than Gzip",
+        "Gzip disables HTTP/2 multiplexing, push, and proxy streaming"
       ],
       "a": 2,
       "e": "Brotli achieves ~15–20% tighter payloads on pre-compressed static text assets over HTTPS; CDNs still need `Vary: Accept-Encoding` whenever serving multiple encodings."
@@ -2858,7 +2858,7 @@
       "topic": "Mobile Speed & Page Experience",
       "q": "Under Google's mobile-first indexing, which page version determines crawling, indexing, and ranking evaluation?",
       "o": [
-        "The desktop version primarily, switching to mobile only on poor CLS",
+        "Desktop primarily, falling back to mobile on poor field CLS",
         "The smartphone mobile version of pages via mobile Googlebot crawling",
         "Whichever viewport yields the faster CrUX p75 LCP on that domain",
         "Desktop for long B2B pages and mobile for shopping or local pages"
@@ -2904,7 +2904,7 @@
       "q": "Which mobile overlay is explicitly discouraged by Google's intrusive interstitial guidance?",
       "o": [
         "A legally mandated cookie consent notice or age-verification screen",
-        "A login wall protecting private subscriber-only editorial content",
+        "A login wall protecting private member-gated editorial content",
         "A full-screen promo pop-up covering main content right after click-in",
         "A slim, easily dismissible banner using minimal viewport space at top"
       ],
@@ -2918,10 +2918,10 @@
       "topic": "Mobile Speed & Page Experience",
       "q": "Why does HTTPS matter for both Page Experience and modern web performance?",
       "o": [
-        "It shrinks HTML responses directly without Brotli or Gzip headers",
-        "It encrypts traffic, avoids warnings, and unlocks HTTP/2 and HTTP/3",
-        "It lets third-party scripts skip DNS lookups via built-in `preconnect`",
-        "It keeps dynamic checkout pages eligible for shared CDN HTML caching"
+        "It shrinks HTML, skips Gzip, and compresses headers natively",
+        "It encrypts traffic, avoids warnings, and enables HTTP/2 and 3",
+        "It skips DNS, speeds third-party scripts, and auto-preconnects",
+        "It caches checkouts, carts, and user sessions on shared CDNs"
       ],
       "a": 1,
       "e": "HTTPS secures user data, avoids browser security warnings, and is practically required for browsers to enable HTTP/2, HTTP/3, and Brotli; it does not auto-compress HTML without encoding headers."
@@ -2933,7 +2933,7 @@
       "topic": "Mobile Speed & Page Experience",
       "q": "What happens on mobile devices if a responsive page omits `<meta name='viewport' content='width=device-width, initial-scale=1'>`?",
       "o": [
-        "Smartphones render a zoomed-out desktop layout with tiny, cramped text",
+        "Smartphones zoom out into a wide desktop layout with tiny text",
         "Mobile browsers skip CSS media queries and disable image lazy-loading",
         "Chrome caps `font-display: swap` timeouts to 3 seconds on initial load",
         "Responsive `srcset` attributes default to the smallest mobile candidate"
@@ -2948,10 +2948,10 @@
       "topic": "Mobile Speed & Page Experience",
       "q": "What is the practical mobile UX and performance risk of tiny, tightly packed tap targets (< 44px)?",
       "o": [
-        "Smaller buttons inflate event handler processing time inside INP runs",
-        "Tightly packed links trigger duplicate layout shifts in CLS calculations",
-        "Compact buttons disable browser `bfcache` eligibility on product pages",
-        "Users mis-tap nearby controls, increasing rage clicks and mobile bounces"
+        "Small buttons inflate handlers, callbacks, and INP run times",
+        "Tightly packed links trigger reflows, shifts, and higher CLS",
+        "Compact buttons break `bfcache`, history, and back-nav speeds",
+        "Users mis-tap nearby links, driving rage clicks and bounces"
       ],
       "a": 3,
       "e": "Generous ~44–48px touch targets with clear spacing reduce accidental taps and abandonment; tap size itself does not slow JS execution, disable `bfcache`, or directly trigger CLS."
@@ -2963,10 +2963,10 @@
       "topic": "Mobile Speed & Page Experience",
       "q": "What usually causes an unintended horizontal scrollbar during a mobile page-experience QA check?",
       "o": [
-        "Oversized fixed-width tables, embeds, or images exceed viewport width",
-        "Missing `fetchpriority='high'` on an above-the-fold responsive hero tag",
-        "Inlining critical CSS rules before external stylesheets finish parsing",
-        "Applying `decoding='async'` on wide product thumbnails below the fold"
+        "Oversized tables, embeds, or images exceed viewport width",
+        "Missing `fetchpriority='high'`, preloads, or hero size hints",
+        "Inlining critical CSS, fonts, or styles ahead of external files",
+        "Applying `decoding='async'`, `lazy`, or srcset rules below fold"
       ],
       "a": 0,
       "e": "Fixed pixel widths, wide tables without overflow wrappers, or unconstrained embeds break viewport containment and cause sideways scrolling; image priority or decode hints never cause overflow."
@@ -2978,10 +2978,10 @@
       "topic": "Mobile Speed & Page Experience",
       "q": "Why does improving real-world CWV often lift revenue even when organic rankings do not change?",
       "o": [
-        "Passing CrUX lowers paid-search ad auction bids under Google policy",
-        "Faster, stable pages cut abandonment across paid, email, and SEO traffic",
-        "Lower LCP prevents browsers from dropping analytics beacons before paint",
-        "Better INP doubles repeat-visit cache durations inside Chrome DevTools"
+        "Passing CrUX cuts CPCs, bids, and ad auction fees on Google",
+        "Faster pages cut bounces across paid, email, and SEO visits",
+        "Lower LCP preserves beacons, pixels, and GA4 hits pre-paint",
+        "Better INP extends TTLs, memory, and disk caches in Chrome"
       ],
       "a": 1,
       "e": "Faster loads, responsive controls, and stable layouts lift conversion rates across every acquisition channel, not just organic search; CrUX never directly changes auction bids or cache TTLs."
@@ -2993,10 +2993,10 @@
       "topic": "Mobile Speed & Page Experience",
       "q": "When triaging a slow site failing all three mobile Core Web Vitals, which fix order gives the biggest lift first?",
       "o": [
-        "Optimize footer SVGs and font subsetting before checking server TTFB",
-        "Chase a 100/100 desktop Lighthouse score before reviewing mobile CrUX",
-        "Fix TTFB/caching and hero LCP waits, lock CLS sizes, then trim JS/INP",
-        "Defer every script including core menus before compressing hero images"
+        "Tune footer SVGs, subset fonts, and compress icons before TTFB",
+        "Chase 100/100 desktop scores, lab traces, and audits over CrUX",
+        "Fix TTFB and hero LCP, lock CLS sizes, then trim JS for INP",
+        "Defer menu scripts, inline CSS, and purge caches before heroes"
       ],
       "a": 2,
       "e": "Server TTFB bounds LCP discovery and paint, reserving dimensions delivers quick CLS wins, and trimming long JS tasks fixes INP; micro-tweaking footer SVGs or desktop scores misses the bottleneck."
@@ -3011,7 +3011,7 @@
         "Day and name (`/%year%/%monthnum%/%day%/%postname%/`) for dated posts",
         "Numeric (`/archives/%post_id%/`) to keep URL slugs short and fixed",
         "Category and post (`/%category%/%postname%/`) across changing blogs",
-        "Post name (`/%postname%/`) for clean, durable, evergreen URLs"
+        "Post name (`/%postname%/`) for durable and evergreen URL slugs"
       ],
       "a": 3,
       "e": "Post name (`/%postname%/`, or `/blog/%postname%/`) keeps URLs readable and durable across refreshes. Date-based and category-based structures couple URLs to publish dates or shifting taxonomies, forcing redirects later."
@@ -3023,9 +3023,9 @@
       "topic": "Permalinks & URL Hygiene",
       "q": "Why is changing the global Permalink structure on an established WordPress site risky if done without preparation?",
       "o": [
-        "It rewrites live post URLs, breaking links without 301 redirects",
+        "It rewrites live post URLs and breaks links without redirects",
         "It leaves internal post queries uncached until object cache is flushed",
-        "It pauses XML sitemap updates until Google verifies the new folder",
+        "Sitemap XML updates pause and never detect the new folder path",
         "It strips custom canonical tags that were saved in SEO plugin boxes"
       ],
       "a": 0,
@@ -3069,9 +3069,9 @@
       "q": "What is the best practice for crafting a clean WordPress URL slug before hitting Publish?",
       "o": [
         "Keep it short, lowercase, hyphenated, and free of filler words",
-        "Include the publish year so readers spot fresh articles quickly",
-        "Use underscores between keywords so slugs mirror PHP file names",
-        "Retain the full headline so every modifier stays in the URL path"
+        "Include the date, year, and author so readers gauge freshness",
+        "Use underscores, slashes, and camelCase matching PHP templates",
+        "Keep the full title, modifiers, and stop words inside the path"
       ],
       "a": 0,
       "e": "Short, lowercase, hyphenated slugs like `/technical-seo-checklist/` stay clean, readable, and evergreen across annual updates. Adding years forces URL changes or stale slugs when you refresh the content."
@@ -3083,10 +3083,10 @@
       "topic": "Permalinks & URL Hygiene",
       "q": "What causes WordPress to append `-2` to a newly published URL slug (for example, `/seo-services-2/`)?",
       "o": [
-        "Another post, page, attachment, or trashed item owns `/seo-services/`",
-        "Rank Math detected slug overlap and renamed the newer page safely",
-        "Yoast versioning adds `-2` whenever a Draft is duplicated in admin",
-        "A cached rewrite rule persisted after switching permalink formats"
+        "Another post, page, media file, or trashed item owns that slug",
+        "Rank Math saw slug overlap, renaming the newer draft safely",
+        "Yoast versioning adds `-2`, flagging duplicated admin drafts",
+        "A cached rewrite rule persisted, shifting new permalink slugs"
       ],
       "a": 0,
       "e": "WordPress enforces unique slugs across posts, pages, attachments, and Trash, automatically appending `-2` on collision. Inspect Media and Trash to reclaim the clean slug rather than assuming your SEO plugin renamed it."
@@ -3098,10 +3098,10 @@
       "topic": "Permalinks & URL Hygiene",
       "q": "Why does using `/%category%/%postname%/` in WordPress permalinks often create maintenance debt later?",
       "o": [
-        "Rank Math excludes nested category paths from `post-sitemap.xml`",
-        "Recategorizing a post changes its URL, forcing redirects and cleanup",
-        "Posts assigned to child categories fail to inherit `BreadcrumbList`",
-        "WordPress core limits nested permalink slugs to one subfolder level"
+        "Rank Math drops nested paths, tags, and posts from XML sitemaps",
+        "Recategorizing a post shifts its URL, forcing 301 cleanup",
+        "Child categories skip breadcrumbs, schema, and internal links",
+        "Core caps nested slugs, folders, and routes at one sub-level"
       ],
       "a": 1,
       "e": "Moving a post to a different primary category alters its live URL under `/%category%/%postname%/`, risking broken links and redirect chains. Sitemaps and breadcrumbs handle nested paths fine, so taxonomy churn is the real cost."
@@ -3113,8 +3113,8 @@
       "topic": "Permalinks & URL Hygiene",
       "q": "How do WordPress **Posts** and **Pages** differ from a site architecture and SEO standpoint?",
       "o": [
-        "Pages skip `wp_head()` hooks needed for dynamic SEO schema output",
-        "Posts default to `noindex` in core once older than twelve months",
+        "Pages skip `wp_head()` hooks and dynamic SEO schema output",
+        "Posts default to `noindex` and drop feeds after 12 months",
         "Posts use taxonomies and feeds; Pages suit hierarchical core pillars",
         "Pages lack canonical tags unless managed via a child theme filter"
       ],
@@ -3129,9 +3129,9 @@
       "q": "When do Custom Post Types (CPTs) like `/case-studies/` or `/locations/` beat standard Blog Posts?",
       "o": [
         "When content needs its own URL base, template, schema, and sitemap",
-        "When a site wants to edit entries with Gutenberg instead of Classic",
+        "When sites need Gutenberg, block patterns, and draft controls",
         "When a blog exceeds 500 posts and needs faster MySQL index lookups",
-        "When editors need private Draft previews before publishing updates"
+        "When editors need private previews, staging, and rollbacks"
       ],
       "a": 0,
       "e": "CPTs isolate distinct content models with dedicated URL folders, templates, schema types, and separate GSC sitemaps. Standard Posts already support Gutenberg, drafts, and large archives without extra CPT overhead."
@@ -3161,7 +3161,7 @@
         "Use Tags as hidden `meta keywords` while keeping Categories empty",
         "Assign each article to 10+ Categories for broader silo coverage",
         "Categories group broad core hubs; Tags are minor optional labels",
-        "Index every single Tag archive while setting Categories to `noindex`"
+        "Index thin Tag archives while setting Categories to `noindex`"
       ],
       "a": 2,
       "e": "Categories define a structured, navigable topic hierarchy (typically 5–10 hubs), whereas unchecked Tags spawn dozens of thin 1-post archives. Google ignores meta keywords, so Tags do not provide ranking boosts by themselves."
@@ -3174,7 +3174,7 @@
       "q": "Why do Rank Math and Yoast commonly set single-author Author archives and Date archives to `noindex`?",
       "o": [
         "Date archives conflict with `post_modified` timestamps in sitemaps",
-        "They duplicate the main blog feed with thin, low-value archives",
+        "They duplicate the main blog feed with thin archive listings",
         "Author archives break REST API responses used by Gutenberg blocks",
         "Single-author feeds replace `/blog/` as the canonical hub URL"
       ],
@@ -3188,9 +3188,9 @@
       "topic": "Categories vs Tags & Taxonomy Bloat",
       "q": "When should a WordPress Category archive stay indexed and actively optimized?",
       "o": [
-        "When the slug mirrors a matching Tag page to double coverage",
-        "Only after migrating category archives into static HTML pages",
-        "Whenever a category exists, even with only one draft article",
+        "When its slug mirrors a Tag page and doubles keyword coverage",
+        "After migrating category archives into static HTML templates",
+        "Whenever a category exists, even with a single draft article",
         "When it targets a broad query with deep posts and intro copy"
       ],
       "a": 3,
@@ -3203,10 +3203,10 @@
       "topic": "Categories vs Tags & Taxonomy Bloat",
       "q": "What SEO issue happens when a site has Category `/category/seo/`, Tag `/tag/seo/`, AND a pillar page `/seo/`?",
       "o": [
-        "WordPress core redirects all three slugs into a single archive",
+        "WordPress core redirects those three slugs into one archive",
         "SEO plugins auto-canonicalize Tag and Category onto `/seo/`",
         "Internal duplication and cannibalization across competing URLs",
-        "XML sitemaps drop the pillar page in favor of taxonomy archives"
+        "XML sitemaps drop the pillar page and list taxonomy archives"
       ],
       "a": 2,
       "e": "Matching slugs across Categories, Tags, and pillar pages pit three internal URLs against each other for the same head term. WordPress does not merge or auto-canonicalize those distinct templates for you."
@@ -3218,8 +3218,8 @@
       "topic": "Categories vs Tags & Taxonomy Bloat",
       "q": "Why is leaving posts filed under WordPress's default `Uncategorized` category poor CMS hygiene?",
       "o": [
-        "It triggers a core filter that excludes posts from RSS feeds",
-        "It breaks `BreadcrumbList` validation inside Google Rich Results",
+        "It triggers a core filter and excludes posts from RSS feeds",
+        "It breaks `BreadcrumbList` and rich-snippet checks in GSC",
         "It builds a low-value archive and blurs site topical clustering",
         "It prevents Gutenberg from syncing Featured Images to archives"
       ],
@@ -3235,8 +3235,8 @@
       "o": [
         "Block `/tag/` in `robots.txt` while leaving index tags enabled",
         "Set Tag archives to `noindex` while leaving them crawlable",
-        "301 redirect all 400 tag URLs straight to the main homepage",
-        "Expand every one of the 400 tags with 1,500-word guides"
+        "301 redirect the 400 thin tag URLs straight to the homepage",
+        "Expand the 400 thin tag pages with 1,500-word guides each"
       ],
       "a": 1,
       "e": "Applying `noindex` while keeping `/tag/` crawlable lets Google read the directive and drop thin archives cleanly. Blocking `/tag/` in `robots.txt` prevents Google from seeing the `noindex`, keeping those URLs stuck in the index."
@@ -3248,9 +3248,9 @@
       "topic": "Categories vs Tags & Taxonomy Bloat",
       "q": "How should Author archive pages be handled on a multi-author publication written by real subject experts?",
       "o": [
-        "Redirect every author archive URL straight to the About page",
-        "Keep them `noindex` regardless of contributor depth or bios",
-        "Expose raw login usernames in `<h1>` tags for URL consistency",
+        "Redirect author URLs, archives, and feeds to the About page",
+        "Keep them `noindex`, hidden, and excluded from XML sitemaps",
+        "Expose raw usernames, emails, and IDs inside author `<h1>`s",
         "Index them with real bios, credentials, and `Person` schema"
       ],
       "a": 3,
@@ -3264,9 +3264,9 @@
       "q": "When assigning one post to six Categories under `/%category%/%postname%/` permalinks, what risk arises?",
       "o": [
         "Set a Primary Category to stabilize URLs and breadcrumbs",
-        "WordPress indexes six separate duplicate copies of the post",
+        "WordPress indexes six copies and splits internal link equity",
         "The XML sitemap omits posts assigned to more than two terms",
-        "Each category automatically appends a new canonical `<link>`"
+        "Each category automatically appends a canonical and robots tag"
       ],
       "a": 0,
       "e": "Without an explicit Primary Category in Yoast/Rank Math, choosing multiple terms can generate unstable breadcrumb paths and unwanted primary URL slugs. WordPress itself still stores one canonical post entry, not six indexed copies."
@@ -3278,10 +3278,10 @@
       "topic": "Categories vs Tags & Taxonomy Bloat",
       "q": "What happens if you enable 'Strip Category Base' (removing `/category/`) on an established WordPress site?",
       "o": [
-        "It only alters visible breadcrumbs without changing live URLs",
+        "It tweaks breadcrumbs, menus, and titles without URL changes",
         "It changes live category URLs, needing 301s and collision checks",
-        "It preserves `/category/` URLs under self-referencing canonicals",
-        "It regenerates `wp-sitemap.xml` while leaving Rank Math unchanged"
+        "It keeps `/category/` paths, slugs, and self-canonicals intact",
+        "It rebuilds sitemaps, feeds, and Rank Math rules unchanged"
       ],
       "a": 1,
       "e": "Stripping `/category/` changes every category URL and risks slug collisions with Pages or Posts. Always verify 301 redirects from `/category/slug/` to `/slug/` and test collisions on staging before switching a live site."
@@ -3296,7 +3296,7 @@
         "Indexing them breaks GA4 Site Search query parameter tracking",
         "Search templates prevent server-side caching headers from firing",
         "Unindexed queries expose private Draft titles inside HTML output",
-        "They create unbounded thin, spam-prone pages that waste crawl budget"
+        "They create unbounded spam-prone pages wasting crawl budget"
       ],
       "a": 3,
       "e": "Allowing `/?s=query` to index creates infinite thin and spam-injected search pages that bloat crawl and index reports. GA4 tracks search parameters regardless of meta robots directives."
@@ -3308,10 +3308,10 @@
       "topic": "SEO Plugins (Rank Math / Yoast)",
       "q": "Why is running BOTH Yoast SEO and Rank Math active at the same time a major WordPress hazard?",
       "o": [
-        "They interfere with page-cache purge hooks on post publish",
+        "They clash on page cache, purges, and hooks on post publish",
         "They output conflicting `<title>`, canonical, and schema",
-        "They force WordPress to disable the `wp-json` REST API routes",
-        "One plugin converts the other's internal links to `nofollow`"
+        "They disable `wp-json`, feeds, and REST API editor endpoints",
+        "One converts links, buttons, and menus to `nofollow` tags"
       ],
       "a": 1,
       "e": "Running two full SEO suites outputs duplicate `<title>`, canonical, meta robots, sitemap, and JSON-LD tags that confuse crawlers. Migrate settings into one plugin and deactivate the other cleanly."
@@ -3324,7 +3324,7 @@
       "q": "What is the real value and limit of the green/red 'SEO Score' traffic light inside Yoast or Rank Math?",
       "o": [
         "It reflects Google's live crawlability and mobile render score",
-        "It checks basic on-page hygiene, not real ranking potential",
+        "It audits basic on-page hygiene rather than ranking strength",
         "It tracks Core Web Vitals field metrics pulled from CrUX data",
         "It predicts keyword ranking gains after XML sitemap submission"
       ],
@@ -3353,10 +3353,10 @@
       "topic": "SEO Plugins (Rank Math / Yoast)",
       "q": "What happens if 'Settings -> Reading -> Discourage search engines from indexing this site' stays checked on launch?",
       "o": [
-        "WordPress only hides `/wp-admin/` and login endpoints from search bots",
+        "It hides `/wp-admin/`, login, and core screens from search bots",
         "It emits `noindex, nofollow` and `Disallow: /`, deindexing the site",
-        "It blocks AI bots while letting verified Googlebot crawl normally",
-        "It applies `noarchive` headers strictly to Media Library uploads"
+        "It blocks AI scrapers, crawlers, and bots while keeping Google",
+        "It sets `noarchive`, `nosnippet`, and locks on Media uploads"
       ],
       "a": 1,
       "e": "Setting `blog_public` to `0` triggers `wp_robots_no_robots()` to emit `noindex, nofollow` across pages and adds `Disallow: /` to virtual `robots.txt`. It affects every crawler equally, not just admin screens or AI bots."
@@ -3384,9 +3384,9 @@
       "q": "How should Content Ops teams use Rank Math's built-in 404 Monitor and Redirections module?",
       "o": [
         "Find real broken backlinks or old slugs and add targeted 301s",
-        "Auto-redirect every logged 404 URL probe to the site homepage",
-        "Replace Google Search Console's Page Indexing error reports",
-        "Auto-trash published pages receiving fewer than ten monthly hits"
+        "Auto-redirect logged 404 bot probes straight to the homepage",
+        "Replace GSC Page Indexing and Crawl Stats error reporting",
+        "Auto-trash pages and posts under ten monthly organic hits"
       ],
       "a": 0,
       "e": "Review logs to catch genuine lost URLs and backlinks, then map clean 1-to-1 `301` redirects to matching replacements. Auto-redirecting random bot probes to the homepage creates soft-404 bloat and wastes log signal."
@@ -3398,9 +3398,9 @@
       "topic": "SEO Plugins (Rank Math / Yoast)",
       "q": "Why configure Open Graph tags (`og:title`, `og:description`, `og:image`) in your SEO plugin's Social tab?",
       "o": [
-        "They override HTML `<title>` text shown inside Google SERPs",
-        "They serve as the primary canonical hint for Google Discover",
-        "They prevent duplicate-content penalties on syndicated feeds",
+        "They override `<title>`, H1s, and snippets in Google SERPs",
+        "They drive Discover, News, and canonical hint resolution",
+        "They block scraping, copies, and syndication dupe penalties",
         "They control link previews on LinkedIn, X, and Slack"
       ],
       "a": 3,
@@ -3428,10 +3428,10 @@
       "topic": "SEO Plugins (Rank Math / Yoast)",
       "q": "What happens when both your WordPress theme AND your SEO plugin output separate `Article` JSON-LD blocks?",
       "o": [
-        "Google merges both graphs for stronger Rich Results output",
-        "The theme's markup automatically disables the SEO plugin graph",
-        "Duplicate blocks fail to connect `@id` and trigger audit conflicts",
-        "Missing graph links cause Googlebot to skip CSS asset rendering"
+        "Google merges both graphs and boosts Rich Results output",
+        "The theme markup automatically disables the SEO plugin graph",
+        "Duplicate blocks miss `@id` links and cause audit conflicts",
+        "Missing graph links block CSS and JS rendering in Googlebot"
       ],
       "a": 2,
       "e": "Two independent `Article` graphs fragment entity references and can conflict on headline, author, or date fields. Validate live pages and turn off the redundant theme schema so one clean `@graph` outputs."
@@ -3473,8 +3473,8 @@
       "topic": "Sitemaps & Index Controls in WP",
       "q": "What happens if a standalone XML Sitemap plugin stays active alongside Rank Math or Yoast sitemaps?",
       "o": [
-        "It merges cleanly into `/wp-sitemap.xml` via WordPress core hooks",
-        "It splits large post tables across indexes to cut crawl latency",
+        "It merges cleanly into `/wp-sitemap.xml` and shares `<lastmod>`",
+        "It shards post tables and cuts XML sitemap crawl latency",
         "Competing sitemaps drift out of sync and can expose `noindex` URLs",
         "It injects reciprocal `hreflang` annotations for regional subfolders"
       ],
@@ -3488,9 +3488,9 @@
       "topic": "Sitemaps & Index Controls in WP",
       "q": "Which post types or taxonomies should normally be EXCLUDED in Rank Math or Yoast XML sitemap settings?",
       "o": [
-        "Primary Product Categories on a WooCommerce storefront",
-        "Evergreen Service Pages and core commercial landing hubs",
-        "Published Case Studies with custom schema and unique copy",
+        "Product categories, collections, and store landing pages",
+        "Evergreen service hubs, pricing, and core commercial pages",
+        "Published case studies, guides, and unique proof pages",
         "Tag archives, builder layouts, and `noindex` internal CPTs"
       ],
       "a": 3,
@@ -3533,8 +3533,8 @@
       "topic": "Sitemaps & Index Controls in WP",
       "q": "In WordPress's default `robots.txt`, why does `Allow: /wp-admin/admin-ajax.php` follow `Disallow: /wp-admin/`?",
       "o": [
-        "`admin-ajax.php` serves the core `/wp-sitemap.xml` index file",
-        "Gutenberg autosaves depend on Googlebot hitting that endpoint",
+        "It serves `/wp-sitemap.xml` and core RSS feed endpoints",
+        "Gutenberg autosaves and previews depend on Googlebot hits",
         "Search Console checks `admin-ajax.php` for DNS TXT verification",
         "Front-end themes and plugins call it when rendering key features"
       ],
@@ -3593,10 +3593,10 @@
       "topic": "Sitemaps & Index Controls in WP",
       "q": "How should SEOs generally treat WordPress's `/wp-json/` REST API endpoints?",
       "o": [
-        "Leave them intact; core, Gutenberg, and modern plugins need them",
-        "Block `/wp-json/` in `robots.txt` to stop JSON outranking HTML",
-        "Disable the REST API entirely to speed up WebP image decoding",
-        "Strip `/wp-json/` rewrites to prevent duplicate `<title>` tags"
+        "Keep them intact; core, Gutenberg, and modern plugins use them",
+        "Block `/wp-json/`, feeds, and REST endpoints in `robots.txt`",
+        "Disable REST routes, JSON, and APIs to speed image decoding",
+        "Strip `/wp-json/` rewrites, tags, and duplicate `<title>` tags"
       ],
       "a": 0,
       "e": "The REST API powers the Block Editor and numerous interactive plugins, so blocking or disabling it recklessly breaks site functionality. JSON responses do not outrank normal HTML pages or duplicate `<title>` tags."
@@ -3608,9 +3608,9 @@
       "topic": "Media Library & Image Handling",
       "q": "What does WordPress core do automatically when you upload a standard JPEG/PNG to the Media Library?",
       "o": [
-        "Converts legacy JPEGs into AVIF files on every hosting stack",
-        "Writes descriptive `alt` text from the image filename string",
-        "Strips all EXIF metadata fields and pushes updates to GSC",
+        "Converts legacy JPEGs into AVIF, WebP, and animated GIFs",
+        "Writes `alt` text, captions, and titles straight from filenames",
+        "Strips EXIF metadata, GPS tags, and pings GSC immediately",
         "Generates resized variants, `srcset`, `sizes`, and dimensions"
       ],
       "a": 3,
@@ -3653,9 +3653,9 @@
       "topic": "Media Library & Image Handling",
       "q": "Why is uploading a 4000×3000px, 6 MB raw photo harmful even though WordPress creates smaller thumbnails?",
       "o": [
-        "Core skips generating `srcset` entries when width exceeds 2560px",
-        "Optimizer plugins skip oversized originals over 2 MB on upload",
-        "Intrinsic `width`/`height` fail to prevent CLS on large JPEGs",
+        "Core skips `srcset`, `sizes`, and thumbnails past 2560px",
+        "Optimizers skip originals, PNGs, and large JPEGs past 2 MB",
+        "Intrinsic widths, heights, and ratios fail on huge JPEGs",
         "Builders may serve Full Size, bloating LCP and server backups"
       ],
       "a": 3,
@@ -3671,7 +3671,7 @@
         "Rename `.jpg` extensions directly to `.webp` over SFTP access",
         "Delete old JPGs and re-upload WebP files under new media addresses",
         "Embed assets as inline base64 data URIs inside the post HTML",
-        "Use `<picture>`, rewrite rules, or Image CDN keeping fallbacks"
+        "Use `<picture>` or Image CDN rewrites with legacy fallbacks"
       ],
       "a": 3,
       "e": "Server rewrite rules, `<picture>` tags, or Image CDNs serve modern formats transparently while preserving legacy URLs and fallbacks. Simply renaming extensions corrupts files and breaks browser decoding."
@@ -3683,8 +3683,8 @@
       "topic": "Media Library & Image Handling",
       "q": "Why does WordPress block `.svg` uploads by default, and how should teams handle vector icons safely?",
       "o": [
-        "Add `ALLOW_UNFILTERED_UPLOADS` globally for every user role",
-        "Embed raw third-party SVGs inside cross-origin `<iframe>` tags",
+        "Add `ALLOW_UNFILTERED_UPLOADS` for editors and contributors",
+        "Embed raw third-party SVGs in `<iframe>` and `<object>` tags",
         "Raw SVGs carry XSS risk; sanitize and limit to trusted roles",
         "Convert vector logo SVGs into uncompressed BMP files for safety"
       ],
@@ -3714,9 +3714,9 @@
       "q": "How do WordPress Media Library's **Alt Text**, **Caption**, and **Title** fields differ?",
       "o": [
         "Alt aids accessibility/SEO; Caption shows visibly; Title is internal",
-        "Title renders as visible `alt` text; Alt only labels library rows",
+        "Title renders as visible `alt` text; Alt labels library rows",
         "Caption replaces `<h1>` context; Title populates `og:image` tags",
-        "Alt and Title both print visibly beneath every inserted figure"
+        "Alt and Title print visibly beneath inserted post figures"
       ],
       "a": 0,
       "e": "Alt Text feeds screen readers and search engines when images aren't seen, Caption displays visibly under the figure, and Title is primarily an internal Media Library label. Never leave Alt blank relying on Title."
@@ -3728,10 +3728,10 @@
       "topic": "Media Library & Image Handling",
       "q": "Why should every WordPress blog post have a thoughtfully sized Featured Image (`post thumbnail`)?",
       "o": [
-        "It drives cards, `og:image` previews, and Discover eligibility",
-        "It acts as the authoritative canonical URL for image indexing",
-        "It satisfies core validation required to switch Draft to Live",
-        "It auto-builds a dedicated `<image:image>` sitemap via core"
+        "It drives cards, `og:image` tags, and Discover eligibility",
+        "It sets canonicals, sitemaps, and index URLs for images",
+        "It satisfies core checks, gates, and Draft publish rules",
+        "It builds `<image:image>` tags, feeds, and video sitemaps"
       ],
       "a": 0,
       "e": "Featured Images populate archive cards, social share previews, and Google Discover (which favors sharp images ≥1200px wide with `max-image-preview:large`). WordPress still lets posts publish without one."
@@ -3743,9 +3743,9 @@
       "topic": "Media Library & Image Handling",
       "q": "What happens when you delete a Media Library image that is still embedded inside live blog posts?",
       "o": [
-        "Core redirects deleted file URLs back to the parent blog post",
-        "WordPress keeps rendering the file from `wp_options` transients",
-        "Referencing posts revert silently to Draft status until fixed",
+        "Core redirects deleted files, paths, and links to parent posts",
+        "WordPress serves copies, bytes, and cache from `wp_options`",
+        "Referencing posts, drafts, and pages unpublish until fixed",
         "Live posts show broken `404` images, hurting UX and visual trust"
       ],
       "a": 3,
@@ -3758,7 +3758,7 @@
       "topic": "Caching & Optimization Plugins",
       "q": "Why can aggressive JS combining or adding `async` via plugins break interactive WordPress components?",
       "o": [
-        "Async executes files out of order, breaking jQuery-bound scripts",
+        "Async runs scripts out of order and breaks jQuery dependencies",
         "Combined bundles trigger WordPress core syntax checks on load",
         "Deferring scripts disables `wp_head()` SEO meta tag injection",
         "Minifying JS files strips nonce tokens inside MySQL tables"
@@ -3773,9 +3773,9 @@
       "topic": "Caching & Optimization Plugins",
       "q": "Why should you avoid running two full-page caching plugins simultaneously (like WP Rocket + LiteSpeed Cache)?",
       "o": [
-        "Each plugin handles separate mobile vs desktop cache buckets cleanly",
+        "Each plugin isolates mobile and desktop cache buckets cleanly",
         "Competing layers serve stale HTML and corrupt minified asset paths",
-        "Stacking plugins doubles object-cache hit rates on WooCommerce",
+        "Stacking plugins doubles object cache hits and WooCommerce speed",
         "WordPress refuses to purge CDN cache when two layers stay enabled"
       ],
       "a": 1,
@@ -3791,7 +3791,7 @@
         "Test logged in as Admin so the toolbar confirms cache hits",
         "Measure immediately after purge before any URL preloading runs",
         "Test logged out on a warmed cache; admins bypass page caching",
-        "Run desktop-only Lighthouse tests to filter network jitter"
+        "Run desktop Lighthouse audits to filter network jitter"
       ],
       "a": 2,
       "e": "Logged-in administrators bypass WordPress page cache, producing artificially slow TTFB measurements. Always verify in an incognito session after preloading or hitting the URL once to warm the cache."
@@ -3803,10 +3803,10 @@
       "topic": "Caching & Optimization Plugins",
       "q": "What does 'Remove Unused CSS' (RUCSS) in WP Rocket or FlyingPress do, and what needs QA afterward?",
       "o": [
-        "Builds lean per-page CSS; check dynamic menus, modals, and alerts",
-        "Deletes unused theme PHP templates from the active theme directory",
-        "Disables core Gutenberg block stylesheets across all archive pages",
-        "Strips third-party analytics tags from rendering inside `<head>`"
+        "Trims per-page CSS; QA dynamic menus, modals, and alerts",
+        "Deletes PHP templates, layouts, and unused theme folders",
+        "Disables Gutenberg blocks, styles, and CSS on archives",
+        "Strips analytics, tracking tags, and scripts from `<head>`"
       ],
       "a": 0,
       "e": "RUCSS trims unused selectors per URL, but static scanners can miss classes toggled by JS (mobile drawers, form errors, modals). Inspect interactive states visually and safelist missing selectors."
@@ -3833,8 +3833,8 @@
       "topic": "Caching & Optimization Plugins",
       "q": "Why must WooCommerce `/cart/`, `/checkout/`, and `/my-account/` paths be excluded from full-page caching?",
       "o": [
-        "Cached HTML invalidates Stripe webhook TLS certificates on submit",
-        "Cached checkout pages block payment JS from executing over HTTPS",
+        "Cached HTML breaks Stripe webhooks and TLS certificates",
+        "Cached checkouts block payment JS and HTTPS form submits",
         "Dynamic pages need uncached PHP to slow bot checkout scraping",
         "Caching user-specific pages breaks carts and risks session leaks"
       ],
@@ -3848,8 +3848,8 @@
       "topic": "Caching & Optimization Plugins",
       "q": "What real benefit does periodic 'Database Cleanup' (revisions, expired transients, spam) deliver?",
       "o": [
-        "Reduces Cumulative Layout Shift across mobile hero templates",
-        "Converts oversized legacy JPEG uploads into WebP in `/uploads/`",
+        "Cuts CLS jumps and layout shifts on mobile hero templates",
+        "Converts legacy JPEGs and PNGs into WebP in `/uploads/`",
         "Keeps MySQL lean for faster backend and uncached page queries",
         "Resolves stale Cloudflare edge HTML cached at distant PoPs"
       ],
@@ -3879,8 +3879,8 @@
       "q": "Why can disabling `wp-emoji-release.min.js` and unused `wp-embed` offer a small, safe front-end win?",
       "o": [
         "It trims needless HTTP requests and JS parsing on every load",
-        "It prevents `defer` attributes from delaying inline jQuery code",
-        "It disables `/wp-json/` endpoints so crawlers skip JSON routes",
+        "It stops `defer` from stalling jQuery and inline scripts",
+        "It disables `/wp-json/` routes and skips crawler API hits",
         "Removing them drops `wp-block-library` CSS on Gutenberg posts"
       ],
       "a": 0,
@@ -3893,10 +3893,10 @@
       "topic": "Caching & Optimization Plugins",
       "q": "If 'Delay JavaScript Execution' holds GA4 until first interaction, how are analytics skewed?",
       "o": [
-        "GA4 silently switches to server-side PHP event measurement",
+        "GA4 switches to server-side PHP and drops browser tracking",
         "GSC stops counting organic impressions on delayed templates",
         "`async` scripts revert to blocking execution inside `<head>`",
-        "Quick-exiting visits go unrecorded, undercounting sessions"
+        "Quick-exiting visits go untracked and undercount sessions"
       ],
       "a": 3,
       "e": "Visitors who read or bounce without scrolling, tapping, or moving the mouse never trigger delayed tags, skewing sessions and engagement metrics downward. Exclude essential analytics/consent tags when accuracy matters."
@@ -3908,8 +3908,8 @@
       "topic": "Themes, Page Builders & Bloat",
       "q": "Why do lightweight block themes (GeneratePress, Kadence, Astra) typically beat heavy builders on CWV?",
       "o": [
-        "They drop all wrapping HTML tags around content headings completely",
-        "Google rewards block themes with a dedicated core ranking bonus",
+        "They strip wrapping HTML tags and simplify heading markup",
+        "Google rewards block themes with speed and ranking bonuses",
         "They emit shallower DOMs with far less unused CSS and JS per page",
         "Visual builders bypass WordPress rewrite rules on cached requests"
       ],
@@ -3923,8 +3923,8 @@
       "topic": "Themes, Page Builders & Bloat",
       "q": "What is 'DOM bloat' caused by unoptimized visual page builders like legacy Elementor or WPBakery setups?",
       "o": [
-        "Accumulated `wp_postmeta` JSON rows stored by past post revisions",
-        "Oversized category archive URLs generated inside XML sitemaps",
+        "Bloated `wp_postmeta` JSON rows and old revision entries",
+        "Oversized category slugs and archive URLs in XML sitemaps",
         "Autoloaded expired transient records slowing MySQL startup reads",
         "Deeply nested wrapper `<div>` layers hurting rendering and INP"
       ],
@@ -3939,9 +3939,9 @@
       "q": "Why use native Gutenberg blocks for blog posts even when your marketing homepage uses Elementor?",
       "o": [
         "Elementor disables post revisions and autosaves on blog posts",
-        "Gutenberg adds valid `FAQPage` JSON-LD to every post natively",
-        "Visual builders strip `<title>` tags inside archive templates",
-        "Posts stay fast, clean, and free of raw builder shortcode lock-in"
+        "Gutenberg emits `FAQPage`, `Article`, and schema natively",
+        "Builders strip `<title>`, meta, and canonical tags on blogs",
+        "Posts stay fast, portable, and free of builder shortcode debt"
       ],
       "a": 3,
       "e": "Reserving heavy builders for custom landing pages while authoring articles in native blocks maximizes editorial speed and redesign portability. Elementor still supports revisions and titles normally."
@@ -3968,9 +3968,9 @@
       "topic": "Themes, Page Builders & Bloat",
       "q": "How does 'plugin bloat' (running 45+ overlapping plugins) hurt WordPress SEO and stability?",
       "o": [
-        "WordPress enforces a hard 40-plugin ceiling inside PHP memory",
-        "Excess plugins instruct Googlebot to throttle crawl requests",
-        "Each plugin appends a competing XML sitemap index to `robots.txt`",
+        "WordPress caps active plugins, memory, and hooks at forty",
+        "Excess plugins throttle crawls, bots, and sitemap fetches",
+        "Plugins add duplicate sitemaps, feeds, and `robots.txt` rules",
         "Extra CSS/JS, slower TTFB, CVE surface, and higher conflict risk"
       ],
       "a": 3,
@@ -3999,8 +3999,8 @@
       "q": "How do Asset CleanUp or Perfmatters help when a heavy form or slider plugin loads assets sitewide?",
       "o": [
         "They bundle third-party CDN scripts into one single local JS file",
-        "They remove unused plugins automatically from `/wp-content/plugins/`",
-        "They apply `async` loading to jQuery dependencies on every page",
+        "They delete unused plugins automatically from `/wp-content/`",
+        "They apply `async` loading to jQuery dependencies sitewide",
         "They conditionally unload plugin CSS/JS where the widget isn't used"
       ],
       "a": 3,
@@ -4013,8 +4013,8 @@
       "topic": "Themes, Page Builders & Bloat",
       "q": "If a theme wraps the header site logo in `<h1>` across every page, what is the cleanest fix?",
       "o": [
-        "Switch the logo to `<a>`/`<span>`, reserving `<h1>` for page titles",
-        "Demote every inner page's primary article headline down to `<h2>`",
+        "Move the logo to `<a>`/`<span>` and use `<h1>` for titles",
+        "Demote inner pages' primary article headlines down to `<h2>`",
         "Hide the header logo's `<h1>` visually using `display: none` CSS",
         "Wrap breadcrumb trails and nav titles in `<h1>` for consistency"
       ],
@@ -4029,7 +4029,7 @@
       "q": "Why test a candidate WordPress theme's mobile demo in PageSpeed Insights before rebuilding a site?",
       "o": [
         "It guarantees the final production site will score 100/100 mobile",
-        "It surfaces heavy JS, CLS, or bad heading DOMs before launch work",
+        "It flags heavy JS and CLS or heading issues before launch work",
         "It measures your hosting stack's MySQL persistent object caching",
         "It verifies the theme developer passed Google Search certification"
       ],
@@ -4043,8 +4043,8 @@
       "topic": "Themes, Page Builders & Bloat",
       "q": "What issue occurs if a builder hides a desktop hero with `display: none` and renders a second mobile `<h1>`?",
       "o": [
-        "Googlebot strips `display: none` hero sections before parsing HTML",
-        "It improves mobile LCP by preloading the second hero image first",
+        "Googlebot strips hidden heroes, tags, and CSS before parsing",
+        "It boosts LCP, FCP, and preloading for the second hero image",
         "Both heroes remain in the DOM, wasting bytes and duplicating `<h1>`",
         "It splits canonical URLs across mobile and desktop crawl passes"
       ],
@@ -4059,7 +4059,7 @@
       "q": "What is the strongest SEO safeguard to keep a WordPress staging site (`staging.example.com`) out of Google?",
       "o": [
         "Add `Disallow: /` in staging `robots.txt` without login locks",
-        "Keep staging open publicly with only a canonical to production",
+        "Leave staging open publicly with a canonical to production",
         "Enforce HTTP Basic Auth or login wall alongside `noindex` tags",
         "Submit the staging sitemap to GSC temporarily to verify schema"
       ],
@@ -4073,10 +4073,10 @@
       "topic": "Staging, Live Publishing & Redirects",
       "q": "Right after pushing WordPress staging to production, what core SEO launch check must happen immediately?",
       "o": [
-        "Keep `blog_public` off for 48 hours while DNS TTLs settle down",
-        "Revert Permalinks to Plain mode until initial crawl rates stabilize",
-        "Submit staging and production sitemaps together for comparison",
-        "Uncheck `noindex`, verify `robots.txt`, live canonicals, and 301s"
+        "Keep `blog_public` off, pause crawls, and wait on DNS TTLs",
+        "Revert permalinks, flush rules, and stabilize crawl rates",
+        "Submit staging, dev, and prod sitemaps together in GSC",
+        "Enable indexing, check `robots.txt`, canonicals, and 301s"
       ],
       "a": 3,
       "e": "Checking `blog_public`, `robots.txt`, live canonicals, and key 301s immediately catches staging leftovers before Google deindexes production. Leaving `noindex` on for 48 hours invites unnecessary index drops."
@@ -4088,8 +4088,8 @@
       "topic": "Staging, Live Publishing & Redirects",
       "q": "Why move 5,000 migration 301 redirects to Nginx, `.htaccess`, or Cloudflare instead of a WP plugin?",
       "o": [
-        "Redirect plugins only support temporary `302` HTTP status codes",
-        "Google trusts server-level 301s more strongly than PHP redirects",
+        "Redirect plugins handle `302` hops and skip permanent `301`s",
+        "Google trusts server `301`s and discounts PHP plugin headers",
         "Edge/server rules fire before PHP and WordPress even bootstrap",
         "Plugin redirects bypass HTTPS negotiation causing mixed content"
       ],
@@ -4103,10 +4103,10 @@
       "topic": "Staging, Live Publishing & Redirects",
       "q": "Before clicking Publish on a new WordPress article, which Content Ops QA checklist covers the essentials?",
       "o": [
-        "Verify a green Yoast dot and 2% exact-match keyword density",
-        "Clean slug, H1/H2s, meta, compressed images, alt, links, category",
-        "Assign at least ten unique tags and three categories per article",
-        "Add `loading='lazy'` manually to the above-the-fold hero image"
+        "Check Yoast's green dot, word count, and 2% keyword density",
+        "Slug, H1/H2s, meta, compressed images, alt, links, category",
+        "Assign ten unique tags, three categories, and author bios",
+        "Add `loading='lazy'`, wide PNGs, and empty `alt` attributes"
       ],
       "a": 1,
       "e": "A quick pre-publish pass over slug, headings, metadata, images, alt text, links, and category stops most recurring CMS errors. Adding `loading='lazy'` to the hero hurts LCP, and chasing green plugin dots harms readability."
@@ -4119,8 +4119,8 @@
       "q": "What occurs if editors paste formatted copy directly from Google Docs or Word without stripping styles?",
       "o": [
         "Messy inline `<span>` styles bloat HTML and disrupt typography",
-        "Gutenberg converts the entire post back into Classic Editor markup",
-        "Pasted hyperlinks automatically pick up `rel='ugc'` attributes",
+        "Gutenberg reverts the post and strips block editor markup",
+        "Pasted hyperlinks automatically pick up `rel='ugc'` and `nofollow`",
         "Embedded formatting breaks XML sitemap `<lastmod>` timestamps"
       ],
       "a": 0,
@@ -4165,7 +4165,7 @@
       "o": [
         "Maintaining both `www` and non-`www` verified inside GSC properties",
         "Using Gutenberg blocks alongside legacy Classic Editor articles",
-        "HTTPS pages loading insecure `http://` media, scripts, or styles",
+        "HTTPS pages loading insecure `http://` media or active scripts",
         "Stale `sitemap_index.xml` entries containing staging subdomains"
       ],
       "a": 2,
@@ -4178,8 +4178,8 @@
       "topic": "Staging, Live Publishing & Redirects",
       "q": "Why crawl a newly launched WordPress site for leftover hardcoded `staging.example.com` internal links?",
       "o": [
-        "Subdomain staging links transfer identical PageRank to production",
-        "Updating `siteurl` auto-redirects hardcoded staging links in copy",
+        "Staging links pass PageRank and authority straight to prod",
+        "Updating `siteurl` rewrites and redirects hardcoded copy URLs",
         "They create canonical loops that block prod homepage indexing",
         "They send users and crawlers to auth-walled or broken staging"
       ],
@@ -4196,7 +4196,7 @@
         "Yes—listed inside `post-sitemap.xml` with a `future` status tag",
         "No—it stays private until WP-Cron publishes it on schedule",
         "Yes—accessible publicly behind `noindex, follow` until launch",
-        "Only when the post already has a Featured Image slot assigned"
+        "When the post already has a Featured Image slot assigned"
       ],
       "a": 1,
       "e": "Scheduled posts remain hidden from visitors, bots, and sitemaps until WP-Cron triggers publication. Just verify cron runs reliably (or use real system cron) to avoid 'Missed Schedule' delays."
@@ -4208,7 +4208,7 @@
       "topic": "Multisite, Archives & Pagination",
       "q": "How should paginated WordPress blog archives (`/blog/page/2/`, `/blog/page/3/`) configure canonical tags?",
       "o": [
-        "Canonicalize every paginated page back to `/blog/` page 1",
+        "Canonicalize deeper paginated pages back to `/blog/` page 1",
         "Set a self-referencing canonical on each paginated URL",
         "Block `/page/` URLs inside `robots.txt` to limit crawl load",
         "301 redirect page 2 and deeper archives to the newest article"
@@ -4224,8 +4224,8 @@
       "q": "What is the SEO difference between numbered pagination and a JS-only 'Load More' button on archives?",
       "o": [
         "Crawlable `<a href>` pagination exposes older posts; JS can hide them",
-        "JS-only buttons bypass WordPress archive pagination limits in core",
-        "Numbered pagination splits ranking signals via automatic `noindex`",
+        "JS buttons bypass WordPress archive pagination limits in core",
+        "Numbered pagination splits signals and sets `noindex` automatically",
         "Infinite scroll indexes each appended batch as a separate URL"
       ],
       "a": 0,
@@ -4254,8 +4254,8 @@
       "q": "What SEO risk comes from leaving open WordPress blog comments completely unmoderated?",
       "o": [
         "Comment links default to `dofollow`, leaking PageRank externally",
-        "Open comment threads instruct core to send `noarchive` headers",
-        "Unmoderated forms override the post's HTML `<title>` element",
+        "Open threads tell core to send `noarchive` and `nofollow`",
+        "Unmoderated forms override `<title>` and meta description",
         "Spam injects off-topic text and shady links onto ranking pages"
       ],
       "a": 3,
@@ -4269,7 +4269,7 @@
       "q": "When is WordPress Multisite the right architectural fit for SEO and enterprise CMS teams?",
       "o": [
         "Running separate staging and production environments inside one DB",
-        "Managing regional `/uk/`, `/de/` or brand sites from one codebase",
+        "Managing regional or multi-brand sites from one shared codebase",
         "Offloading static image uploads onto a separate cookieless host",
         "Testing two competing SEO plugins side by side on a single blog"
       ],
@@ -4283,9 +4283,9 @@
       "topic": "Multisite, Archives & Pagination",
       "q": "Why should WordPress blog and category archives show short **Excerpts** instead of Full Posts?",
       "o": [
-        "Excerpts enable `fetchpriority='high'` on archive card images",
+        "Excerpts enable `fetchpriority='high'` and eager card images",
         "Full posts bloat archives and duplicate complete article copy",
-        "Short excerpts trigger automatic `FAQPage` rich snippet markup",
+        "Short excerpts trigger `FAQPage` and `Article` rich snippets",
         "Excerpts resolve `rel='prev'`/`next` pagination tag warnings"
       ],
       "a": 1,
@@ -4298,9 +4298,9 @@
       "topic": "Multisite, Archives & Pagination",
       "q": "What downside hits when splitting a 1,200-word post with `<!--nextpage-->` into six slides for ad views?",
       "o": [
-        "It qualifies the article for multiple indented SERP listings",
+        "It earns indented SERPs and boosts ad viewability cleanly",
         "Google News requires paginated slides on posts over 1,000+ words",
-        "It cuts INP latency by caching each slide as isolated HTML",
+        "It cuts INP and caches each slide as isolated static HTML",
         "It fragments topical depth and frustrates reader UX across URLs"
       ],
       "a": 3,
@@ -4313,10 +4313,10 @@
       "topic": "Multisite, Archives & Pagination",
       "q": "How should WPML or Polylang multilingual WordPress sites expose language versions cleanly for SEO?",
       "o": [
-        "Dedicated `/es/`, `/fr/` URLs, translated meta, reciprocal `hreflang`",
-        "Client-side JS translation swapping text inside one shared URL",
-        "Strict IP-based 302 redirects preventing bots from crossing locales",
-        "Combined bilingual paragraphs stacked on one canonical template"
+        "Dedicated `/es/` URLs, translated meta, reciprocal `hreflang`",
+        "Shared URLs, client-side JS translation, and dynamic text swaps",
+        "IP-based 302 redirects, geo walls, and blocked cross-locale hops",
+        "Combined bilingual copy, stacked tags, and one canonical URL"
       ],
       "a": 0,
       "e": "Crawlable URLs per language paired with translated metadata and reciprocal `hreflang` let each locale rank accurately. IP auto-redirects often trap Googlebot (usually US IPs) from ever crawling non-US versions."
@@ -4358,10 +4358,10 @@
       "topic": "Security, Updates & Editorial Roles",
       "q": "How do WordPress user roles (Admin, Editor, Author, Contributor) protect SEO and site stability?",
       "o": [
-        "Least privilege keeps writers off plugins, permalinks, and `noindex`",
-        "Author roles output stronger `Person` E-E-A-T signals in Rank Math",
-        "Only Administrators can edit meta descriptions inside SEO plugins",
-        "Contributor accounts prevent editors from updating image alt text"
+        "Least privilege locks plugins, permalinks, and `noindex`",
+        "Author roles boost `Person`, E-E-A-T, and Rank Math signals",
+        "Contributors control plugins, redirects, and meta descriptions",
+        "Editors block authors from alt text, images, and headings"
       ],
       "a": 0,
       "e": "Scoping permissions prevents accidental sitewide breaks like editing permalinks, installing duplicate plugins, or checking `blog_public`. Google has no knowledge of internal WP role names for E-E-A-T scoring."
@@ -4374,8 +4374,8 @@
       "q": "Why is keeping WordPress core, themes, and plugins patched a direct SEO priority?",
       "o": [
         "Outdated plugins invite SEO spam hacks and malware warnings in GSC",
-        "Minor plugin updates refresh post `<lastmod>` dates in sitemaps",
-        "Running current core builds raises Googlebot crawl-rate quotas",
+        "Minor plugin updates refresh `<lastmod>` and sitemap pings",
+        "Current core builds raise crawl quotas and index priority",
         "Old plugins trigger expired SSL certificate errors inside Chrome"
       ],
       "a": 0,
@@ -4403,9 +4403,9 @@
       "topic": "Security, Updates & Editorial Roles",
       "q": "Why does running a supported modern PHP version (PHP 8.2/8.3+) matter for WordPress SEO?",
       "o": [
-        "Legacy PHP 7.x blocks Yoast from rendering JSON-LD structured data",
+        "Legacy PHP 7.x blocks Yoast JSON-LD and XML sitemap output",
         "Modern PHP lowers uncached TTFB and ships active security patches",
-        "Supported PHP releases are echoed directly inside search snippets",
+        "Supported PHP versions appear in snippets and trust badges",
         "PHP 8 enables native HTTP/3 compression on static JPEG assets"
       ],
       "a": 1,
@@ -4421,7 +4421,7 @@
         "It disables `blog_public` protections whenever staging syncs run",
         "It hides backdoors that inject spam links or cloaked redirects",
         "It drops remote font CDN files, triggering `404` console errors",
-        "It only triggers license nag banners inside `/wp-admin/` screens"
+        "It triggers harmless license nag banners in `/wp-admin/` screens"
       ],
       "a": 1,
       "e": "Cracked commercial plugins routinely embed malware that injects hidden spam links, doorway pages, or cloaked redirects—triggering severe manual actions. Always obtain plugins from official vendors or WordPress.org."
@@ -4448,9 +4448,9 @@
       "topic": "Security, Updates & Editorial Roles",
       "q": "Why delete inactive/unused plugins and old themes instead of leaving them deactivated in WordPress?",
       "o": [
-        "Deactivated plugins keep enqueuing render-blocking CSS on load",
+        "Deactivated plugins enqueue CSS and slow front-end load times",
         "Inactive code remains exploitable on disk and bloats backups",
-        "Unused plugins still reserve PHP worker memory on page requests",
+        "Unused plugins reserve PHP memory and slow active queries",
         "Inactive plugin files leak inside `/wp-json/` sitemap endpoints"
       ],
       "a": 1,
@@ -4478,10 +4478,10 @@
       "topic": "Security, Updates & Editorial Roles",
       "q": "Which issues does WordPress's built-in **Site Health** (`Tools -> Site Health`) actually flag?",
       "o": [
-        "Thin editorial articles losing impressions inside Search Console",
-        "Duplicate `<title>` tags spread across pagination and tag pages",
+        "Thin articles, traffic drops, and lost GSC click impressions",
+        "Duplicate titles, meta tags, and thin pagination archives",
         "Old PHP, missing HTTPS, page-cache gaps, and REST API errors",
-        "Broken external backlinks needing manual 301 redirect mapping"
+        "Broken backlinks, anchor drift, and missing 301 redirects"
       ],
       "a": 2,
       "e": "Site Health checks core server/CMS hygiene—PHP version, SSL, persistent object/page caching, loopback, REST API, and inactive plugins. Content and link diagnostics belong in crawlers and Search Console."
@@ -4493,10 +4493,10 @@
       "topic": "Security, Updates & Editorial Roles",
       "q": "What is the highest-leverage 5-minute CMS sanity check when starting a new WordPress SEO audit?",
       "o": [
-        "Check `blog_public`, permalinks, duplicate plugins, sitemap, robots",
-        "Inspect every plugin's `functions.php` hooks in SFTP file views",
-        "Enable aggressive RUCSS and delay-JS across live templates first",
-        "Bulk-delete blog posts published prior to 2024 to trim bloat"
+        "Audit `blog_public`, permalinks, plugins, sitemap, and robots",
+        "Inspect plugin hooks, `functions.php`, and SFTP file views",
+        "Enable RUCSS, delay-JS, and caching on live templates first",
+        "Bulk-delete old posts, tags, and drafts prior to 2024 first"
       ],
       "a": 0,
       "e": "Checking visibility (`noindex`), permalinks, duplicate SEO/cache plugins, `/sitemap_index.xml`, and `/robots.txt` catches the biggest WP SEO landmines first. Enabling aggressive optimization before baselining risks breaking live UX."

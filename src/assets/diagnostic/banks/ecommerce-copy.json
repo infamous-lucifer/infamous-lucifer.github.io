@@ -24,9 +24,9 @@
       "q": "Which copy block belongs directly below the product title and price above the fold on mobile?",
       "o": [
         "Full brand founding story covering three years of prototype sketches",
-        "A 1-to-2-line benefit hook plus key proof (rating or guarantee)",
+        "One crisp benefit hook backed by rating or return confidence",
         "Complete care washing symbols and warehouse return postal addresses",
-        "A 400-word SEO keyword overview repeating every color SKU variant"
+        "A 400-word SEO overview repeating every color SKU variant"
       ],
       "a": 1,
       "e": "Above-the-fold mobile space must confirm fit, core benefit, and buying confidence in seconds. Long history essays and care details push Add to Cart below several thumb scrolls."
@@ -39,7 +39,7 @@
       "q": "A cookware brand sells a $240 Dutch oven. Which bullet order respects shopper hierarchy best?",
       "o": [
         "Warehouse SKU barcode, carton weight, shipping box dims, pot size",
-        "Cooking payoff first, sizing/heat specs, then warranty and care",
+        "Cooking payoff, heat specs, sizing guide, then warranty care",
         "Founding date, factory city, steel alloy codes, enamel glaze temp",
         "Full list of seasonal shades, gift-card note, oven FAQ, cooking tip"
       ],
@@ -55,8 +55,8 @@
       "o": [
         "Color words raise checkout tax calculation accuracy on Stripe",
         "Unique headings remove the need for product photography alt text",
-        "Duplicate generic titles hurt both user comparison and search",
-        "Subheadings automatically lower Meta catalog product rejection risk"
+        "Duplicate generic titles weaken comparison clarity in search",
+        "Subheadings lower Meta catalog product rejection risk quickly"
       ],
       "a": 2,
       "e": "If four bags share identical copy, shoppers flip tabs guessing differences and Google struggles to distinguish URLs. Explicit capacity and use-case labels speed product selection."
@@ -98,10 +98,10 @@
       "topic": "PDP Titles & Benefit Hierarchy",
       "q": "A hardware PDP lists 18 technical bullet items in one wall. How should a writer tighten it?",
       "o": [
-        "Convert all 18 bullets into one smooth narrative paragraph block",
+        "Convert all 18 bullets into one smooth narrative paragraph",
         "Delete minor dimensions completely so shoppers email live support",
-        "Keep all 18 bullets at the top and reduce body font size to 11px",
-        "Move low-signal specs to a table; keep 4–5 outcome bullets on top"
+        "Keep the 18 bullets up top at a compact 11px body font size",
+        "Move minor specs to a table under 4–5 headline outcome bullets"
       ],
       "a": 3,
       "e": "Highlighting 4 to 5 deciding benefits upfront while neatly grouping full specs in an accordion or table helps both quick scanners and technical buyers finish fast."
@@ -113,8 +113,8 @@
       "topic": "PDP Titles & Benefit Hierarchy",
       "q": "Your PDP headline exceeds 95 characters on mobile and pushes the price below the fold. What is the clean fix?",
       "o": [
-        "Trim filler modifiers so title, rating, and price sit in view",
-        "Shrink title text size to 13px so all 95 chars fit on two lines",
+        "Trim filler words so title meets price above the fold",
+        "Shrink title text to 13px so all 95 chars fit on two lines",
         "Hide the price until shoppers select a color swatch option first",
         "Remove the product rating badge to reclaim vertical hero padding"
       ],
@@ -130,7 +130,7 @@
       "o": [
         "When shoppers pick between similar SKUs with distinct use cases",
         "Only inside paid email blasts after visitors abandon checkout",
-        "Never, because naming one group blocks unrelated impulse buyers",
+        "Skip it so unrelated impulse buyers stay browsing freely",
         "Inside footer links to raise internal anchor count on collections"
       ],
       "a": 0,
@@ -146,7 +146,7 @@
         "It raises word count to compete with long editorial review blogs",
         "It removes doubt about extra cables, adapters, or hidden add-ons",
         "It replaces the need for warranty terms inside checkout policies",
-        "It guarantees automatic Google Merchant free-shipping badge tags"
+        "It unlocks Google Merchant free-shipping badge tags directly"
       ],
       "a": 1,
       "e": "Buyers hesitate on kits when unsure whether power bricks or mounts are included. Clear itemization prevents pre-purchase support tickets and 'missing cable' returns."
@@ -203,9 +203,9 @@
       "topic": "Specs-to-Outcomes Translation",
       "q": "You're translating 'IP68 water resistance' for a rugged speaker. Which statement avoids legal overclaiming?",
       "o": [
-        "Dust-tight and handles brief freshwater dunks up to rated depth",
+        "Dust-tight build rated for brief freshwater dunks only",
         "Completely waterproof forever in oceans, pools, and steam saunas",
-        "Submerge safely during deep diving or hot-tub trips every week",
+        "Submerge safely on deep dives or weekly hot-tub sessions",
         "Guaranteed indestructible against saltwater spray and pool shocks"
       ],
       "a": 0,
@@ -221,7 +221,7 @@
         "Pair the exact spec with what it helps the buyer do or avoid",
         "Lead with vague emotional hype and hide the raw numeric spec",
         "Keep manufacturer codes verbatim because experts hate plain text",
-        "List every raw metric twice using both metric and imperial prose"
+        "List raw metrics twice using metric alongside imperial prose"
       ],
       "a": 0,
       "e": "Pairing real data with practical payoff ('3-layer GORE-TEX shell — stays dry in steady mountain rain') serves both technical buyers and newcomers cleanly."
@@ -293,10 +293,10 @@
       "topic": "Specs-to-Outcomes Translation",
       "q": "When is keeping a dry spec table BELOW narrative copy smarter than forcing every spec into prose?",
       "o": [
-        "Never, because tables cannot be indexed by Google search crawlers",
-        "Only when running paid Google Shopping campaigns on holiday weeks",
+        "Tables fail to index cleanly under Google search crawlers",
+        "During paid Google Shopping pushes across holiday weekends",
         "When brand designers want to remove product images from desktop",
-        "When technical specs run past 10 rows and readers compare numbers"
+        "Only when technical specs exceed 10 rows for direct scanning"
       ],
       "a": 3,
       "e": "Dense specs like voltage, pin counts, and exact dimensions scan vastly faster in structured rows while prose highlights the 3 to 5 outcomes that drive purchase decisions."
@@ -324,8 +324,8 @@
       "q": "What makes the 1-to-2-sentence intro above a collection grid actually helpful instead of filler?",
       "o": [
         "Repeat the category keyword four times with slight word swaps",
-        "State who it fits and how to narrow choices quickly",
-        "Summarize the company's warehouse locations and founder story",
+        "Clarify who it suits with a quick cue for filtering",
+        "Share warehouse sites, team bios, and the founder story",
         "Paste seasonal promo terms and full privacy policy disclaimers"
       ],
       "a": 1,
@@ -355,7 +355,7 @@
       "o": [
         "SKU number, warehouse stock code, and manufacturer zip code",
         "Two full paragraphs detailing fabric weaving history per card",
-        "Clear name, price, review stars, and one quick badge or variant",
+        "Clear name next to price showing review stars per card",
         "Five stacked discount tags competing next to 'Free Return' text"
       ],
       "a": 2,
@@ -370,8 +370,8 @@
       "o": [
         "Mirror identical intros while swapping only one H1 word cleanly",
         "Copy supplier brand blurbs onto both URLs to save editing time",
-        "Tailor use cases, filtering tips, and links to distinct buyer needs",
-        "Noindex both collections and link every boot only from blogs"
+        "Tailor use-case copy with filters matching distinct buyer goals",
+        "Noindex both collections to link boots straight from blog posts"
       ],
       "a": 2,
       "e": "Distinct angle copy—dress/care focus for leather vs. weather/traction focus for waterproof—prevents thin near-duplicate category pages and guides buyers to the right shelf."
@@ -385,7 +385,7 @@
       "o": [
         "Display '0 results found' alone so shoppers retry manually later",
         "Show a generic server error notice asking users to refresh tabs",
-        "Redirect automatically to the homepage without showing any note",
+        "Redirect straight to the homepage without showing any notice",
         "Suggest clearing one filter or offer popular close alternatives"
       ],
       "a": 3,
@@ -428,7 +428,7 @@
       "topic": "Category & Collection Copy",
       "q": "A boutique sells only 3 handcrafted lamps in a category. Should you launch a dedicated 600-word category SEO page?",
       "o": [
-        "Usually no—expand selection or merge into a richer parent shelf",
+        "Usually no. Fold it into a richer parent shelf until stock grows",
         "Yes, long prose compensates neatly for sparse product inventory",
         "Yes, if you add 20 generic stock photos next to the three lamps",
         "Yes, add duplicate listings per bulb wattage to fill three rows"
@@ -460,8 +460,8 @@
       "o": [
         "Listing only identical checkmark icons with no price or trade-off",
         "Using 32 technical rows covering bolt diameter and carton sizes",
-        "Showing 5 deciding specs, price, and a plain 'Best for' cue",
-        "Highlighting every competitor flaw while hiding your entry price"
+        "Highlighting 5 deciding specs next to Best-for price cues",
+        "Highlighting rival flaws while hiding entry-level pricing"
       ],
       "a": 2,
       "e": "Shoppers stuck between three tiers need clear differences—price, heat-up time, milk wand, footprint—and a quick 'Best for' verdict to commit without fear of overpaying."
@@ -518,7 +518,7 @@
       "topic": "Comparison Tables & Selection Guides",
       "q": "A mattress brand writes a 'Soft vs. Medium vs. Firm' guide. Which input anchors recommendations best?",
       "o": [
-        "Sleep position and body-weight support notes for real buyers",
+        "Sleep-position guides tied to real body-weight support needs",
         "Brand trademark names for each patented foam layer poured inside",
         "Five poetic adjectives describing cloud-like morning bliss",
         "Chronological factory milestones since opening the first plant"
@@ -534,7 +534,7 @@
       "q": "How do you keep a comparison quiz ('Find your match in 3 questions') from annoying high-intent shoppers?",
       "o": [
         "Hide the main catalog navigation until visitors finish all steps",
-        "Keep it optional, fast, and free of a forced email gate upfront",
+        "Keep it optional without placing a forced email gate upfront",
         "Ask 14 demographic questions before displaying a single model",
         "Require account login first so quiz choices sync permanently"
       ],
@@ -564,8 +564,8 @@
       "q": "When comparing your product to an older version (v2 vs. v3), what helps existing owners decide fast?",
       "o": [
         "Generic upgrade hype claiming v2 suddenly feels outdated today",
-        "A full fresh brochure hiding every spec carried over unchanged",
-        "A concise 'What actually changed — and skip if you already own...'",
+        "A fresh brochure hiding specs carried over from prior models",
+        "A concise summary of real changes for current model owners",
         "Listing internal firmware commit hashes without user impact"
       ],
       "a": 2,
@@ -608,7 +608,7 @@
       "topic": "Sizing, Fit & Buyer Objections",
       "q": "A footwear store sees 28% returns citing 'too narrow.' Which PDP copy fix tackles it best?",
       "o": [
-        "Add plain fit guidance ('Runs narrow; size up 0.5 for wide feet')",
+        "Add plain fit guidance like 'Runs narrow, size up half a size'",
         "Shrink the return window from 30 days to 7 to deter exchanges",
         "Remove user fit reviews mentioning tight toe-box discomfort",
         "Repeat the generic ISO chart table with no practical fit note"
@@ -624,7 +624,7 @@
       "q": "What detail beside a clothing model photo eliminates the most sizing guesswork?",
       "o": [
         "Photographer studio lighting name and camera lens focal length",
-        "Model height, usual measurements, and exact size worn in shot",
+        "Model height with body measurements for the exact size worn",
         "A vague phrase noting 'model wears standard comfortable fit'",
         "Total fabric yardage cut for the seasonal production batch"
       ],
@@ -655,7 +655,7 @@
       "o": [
         "Claiming the bag will easily look brand-new after 50 hard years",
         "Adding three exclamation points beside 'Built Tough Forever!'",
-        "Detailing stitching, hardware, care tips, and repair warranty",
+        "Backing durability claims with real stitch specs or repair terms",
         "Linking a generic Wikipedia article on leather tanning craft"
       ],
       "a": 2,
@@ -670,7 +670,7 @@
       "o": [
         "Leave compatibility buried inside the downloadable manual PDF",
         "Say 'Works with most popular devices!' to avoid losing clicks",
-        "State a short compatibility list naming both supported and excluded",
+        "Post a clear compatibility list covering excluded devices too",
         "Direct shoppers to message Instagram DMs for plug checks"
       ],
       "a": 2,
@@ -686,7 +686,7 @@
         "'Flexible terms apply—see Section 14 of our Legal Agreement'",
         "'Trusted by thousands of dedicated morning coffee fans globally'",
         "'Lock in your recurring fresh roast rhythm before beans sell out'",
-        "'Cancel or skip in two clicks from your account—zero phone calls'"
+        "'Cancel or skip in two clicks from your account. Zero phone calls'"
       ],
       "a": 3,
       "e": "Directly naming effortless skip/cancel mechanics removes the #1 subscription fear right beside the button. Vague 'flexible terms apply' alerts sound suspicious."
@@ -698,10 +698,10 @@
       "topic": "Sizing, Fit & Buyer Objections",
       "q": "When shoppers compare metric vs. imperial dimensions across regions, what is the cleanest size-guide practice?",
       "o": [
-        "Show inches on desktop and centimeters only inside mobile views",
+        "Show inches on desktop with centimeters only in mobile views",
         "Round values up to whole inches to simplify short table headers",
         "List metric figures alone since international standards use cm",
-        "Offer a simple cm/in toggle or print both units clearly side by side"
+        "Provide a metric toggle showing inches beside centimeters"
       ],
       "a": 3,
       "e": "Letting global shoppers read exact measurements in familiar units prevents mental-math errors that lead directly to ill-fitting returns."
@@ -728,7 +728,7 @@
       "topic": "Sizing, Fit & Buyer Objections",
       "q": "A furniture brand sells sofas online. What copy helps ease 'what if it won't fit my doorway?' hesitation?",
       "o": [
-        "Listing boxed doorway clearance dims plus simple measure tips",
+        "Listing boxed doorway clearances with hallway measuring tips",
         "Showing lifestyle photos alone inside massive sunlit loft rooms",
         "Encouraging shoppers to eyeball sofa width against standard rugs",
         "Charging restocking fees silently if delivery crews turn back"
@@ -744,7 +744,7 @@
       "q": "How should you order FAQ objections on a high-price product page?",
       "o": [
         "Alphabetically by first word so legal teams review sections fast",
-        "Lead with real top blockers from support tickets and sales chats",
+        "Prioritize top blockers drawn directly from support tickets",
         "Put rare edge-case warranty exceptions first for strict rigor",
         "Keep FAQs hidden on a separate Help Center subdomain only"
       ],
@@ -788,8 +788,8 @@
       "topic": "Marketplace Listings & Attributes",
       "q": "Why do structured attribute fields (material, size, wattage, compatibility) matter as much as prose bullets on marketplaces?",
       "o": [
-        "Attributes stop competitors from bidding on your brand keywords",
-        "Filled attributes replace the need for main product hero images",
+        "Attributes stop rivals from bidding on names, titles, or tags",
+        "Filled attributes replace hero photos, bullets, and spec charts",
         "Marketplaces ban prose bullets when attribute tables reach 10 rows",
         "Attributes power filters, comparison cards, and AI search"
       ],
@@ -804,7 +804,7 @@
       "q": "Which marketplace bullet formatting converts mobile scanners best?",
       "o": [
         "A short bold benefit lead followed by one specific supporting fact",
-        "Dense 90-word all-caps paragraphs stressing urgency on every line",
+        "Dense 90-word uppercase paragraphs stressing urgency throughout",
         "Repeated competitor comparisons violating brand-name ad policies",
         "Short two-word fragments listing raw factory nouns without context"
       ],
@@ -818,7 +818,7 @@
       "topic": "Marketplace Listings & Attributes",
       "q": "Should you paste your exact Shopify PDP copy verbatim onto Amazon, Etsy, and Walmart?",
       "o": [
-        "No—adapt format, tone, compliance rules, and SEO to each channel",
+        "No. Adapt format with channel compliance rules for each store",
         "Yes, identical copy prevents confused buyers checking two stores",
         "Yes, unless SKU prices change across holiday marketplace promos",
         "No, paste competitor listing bullets verbatim to speed launches"
@@ -848,10 +848,10 @@
       "topic": "Marketplace Listings & Attributes",
       "q": "Why do text-overlay callout images in slots 2–6 of a marketplace gallery drive huge conversion gains?",
       "o": [
-        "Marketplaces OCR every graphic and rank text higher than titles",
+        "Marketplaces OCR graphic text to outrank listing titles quickly",
         "Most shoppers flip photos before reading lower description blocks",
         "Gallery captions let sellers bypass strict main-image rules",
-        "Infographic slides automatically remove paid return fees on FBA"
+        "Infographic slides waive paid FBA return fees on eligible SKUs"
       ],
       "a": 1,
       "e": "Because mobile shoppers swipe thumbnails first, clear visual callouts showing dimensions, use-cases, and 'what's inside' answer objections faster than long bottom copy."
@@ -880,7 +880,7 @@
       "o": [
         "Unrelated trending search words like 'gaming desk' for reach",
         "Every calendar holiday stuffed together regardless of product fit",
-        "Natural fits like housewarming, wedding registries, or home cooks",
+        "Natural occasions like housewarmings or wedding registries",
         "Internal wholesale terms noting minimum pallet reorder counts"
       ],
       "a": 2,
@@ -896,7 +896,7 @@
         "Promotional pop-up banners promising instant corporate wholesale",
         "Three repetitive keyword paragraphs placed above the SKU price",
         "Copied distributor spec sheets lacking measurements or finish cues",
-        "Process details, materials, maker timeline, and clear care notes"
+        "Process stories showing materials beside honest maker timelines"
       ],
       "a": 3,
       "e": "Craft marketplace buyers pay for origin, handmade nuance, and honest sizing/lead times—clear maker context validates pricing and deepens buyer trust."
@@ -908,7 +908,7 @@
       "topic": "Review Mining & Voice of Customer",
       "q": "You read 80 customer reviews before rewriting a backpack PDP. What is the single highest-value pattern to extract?",
       "o": [
-        "Exact phrases describing doubts resolved and unexpected wins",
+        "Exact buyer wording naming doubts resolved into real wins",
         "Total emoji count appearing inside 5-star praise headlines",
         "Random typos inside negative comments to mock in brand ads",
         "Average reviewer first-name length across regional cohorts"
@@ -940,7 +940,7 @@
       "o": [
         "Rewrite the quote into polished ad slogans inside quotation marks",
         "Fix minor typos sparingly with brackets or ask before quoting",
-        "Keep the quote unedited and add a rude '(sic)' after every word",
+        "Keep the quote verbatim with a rude '(sic)' marking each typo",
         "Blend two separate reviewers' sentences into one composite quote"
       ],
       "a": 1,
@@ -955,7 +955,7 @@
       "o": [
         "Generic adjective clouds exported from brand mood-board PDFs",
         "Internal pitch decks drafted before talking to real customers",
-        "Pre-purchase chat logs, Reddit threads, and competitor 2-star reviews",
+        "Pre-purchase chat logs beside rival 2-star product reviews",
         "Automated shipping tracking notices sent after package delivery"
       ],
       "a": 2,
@@ -970,7 +970,7 @@
       "o": [
         "Deleting reviews breaks schema validation on category templates",
         "Google Merchant feeds suspend stores averaging above 4.8 stars",
-        "Perfect 5.0 walls look curated and trigger skepticism on big buys",
+        "Spotless 5.0 walls feel curated to skeptical high-ticket buyers",
         "Three-star reviews lift email newsletter click rates directly"
       ],
       "a": 2,
@@ -986,7 +986,7 @@
         "Pasting a generic 'Rate us now!' banner with zero timing gap",
         "Offering a $20 gift card explicitly tied to leaving 5-star praise",
         "Sending a 12-question survey PDF right after carrier pickup scan",
-        "Asking one concrete question ('What problem did this solve first?')"
+        "Ask one focused question like 'What problem did this solve first?'"
       ],
       "a": 3,
       "e": "Timing the ask after real use plus one focused prompt elicits vivid, honest specifics. Tying incentives to *positive* ratings violates FTC and marketplace rules."
@@ -1001,7 +1001,7 @@
         "'— Awesome Reviewer' stamped beside unlinked stock headshots",
         "'— Happy Customer, Verified Purchase' with zero buyer detail",
         "'— John D.' pulled anonymously with no product or date label",
-        "'— A.S., Verified Buyer (Size M, Trail Runner)' with context"
+        "'A.S. · Size M Trail Runner' giving real buyer context"
       ],
       "a": 3,
       "e": "Adding real relevant context (fit, use case, buyer type) helps new shoppers recognize themselves in the reviewer, making the quote feel authentic rather than invented."
@@ -1044,7 +1044,7 @@
       "q": "When summarizing 500 reviews in a short 'What buyers mention most' line, what keeps it honest?",
       "o": [
         "Highlight one glowing outlier praise line as the universal theme",
-        "Group real recurring counts (e.g., sizing, battery) without skew",
+        "Group recurring themes by real count without cherry-picking",
         "Hide recurring complaints completely when writing theme tags",
         "Paraphrase themes into abstract brand adjectives like 'elevated'"
       ],
@@ -1060,7 +1060,7 @@
       "o": [
         "Value Bundle Combo SKU #402 Available While Warehouse Stocks",
         "Discounted Trio Kit Packed With Assorted Essential Products",
-        "The 3-Step Calm Skin Routine — Cleanser, Serum & SPF (Save $24)",
+        "The 3-Step Calm Skin Routine saving $24 across core steps",
         "Special Savings Pack Offering Multiple Popular Catalog Goods"
       ],
       "a": 2,
@@ -1076,7 +1076,7 @@
         "Four full-screen upsell modals blocking the checkout button",
         "A second competing $240 family tent popping up above Checkout",
         "Random clearance sunglasses framed as 'Must-Have Last Chance!'",
-        "Exact-fit tent footprint ($29) noting it protects the floor"
+        "Exact-fit $29 tent footprint noting it protects the tent floor"
       ],
       "a": 3,
       "e": "Complementary, compatible accessories solve a real next-step need seamlessly. Blocking checkout or pitching random clearance junk frustrates buyers and lowers completed orders."
@@ -1091,7 +1091,7 @@
         "Hiding shipping totals until the final card-entry screen loads",
         "A vague banner saying 'Free shipping unlocked on qualifying orders'",
         "Setting the threshold $300 above average cart size to push AOV",
-        "Clear math ('Add $14 more for free shipping') plus smart picks"
+        "Exact gap math like 'Add $14 for free shipping' with add-ons"
       ],
       "a": 3,
       "e": "Showing the exact dollar gap—paired with 1 or 2 relevant low-cost add-ons—makes hitting free shipping feel effortless instead of confusing."
@@ -1106,7 +1106,7 @@
         "Action + exact price clarity lowers click anxiety before payment",
         "Numeric labels speed up card tokenization on mobile browsers",
         "Generic Submit text breaks PCI payment security compliance",
-        "Longer button labels automatically lift average order values"
+        "Longer button labels lift average order values across devices"
       ],
       "a": 0,
       "e": "Telling shoppers clearly what the next click triggers—especially confirming exact charge before payment—removes hesitation and accidental abandonments."
@@ -1134,7 +1134,7 @@
       "q": "A cart offers optional shipping protection. Which framing protects buyer trust best?",
       "o": [
         "Pre-checked box hidden quietly below the final Pay Now button",
-        "Opt-in unchecked box stating clearly what it covers and costs",
+        "Unchecked opt-in box stating exact coverage with total cost",
         "Mandatory unnamed fee tacked on silently as 'Handling Charge'",
         "Scary red warning claiming uninsured parcels frequently vanish"
       ],
@@ -1149,7 +1149,7 @@
       "q": "When explaining 'Subscribe & Save 15%' beside 'One-Time Purchase', what keeps the copy fair and clear?",
       "o": [
         "Hide the one-time radio option in tiny grey text under the fold",
-        "Show both unit prices, delivery cadence, and easy pause/skip text",
+        "Display clear unit pricing next to cadence with skip terms",
         "Default silently to recurring billing without noting frequency",
         "Advertise the 15% savings alone omitting total renewal price"
       ],
@@ -1165,7 +1165,7 @@
       "o": [
         "A mandatory account signup form before adding single items",
         "A 300-word explanation outlining warehouse shipping logistics",
-        "One short line plus 2–3 quick links to bestsellers or categories",
+        "One friendly line pointing shoppers to top catalog collections",
         "Five legal policy notices covering taxes, duties, and cookies"
       ],
       "a": 2,
@@ -1180,7 +1180,7 @@
       "o": [
         "Generic padlock icons slow payment gateway APIs noticeably",
         "Specific text disables SSL encryption checks on mobile phones",
-        "Concrete promises clear buyer risk; generic clip-art feels fake",
+        "Concrete promises clear buyer risk better than generic clip-art",
         "Written guarantees bypass required credit-card billing checks"
       ],
       "a": 2,
@@ -1193,10 +1193,10 @@
       "topic": "Bundles, Cross-Sells & Cart Microcopy",
       "q": "On a B2C gift-eligible item, where does a small 'Add a gift note at checkout' hint lift conversion cleanly?",
       "o": [
-        "As a blinking banner stretching across every category photo",
+        "A blinking banner stretching across every category photo",
         "Inside a mandatory checkout step blocking solo buyers too",
         "Hidden solely inside post-purchase confirmation PDF receipts",
-        "As one quiet line near Add to Cart—skipping extra popups"
+        "One quiet line near Add to Cart without extra popup friction"
       ],
       "a": 3,
       "e": "Reassuring gift buyers early without adding friction for everyday shoppers lifts holiday conversion while keeping checkout sleek."
@@ -1208,7 +1208,7 @@
       "topic": "Abandoned-Cart & Post-Purchase Copy",
       "q": "In Email 1 of an abandoned-cart flow (sent 1–2 hours after drop), what usually works best?",
       "o": [
-        "A helpful reminder showing the cart, clear CTA, and support line",
+        "A calm cart reminder pairing a direct CTA with support access",
         "An aggressive 30% discount code training buyers to wait on sales",
         "A guilt-tripping subject line asking why they skipped checkout",
         "A long monthly newsletter packed with ten unrelated blog links"
@@ -1239,7 +1239,7 @@
       "q": "What differentiates a 'browse abandon' email from an 'abandoned checkout' email?",
       "o": [
         "Browse emails should open with urgent checkout-expired alerts",
-        "Browse shoppers showed softer interest—keep tone light and curated",
+        "Browse visitors show softer intent requiring a lighter tone",
         "Both flows should say 'You left items waiting in your checkout!'",
         "Browse emails legally require a mandatory 20% discount coupon"
       ],
@@ -1253,8 +1253,8 @@
       "topic": "Abandoned-Cart & Post-Purchase Copy",
       "q": "In an order-confirmation email, which details belong right at the very top?",
       "o": [
-        "Full company sustainability manifesto spanning four paragraphs",
-        "A giant hero banner pitching a 15% referral code before receipt",
+        "Brand story, mission pledge, values, and eco-packaging notes",
+        "Hero banner pitching referrals, codes, and VIP tiers first",
         "Order number, items, total paid, ship-to address, and ETA",
         "Three cross-sell product carousels pushing unrelated categories"
       ],
@@ -1270,7 +1270,7 @@
       "o": [
         "Asking immediately for a public 5-star review pre-delivery",
         "Upselling three costlier gadgets before the first parcel ships",
-        "Quick setup/usage tips so buyers succeed on day one and keep it",
+        "Practical setup tips helping buyers succeed right from day one",
         "Repeating the exact payment receipt text with zero new guidance"
       ],
       "a": 2,
@@ -1286,7 +1286,7 @@
         "Only if tracking shows the buyer clicked a referral link first",
         "Ten minutes after payment clears while the order sits unpacked",
         "Ninety days post-purchase after shoppers forget exact details",
-        "After confirmed delivery plus enough days to actually try it"
+        "Only after confirmed delivery with time to try the product"
       ],
       "a": 3,
       "e": "Asking before delivery irritates customers immediately. Waiting 7–14 days post-delivery (longer for skincare/supplements) captures richer, honest usage feedback."
@@ -1313,7 +1313,7 @@
       "topic": "Abandoned-Cart & Post-Purchase Copy",
       "q": "Why should you always stop abandoned-cart emails immediately when a buyer completes an order?",
       "o": [
-        "Chasing someone who already paid looks sloppy and erodes trust",
+        "Messaging paid buyers to check out looks sloppy to customers",
         "Double sends trigger automatic chargebacks from Visa rules",
         "Duplicate emails double store platform hosting fees monthly",
         "Email laws impose instant fines for any order confirmation echo"
@@ -1344,7 +1344,7 @@
       "q": "In a 90-day win-back email, what should you test besides simply shouting '20% OFF'?",
       "o": [
         "A stern reminder that their account expires tomorrow at noon",
-        "What improved since last visit plus a clear low-friction return",
+        "Fresh upgrades since last visit with an easy path back in",
         "Five dense paragraphs reciting quarterly company press notes",
         "An identical copy of the cold welcome email they saw first"
       ],
@@ -1359,8 +1359,8 @@
       "q": "A manager wants a looping countdown timer on evergreen PDPs that resets to 2 hours on every page refresh. Your call?",
       "o": [
         "Keep the timer running if text reads 'Hurry' rather than 'Sale'",
-        "Run it only on mobile views where shoppers scan faster daily",
-        "Push back—fake urgency destroys trust and breaks consumer rules",
+        "Run it only on mobile views where shoppers skim faster daily",
+        "Push back since fake urgency breaks consumer protection rules",
         "Swap colors from red to navy so urgency looks more premium"
       ],
       "a": 2,
@@ -1376,7 +1376,7 @@
         "On newly launched hero SKUs stocked with 5,000 warehouse units",
         "Whenever average conversion rates slip below weekly targets",
         "On made-to-order digital templates with unlimited supply",
-        "When pulled live from real inventory to prevent disappointment"
+        "Only when live stock is genuinely low to prevent sell-out regret"
       ],
       "a": 3,
       "e": "Honest inventory-backed alerts actually help shoppers decide before a real size sells out. Faking scarcity on unlimited goods crosses straight into manipulation."
@@ -1403,7 +1403,7 @@
       "topic": "Seasonal, Promo & Scarcity Integrity",
       "q": "Why should seasonal holiday URLs (like `/black-friday-deals/`) stay evergreen rather than adding the year to the slug?",
       "o": [
-        "Keeping one URL compounds backlinks, authority, and recall yearly",
+        "Reusing one URL compounds earned backlink equity year to year",
         "Dated slugs break credit-card webhooks inside Shopify checkout",
         "Search engines block year digits inside e-commerce folder paths",
         "Evergreen URLs remove the need to update discount dates on page"
@@ -1418,9 +1418,9 @@
       "topic": "Seasonal, Promo & Scarcity Integrity",
       "q": "A store permanently marks up retail price $100 just to show a fake 'Was $199, Now $99' strikethrough daily. Why avoid it?",
       "o": [
-        "Deceptive reference pricing violates FTC/CMA rules and kills trust",
+        "Fake anchor pricing breaks FTC rules while wrecking buyer trust",
         "Strikethrough tags prevent schema markup from rendering cleanly",
-        "Higher fake MSRPs raise shipping insurance fees automatically",
+        "Higher fake MSRPs raise carrier shipping insurance charges fast",
         "Browser dark modes hide crossed-out prices from desktop views"
       ],
       "a": 0,
@@ -1434,7 +1434,7 @@
       "q": "What should an off-season promo landing page show in February (after a December sale ends)?",
       "o": [
         "Expired 'Sale ends Dec 1!' copy still live next to dead buttons",
-        "Clear notice the sale ended plus current promos or email notify",
+        "Clear sale-ended notice with current offers or email alerts",
         "A harsh 404 error dropping accumulated links and organic traffic",
         "Fake 'Extending by 1 hour!' text recycled from early December"
       ],
@@ -1449,7 +1449,7 @@
       "q": "Why should you state explicit promo exclusions ('excludes gift cards & bundle kits') cleanly upfront?",
       "o": [
         "Exclusions increase average promo discount depth per checkout",
-        "It stops failed-coupon anger and cart drop-off at checkout",
+        "It prevents failed-coupon exits during final checkout review",
         "Search crawlers rank pages higher when footer terms grow long",
         "Listing exclusions disables cart abandonment email triggers"
       ],
@@ -1466,7 +1466,7 @@
         "Hide merchant affiliations inside microscopic footer legalese",
         "Disguise paid entries quietly as unbiased independent testing",
         "Tag clearly as brand picks or paid spots with buyer cues",
-        "Label every high-margin SKU '#1 Editor Favorite' without proof"
+        "Label high-margin SKUs as Editor Favorites without test proof"
       ],
       "a": 2,
       "e": "Clear curation notes build confidence—buyers don't mind brand-curated gift picks when labeled honestly, whereas disguised ads destroy credibility fast."
@@ -1480,8 +1480,8 @@
       "o": [
         "Frequent promos erase Google Shopping review star histories",
         "Repeat weekends violate email provider daily sending caps fast",
-        "It teaches buyers never to pay full price and flattens margins",
-        "Weekend codes automatically block abandoned-cart triggers"
+        "It teaches buyers never to pay full price for core goods",
+        "Weekend codes block abandoned-cart triggers in email flows"
       ],
       "a": 2,
       "e": "Constant fake urgency destroys brand equity and trains loyal buyers to wait for the next inevitable code—hurting full-price conversion and profitability."
@@ -1495,8 +1495,8 @@
       "o": [
         "Check blog post publish dates match the start of the quarter",
         "Confirm brand adjectives read festive across social hashtags",
-        "Ensure every banner uses bold uppercase sans-serif display type",
-        "Verify headline %, expiry timezone, cart math, and exclusions match"
+        "Ensure banners use bold uppercase sans-serif display styling",
+        "Verify checkout math aligns with stated promo terms cleanly"
       ],
       "a": 3,
       "e": "Mismatched promo math—a banner saying 25% off while checkout deducts 15%, or missing timezone cutoffs—drives instant support floods and refund demands."

@@ -79,6 +79,42 @@
     };
   }
 
+  const CONCEPT_GROUPS = [
+    ['disavow', /\b(disavow|toxic score|toxic link|unnatural links?)\b/i],
+    ['image-text', /\b(text.{0,24}(image|jpg|png|graphic|banner)|infographic text|trapped.{0,20}image)\b/i],
+    ['alt-text', /\b(alt text|alt attribute|decorative icon)\b/i],
+    ['canonical', /\b(canonical|rel=.?canonical|self-referencing)\b/i],
+    ['hreflang', /\b(hreflang|x-default)\b/i],
+    ['robots-noindex', /\b(robots\.txt|disallow|noindex|x-robots-tag)\b/i],
+    ['sitemap', /\b(xml sitemap|sitemap\.xml|sitemap index)\b/i],
+    ['redirect', /\b(301|302|307|308|redirect chain|meta refresh)\b/i],
+    ['cwv-lcp', /\b(lcp|largest contentful paint|fetchpriority|hero image.*lazy)\b/i],
+    ['cwv-inp', /\b(inp|interaction to next paint|first input delay|\bfid\b|\btbt\b)\b/i],
+    ['cwv-cls', /\b(cls|cumulative layout shift|layout shift|aspect-ratio)\b/i],
+    ['ai-crawlers', /\b(oai-searchbot|gptbot|claude-searchbot|claudebot|google-extended|perplexitybot)\b/i],
+    ['llms-txt', /\bllms\.txt\b/i],
+    ['gsc-fresh', /\b(dotted line|1.?3 days|freshness|anonymized.{0,12}quer)\b/i],
+    ['ga4-utm', /\b(utm_|internal.{0,15}utm|default channel group|last non-direct)\b/i],
+    ['ga4-engaged', /\b(engaged session|engagement rate|key event)\b/i],
+    ['embargo', /\b(embargo|exclusive.{0,20}(reporter|pitch|outlet))\b/i],
+    ['scarcity', /\b(countdown timer|fake urgency|scarcity|reference pricing)\b/i],
+    ['newsletter-deliver', /\b(preheader|preview text|sender reputation|prune.{0,12}subscrib)\b/i],
+    ['yt-hook', /\b(first.{0,12}(10|30) seconds|retention.{0,15}(hook|graph|cliff)|logo stinger)\b/i],
+    ['nda-approval', /\b(nda|written approval|sign-off|confidential)\b/i]
+  ];
+
+  function getConceptTags(q) {
+    const tags = [];
+    if (!q || typeof q !== 'object') return tags;
+    const text = String(q.q || '') + ' ' + String((Array.isArray(q.o) && q.o[q.a]) || '');
+    for (let i = 0; i < CONCEPT_GROUPS.length; i += 1) {
+      if (CONCEPT_GROUPS[i][1].test(text)) {
+        tags.push(CONCEPT_GROUPS[i][0]);
+      }
+    }
+    return tags;
+  }
+
   function sampleBaseline(questionsByPillar, totalCount = 20, seed) {
     const target = Number.isInteger(totalCount) && totalCount > 0 ? totalCount : 20;
     const rng = createRng(seed === undefined ? freshSeed() : seed);
@@ -119,39 +155,64 @@
     });
 
     const seenIds = new Set();
+    const seenTopics = new Set();
+    const seenConcepts = new Set();
     const picked = [];
 
-    function takeUnique(pool) {
-      while (pool.cursor < pool.items.length) {
-        const candidate = pool.items[pool.cursor];
-        pool.cursor += 1;
+    function takeUnique(pool, strictDedupe) {
+      const start = strictDedupe ? 0 : pool.cursor;
+      for (let idx = start; idx < pool.items.length; idx += 1) {
+        const candidate = pool.items[idx];
         const uid = candidate && candidate.id != null ? String(candidate.id) : null;
-        if (uid !== null) {
-          if (seenIds.has(uid)) continue;
-          seenIds.add(uid);
+        if (uid !== null && seenIds.has(uid)) continue;
+
+        if (strictDedupe) {
+          const topicKey = String(candidate.topic || '').trim().toLowerCase();
+          if (topicKey && seenTopics.has(topicKey)) continue;
+          const tags = getConceptTags(candidate);
+          if (tags.some((t) => seenConcepts.has(t))) continue;
+          for (let j = 0; j < tags.length; j += 1) seenConcepts.add(tags[j]);
+          if (topicKey) seenTopics.add(topicKey);
         }
+
+        if (uid !== null) seenIds.add(uid);
+        if (!strictDedupe) pool.cursor = idx + 1;
         return candidate;
       }
+      if (!strictDedupe) pool.cursor = pool.items.length;
       return null;
     }
 
-    // Pass 1: satisfy balanced per-pillar quotas
+    // Pass 1: satisfy balanced per-pillar quotas with strict topic & concept deduplication
     for (let i = 0; i < orderedPools.length && picked.length < target; i += 1) {
       let taken = 0;
       while (taken < quotas[i] && picked.length < target) {
-        const item = takeUnique(orderedPools[i]);
+        const item = takeUnique(orderedPools[i], true);
         if (!item) break;
         picked.push(item);
         taken += 1;
       }
     }
 
-    // Pass 2: if any pillar ran short, backfill round-robin from remaining pools
+    // Pass 2: backfill remaining slots round-robin while still deduping concepts
     let madeProgress = true;
     while (picked.length < target && madeProgress) {
       madeProgress = false;
       for (let i = 0; i < orderedPools.length && picked.length < target; i += 1) {
-        const item = takeUnique(orderedPools[i]);
+        const item = takeUnique(orderedPools[i], true);
+        if (item) {
+          picked.push(item);
+          madeProgress = true;
+        }
+      }
+    }
+
+    // Pass 3: only if pool is too small for strict dedupe, fill unique IDs
+    madeProgress = true;
+    while (picked.length < target && madeProgress) {
+      madeProgress = false;
+      for (let i = 0; i < orderedPools.length && picked.length < target; i += 1) {
+        const item = takeUnique(orderedPools[i], false);
         if (item) {
           picked.push(item);
           madeProgress = true;
@@ -473,7 +534,7 @@
   function isValidSession(s) {
     if (!isPlainObject(s)) return false;
     if (s.v !== 1) return false;
-    if (s.kind !== 'set' && s.kind !== 'pillar-mix' && s.kind !== 'track-baseline' && s.kind !== 'drill') {
+    if (s.kind !== 'set' && s.kind !== 'pillar-mix' && s.kind !== 'track-baseline' && s.kind !== 'combined-baseline' && s.kind !== 'drill') {
       return false;
     }
     if (s.mode !== 'study' && s.mode !== 'exam') return false;
@@ -668,10 +729,15 @@
   }
 
   function scrollToApp() {
+    if (typeof window === 'undefined') return;
+    if (state.view === 'quiz' || state.view === 'results' || state.view === 'shared') {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      return;
+    }
     if (typeof rootEl.scrollIntoView === 'function') {
       const rect = rootEl.getBoundingClientRect();
-      if (rect.top < 0 || rect.top > 260) {
-        rootEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (rect.top < 72 || rect.top > 280) {
+        rootEl.scrollIntoView({ behavior: 'auto', block: 'start' });
       }
     }
   }
@@ -926,107 +992,207 @@
   function buildSvgBarChart(rows, headingText) {
     const wrap = el('div', { className: 'diag-chart-wrap' });
     wrap.appendChild(el('h3', { text: headingText || 'Performance Breakdown' }));
+    wrap.appendChild(el('div', { className: 'diag-chart-legend' }, [
+      el('span', { text: 'Area' }),
+      el('span', { text: 'Vertical mark = 75% target' })
+    ]));
 
-    const width = 680;
-    const labelW = 195;
-    const valueW = 92;
-    const barX = labelW + 12;
-    const barMaxW = width - barX - valueW - 10;
-    const rowH = 38;
-    const topPad = 24;
-    const bottomPad = 14;
-    const height = topPad + rows.length * rowH + bottomPad;
-
-    const summaryParts = rows.map((r) => r.name + ' ' + r.pct + '%');
-    const svg = svgEl('svg', {
-      class: 'diag-svg-chart',
-      viewBox: '0 0 ' + width + ' ' + height,
-      role: 'img',
-      'aria-label': 'Horizontal bar chart: ' + summaryParts.join(', ')
-    });
-    svg.appendChild(svgEl('title', null, 'Score breakdown: ' + summaryParts.join(', ')));
-
-    // 75% target benchmark line
-    const targetX = Math.round(barX + barMaxW * 0.75);
-    svg.appendChild(svgEl('line', {
-      x1: targetX,
-      y1: 14,
-      x2: targetX,
-      y2: height - bottomPad + 2,
-      stroke: 'var(--border)',
-      'stroke-width': 1.5,
-      'stroke-dasharray': '4 3'
-    }));
-    svg.appendChild(svgEl('text', {
-      x: targetX,
-      y: 10,
-      'text-anchor': 'middle',
-      fill: 'var(--muted)',
-      'font-size': 10,
-      'font-weight': 600
-    }, '75% target'));
-
+    const list = el('div', { className: 'diag-bar-list', role: 'list' });
     for (let i = 0; i < rows.length; i += 1) {
       const r = rows[i];
-      const cy = topPad + i * rowH;
-      const barY = cy + 9;
-      const barH = 18;
-      const pct = Math.max(0, Math.min(100, r.pct));
-      const fillW = pct > 0 ? Math.max(4, Math.round((pct / 100) * barMaxW)) : 0;
-
-      const labelNode = svgEl('text', {
-        x: labelW,
-        y: barY + 13,
-        'text-anchor': 'end',
-        fill: 'var(--text)',
-        'font-size': 12,
-        'font-weight': 600
-      }, truncateLabel(r.name, 26));
-      if (String(r.name).length > 26) {
-        labelNode.appendChild(svgEl('title', null, r.name));
-      }
-      svg.appendChild(labelNode);
-
-      // Background track
-      svg.appendChild(svgEl('rect', {
-        x: barX,
-        y: barY,
-        width: barMaxW,
-        height: barH,
-        rx: 5,
-        fill: 'var(--surface-alt)',
-        stroke: 'var(--border)',
-        'stroke-width': 1
-      }));
-
-      if (fillW > 0) {
-        svg.appendChild(svgEl('rect', {
-          x: barX,
-          y: barY,
-          width: fillW,
-          height: barH,
-          rx: 5,
-          fill: barColorForRow(r)
-        }));
-      }
-
+      const pct = Math.max(0, Math.min(100, Math.round(r.pct)));
       const rightText = typeof r.total === 'number' && typeof r.correct === 'number'
         ? pct + '% (' + r.correct + '/' + r.total + ')'
         : pct + '%';
+      const fill = el('div', {
+        className: 'diag-bar-fill',
+        style: 'width:' + (pct > 0 ? Math.max(3, pct) : 0) + '%;background:' + barColorForRow(r) + ';'
+      });
+      const track = el('div', {
+        className: 'diag-bar-track',
+        role: 'progressbar',
+        'aria-label': r.name,
+        'aria-valuenow': String(pct),
+        'aria-valuemin': '0',
+        'aria-valuemax': '100'
+      }, [fill, el('span', { className: 'diag-bar-target', 'aria-hidden': 'true' })]);
 
-      svg.appendChild(svgEl('text', {
-        x: barX + barMaxW + 10,
-        y: barY + 13,
-        'text-anchor': 'start',
-        fill: 'var(--text)',
-        'font-size': 12,
-        'font-weight': 600,
-        'font-variant-numeric': 'tabular-nums'
-      }, rightText));
+      list.appendChild(el('div', { className: 'diag-bar-row', role: 'listitem' }, [
+        el('div', { className: 'diag-bar-label', text: r.name }),
+        track,
+        el('div', { className: 'diag-bar-val', text: rightText })
+      ]));
     }
-
-    wrap.appendChild(svg);
+    wrap.appendChild(list);
     return wrap;
+  }
+
+  function downloadShareCardPng(summary) {
+    try {
+      const W = 1200;
+      const H = 630;
+      const canvas = document.createElement('canvas');
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) {
+        showToast('Canvas unavailable in this browser.');
+        return;
+      }
+
+      const bg = ctx.createLinearGradient(0, 0, W, H);
+      bg.addColorStop(0, '#dbeafe');
+      bg.addColorStop(0.5, '#eef5fc');
+      bg.addColorStop(1, '#f8fbff');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, W, H);
+
+      // Soft decorative glow
+      const glow = ctx.createRadialGradient(1040, 120, 20, 1040, 120, 380);
+      glow.addColorStop(0, 'rgba(147,197,253,0.45)');
+      glow.addColorStop(1, 'rgba(147,197,253,0)');
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, W, H);
+
+      function roundRect(x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.closePath();
+      }
+
+      // Header
+      ctx.fillStyle = '#1d4ed8';
+      ctx.font = '700 18px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+      ctx.fillText('SEO & CONTENT WRITING SKILL DIAGNOSTIC', 68, 72);
+
+      const modeText = summary.mode === 'exam' ? 'Strict Exam' : 'Study Mode';
+      const dateText = summary.ts ? formatDate(summary.ts) : '';
+      const metaBadge = modeText + (dateText ? '  •  ' + dateText : '');
+      ctx.font = '600 16px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+      const bw = ctx.measureText(metaBadge).width + 32;
+      ctx.fillStyle = 'rgba(255,255,255,0.85)';
+      roundRect(W - 68 - bw, 46, bw, 36, 18);
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(15,23,42,0.12)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      ctx.fillStyle = '#334155';
+      ctx.fillText(metaBadge, W - 68 - bw + 16, 70);
+
+      // Title
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '700 44px Georgia, Newsreader, serif';
+      const titleStr = String(summary.label || 'Skill Diagnostic').slice(0, 44);
+      ctx.fillText(titleStr, 68, 134);
+
+      // Big score card + 3 stat cards
+      const pct = Math.round((summary.correct / summary.total) * 100);
+      const kpis = [
+        { val: pct + '%', lbl: 'Accuracy (' + summary.total + ' Qs)', color: '#0f172a' },
+        { val: String(summary.correct), lbl: 'Correct', color: '#166534' },
+        { val: String(summary.wrong), lbl: 'Misconceptions', color: '#991b1b' },
+        { val: String(summary.blind), lbl: 'Blind Spots', color: '#92400e' }
+      ];
+      const gap = 20;
+      const cardW = (W - 136 - gap * 3) / 4;
+      for (let i = 0; i < kpis.length; i += 1) {
+        const x = 68 + i * (cardW + gap);
+        ctx.fillStyle = 'rgba(255,255,255,0.88)';
+        roundRect(x, 166, cardW, 108, 14);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(15,23,42,0.1)';
+        ctx.stroke();
+
+        ctx.fillStyle = kpis[i].color;
+        ctx.font = '800 42px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+        ctx.fillText(kpis[i].val, x + 22, 222);
+        ctx.fillStyle = '#475569';
+        ctx.font = '600 16px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+        ctx.fillText(kpis[i].lbl, x + 22, 252);
+      }
+
+      // Breakdown bars (top 6)
+      const subs = Array.isArray(summary.subs) ? summary.subs.slice(0, 6) : [];
+      if (subs.length > 0) {
+        ctx.fillStyle = 'rgba(255,255,255,0.86)';
+        roundRect(68, 298, W - 136, 232, 16);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(15,23,42,0.09)';
+        ctx.stroke();
+
+        const barX = 365;
+        const barW = 640;
+        const startY = 330;
+        const stepY = Math.min(34, Math.floor(190 / subs.length));
+        for (let i = 0; i < subs.length; i += 1) {
+          const r = subs[i];
+          const y = startY + i * stepY;
+          const spct = Math.max(0, Math.min(100, Math.round(r.pct)));
+          ctx.fillStyle = '#1e293b';
+          ctx.font = '600 16px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+          ctx.fillText(truncateLabel(r.name, 30), 94, y + 14);
+
+          ctx.fillStyle = '#e2e8f0';
+          roundRect(barX, y + 2, barW, 14, 7);
+          ctx.fill();
+
+          if (spct > 0) {
+            ctx.fillStyle = spct >= 75 ? '#16a34a' : (spct >= 50 ? '#d97706' : '#dc2626');
+            roundRect(barX, y + 2, Math.max(12, Math.round((spct / 100) * barW)), 14, 7);
+            ctx.fill();
+          }
+
+          ctx.fillStyle = '#0f172a';
+          ctx.font = '700 15px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+          ctx.fillText(spct + '%', barX + barW + 18, y + 14);
+        }
+      }
+
+      // Footer
+      ctx.strokeStyle = 'rgba(15,23,42,0.12)';
+      ctx.beginPath();
+      ctx.moveTo(68, 558);
+      ctx.lineTo(W - 68, 558);
+      ctx.stroke();
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '700 18px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+      ctx.fillText('Akshat Singh', 68, 592);
+      ctx.fillStyle = '#475569';
+      ctx.font = '400 18px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+      ctx.fillText('•  Take the free diagnostic:', 192, 592);
+      ctx.fillStyle = '#1d4ed8';
+      ctx.font = '700 18px -apple-system, BlinkMacSystemFont, Inter, sans-serif';
+      ctx.fillText('infamous-lucifer.github.io/diagnostic/', 736, 592);
+
+      const fname = 'diagnostic-scorecard-' + slugify(summary.label) + '-' + formatIsoDate(summary.ts || Date.now()) + '.png';
+      if (typeof canvas.toBlob === 'function') {
+        canvas.toBlob((blob) => {
+          if (!blob) {
+            showToast('Could not generate PNG card.');
+            return;
+          }
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = fname;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+          showToast('1200×630 share card PNG downloaded.');
+        }, 'image/png');
+      }
+    } catch (_) {
+      showToast('Could not generate PNG card.');
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -1151,6 +1317,37 @@
     scrollToApp();
   }
 
+  function launchCombinedBaseline() {
+    if (!state.meta || !Array.isArray(state.meta.tracks) || state.meta.tracks.length < 2) return;
+    const allPillars = state.meta.pillars.map((p) => p.id);
+    renderLoading('Loading both tracks for a balanced 20-question combined baseline (10 SEO + 10 Content Writing)...');
+    Promise.all(allPillars.map((id) => loadBank(id)))
+      .then((lists) => {
+        const seoMap = {};
+        const writingMap = {};
+        for (let i = 0; i < allPillars.length; i += 1) {
+          const p = getPillarById(allPillars[i]);
+          if (p && p.track === 'seo') seoMap[allPillars[i]] = lists[i];
+          else if (p && p.track === 'writing') writingMap[allPillars[i]] = lists[i];
+        }
+        const seoPick = sampleBaseline(seoMap, 10);
+        const writingPick = sampleBaseline(writingMap, 10);
+        const combined = fisherYates(seoPick.concat(writingPick), createRng(freshSeed()));
+        if (combined.length === 0) {
+          renderError('Could not sample questions for the combined baseline.');
+          return;
+        }
+        startQuiz({
+          kind: 'combined-baseline',
+          trackId: null,
+          label: 'Combined Baseline (10 SEO + 10 Writing)',
+          mode: state.mode,
+          questions: combined
+        });
+      })
+      .catch((err) => renderError(err.message, launchCombinedBaseline));
+  }
+
   function launchTrackBaseline(track) {
     if (!track) return;
     renderLoading('Loading all 6 ' + track.name + ' pillar banks for a balanced 20-question baseline...');
@@ -1250,6 +1447,7 @@
 
     const usePillarChart =
       session.kind === 'track-baseline' ||
+      session.kind === 'combined-baseline' ||
       (session.kind === 'drill' && new Set(session.questions.map((q) => q.pillarId || '')).size > 1);
     const uniqueSubs = new Set(session.questions.map((q) => q.sub || q.subName || ''));
     const useSubChart = !usePillarChart && uniqueSubs.size > 1;
@@ -1433,7 +1631,15 @@
    * View renderers
    * --------------------------------------------------------------------- */
 
+  function syncFocusBodyClasses() {
+    if (typeof document === 'undefined' || !document.body) return;
+    document.body.classList.toggle('diag-focus-quiz', state.view === 'quiz');
+    document.body.classList.toggle('diag-focus-results', state.view === 'results');
+    document.body.classList.toggle('diag-focus-shared', state.view === 'shared');
+  }
+
   function render() {
+    syncFocusBodyClasses();
     if (state.view === 'shared' && state.sharedSummary) {
       renderShared();
       return;
@@ -1501,6 +1707,32 @@
       ]);
       rootEl.appendChild(resumeBanner);
     }
+
+    // Quick-start baseline strip directly on the launcher
+    const quickActions = [
+      el('button', {
+        type: 'button',
+        className: 'btn primary',
+        text: 'Combined 20-Q Baseline (SEO + Writing)',
+        onClick: launchCombinedBaseline
+      })
+    ];
+    for (let i = 0; i < state.meta.tracks.length; i += 1) {
+      const tr = state.meta.tracks[i];
+      quickActions.push(el('button', {
+        type: 'button',
+        className: 'btn',
+        text: tr.name + ' 20-Q Baseline',
+        onClick: () => launchTrackBaseline(tr)
+      }));
+    }
+    rootEl.appendChild(el('div', { className: 'diag-quickstart' }, [
+      el('div', { className: 'diag-quickstart-copy' }, [
+        el('strong', { text: 'Quick 20-question baselines (zero repeat concepts)' }),
+        el('span', { text: 'Take both tracks combined (10 SEO + 10 Writing), or check one track at a time.' })
+      ]),
+      el('div', { className: 'diag-quickstart-actions' }, quickActions)
+    ]));
 
     const grid = el('div', { className: 'diag-track-grid' });
     for (let i = 0; i < state.meta.tracks.length; i += 1) {
@@ -1749,7 +1981,7 @@
 
     // Topic tag
     const tagParts = [];
-    if (s.kind === 'track-baseline' && q.pillarShort) tagParts.push(q.pillarShort);
+    if ((s.kind === 'track-baseline' || s.kind === 'combined-baseline') && q.pillarShort) tagParts.push(q.pillarShort);
     if (q.topic) tagParts.push(q.topic);
     else if (q.subName) tagParts.push(q.subName);
     shell.appendChild(el('span', { className: 'diag-topic-tag', text: tagParts.join(' \u00b7 ') || 'Scenario' }));
@@ -1886,6 +2118,28 @@
 
     // Actions
     const missedItems = r.items.filter((it) => it.status !== 'correct');
+    // Share scorecard panel with visible URL field, address bar update, and 1200x630 PNG export
+    const shareSummary = {
+      v: 1,
+      label: r.label,
+      mode: r.mode,
+      ts: r.ts,
+      correct: r.correct,
+      wrong: r.wrong,
+      blind: r.blind,
+      total: r.total,
+      subs: r.breakdown.slice(0, 12)
+    };
+    let shareHash = '';
+    let shareUrl = '';
+    try {
+      shareHash = encodeSharePayload(shareSummary);
+      const baseUrl = window.location.href.split('#')[0];
+      shareUrl = baseUrl + shareHash;
+    } catch (_) {
+      shareUrl = '';
+    }
+
     const actionsRow = el('div', { className: 'diag-actions' });
 
     if (missedItems.length > 0) {
@@ -1906,32 +2160,6 @@
         })
       }));
     }
-
-    actionsRow.appendChild(el('button', {
-      type: 'button',
-      className: 'btn',
-      text: 'Copy Shareable Link',
-      onClick: () => {
-        try {
-          const shareHash = encodeSharePayload({
-            v: 1,
-            label: r.label,
-            mode: r.mode,
-            ts: r.ts,
-            correct: r.correct,
-            wrong: r.wrong,
-            blind: r.blind,
-            total: r.total,
-            subs: r.breakdown.slice(0, 12)
-          });
-          const baseUrl = window.location.href.split('#')[0];
-          const shareUrl = baseUrl + shareHash;
-          copyText(shareUrl, 'Shareable scorecard link copied.');
-        } catch (_) {
-          showToast('Could not create share link.');
-        }
-      }
-    }));
 
     actionsRow.appendChild(el('button', {
       type: 'button',
@@ -1965,6 +2193,48 @@
     }));
 
     rootEl.appendChild(actionsRow);
+
+    if (shareUrl) {
+      const shareInput = el('input', {
+        type: 'text',
+        className: 'diag-share-input',
+        readonly: 'readonly',
+        value: shareUrl,
+        'aria-label': 'Shareable scorecard link',
+        onClick: function () { this.select(); }
+      });
+      rootEl.appendChild(el('div', { className: 'diag-share-panel' }, [
+        el('div', { className: 'diag-share-panel-head' }, [
+          el('strong', { text: 'Share your scorecard' }),
+          el('span', { text: 'No login or server storage — encoded inside the link' })
+        ]),
+        el('div', { className: 'diag-share-row' }, [
+          shareInput,
+          el('button', {
+            type: 'button',
+            className: 'btn',
+            text: 'Copy Link',
+            onClick: () => {
+              try {
+                window.history.replaceState(null, '', shareHash);
+              } catch (_) {}
+              shareInput.select();
+              copyText(shareUrl, 'Shareable scorecard link copied.');
+            }
+          }),
+          el('button', {
+            type: 'button',
+            className: 'btn primary',
+            text: 'Download Share Card (PNG)',
+            onClick: () => downloadShareCardPng(shareSummary)
+          })
+        ]),
+        el('p', {
+          className: 'diag-share-note',
+          text: 'Tip: Link previews on LinkedIn/X show the diagnostic card image. Attach the downloaded 1200×630 PNG to show your exact score visually.'
+        })
+      ]));
+    }
 
     // Quiet weak-area resources (only when pillar < 75% or >= 1 blind spot)
     const resourceCards = [];
@@ -2076,6 +2346,7 @@
   }
 
   function renderShared() {
+    syncFocusBodyClasses();
     const s = state.sharedSummary;
     if (!s) {
       goTracks();
@@ -2111,6 +2382,21 @@
         className: 'btn primary',
         text: 'Take this diagnostic yourself',
         onClick: goTracks
+      }),
+      el('button', {
+        type: 'button',
+        className: 'btn',
+        text: 'Download Share Card (PNG)',
+        onClick: () => downloadShareCardPng({
+          label: s.label,
+          mode: s.mode,
+          ts: s.ts,
+          correct: s.correct,
+          wrong: s.wrong,
+          blind: s.blind,
+          total: s.total,
+          subs: s.subs || []
+        })
       })
     ]));
 

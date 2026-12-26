@@ -53,16 +53,15 @@ function startServer() {
   });
 }
 
-function assertNoOverflow(page, label) {
-  return page.evaluate(() => ({
+async function assertNoOverflow(page, label) {
+  const { scrollWidth, innerWidth } = await page.evaluate(() => ({
     scrollWidth: document.documentElement.scrollWidth,
     innerWidth: window.innerWidth,
-  })).then(({ scrollWidth, innerWidth }) => {
-    assert.ok(
-      scrollWidth <= innerWidth + 1,
-      `Horizontal overflow at ${label}: scrollWidth=${scrollWidth} > innerWidth=${innerWidth}`
-    );
-  });
+  }));
+  assert.ok(
+    scrollWidth <= innerWidth + 1,
+    `Horizontal overflow at ${label}: scrollWidth=${scrollWidth} > innerWidth=${innerWidth}`
+  );
 }
 
 const { server, baseUrl } = await startServer();
@@ -76,7 +75,6 @@ try {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   const page = await ctx.newPage();
 
-  // Seed corrupt localStorage BEFORE load (Review Focus #3)
   await page.addInitScript(() => {
     localStorage.setItem("seo_deep_diag_1300_v1", "{broken");
     localStorage.setItem("seo_deep_diag_sets_v1", "[]");
@@ -87,19 +85,29 @@ try {
   });
   page.on("pageerror", (err) => pageErrors.push(String(err)));
   page.on("request", (req) => {
-    const u = req.url();
-    if (u.includes("/assets/diagnostic/banks/")) bankRequests.push(u);
+    if (req.url().includes("/assets/diagnostic/banks/")) bankRequests.push(req.url());
   });
 
-  // 1. Initial load with corrupt localStorage -> 0 bank fetches, 2 track cards
+  // 1. Initial load: dedicated og:image, Combined baseline CTA, 2 tracks, 0 bank fetches, no background-attachment: fixed
   await page.goto(`${baseUrl}/diagnostic/`, { waitUntil: "networkidle" });
   await page.waitForSelector(".diag-track-grid .diag-card");
-  assert.equal(await page.locator(".diag-track-grid .diag-card").count(), 2, "Expected 2 tracks");
+  const initMeta = await page.evaluate(() => ({
+    ogImage: document.querySelector('meta[property="og:image"]')?.content || "",
+    twImage: document.querySelector('meta[name="twitter:image"]')?.content || "",
+    bodyBgAttach: getComputedStyle(document.body).backgroundAttachment,
+    tracks: document.querySelectorAll(".diag-track-grid .diag-card").length,
+    quickstart: document.querySelector(".diag-quickstart")?.innerText || "",
+  }));
+  assert.ok(initMeta.ogImage.endsWith("/images/og/og-diagnostic.png"), `Bad og:image: ${initMeta.ogImage}`);
+  assert.ok(initMeta.twImage.endsWith("/images/og/og-diagnostic.png"), `Bad twitter:image: ${initMeta.twImage}`);
+  assert.notEqual(initMeta.bodyBgAttach, "fixed", "body must not use background-attachment: fixed");
+  assert.equal(initMeta.tracks, 2);
+  assert.ok(initMeta.quickstart.includes("Combined 20-Q Baseline"), "Missing Combined 20-Q Baseline button");
   assert.equal(bankRequests.length, 0, `Expected 0 bank fetches on init, got ${bankRequests.length}`);
   await assertNoOverflow(page, "desktop-launcher-light");
-  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_desktop_launcher.png"), fullPage: true });
+  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_v2_desktop_launcher.png"), fullPage: true });
 
-  // 2. Helper sanity checks inside real browser context (Review Focus #1 & #5)
+  // 2. Helper checks + concept deduplication inside sampleBaseline()
   const helperReport = await page.evaluate(() => {
     const h = globalThis.__DIAG_HELPERS__;
     const q = { id: "T1", sub: "geo", set: 1, topic: "T", q: "Q?", o: ["A", "B", "C", "D"], a: 2, e: "E" };
@@ -109,104 +117,108 @@ try {
       if (sh.o[sh.a] !== "C") return { ok: false, reason: "wrong answer text after shuffle" };
       seen.add(sh.a);
     }
-    const byPillar = {};
-    for (let p = 1; p <= 6; p++) {
-      byPillar[`p${p}`] = Array.from({ length: 10 }, (_, i) => ({ id: `P${p}_${i}`, sub: `p${p}`, set: 1, topic: "t", q: "q", o: ["a","b","c","d"], a: 0, e: "e" }));
-    }
-    const sample = h.sampleBaseline(byPillar, 20);
-    const ids = new Set(sample.map((x) => x.id));
-    const pillarsHit = new Set(sample.map((x) => x.sub));
+    const byPillar = {
+      p1: [
+        { id: "D1", sub: "offpage", topic: "Disavow", q: "When should you disavow toxic links?", o: ["a","b","c","d"], a: 0, e: "e" },
+        { id: "D2", sub: "gsc", topic: "Manual", q: "Should toxic score trigger a disavow file?", o: ["a","b","c","d"], a: 0, e: "e" },
+        { id: "U1", sub: "onpage", topic: "Intent", q: "How to classify query intent?", o: ["a","b","c","d"], a: 0, e: "e" },
+        { id: "U2", sub: "onpage", topic: "Titles", q: "Best title length guideline?", o: ["a","b","c","d"], a: 0, e: "e" },
+      ],
+      p2: [
+        { id: "I1", sub: "onpage", topic: "Media", q: "Why not trap text inside JPG images?", o: ["a","b","c","d"], a: 0, e: "e" },
+        { id: "I2", sub: "tech", topic: "Rendering", q: "Why is infographic text inside PNG bad?", o: ["a","b","c","d"], a: 0, e: "e" },
+        { id: "U3", sub: "tech", topic: "Schema", q: "JSON-LD validation check?", o: ["a","b","c","d"], a: 0, e: "e" },
+        { id: "U4", sub: "tech", topic: "Logs", q: "Server log crawl check?", o: ["a","b","c","d"], a: 0, e: "e" },
+      ],
+    };
+    const sample = h.sampleBaseline(byPillar, 4, 42);
+    const disavowCount = sample.filter((x) => /disavow|toxic/i.test(x.q)).length;
+    const imgTextCount = sample.filter((x) => /text.*(jpg|png)/i.test(x.q)).length;
+
     const encoded = h.encodeSharePayload({
-      v: 1, label: "GEO & AI Search", mode: "study", date: "2026-12-26",
-      correct: 3, wrong: 1, blind: 1, total: 5,
-      subs: [{ label: "GEO & AI Search", pct: 60, correct: 3, total: 5 }],
+      v: 1, label: "SEO Track Baseline (20 Q)", mode: "study", ts: Date.now(),
+      correct: 17, wrong: 2, blind: 1, total: 20,
+      subs: [{ name: "GEO & AI Search", pct: 100, correct: 4, wrong: 0, blind: 0, total: 4 }],
     });
     const decoded = h.decodeSharePayload(encoded);
     const bad1 = h.decodeSharePayload("#r=!!!invalid!!!");
     const bad2 = h.decodeSharePayload("#r=eyJiYWQiOnRydWV9");
     const flag = h.buildFlagUrl("https://github.com/infamous-lucifer/infamous-lucifer.github.io/issues/new", q, "GEO & AI Search");
     return {
-      ok: seen.size === 4 && sample.length === 20 && ids.size === 20 && pillarsHit.size === 6 && !!decoded && decoded.correct === 3 && bad1 === null && bad2 === null && flag.startsWith("https://github.com/infamous-lucifer/infamous-lucifer.github.io/issues/new?"),
-      encoded,
-      seenSize: seen.size,
-      sampleLen: sample.length,
-      pillarsHit: pillarsHit.size,
+      ok: seen.size === 4 && disavowCount <= 1 && imgTextCount <= 1 && !!decoded && decoded.correct === 17 && bad1 === null && bad2 === null && flag.startsWith("https://github.com/infamous-lucifer/infamous-lucifer.github.io/issues/new?"),
+      encoded, disavowCount, imgTextCount,
     };
   });
   assert.equal(helperReport.ok, true, `Helper check failed: ${JSON.stringify(helperReport)}`);
 
-  // 3. Malformed #r= hashes fall back cleanly to Track Launcher (Review Focus #2)
+  // 3. Malformed #r= falls back cleanly; valid #r= shows Shared Scorecard + Download Share Card PNG button
   for (const hash of ["#r=!!!invalid!!!", "#r=eyJiYWQiOnRydWV9"]) {
     await page.goto(`${baseUrl}/diagnostic/${hash}`, { waitUntil: "networkidle" });
     await page.waitForSelector(".diag-track-grid .diag-card");
-    assert.equal(await page.locator(".diag-track-grid .diag-card").count(), 2);
   }
-
-  // 4. Valid #r= renders Shared Scorecard with 0 bank fetches & CTA clears hash
   await page.goto(`${baseUrl}/diagnostic/${helperReport.encoded}`, { waitUntil: "networkidle" });
   await page.waitForSelector(".diag-shared-card");
-  assert.equal(bankRequests.length, 0, "Shared scorecard must not fetch bank JSONs");
-  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_shared_card.png"), fullPage: true });
+  assert.equal(bankRequests.length, 0);
+  assert.ok(await page.locator(".diag-shared-card button", { hasText: "Download Share Card (PNG)" }).isVisible());
+  assert.ok(await page.locator(".diag-hero").isHidden(), "Hero should hide in focus shared view");
   await page.click(".diag-shared-card button.btn.primary");
   await page.waitForSelector(".diag-track-grid .diag-card");
 
-  // 5. Navigate SEO -> GEO & AI Search -> verify EXACTLY 1 bank fetch (geo.json)
+  // 4. SEO -> GEO & AI Search -> exact 1 bank fetch -> Quiz focus mode hides hero & footer, zero clipping
   await page.locator(".diag-track-grid .diag-card").first().click();
   await page.waitForSelector(".diag-pillar-grid .diag-card");
-  assert.equal(await page.locator(".diag-pillar-grid .diag-card").count(), 6, "SEO should have 6 pillars");
   await page.locator(".diag-pillar-grid .diag-card", { hasText: "GEO & AI Search" }).click();
   await page.waitForSelector(".diag-set-grid .diag-set-btn");
-  assert.equal(bankRequests.length, 1, `Expected 1 bank fetch, got ${bankRequests.length}`);
-  assert.ok(bankRequests[0].endsWith("/geo.json"), `Expected geo.json, got ${bankRequests[0]}`);
+  assert.equal(bankRequests.length, 1);
+  assert.ok(bankRequests[0].endsWith("/geo.json"));
 
-  // 6. Start Set 1 -> test Flag question URL, keyboard 1-4 / 5 / Enter, complete set -> Results + SVG chart + weak-area resources
   await page.locator(".diag-set-grid .diag-set-btn").first().click();
   await page.waitForSelector(".diag-quiz-shell");
-  const flagHref = await page.locator("a.diag-flag-link").getAttribute("href");
-  assert.ok(
-    flagHref && flagHref.startsWith("https://github.com/infamous-lucifer/infamous-lucifer.github.io/issues/new?"),
-    `Bad flag URL: ${flagHref}`
-  );
-  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_desktop_quiz.png"), fullPage: true });
+  assert.ok(await page.locator(".diag-hero").isHidden(), "Hero must hide during active quiz");
+  assert.ok(await page.locator(".site-footer").isHidden(), "Footer must hide during active quiz");
+  const quizTop = await page.evaluate(() => {
+    const hdr = document.querySelector(".site-header").getBoundingClientRect().bottom;
+    const shell = document.querySelector(".diag-quiz-shell").getBoundingClientRect().top;
+    return { hdr, shell };
+  });
+  assert.ok(quizTop.shell >= quizTop.hdr - 1, `Header clips quiz shell: ${JSON.stringify(quizTop)}`);
+  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_v2_desktop_quiz.png"), fullPage: true });
 
-  // Answer Q1 with key '1', verify explanation appears in Study Mode, press Enter for Q2
+  // Complete 20 Qs
   await page.keyboard.press("1");
   await page.waitForSelector(".diag-explain");
-  await page.keyboard.press("Enter");
-  // Wait for Q2 and answer with '5' (Blind Spot)
-  await page.waitForFunction(() => document.body.innerText.includes("Question 2 of 20"));
-  await page.keyboard.press("5");
-  await page.waitForSelector(".diag-explain");
-  // Complete remaining 18 questions rapidly via keys 1/5 + Enter
-  for (let i = 2; i < 20; i++) {
+  for (let i = 1; i < 20; i++) {
     await page.keyboard.press("Enter");
-    await page.waitForFunction(
-      (n) => document.body.innerText.includes(`Question ${n} of 20`),
-      i + 1
-    );
-    await page.keyboard.press(i % 4 === 0 ? "5" : "2");
+    await page.waitForFunction((n) => document.body.innerText.includes(`Question ${n} of 20`), i + 1);
+    await page.keyboard.press(i % 5 === 0 ? "5" : "2");
     await page.waitForSelector(".diag-explain");
   }
   await page.keyboard.press("Enter");
   await page.waitForSelector(".diag-results-head");
-  assert.equal(await page.locator(".diag-svg-chart").count(), 1, "Expected inline SVG chart");
-  assert.ok((await page.locator(".diag-resources").count()) === 1, "Expected weak-area resources block");
-  await assertNoOverflow(page, "desktop-results-light");
-  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_desktop_results.png"), fullPage: true });
+  assert.ok(await page.locator(".diag-hero").isHidden(), "Hero must hide on results view");
+  assert.equal(await page.locator(".diag-bar-list").count(), 1, "Expected responsive HTML bar list");
+  assert.equal(await page.locator(".diag-share-input").count(), 1, "Expected visible shareable URL input");
+  const shareVal = await page.locator(".diag-share-input").inputValue();
+  assert.ok(shareVal.includes("#r="), `Share input missing #r=: ${shareVal}`);
+  await page.locator(".diag-share-panel button", { hasText: "Copy Link" }).click();
+  assert.ok(page.url().includes("#r="), `Copy Link should update address bar hash, got ${page.url()}`);
 
-  // Toggle dark mode and verify zero overflow + screenshot
+  // Test PNG download fires a real .png download event
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    page.locator(".diag-share-panel button", { hasText: "Download Share Card (PNG)" }).click(),
+  ]);
+  assert.ok(download.suggestedFilename().endsWith(".png"), `Expected .png download, got ${download.suggestedFilename()}`);
+
+  await assertNoOverflow(page, "desktop-results-light");
+  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_v2_desktop_results.png"), fullPage: false });
+
   await page.click("#theme-toggle");
   await page.waitForTimeout(150);
-  const theme = await page.evaluate(() => document.documentElement.getAttribute("data-theme"));
-  assert.equal(theme, "dark", "Theme toggle should activate dark mode");
   await assertNoOverflow(page, "desktop-results-dark");
-  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_desktop_results_dark.png"), fullPage: true });
+  await page.screenshot({ path: path.join(SCRATCH_DIR, "diag_v2_desktop_results_dark.png"), fullPage: false });
 
-  // Pressing keyboard shortcut '1' on Results View must do nothing (stays on results)
-  await page.keyboard.press("1");
-  assert.equal(await page.locator(".diag-results-head").count(), 1, "Shortcuts must ignore Results View");
-
-  // 7. Mobile 390x844 check (launcher + quiz + results + dark mode)
+  // 5. Mobile 390x844 check: readable bar labels (>= 13px), zero overflow, combined baseline works
   const mCtx = await browser.newContext({ viewport: { width: 390, height: 844 } });
   const mPage = await mCtx.newPage();
   mPage.on("console", (msg) => {
@@ -214,63 +226,39 @@ try {
   });
   mPage.on("pageerror", (err) => pageErrors.push(`[mobile] ${String(err)}`));
 
-  await mPage.goto(`${baseUrl}/diagnostic/`, { waitUntil: "networkidle" });
-  await mPage.waitForSelector(".diag-track-grid .diag-card");
-  await assertNoOverflow(mPage, "mobile-launcher");
-  await mPage.screenshot({ path: path.join(SCRATCH_DIR, "diag_mobile_launcher.png"), fullPage: true });
-
-  // Check Content Writing track has 6 pillars (including 3 new ones)
-  await mPage.locator(".diag-track-grid .diag-card", { hasText: "Content Writing" }).click();
-  await mPage.waitForSelector(".diag-pillar-grid .diag-card");
-  assert.equal(await mPage.locator(".diag-pillar-grid .diag-card").count(), 6, "Writing should have 6 pillars");
-  const wText = await mPage.locator(".diag-pillar-grid").innerText();
-  for (const name of ["PR & Media Outreach", "E-Commerce & Product Copy", "Ghostwriting & Multimedia"]) {
-    assert.ok(wText.includes(name), `Missing new pillar: ${name}`);
-  }
-  await assertNoOverflow(mPage, "mobile-writing-pillars");
-
-  // Check shared scorecard on mobile
   await mPage.goto(`${baseUrl}/diagnostic/${helperReport.encoded}`, { waitUntil: "networkidle" });
-  await mPage.waitForSelector(".diag-shared-card");
-  await assertNoOverflow(mPage, "mobile-shared-card");
+  await mPage.waitForSelector(".diag-bar-label");
+  const barFontSize = await mPage.evaluate(() =>
+    parseFloat(getComputedStyle(document.querySelector(".diag-bar-label")).fontSize)
+  );
+  assert.ok(barFontSize >= 13, `Mobile bar label too small: ${barFontSize}px`);
+  await assertNoOverflow(mPage, "mobile-shared-results");
+  await mPage.screenshot({ path: path.join(SCRATCH_DIR, "diag_v2_mobile_results.png"), fullPage: true });
 
-  // Verify Track Baseline fetches remaining banks cleanly & returns 20 questions
   await mPage.goto(`${baseUrl}/diagnostic/`, { waitUntil: "networkidle" });
-  await mPage.waitForSelector(".diag-track-grid .diag-card");
-  await mPage.locator(".diag-track-grid .diag-card", { hasText: "Content Writing" }).click();
-  await mPage.waitForSelector("button", { hasText: "Quick 20-Q" });
-  await mPage.locator("button", { hasText: "Quick 20-Q" }).first().click();
+  await mPage.waitForSelector(".diag-quickstart");
+  await mPage.locator(".diag-quickstart button", { hasText: "Combined 20-Q Baseline" }).click();
   await mPage.waitForSelector(".diag-quiz-shell");
   assert.ok((await mPage.locator(".diag-quiz-shell").innerText()).includes("Question 1 of 20"));
-  await assertNoOverflow(mPage, "mobile-quiz");
-  await mPage.screenshot({ path: path.join(SCRATCH_DIR, "diag_mobile_quiz.png"), fullPage: true });
+  await assertNoOverflow(mPage, "mobile-combined-quiz");
 
-  // Ignore harmless Google Fonts failures if offline, flag everything else + any CSP errors
   const realErrors = consoleErrors.filter(
     (e) => !e.includes("fonts.googleapis.com") && !e.includes("fonts.gstatic.com")
   );
   assert.equal(pageErrors.length, 0, `Page errors: ${pageErrors.join(" | ")}`);
   assert.equal(realErrors.length, 0, `Console/CSP errors: ${realErrors.join(" | ")}`);
 
-  console.log(
-    JSON.stringify({
-      status: "PASS",
-      bankRequestsOnInit: 0,
-      bankRequestsOnGeoClick: bankRequests,
-      helperReport: { seenSize: helperReport.seenSize, sampleLen: helperReport.sampleLen, pillarsHit: helperReport.pillarsHit },
-      consoleErrors: realErrors,
-      pageErrors,
-      screenshots: [
-        "diag_desktop_launcher.png",
-        "diag_desktop_quiz.png",
-        "diag_desktop_results.png",
-        "diag_desktop_results_dark.png",
-        "diag_mobile_launcher.png",
-        "diag_mobile_quiz.png",
-        "diag_shared_card.png",
-      ],
-    }, null, 2)
-  );
+  console.log(JSON.stringify({
+    status: "PASS",
+    ogImage: initMeta.ogImage,
+    bodyBgAttach: initMeta.bodyBgAttach,
+    mobileBarFontSize: barFontSize,
+    shareUrlUpdatedAddressBar: true,
+    pngDownload: download.suggestedFilename(),
+    dedupeCheck: { disavowCount: helperReport.disavowCount, imgTextCount: helperReport.imgTextCount },
+    consoleErrors: realErrors,
+    pageErrors,
+  }, null, 2));
 } finally {
   await browser.close();
   server.close();

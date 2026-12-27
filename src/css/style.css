@@ -1819,3 +1819,21 @@ main p code,main li code{padding:.02em .18em;margin:0 .05em;letter-spacing:0}
  .stats-strip>div:last-child:nth-child(odd){grid-column:auto}
  .stats-strip>div:last-child{flex-direction:column;align-items:flex-start}
 }
+
+/* ===== v25: seamless ticker loop =====
+   Root of visible restart: only two sequences; on wide screens one
+   sequence was narrower than viewport, so track end/gap showed before
+   loop reset. Now two identical groups, each 3 sequences, no track
+   gap/margin; translateX(-50%) is exactly one group width. */
+.rd3-ticker-track{display:flex;width:max-content;gap:0;margin:0;padding:0;
+  animation:rd3-tick-v25 64s linear infinite;will-change:transform}
+.rd3-ticker-group{display:flex;flex:0 0 auto;width:max-content;gap:0;margin:0;padding:0}
+.rd3-ticker-item{display:inline-flex;align-items:center;flex:0 0 auto;column-gap:.3em;
+  padding-right:.55em;white-space:nowrap}
+.rd3-ticker-star{margin-left:.25em;color:var(--rd-yellow)}
+.rd3-ticker:hover .rd3-ticker-track,
+.rd3-ticker:focus-within .rd3-ticker-track{animation-play-state:paused}
+@keyframes rd3-tick-v25{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media(prefers-reduced-motion:reduce){
+  .rd3-ticker-track{animation:none;transform:none}
+}

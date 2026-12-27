@@ -387,7 +387,7 @@ input,select,textarea{border:0;border-radius:16px;padding:12px 16px;background:#
 [data-theme="dark"] .rd3-quiz-card h3,[data-theme="dark"] .rd3-step h3,[data-theme="dark"] .rd3-video h3,
 [data-theme="dark"] .rd3-work-head h2{color:var(--rd-brown)}
 [data-theme="dark"] .rd3-who h3{color:#fff}
-[data-theme="dark"] .nav-links,[data-theme="dark"] .theme-btn,[data-theme="dark"] .nav-toggle{background:rgba(51,25,10,.94)}
+[data-theme="dark"] .nav-links,[data-theme="dark"] .theme-btn,[data-theme="dark"] .nav-toggle{background:#2b1608}
 [data-theme="dark"] .nav-links a{color:var(--rd-cream)}
 [data-theme="dark"] .nav-links a:hover{color:var(--rd-brown)}
 [data-theme="dark"] .brand{color:var(--rd-brown)}
@@ -821,8 +821,7 @@ a:hover>code{background:var(--yellow);color:var(--brown)}
 body.page--about- .hero .about-prose a{color:var(--blue-deep)}
 body.page--about- .hero .about-prose h2{color:var(--brown)}
 /* 11) Sticky nav: frosted bar so cards don't collide visually */
-.site-header{top:0;padding:12px 0;background:color-mix(in srgb,var(--cream) 82%,transparent);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.site-header{top:0;padding:12px 0;background:var(--cream)}
 /* 1) Work-card body padding everywhere (incl. Writing) */
 .work-card>.pill-row,.work-card>h3,.work-card>p,.work-card>.card-meta{margin-left:28px;margin-right:28px}
 .work-card>.pill-row{margin-top:24px}.work-card>.card-meta{margin-bottom:24px}
@@ -966,10 +965,9 @@ main .work-metrics-grid>*,main .brief-grid>*,main .metrics-grid>*{margin-bottom:
 /* 2) Dark mode audit. Saturated hero/field colours stay; only dark-brown
    surfaces get cream text, light-blue links, dark header. */
 /* Header strip was light tan (cream frost) in dark */
-[data-theme="dark"] .site-header{background:color-mix(in srgb,#241207 86%,transparent);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+[data-theme="dark"] .site-header{background:#241207}
 [data-theme="dark"] .nav-links,[data-theme="dark"] .theme-btn,[data-theme="dark"] .nav-toggle{
-  background:rgba(64,38,15,.96);color:#fff3da}
+  background:#40260f;color:#fff3da}
 [data-theme="dark"] .nav-links a{color:#fff3da}
 [data-theme="dark"] .nav-links a:hover{background:var(--yellow);color:var(--brown)}
 [data-theme="dark"] .nav-links a[aria-current="page"]{background:var(--blue);color:#fff}
@@ -1057,7 +1055,7 @@ main .work-metrics-grid>*,main .brief-grid>*,main .metrics-grid>*{margin-bottom:
 [data-theme="dark"] .rd3-cream a{color:var(--blue-deep)}
 
 /* ===== v13: homepage dark specificity + equal visual grid gaps ===== */
-html[data-theme="dark"] body .site-header{background:#241207;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+html[data-theme="dark"] body .site-header{background:#241207}
 html[data-theme="dark"] .rd3 .rd3-work .work-card,
 html[data-theme="dark"] .rd3 .rd3-work .sample-card{background:#40260f;color:#fff3da}
 html[data-theme="dark"] .rd3 .rd3-work .work-card h3,
@@ -1468,3 +1466,40 @@ html[data-theme="dark"] .nav-toggle{background:#2b1608;backdrop-filter:none;
   -webkit-backdrop-filter:none;opacity:1}
 html[data-theme="dark"] body .site-header{background:#241207;opacity:1;
   backdrop-filter:none;-webkit-backdrop-filter:none}
+
+/* ===== v19: nav menu solid, no bleed either theme =====
+   Actual menu element: nav#primary-nav.nav-links inside
+   .nav-inner inside header.site-header (base.njk). Earlier
+   translucent sources (rgba .94/.96 menu, color-mix 82%/86%
+   header + backdrop blur) removed above; this final pin uses
+   ID specificity + !important so no inherited opacity/filter/
+   backdrop/mix can reintroduce bleed on iOS. */
+html[data-theme="light"] body header.site-header,
+html[data-theme="light"] body header.site-header .nav-inner,
+html[data-theme="light"] body #primary-nav.nav-links,
+html[data-theme="light"] body #primary-nav.nav-links.open{
+  background-color:#fff6e8!important;background-image:none!important;
+  opacity:1!important;filter:none!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  mix-blend-mode:normal!important;isolation:isolate}
+html[data-theme="dark"] body header.site-header,
+html[data-theme="dark"] body header.site-header .nav-inner,
+html[data-theme="dark"] body #primary-nav.nav-links,
+html[data-theme="dark"] body #primary-nav.nav-links.open{
+  background-color:#241207!important;background-image:none!important;
+  opacity:1!important;filter:none!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  mix-blend-mode:normal!important;isolation:isolate}
+html[data-theme="dark"] body #primary-nav.nav-links{
+  background-color:#2b1608!important}
+html body header.site-header .theme-btn,
+html body header.site-header .nav-toggle,
+html body header.site-header .brand{
+  opacity:1!important;filter:none!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html[data-theme="dark"] body header.site-header .theme-btn,
+html[data-theme="dark"] body header.site-header .nav-toggle{
+  background-color:#2b1608!important;background-image:none!important}
+html[data-theme="light"] body header.site-header .theme-btn,
+html[data-theme="light"] body header.site-header .nav-toggle{
+  background-color:#fffdf7!important;background-image:none!important}

@@ -1443,3 +1443,12 @@ html[data-theme="dark"] main .filter-bar .search-input{
   background:#40260f;color:#fff3da;-webkit-text-fill-color:#fff3da}
 html[data-theme="dark"] main .filter-bar .search-input::placeholder{
   color:#d8b98f;opacity:1}
+
+/* ===== v17: filter chips select but cards never hid =====
+   JS sets card.hidden, but author display:flex on cards
+   (equal-height flex-column, .work-card) overrides the UA
+   [hidden]{display:none} rule, so non-matching cards stayed
+   visible. Pin hidden at top priority site-wide. */
+[hidden]{display:none!important}
+main .sample-card[hidden],main .work-card[hidden],
+main .skill-card[hidden],main .video-card[hidden]{display:none!important}

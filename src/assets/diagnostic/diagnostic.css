@@ -1274,3 +1274,15 @@ button.diag-card {
 [data-theme="dark"] .diag-blind-btn{background:#40260f;color:#8ec5ff;border-color:#8ec5ff!important}
 [data-theme="dark"] .diag-kpi{background:var(--yellow);color:var(--brown)}
 [data-theme="dark"] .diag-kpi-val{color:var(--brown)}
+
+/* v15 mobile: diagnostic cards/options fit iPhone widths */
+@media(max-width:760px){
+  .diag-card,.diag-quiz-shell,.diag-shared-card,.diag-quickstart,
+  .diag-resource-card,.diag-review-item{padding:20px}
+  .diag-track-grid,.diag-pillar-grid,.diag-set-grid{grid-template-columns:1fr}
+  .diag-quickstart-actions,.diag-resume-actions{flex-direction:column;align-items:stretch}
+  .diag-quickstart-actions .btn,.diag-resume-actions .btn{width:100%;min-height:52px}
+  .diag-pill-bar{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:8px}
+  .diag-pill-bar::-webkit-scrollbar{display:none}
+  .diag-pill-btn{flex:0 0 auto;white-space:nowrap;min-height:44px}
+}

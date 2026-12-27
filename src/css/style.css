@@ -1206,3 +1206,205 @@ a.pill,button.pill,.faq-item summary,.toc-box summary,
   :root{--wrap:1360px}
   .rd3-wrap{max-width:1360px}
 }
+
+/* ===== v15: actual iPhone audit fixes (mobile-first, desktop preserved) =====
+   Hero art dark panel slicing copy, rail/ticker crowding, lever result,
+   badge/stats/filter/card spacing, diagram legibility, install bar,
+   table Status offscreen, About alignment, nav menu, header bleed,
+   back-to-top overlap. Structural layout changes only <=760px;
+   nav/header opacity <=1100px where the hamburger menu lives. */
+
+/* Lever result: readable in every theme (was blank-looking brown pill).
+   Description dark on cream, Go is a real blue pill button. */
+.rd3-result-card{background:var(--cream);color:var(--brown)}
+.rd3-result-card p{color:var(--brown)}
+.rd3-result-card a{display:inline-flex;align-items:center;min-height:44px;
+  padding:.45em 1.3em;border-radius:999px;background:var(--blue);
+  color:#fff;text-decoration:none;font-family:var(--display);font-weight:700}
+.rd3-result-card a:hover{background:var(--blue-deep);color:#fff}
+html[data-theme="dark"] .rd3 .rd3-result-card{background:var(--cream);color:var(--brown)}
+html[data-theme="dark"] .rd3 .rd3-result-card p{color:var(--brown)}
+html[data-theme="dark"] .rd3 .rd3-result-card a{background:var(--blue);color:#fff}
+/* Install/clone bar contrast at every width */
+.install-bar code{color:#ffe9bd}
+.install-bar .copy-email-btn{background:var(--yellow);color:var(--brown)}
+.install-bar .copy-status{color:#ffe9bd}
+.install-bar .copy-status:empty,.copy-status:empty{display:none}
+
+@media(max-width:1100px){
+  /* Sticky header: fully opaque, no translucent bleed of scrolling text */
+  .site-header{background:var(--cream);backdrop-filter:none;
+    -webkit-backdrop-filter:none;box-shadow:0 6px 24px rgba(51,25,10,.14)}
+  html[data-theme="dark"] body .site-header{background:#241207;
+    backdrop-filter:none;-webkit-backdrop-filter:none;
+    box-shadow:0 6px 24px rgba(0,0,0,.45)}
+  /* Nav menu: compact rows (no 90px gaps), one active item only.
+     About pill is not brown-filled in the sheet, so it no longer
+     reads as a second active item next to aria-current. */
+  .nav-links{top:calc(100% + 10px);gap:4px;padding:10px;
+    max-height:calc(100dvh - 110px);overflow-y:auto;align-content:start}
+  .nav-links.open{display:flex}
+  .nav-links a{flex:0 0 auto;min-height:48px;padding:10px 16px;
+    justify-content:flex-start;text-align:left;background:transparent}
+  .nav-links a:last-child{background:transparent;color:var(--brown)}
+  .nav-links a[aria-current="page"],
+  .nav-links a:last-child[aria-current="page"]{background:var(--blue);color:#fff}
+  html[data-theme="dark"] .nav-links a:last-child{background:transparent;color:#fff3da}
+  html[data-theme="dark"] .nav-links a[aria-current="page"],
+  html[data-theme="dark"] .nav-links a:last-child[aria-current="page"]{
+    background:var(--blue);color:#fff}
+}
+
+@media(max-width:760px){
+  /* --- Home hero: art becomes a corner accent, never a dark panel
+         slicing through headline/CTAs; copy colours pinned per state --- */
+  .rd3-hero-wrap{padding-top:34px;padding-bottom:40px}
+  .rd3-hero-copy{max-width:100%;z-index:3}
+  .rd3-hero-art{width:64vw;max-width:300px;right:-22vw;top:118px;
+    transform:rotate(3deg) scale(1);opacity:0;
+    -webkit-mask-image:radial-gradient(circle,#000 38%,transparent 66%);
+            mask-image:radial-gradient(circle,#000 38%,transparent 66%)}
+  .rd3-hero-art.is-active{opacity:.34;transform:rotate(0deg) scale(1)}
+  .rd3-hero-field.blue .rd3-hero-copy h1,
+  .rd3-hero-field.blue .rd3-hero-copy .hero-sub,
+  .rd3-hero-field.red .rd3-hero-copy h1,
+  .rd3-hero-field.red .rd3-hero-copy .hero-sub{color:#fff}
+  .rd3-hero-field.yellow .rd3-hero-copy h1,
+  .rd3-hero-field.yellow .rd3-hero-copy .hero-sub{color:var(--brown)}
+  .rd3-hero-copy .hero-sub{font-size:1.06rem;line-height:1.55;max-width:34rem}
+  .rd3-hero-copy h1{font-size:clamp(52px,15vw,72px);margin:.22em 0 .28em}
+  /* Eyebrow: one tidy pill, wraps inside itself, never under starburst */
+  .eyebrow,.rd3-eyebrow{max-width:100%;font-size:.72rem;line-height:1.35;
+    letter-spacing:.04em;padding:.5em 1em;border-radius:18px;text-wrap:balance}
+  /* Starburst badge joins the flow under the CTAs instead of
+     absolutely overlapping eyebrow/headline */
+  .rd3-badge{position:relative;top:auto;right:auto;width:78px;height:78px;
+    font-size:.8rem;margin:20px 0 0 6px;z-index:3}
+  /* CTAs stack full-width, never sliced or squeezed side by side */
+  .rd3-hero-ctas{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .rd3-hero-ctas .btn{width:100%;min-height:54px;justify-content:center;
+    text-align:center;padding:14px 20px}
+  .rd3-hero-field.blue .btn.rd3-btn-ghost,
+  .rd3-hero-field.red .btn.rd3-btn-ghost{background:rgba(0,30,70,.55);color:#fff}
+  .rd3-hero-field.yellow .btn.rd3-btn-ghost{background:rgba(255,246,233,.72);color:var(--brown)}
+  /* Rail: in-flow pill row under badge, clear of ticker */
+  .rd3-rail{position:relative;top:auto;bottom:auto;right:auto;transform:none;
+    flex-direction:row;justify-content:flex-start;gap:10px;width:fit-content;
+    max-width:100%;margin-top:18px;padding:8px;border-radius:999px;
+    background:rgba(51,25,10,.22)}
+  .rd3-hero-field.yellow .rd3-rail{background:rgba(51,25,10,.16)}
+  .rd3-rail-thumb{width:48px;height:48px;flex:0 0 auto}
+  .rd3-rail-arrow{width:44px;height:44px;flex:0 0 auto}
+  /* Ticker: full-bleed without the 104vw slice, gentler tilt */
+  .rd3-ticker{width:100vw;margin-left:calc(50% - 50vw);margin-top:0;
+    margin-bottom:0;transform:rotate(-.6deg);padding:12px 0;z-index:2}
+  .rd3-ticker-track{font-size:1rem}
+
+  /* --- Lever: ball clear of slot/result, result card tidy --- */
+  .rd3-lever-wrap{padding-right:16px;gap:8px}
+  .rd3-slot{display:block;width:100%;min-width:0;padding:14px 18px;
+    font-size:clamp(26px,8vw,36px)}
+  .rd3-result-card{max-width:100%;margin-top:16px;padding:18px 20px;
+    transform:rotate(-1deg)}
+  .rd3-lever-machine{margin-top:96px}
+  .rd3-lever-track{height:230px}
+  .rd3-lever-knob{width:78px;height:78px;top:-54px;font-size:.92rem}
+  .rd3-lever-base{width:170px}
+
+  /* --- Page heroes: badge gets its own row above the eyebrow --- */
+  .hero{padding-top:20px}
+  .hero .container{padding-top:78px}
+  .page-badge{width:70px;height:70px;font-size:.68rem;padding:10px;
+    top:14px;right:16px}
+  .hero h1{max-width:100%}
+  /* Stats: stacked num/label, odd last stat spans the row (no orphan) */
+  .stats-strip{grid-template-columns:repeat(2,1fr);gap:16px 18px;
+    padding:20px;margin-top:24px}
+  .stats-strip>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+  .stats-strip>div:last-child:nth-child(odd){grid-column:1/-1;
+    flex-direction:row;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .stat-num{font-size:30px}
+  .stat-label{font-size:.92rem;line-height:1.35}
+
+  /* --- Filters: one swipeable row, chips keep natural width --- */
+  .filter-bar{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;
+    margin:20px -16px;padding:4px 16px 10px;
+    -webkit-mask-image:linear-gradient(to right,#000 88%,transparent);
+            mask-image:linear-gradient(to right,#000 88%,transparent)}
+  .filter-bar::-webkit-scrollbar{display:none}
+  .filter-btn{flex:0 0 auto;width:auto;white-space:nowrap}
+  .filter-bar .search-input{flex:1 0 200px;width:auto}
+
+  /* --- Cards: no excess bottom padding / dead equal-height space --- */
+  main .sample-grid,main .work-grid,main .video-grid,main .make-grid,
+  main .skill-grid,main .cols-2{align-items:start}
+  .sample-card,.skill-card,.brief-card,.diagram-box,.toc-box,.seo-preview{
+    padding:20px 20px 18px}
+  .sample-card p,.work-card p,.skill-card p,.video-body p{margin-bottom:0}
+  .card-meta{margin-top:14px;padding-top:0;gap:8px}
+  main .video-card .video-body .card-meta,
+  main .sample-card>.card-meta{margin-top:14px;padding-top:0}
+  .work-card-body{padding:20px 20px 4px}
+  .work-card-footer{padding:0 20px 18px}
+  .video-body,.creative-teaser-body,.flagship-video-body,
+  .short-showcase-body{padding:20px 20px 18px}
+
+  /* --- Diagrams: scroll at legible size, not shrunk to fit --- */
+  .diagram-box{overflow-x:auto;-webkit-overflow-scrolling:touch;
+    padding:16px 16px 20px;
+    box-shadow:var(--soft),inset -28px 0 24px -18px rgba(51,25,10,.35)}
+  .diagram-box svg{min-width:800px;max-width:none;width:800px;height:auto}
+  /* Full Screen sits in its own strip below the shot/diagram step */
+  .workflow-shot-wrap{padding-bottom:62px;background:#fff6e3}
+  html[data-theme="dark"] .workflow-shot-wrap{background:#2e1a0a}
+  .workflow-shot-wrap .preview-btn,.zoomable-img-wrap .preview-btn,
+  .zoomable-svg-frame .preview-btn{right:12px;bottom:10px;min-height:44px}
+  .diagram-box .preview-btn{position:sticky;left:12px;right:auto;bottom:10px}
+  /* Screenshots: contain, never cropped */
+  .workflow-shot{width:100%;height:auto;max-height:300px;
+    object-fit:contain;object-position:center;background:#fff6e3}
+  html[data-theme="dark"] .workflow-shot{background:#2e1a0a}
+
+  /* --- Skills clone bar: command block + Copy below, high contrast --- */
+  .install-bar{flex-direction:column;align-items:stretch;gap:12px;
+    padding:18px}
+  .install-bar code{display:block;background:rgba(255,246,233,.14);
+    color:#ffe9bd;padding:14px 16px;border-radius:14px;
+    font-size:.86rem;line-height:1.55;overflow-wrap:anywhere}
+  .install-bar .copy-email-btn{align-self:flex-start;margin-left:0;
+    min-height:44px;padding:.55em 1.4em;transform:none}
+  .install-bar .copy-status{margin-left:0}
+
+  /* --- Tech SEO table: all 3 columns fit, Status always visible --- */
+  .audit-table-wrap{overflow-x:visible}
+  .audit-table{min-width:0;width:100%;table-layout:fixed;font-size:.88rem}
+  .audit-table th,.audit-table td{padding:10px 8px;overflow-wrap:anywhere;
+    vertical-align:top}
+  .audit-table th:first-child,.audit-table td:first-child{
+    position:static;box-shadow:none;width:34%}
+  .audit-table th:nth-child(2),.audit-table td:nth-child(2){width:40%}
+  .audit-table th:nth-child(3),.audit-table td:nth-child(3){width:26%}
+  .audit-table code{font-size:.78rem;overflow-wrap:anywhere}
+
+  /* --- About: centred photo/intro, copy row never orphans --- */
+  .about-intro{flex-direction:column;align-items:center;text-align:center;gap:18px}
+  .headshot{width:140px;height:140px;margin:0 auto}
+  .about-intro .eyebrow{margin:0 auto}
+  .about-intro h1{text-align:center}
+  .hero .about-prose,.hero .prose{padding:22px 20px;margin-top:26px}
+  .about-prose li{overflow-wrap:anywhere}
+  .about-prose .copy-email-btn{margin-left:8px;flex:0 0 auto}
+  .about-prose .copy-status{display:block;margin:6px 0 0}
+  .about-prose .copy-status:empty{display:none}
+
+  /* --- Diagnostic hero shares badge/stats fixes; app breathing room --- */
+  .diag-hero .container{padding-top:78px}
+
+  /* --- Back to top: smaller, safe-area aware, footer clears it --- */
+  .back-to-top{width:48px;height:48px;right:14px;
+    bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:70;
+    opacity:.96}
+  .site-footer{padding-bottom:96px}
+  .cta-row .btn{min-height:52px}
+}

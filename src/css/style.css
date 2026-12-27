@@ -913,3 +913,24 @@ main .video-card{margin-bottom:clamp(24px,3.5vw,40px)}
   90%{transform:translateX(-50%) translateY(2px) rotate(7.6deg) scale(1.02)}
   100%{transform:translateX(-50%) translateY(0) rotate(8deg) scale(1)}}
 .rd3-lever-arm.is-pulled .rd3-lever-knob{animation-duration:.98s;animation-timing-function:cubic-bezier(.25,.8,.35,1)}
+
+/* ===== v11: stacked-card vertical spacing (Creative shorts + Systems workflows) ===== */
+/* v10 only spaced .video-card; shorts/flagship/workflow/sample cards stacked
+   outside a grid touched. Give every stacked card type breathing room. */
+main .short-showcase-card,main .flagship-video-card,main .sample-card,
+main .make-card-wide,main .work-card,main .skill-card,main .video-card,
+main .creative-teaser-card,main .diagram-box,main .brief-card,
+main .work-metric-card,main .toc-box,main .seo-preview{
+  margin-bottom:clamp(24px,3.5vw,40px)}
+/* Cards inside grids already get row-gap: don't double it. */
+.sample-grid>*,.work-grid>*,.video-grid>*,.make-grid>*,.skill-grid>*,
+.cols-2>*,.short-grid>*,.creative-grid>*,.work-metrics-grid>*,
+.brief-grid>*,.metrics-grid>*{margin-bottom:0}
+/* No trailing space after the last card in a container/section. */
+main .short-showcase-card:last-child,main .flagship-video-card:last-child,
+main .sample-card:last-child,main .make-card-wide:last-child,
+main .work-card:last-child,main .skill-card:last-child,
+main .video-card:last-child,main .creative-teaser-card:last-child,
+main .diagram-box:last-child,main .brief-card:last-child,
+main .work-metric-card:last-child,main .toc-box:last-child,
+main .seo-preview:last-child{margin-bottom:0}

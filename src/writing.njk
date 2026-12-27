@@ -161,40 +161,27 @@ imageAlt: "Writing archive: live client pages and full-length samples by Akshat 
 </section>
 
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const workButtons = document.querySelectorAll('.work-filter');
-    const workCards = document.querySelectorAll('#work-grid .work-card');
-    workButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        workButtons.forEach(b => {
-          b.classList.remove('active');
-          b.setAttribute('aria-pressed', 'false');
+  /* v18-filter: delegation, no DOMContentLoaded dependency */
+  (function(){
+    function applyFilter(btnSel, cardSel, attr){
+      document.addEventListener('click', function(e){
+        var btn = e.target.closest ? e.target.closest(btnSel) : null;
+        if(!btn) return;
+        var val = (btn.getAttribute(attr) || 'all').trim();
+        document.querySelectorAll(btnSel).forEach(function(b){
+          var on = b === btn;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
-        btn.classList.add('active');
-        btn.setAttribute('aria-pressed', 'true');
-        const fmt = btn.dataset.format;
-        workCards.forEach(card => {
-          card.hidden = !(fmt === 'all' || card.dataset.format === fmt);
-        });
-      });
-    });
-
-    const sampleButtons = document.querySelectorAll('.sample-filter');
-    const sampleCards = document.querySelectorAll('#samples-grid .sample-card');
-
-    sampleButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        sampleButtons.forEach(b => {
-          b.classList.remove('active');
-          b.setAttribute('aria-pressed', 'false');
-        });
-        btn.classList.add('active');
-        btn.setAttribute('aria-pressed', 'true');
-        const activeNiche = btn.dataset.niche;
-        sampleCards.forEach(card => {
-          card.hidden = !(activeNiche === 'all' || card.dataset.niche === activeNiche);
+        document.querySelectorAll(cardSel).forEach(function(card){
+          var show = val === 'all' || (card.getAttribute(attr) || '').trim() === val;
+          card.hidden = !show;
+          card.classList.toggle('filter-hidden', !show);
+          card.style.display = show ? '' : 'none';
         });
       });
-    });
-  });
+    }
+    applyFilter('.work-filter', '#work-grid .work-card', 'data-format');
+    applyFilter('.sample-filter', '#samples-grid .sample-card', 'data-niche');
+  })();
 </script>

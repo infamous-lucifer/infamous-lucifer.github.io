@@ -1452,3 +1452,19 @@ html[data-theme="dark"] main .filter-bar .search-input::placeholder{
 [hidden]{display:none!important}
 main .sample-card[hidden],main .work-card[hidden],
 main .skill-card[hidden],main .video-card[hidden]{display:none!important}
+
+/* ===== v18: Writing filters + opaque dark nav =====
+   Writing used same card.hidden as Skills (which passes), but cards
+   stayed visible live. Belt-and-braces: JS now also toggles
+   .filter-hidden + inline display:none (see APPLY-V18 writing patch),
+   and this rule wins over every card display rule. */
+.filter-hidden,main .sample-card.filter-hidden,main .work-card.filter-hidden,
+main .skill-card.filter-hidden{display:none!important}
+/* Dark nav menu was rgba(51,25,10,.94): scrolling text bled through.
+   Fully opaque menu/header/toggle in both themes, no backdrop blur. */
+.nav-links{background:var(--cream);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-theme="dark"] .nav-links,html[data-theme="dark"] .theme-btn,
+html[data-theme="dark"] .nav-toggle{background:#2b1608;backdrop-filter:none;
+  -webkit-backdrop-filter:none;opacity:1}
+html[data-theme="dark"] body .site-header{background:#241207;opacity:1;
+  backdrop-filter:none;-webkit-backdrop-filter:none}

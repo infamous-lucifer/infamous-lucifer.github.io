@@ -726,3 +726,123 @@ body.page--creative- .hero .btn.primary,body.page--about- .hero .btn.primary{bac
 body.page--writing- .hero .btn,body.page--systems- .hero .btn{background:rgba(255,246,232,.55);color:var(--brown)}
 body.page--technical-seo- .hero .btn,body.page--skills- .hero .btn{background:rgba(255,246,232,.18);color:var(--cream)}
 .rd3 .eyebrow,.rd3-eyebrow{background:var(--brown);color:var(--cream)}
+
+/* ===== V7 SMALL FIXES (2026-12-27) — verified in code + live HTML ===== */
+/* 1) Lever knob clipped at right edge after pull: arm rotates to 42deg,
+   knob centre travels ~155px right of track (+46px radius) while machine
+   sat at wrap edge (44px padding) and body overflow-x is clipped.
+   Reserve swing room: shift machine left, cap pull angle. */
+.rd3-lever-wrap{padding-right:clamp(120px,14vw,190px)}
+.rd3-lever-machine{margin-right:0}
+@keyframes rd3-pull{0%{transform:rotate(-16deg)}45%{transform:rotate(36deg)}100%{transform:rotate(-16deg)}}
+@media(max-width:980px){
+  .rd3-lever-wrap{padding-right:clamp(96px,26vw,160px)}
+  .rd3-lever-machine{justify-self:center}
+}
+@media(max-width:560px){
+  .rd3-lever-wrap{padding-right:104px}
+  .rd3-lever-knob{width:80px;height:80px;top:-56px}
+}
+/* 2) Blank publisher chip: EGC work item has no client field.
+   Templates now omit it; this hides any other empty pill anywhere. */
+.pill:empty{display:none}
+/* 3) Homepage Published-work cards: markup now uses .work-card-body like
+   Writing; belt-and-braces padding if body wrapper is ever absent. */
+.rd3-work-card>.pill-row,.rd3-work-card>h3,.rd3-work-card>p,.rd3-work-card>.card-meta{
+  margin-left:28px;margin-right:28px}
+.rd3-work-card>.pill-row{margin-top:26px}
+.rd3-work-card>.card-meta{margin-bottom:26px}
+.rd3-work-card .work-card-body{padding:26px 28px 8px}
+.rd3-work-card .work-card-footer{padding:0 28px 26px}
+/* 4) Contrast: About prose sits inside red hero field, prose links were
+   blue-deep on red (~1.4-2.1:1). Cream + yellow underline on the field.
+   Work/sample back-link was yellow on blue gradient (2.9:1 mid-field):
+   cream text on dark-blue pill. */
+body.page--about- .hero .about-prose a{color:var(--cream);font-weight:800;
+  text-decoration:underline;text-decoration-color:var(--yellow);
+  text-decoration-thickness:3px;text-underline-offset:3px}
+body.page--about- .hero .about-prose a:hover{color:var(--yellow)}
+body.page--about- .hero .about-prose h2{color:#fff}
+.article-header .back-link{color:#fff;background:rgba(0,40,90,.45);
+  padding:.45em 1.1em;border-radius:999px;text-decoration:none}
+.article-header .back-link:hover{background:var(--brown);color:var(--cream)}
+
+/* ===== V8 SCREENSHOT FIXES (2026-12-27) — systemic ===== */
+/* 5) Diagram black boxes: SVG used --accent/--accent-soft tokens the
+   remake never defined -> invalid fill -> black. Define them. */
+:root{--accent:var(--blue-deep);--accent-soft:#ffe9bd;--accent-ink:var(--brown)}
+.diagram-box svg rect[fill="var(--accent-soft)"]{fill:#ffe9bd}
+.diagram-box svg text{fill:var(--ink)}
+/* 2) Stats band: inset rounded sticker row, no stray field strips */
+.hero .stats-strip{border-radius:28px;margin-top:40px;padding:24px clamp(20px,3vw,36px);
+  box-shadow:var(--soft);clip-path:none}
+.stats-strip .stat{display:flex;align-items:baseline;gap:12px}
+/* 3+4) No stretched dead-space cards; diag callout full-width blue */
+.sample-grid,.work-grid,.video-grid,.make-grid,.cols-2{align-items:start}
+.sample-card,.work-card,.skill-card,.video-card{height:auto}
+.diag-callout{grid-column:1/-1;background:linear-gradient(150deg,var(--blue-hi),var(--blue-deep));
+  color:#fff;align-self:start}
+.diag-callout h3,.diag-callout p{color:#fff}
+.diag-callout .btn.primary{background:var(--red-deep);color:#fff;flex:0 0 auto}
+/* 6) Full Screen: small overlay pill inside the shot, never in flow */
+.workflow-shot-wrap,.zoomable-img-wrap,.zoomable-svg-frame,.diagram-box{position:relative}
+.workflow-shot-wrap .preview-btn,.zoomable-img-wrap .preview-btn,
+.zoomable-svg-frame .preview-btn,.diagram-box .preview-btn{
+  position:absolute;right:14px;bottom:14px;z-index:3;font-size:.92rem;padding:.5em 1.1em;
+  box-shadow:0 10px 26px rgba(51,25,10,.35)}
+.workflow-shot{height:280px;object-fit:cover;object-position:top}
+.video-card .workflow-shot-wrap{margin:0;border-radius:0}
+/* 9) Orphan/narrow cards: wider min column, shots capped */
+.make-grid,.sample-grid,.video-grid{grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}
+/* 7+8) Card meta: chips with separation, no rotation, tidy actions */
+.card-meta{gap:10px}
+.card-meta>span{background:var(--pale);color:var(--brown);border-radius:999px;
+  padding:.35em .95em;font-size:.92rem}
+.card-meta-btn{transform:none;background:var(--brown);color:var(--cream)}
+.card-meta a{font-weight:800}
+/* 12) Code chips: no underlined-link mess */
+a:has(>code){text-decoration:none}
+a>code{background:var(--pale);color:var(--blue-deep);border-radius:8px;
+  padding:.12em .45em;font-weight:700;box-decoration-break:clone}
+a:hover>code{background:var(--yellow);color:var(--brown)}
+/* 10) Prose on colour fields (About/workflow/contact): cream card */
+.hero .prose,.hero .about-prose{background:var(--paper);color:var(--ink);
+  border-radius:32px;padding:clamp(24px,3.5vw,44px);box-shadow:var(--soft);margin-top:36px}
+.hero .prose h2,.hero .about-prose h2{color:var(--brown)}
+.hero .prose a,.hero .about-prose a{color:var(--blue-deep);
+  text-decoration:underline;text-decoration-color:var(--yellow-deep);
+  text-decoration-thickness:3px;text-underline-offset:3px}
+.hero .prose a:hover,.hero .about-prose a:hover{color:var(--red-deep)}
+body.page--about- .hero .about-prose a{color:var(--blue-deep)}
+body.page--about- .hero .about-prose h2{color:var(--brown)}
+/* 11) Sticky nav: frosted bar so cards don't collide visually */
+.site-header{top:0;padding:12px 0;background:color-mix(in srgb,var(--cream) 82%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+/* 1) Work-card body padding everywhere (incl. Writing) */
+.work-card>.pill-row,.work-card>h3,.work-card>p,.work-card>.card-meta{margin-left:28px;margin-right:28px}
+.work-card>.pill-row{margin-top:24px}.work-card>.card-meta{margin-bottom:24px}
+.work-card .work-card-body{padding:26px 28px 8px}
+/* Lever 2D->3D: pull toward viewer */
+.rd3-lever-wrap{padding-right:clamp(20px,4vw,44px)}
+.rd3-lever-machine{perspective:700px}
+.rd3-lever-track{overflow:visible}
+.rd3-lever-arm{transform:rotate(-8deg);will-change:transform}
+.rd3-lever-knob{will-change:transform,box-shadow;transform:translateX(-50%) rotate(8deg)}
+.rd3-lever-shadow{width:150px;height:26px;border-radius:999px;margin-top:-14px;
+  background:radial-gradient(ellipse,rgba(0,30,80,.45),transparent 70%);
+  transition:transform .45s,opacity .45s}
+@keyframes rd3-pull3d{
+  0%{transform:rotate(-8deg) scaleY(1)}
+  45%{transform:rotate(2deg) scaleY(.52)}
+  100%{transform:rotate(-8deg) scaleY(1)}}
+@keyframes rd3-knob3d{
+  0%{transform:translateX(-50%) translateY(0) rotate(8deg) scale(1);
+     box-shadow:0 18px 44px rgba(51,25,10,.25)}
+  45%{transform:translateX(-50%) translateY(64px) rotate(0deg) scale(1.95);
+     box-shadow:0 60px 90px rgba(0,30,80,.55)}
+  100%{transform:translateX(-50%) translateY(0) rotate(8deg) scale(1);
+     box-shadow:0 18px 44px rgba(51,25,10,.25)}}
+.rd3-lever-arm.is-pulled{animation:rd3-pull3d .85s cubic-bezier(.3,.7,.3,1)}
+.rd3-lever-arm.is-pulled .rd3-lever-knob{animation:rd3-knob3d .85s cubic-bezier(.3,.7,.3,1)}
+@media(prefers-reduced-motion:reduce){
+  .rd3-lever-arm.is-pulled,.rd3-lever-arm.is-pulled .rd3-lever-knob{animation:none}}

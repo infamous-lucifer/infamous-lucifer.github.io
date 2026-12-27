@@ -183,10 +183,12 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
           </div>
           <div class="work-thumb-headline">{{ item.data.cardHeadline }}</div>
         </a>
-        <div class="pill-row"><span class="pill accent">{{ item.data.format }}</span><span class="pill">{{ item.data.client }}</span></div>
-        <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
-        <p>{{ item.data.description }}</p>
-        <div class="card-meta"><a href="{{ item.url }}">Read breakdown &rarr;</a></div>
+        <div class="work-card-body">
+          <div class="pill-row"><span class="pill accent">{{ item.data.format }}</span>{% if item.data.client %}<span class="pill">{{ item.data.client }}</span>{% endif %}</div>
+          <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
+          <p>{{ item.data.description }}</p>
+        </div>
+        <div class="work-card-footer"><div class="card-meta"><a href="{{ item.url }}">Read breakdown &rarr;</a></div></div>
       </article>
       {% endif %}
       {% endfor %}
@@ -208,6 +210,7 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
       <div class="rd3-lever-track" id="rd-lever-track">
         <div class="rd3-lever-arm" id="rd-lever-arm"><span class="rd3-lever-knob" id="rd-lever-knob" role="button" tabindex="0" aria-label="Drag down to pull the lever">PULL</span></div>
       </div>
+      <div class="rd3-lever-shadow" id="rd-lever-shadow" aria-hidden="true"></div>
       <div class="rd3-lever-base" aria-hidden="true"></div>
       <button class="btn rd3-btn-cream rd3-lever-btn" type="button" id="rd-lever">Pull it</button>
     </div>
@@ -355,15 +358,20 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
   /* Draggable knob: pointer drag down past threshold triggers same spin. */
   var knob=document.getElementById("rd-lever-knob"), track=document.getElementById("rd-lever-track"),
       drag=null;
-  function setArm(angle){
-    arm.style.transition="none";
-    arm.style.transform="rotate("+angle+"deg)";
-    knob.style.transform="translateX(-50%) rotate("+(-angle)+"deg)";
+  var leverShadow=document.getElementById("rd-lever-shadow");
+  function setArm(t){ /* t 0..1: pull toward viewer, 2D->3D */
+    arm.style.transition="none"; knob.style.transition="none";
+    arm.style.transform="rotate("+(-8+t*10)+"deg) scaleY("+(1-t*0.48)+")";
+    knob.style.transform="translateX(-50%) translateY("+(t*64)+"px) rotate("+(8-t*8)+"deg) scale("+(1+t*0.95)+")";
+    knob.style.boxShadow="0 "+(18+t*46)+"px "+(44+t*52)+"px rgba(0,30,80,"+(0.25+t*0.32)+")";
+    if(leverShadow){leverShadow.style.transform="scale("+(1+t*0.9)+")";
+      leverShadow.style.opacity=String(0.55+t*0.45);}
   }
   function releaseArm(){
-    arm.style.transition="transform .45s cubic-bezier(.3,.7,.3,1)";
-    knob.style.transition="transform .45s cubic-bezier(.3,.7,.3,1)";
-    arm.style.transform=""; knob.style.transform="";
+    var spring="transform .55s cubic-bezier(.2,1.6,.35,1),box-shadow .55s";
+    arm.style.transition=spring; knob.style.transition=spring;
+    arm.style.transform=""; knob.style.transform=""; knob.style.boxShadow="";
+    if(leverShadow){leverShadow.style.transform="";leverShadow.style.opacity="";}
     setTimeout(function(){arm.style.transition="";knob.style.transition="";},480);
   }
   knob.addEventListener("pointerdown",function(e){
@@ -376,8 +384,7 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
   knob.addEventListener("pointermove",function(e){
     if(!drag||e.pointerId!==drag.id)return;
     var dy=Math.max(0,e.clientY-drag.y);
-    var angle=-16+Math.min(dy/150,1)*58;
-    setArm(angle);
+    setArm(Math.min(dy/150,1));
     if(dy>=95&&!drag.fired){drag.fired=true;releaseArm();pullLever();}
     e.preventDefault();
   });

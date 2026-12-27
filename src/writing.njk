@@ -64,7 +64,7 @@ imageAlt: "Writing archive: live client pages and full-length samples by Akshat 
           <div class="work-card-body">
             <div class="pill-row">
               <span class="pill accent">{{ item.data.format }}</span>
-              <span class="pill">{{ item.data.client }}</span>
+              {% if item.data.client %}<span class="pill">{{ item.data.client }}</span>{% endif %}
             </div>
             <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
             <p>{{ item.data.description }}</p>

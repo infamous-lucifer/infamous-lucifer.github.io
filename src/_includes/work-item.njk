@@ -8,7 +8,7 @@ layout: base.njk
       <a href="/writing/#live-work" class="back-link">&larr; All Published Client Work</a>
       <div class="pill-row">
         <span class="pill accent">{{ format }}</span>
-        <span class="pill">{{ client }}</span>
+        {% if client %}<span class="pill">{{ client }}</span>{% endif %}
         <span class="pill">{{ industry }}</span>
       </div>
       <h1>{{ title }}</h1>
@@ -51,10 +51,10 @@ layout: base.njk
 
       <aside class="brief-card" aria-label="Project Brief">
         <div class="brief-grid">
-          <div>
+          {% if client %}<div>
             <span class="brief-label">Client / Publisher</span>
             <strong>{{ client }}</strong>
-          </div>
+          </div>{% endif %}
           <div>
             <span class="brief-label">Content Format</span>
             <strong>{{ format }}</strong>

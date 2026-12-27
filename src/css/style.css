@@ -772,7 +772,12 @@ body.page--about- .hero .about-prose h2{color:#fff}
    remake never defined -> invalid fill -> black. Define them. */
 :root{--accent:var(--blue-deep);--accent-soft:#ffe9bd;--accent-ink:var(--brown)}
 .diagram-box svg rect[fill="var(--accent-soft)"]{fill:#ffe9bd}
-.diagram-box svg text{fill:var(--ink)}
+/* v9: token fills only — blanket ink fill overrode final black box light text */
+.diagram-box svg text[fill="var(--text)"]{fill:var(--ink)}
+.diagram-box svg text[fill="var(--muted)"]{fill:#6b5546}
+.diagram-box svg text[fill="var(--accent)"]{fill:var(--blue-deep)}
+.diagram-box svg rect[fill="var(--surface-alt)"]{fill:#fff6e3}
+.diagram-box svg rect[fill="#161615"]{fill:#2b1608}
 /* 2) Stats band: inset rounded sticker row, no stray field strips */
 .hero .stats-strip{border-radius:28px;margin-top:40px;padding:24px clamp(20px,3vw,36px);
   box-shadow:var(--soft);clip-path:none}
@@ -831,10 +836,21 @@ body.page--about- .hero .about-prose h2{color:var(--brown)}
 .rd3-lever-shadow{width:150px;height:26px;border-radius:999px;margin-top:-14px;
   background:radial-gradient(ellipse,rgba(0,30,80,.45),transparent 70%);
   transition:transform .45s,opacity .45s}
+/* v9: foreshorten ONLY the bar (::before); knob is child of arm, so arm
+   scaleY squashed it into a wide oval (net x1.95, y~1.0). Knob now gets
+   uniform scale toward viewer only — never non-uniform. */
+.rd3-lever-arm{background:transparent}
+.rd3-lever-arm::before{content:"";position:absolute;inset:0;border-radius:999px;
+  background:var(--rd-cream);transform-origin:50% 100%;
+  transform:scaleY(calc(1 - var(--pull,0)*.48));transition:transform .55s cubic-bezier(.2,1.6,.35,1)}
+.rd3-lever-machine:has(.is-grabbing) .rd3-lever-arm::before{transition:none}
 @keyframes rd3-pull3d{
-  0%{transform:rotate(-8deg) scaleY(1)}
-  45%{transform:rotate(2deg) scaleY(.52)}
-  100%{transform:rotate(-8deg) scaleY(1)}}
+  0%{transform:rotate(-8deg)}
+  45%{transform:rotate(2deg)}
+  100%{transform:rotate(-8deg)}}
+@keyframes rd3-armbar{
+  0%{transform:scaleY(1)}45%{transform:scaleY(.52)}100%{transform:scaleY(1)}}
+.rd3-lever-arm.is-pulled::before{animation:rd3-armbar .85s cubic-bezier(.3,.7,.3,1)}
 @keyframes rd3-knob3d{
   0%{transform:translateX(-50%) translateY(0) rotate(8deg) scale(1);
      box-shadow:0 18px 44px rgba(51,25,10,.25)}
@@ -845,4 +861,55 @@ body.page--about- .hero .about-prose h2{color:var(--brown)}
 .rd3-lever-arm.is-pulled{animation:rd3-pull3d .85s cubic-bezier(.3,.7,.3,1)}
 .rd3-lever-arm.is-pulled .rd3-lever-knob{animation:rd3-knob3d .85s cubic-bezier(.3,.7,.3,1)}
 @media(prefers-reduced-motion:reduce){
-  .rd3-lever-arm.is-pulled,.rd3-lever-arm.is-pulled .rd3-lever-knob{animation:none}}
+  .rd3-lever-arm.is-pulled,.rd3-lever-arm.is-pulled::before,.rd3-lever-arm.is-pulled .rd3-lever-knob{animation:none}}
+
+/* ===== v10: Akshat screenshot feedback 2026-12-27 18:16 ===== */
+/* 1) Copy button: neat inline pill next to email, same baseline/height */
+.copy-email-btn{display:inline-flex;align-items:center;vertical-align:middle;
+  font-size:.82em;line-height:1;padding:.42em 1em;margin-left:.6em;
+  border-radius:999px;transform:translateY(-.08em);box-shadow:0 4px 12px rgba(51,25,10,.18)}
+.copy-status{vertical-align:middle;font-size:.85em}
+/* 2) Lever knob: glossy 3D ball */
+.rd3 .rd3-lever-knob,.rd3-lever-knob{
+  background:
+    radial-gradient(circle at 32% 26%,rgba(255,255,255,.95) 0 8%,rgba(255,255,255,.55) 14%,transparent 34%),
+    radial-gradient(circle at 50% 42%,#ff8a6b 0%,#f0512f 42%,#c93318 72%,#8f1f0d 100%);
+  box-shadow:inset -10px -14px 24px rgba(90,10,0,.45),inset 8px 10px 18px rgba(255,255,255,.35),
+    0 18px 44px rgba(51,25,10,.30);
+  text-shadow:0 2px 6px rgba(90,10,0,.55);border:2px solid rgba(255,255,255,.35)}
+.rd3-lever-knob::after{content:"";position:absolute;left:18%;top:10%;width:34%;height:22%;
+  border-radius:999px;background:radial-gradient(ellipse,rgba(255,255,255,.9),transparent 70%);
+  transform:rotate(-24deg);pointer-events:none}
+/* 3) Hub pages: tighten excessive space below sections/cards */
+.section{padding:clamp(40px,6vh,64px) 0}
+.hero{padding:clamp(44px,6.5vh,72px) 0 clamp(36px,5vh,56px)}
+.section-head{margin-bottom:clamp(20px,3vh,32px)}
+main>.section:last-child{padding-bottom:clamp(36px,5vh,56px)}
+/* 4) Normalize hub hero size: Systems no bigger than Writing/TechSEO/Creative */
+.hero h1{font-size:clamp(40px,5.6vw,80px);max-width:16ch}
+.hero .stats-strip{margin-top:28px}
+/* 5) Diagram final boxes readable site-wide (v9 + Creative) */
+.diagram-box svg rect[fill="#161615"],.diagram-box svg rect[fill="#111"],.diagram-box svg rect[fill="#000"]{fill:#2b1608}
+.diagram-box svg text[fill="#faf9f6"],.diagram-box svg text[fill="#fff"],.diagram-box svg text[fill="#ffffff"]{fill:#fff6e8}
+.diagram-box svg text[fill="#60a5fa"]{fill:#ffd23e}
+.diagram-box svg text[fill="#d4d4d8"]{fill:#ffe9bd}
+/* 6) Gap between video cards (Creative + everywhere) */
+.video-grid,.short-grid,.creative-grid{gap:clamp(24px,3.5vw,40px)}
+.video-card+.video-card,.short-showcase-card+.short-showcase-card{margin-top:0}
+main .video-card{margin-bottom:clamp(24px,3.5vw,40px)}
+.video-grid .video-card,main .video-grid .video-card{margin-bottom:0}
+/* 7) Diagnostic CTA breathing room on all pages */
+.diag-callout{margin-top:clamp(28px,4vh,44px);margin-bottom:clamp(28px,4vh,44px)}
+.section .diag-callout:first-child{margin-top:0}
+.section .diag-callout:last-child{margin-bottom:0}
+/* 8) Same-pattern audit: grids/cards consistent gaps, no dead bottom space */
+.sample-grid,.work-grid,.make-grid,.skill-grid,.cols-2{gap:clamp(24px,3.5vw,40px)}
+/* v10 lever ending: smooth decel + tiny overshoot settle (CSS path) */
+@keyframes rd3-knob3d{
+  0%{transform:translateX(-50%) translateY(0) rotate(8deg) scale(1)}
+  38%{transform:translateX(-50%) translateY(64px) rotate(0deg) scale(1.95)}
+  62%{transform:translateX(-50%) translateY(10px) rotate(6deg) scale(1.14)}
+  78%{transform:translateX(-50%) translateY(-4px) rotate(9deg) scale(.97)}
+  90%{transform:translateX(-50%) translateY(2px) rotate(7.6deg) scale(1.02)}
+  100%{transform:translateX(-50%) translateY(0) rotate(8deg) scale(1)}}
+.rd3-lever-arm.is-pulled .rd3-lever-knob{animation-duration:.98s;animation-timing-function:cubic-bezier(.25,.8,.35,1)}

@@ -1616,3 +1616,206 @@ html[data-theme="dark"] .workflow code{background:#ffe9bd;color:#33190a}
 html[data-theme="dark"] .work-card-thumb{border-bottom:4px solid var(--yellow)}
 html[data-theme="dark"] .work-card-body{border-top:1px solid rgba(255,210,62,.35)}
 html[data-theme="dark"] .sample-card h3,html[data-theme="dark"] .work-card h3{color:#ffd23e}
+
+/* ===== v21: root audit of v20 remaining mobile+desktop =====
+   Root causes, not guesses:
+   - v20 fade masks (filter/diagram/table) render as blank black
+     strips on iOS and hide content: ALL masks removed.
+   - Table min-width:640 inside half-width card forced internal
+     scroll + clipped Status: table now fits its card at every
+     width via fixed layout + column shares, no min-width.
+   - Diagram boxes went near-black in dark (brown box + dark SVG
+     rects): diagrams are paper artefacts, cream in both themes.
+   - Lightbox img forced 900px with stage pan unreliable on iOS:
+     fit-width by default, explicit scroll both axes + hint.
+   - Lever result sat inside .rd3-reveal (opacity 0 until IO):
+     reveal removed from lever wrap in index.njk; result persists.
+   - Resume same-tab: download attribute beat target=_blank;
+     removed in templates (apply script) + base JS guarantee. */
+
+/* 1) No masks anywhere on scrollers/cards */
+.filter-bar,.diagram-box,.audit-table-wrap,.prose table,.diag-pill-bar{
+  -webkit-mask-image:none!important;mask-image:none!important}
+/* Filters: explicit colours both themes, visible scrollbar hint */
+main .filter-bar{background:transparent;padding:4px 2px 12px;margin:22px 0;
+  scrollbar-width:thin;scrollbar-color:rgba(51,25,10,.5) rgba(51,25,10,.12)}
+main .filter-bar::-webkit-scrollbar{height:6px;display:block}
+main .filter-bar::-webkit-scrollbar-track{background:rgba(51,25,10,.12);border-radius:999px}
+main .filter-bar::-webkit-scrollbar-thumb{background:rgba(51,25,10,.5);border-radius:999px}
+html[data-theme="dark"] main .filter-bar{scrollbar-color:rgba(255,210,62,.6) rgba(255,246,233,.14)}
+html[data-theme="dark"] main .filter-bar::-webkit-scrollbar-track{background:rgba(255,246,233,.14)}
+html[data-theme="dark"] main .filter-bar::-webkit-scrollbar-thumb{background:rgba(255,210,62,.6)}
+@media(max-width:760px){
+  main .filter-bar{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;margin:20px 0;padding:4px 2px 12px}
+  main .filter-bar .filter-btn{flex:0 0 auto;white-space:nowrap}
+}
+
+/* 2) Diagrams visible inline, both themes: cream paper box,
+      SVG scales to box on desktop, scrolls legible on mobile */
+.diagram-box{background:#fff6e3!important;color:#33190a;overflow-x:auto;
+  -webkit-overflow-scrolling:touch;scrollbar-width:thin;
+  scrollbar-color:rgba(51,25,10,.5) rgba(51,25,10,.12)}
+.diagram-box::-webkit-scrollbar{height:6px;display:block}
+.diagram-box::-webkit-scrollbar-track{background:rgba(51,25,10,.12);border-radius:999px}
+.diagram-box::-webkit-scrollbar-thumb{background:rgba(51,25,10,.5);border-radius:999px}
+.diagram-box svg{display:block;width:100%;height:auto;max-width:100%}
+.diagram-box h3,.diagram-box p{color:#33190a!important}
+@media(max-width:760px){
+  .diagram-box svg{width:680px;max-width:none;min-width:680px}
+}
+/* Pipeline step 4 (dark rect) stays intentional on cream box;
+   its text pins cream/yellow in both themes */
+.diagram-box svg rect[fill="#161615"]{fill:#33190a}
+.diagram-box svg text[fill="#60a5fa"]{fill:#ffd23e}
+.diagram-box svg text[fill="#faf9f6"]{fill:#fff6e8}
+.diagram-box svg text[fill="#d4d4d8"]{fill:#ffe9bd}
+
+/* 3) Table fits card, no internal scroll, Status always visible */
+.audit-table-wrap{overflow-x:visible!important;max-width:100%;background:#fff}
+.audit-table{min-width:0!important;width:100%;table-layout:fixed}
+.audit-table th,.audit-table td{padding:11px 10px;vertical-align:top;
+  overflow-wrap:break-word;word-break:normal;hyphens:none}
+.audit-table th:first-child,.audit-table td:first-child{position:static;
+  box-shadow:none;width:36%}
+.audit-table th:nth-child(2),.audit-table td:nth-child(2){width:38%}
+.audit-table th:nth-child(3),.audit-table td:nth-child(3){width:26%}
+.audit-table code{white-space:normal;overflow-wrap:anywhere;word-break:normal;
+  font-size:.82em}
+html[data-theme="dark"] .audit-table-wrap{background:#40260f}
+@media(max-width:760px){
+  .audit-table{font-size:.86rem}
+  .audit-table th,.audit-table td{padding:9px 7px}
+  .audit-table th:first-child,.audit-table td:first-child{width:38%}
+  .audit-table th:nth-child(2),.audit-table td:nth-child(2){width:34%}
+  .audit-table th:nth-child(3),.audit-table td:nth-child(3){width:28%}
+  .audit-table code{font-size:.76rem;letter-spacing:-.02em}
+}
+
+/* 4) Lightbox: fit width first, pan/scroll both axes, hint bar */
+.lightbox-stage{overflow:auto!important;-webkit-overflow-scrolling:touch;
+  touch-action:pan-x pan-y;overscroll-behavior:contain;background:#fff6e3}
+html[data-theme="dark"] .lightbox-stage{background:#2e1a0a}
+.lightbox-stage img{width:100%;max-width:100%;height:auto;display:block}
+.lightbox-svg-host{min-width:0;width:100%}
+.lightbox-svg-host svg{width:100%;height:auto;display:block}
+@media(max-width:760px){
+  .lightbox-stage img{width:720px;max-width:none}
+  .lightbox-svg-host{width:720px;min-width:720px}
+  .lightbox-bar::after{content:"Scroll to pan";flex:0 0 auto;
+    font-size:.8rem;font-weight:800;opacity:.75}
+  .lightbox-shell{width:100%}
+}
+
+/* 5) Skills clone bar: explicit dark bar + cream code, light too
+      (was cream-on-cream when card rules washed the bar out) */
+main .install-bar{background:#33190a!important;color:#fff6e8!important;
+  border-radius:20px}
+main .install-bar code{background:transparent!important;color:#ffe9bd!important;
+  -webkit-text-fill-color:#ffe9bd;opacity:1}
+main .install-bar .copy-email-btn{background:var(--yellow);color:#33190a;
+  -webkit-text-fill-color:#33190a}
+main .install-bar .copy-status{color:#ffd23e!important}
+
+/* 6) Dark contrast sweep: no dark-blue small text/links on dark.
+      Cream-card exceptions keep blue-deep on cream. */
+html[data-theme="dark"] main a{color:#9fd0ff}
+html[data-theme="dark"] main a.btn,html[data-theme="dark"] main .btn{
+  color:inherit}
+html[data-theme="dark"] main .rd3-card a,html[data-theme="dark"] main .rd3-step a,
+html[data-theme="dark"] main .hero .prose a,html[data-theme="dark"] main .rd3-cream a,
+html[data-theme="dark"] main .diagram-box a{color:#0b4fa8}
+html[data-theme="dark"] main .sample-card h3 a,html[data-theme="dark"] main .work-card h3 a,
+html[data-theme="dark"] main .skill-card h3 a{color:#fff6e8}
+html[data-theme="dark"] main .card-meta,html[data-theme="dark"] main .meta,
+html[data-theme="dark"] main .label,html[data-theme="dark"] main small{
+  color:#e8cfa3}
+html[data-theme="dark"] .copy-status,html[data-theme="dark"] .about-prose .copy-status,
+html[data-theme="dark"] #copy-email-status{color:#ffd23e!important;opacity:1;
+  background:transparent}
+html[data-theme="dark"] body.page--about- .hero .about-prose,
+html[data-theme="dark"] body.page--about- .hero .prose{
+  background:#40260f!important;color:#fff3da!important}
+html[data-theme="dark"] body.page--about- .about-prose li,
+html[data-theme="dark"] body.page--about- .about-prose p{color:#fff3da}
+
+/* 7) About photo: real image, no blank blue block */
+.headshot{background:#ffe9bd;object-fit:cover;display:block}
+.about-intro .headshot{width:190px;height:190px}
+@media(max-width:760px){.about-intro .headshot{width:150px;height:150px}}
+/* About H1 clear of starburst badge */
+.hero h1{max-width:calc(100% - 170px)}
+@media(max-width:760px){.hero h1{max-width:100%}}
+
+/* 8) Back-to-top: smaller, clear of content controls */
+.back-to-top{width:44px;height:44px;right:14px;bottom:14px;z-index:70;
+  opacity:.94}
+@media(max-width:760px){.back-to-top{width:42px;height:42px;right:10px;
+  bottom:calc(10px + env(safe-area-inset-bottom,0px))}}
+
+/* 9) Lever result persists: never reveal-hidden, slot/result pinned */
+.rd3-lever-wrap{opacity:1!important;transform:none!important}
+.rd3-lever-result{min-height:0}
+.rd3-result-card{background:var(--cream)!important;color:var(--brown)!important;
+  opacity:1!important;visibility:visible!important}
+.rd3-result-card p{color:var(--brown)!important;opacity:1}
+.rd3-slot{opacity:1;visibility:visible}
+
+/* 10) Creative Shorts: frame left, body fills rest, no empty right */
+.short-showcase-card{display:grid;width:100%;
+  grid-template-columns:minmax(180px,300px) minmax(0,1fr);gap:0;
+  align-items:stretch}
+.short-showcase-body{min-width:0;align-self:center}
+@media(max-width:760px){
+  .short-showcase-card{grid-template-columns:1fr}
+  .short-video-frame{margin:0 auto}
+}
+
+/* 11) Stats: number over label, same baseline, no wrap drift */
+@media(min-width:761px){
+  .hero .stats-strip,.stats-strip{align-items:start}
+  .stats-strip .stat,.stats-strip>div{display:flex;flex-direction:column;
+    gap:4px;align-items:flex-start;min-width:0}
+  .stat-num{line-height:1}
+  .stat-label{line-height:1.3}
+}
+
+/* 12) Writing cards: no empty middles (no forced equal height) */
+main .work-grid,main .sample-grid{align-items:start}
+main .work-card,main .sample-card{height:auto}
+main .sample-card>.card-meta,main .work-card .card-meta{margin-top:14px}
+
+/* 13) Inline code spacing around parentheses/punctuation */
+main :not(pre)>code{margin:0 .1em;padding:.06em .34em}
+.prose code,.section-desc code{letter-spacing:0}
+
+/* ===== v22 preview-iterated fixes (devtools/screenshot verified) ===== */
+/* 1 Shorts: main .sample-card flex (0,1,1) beat .short-showcase-card grid */
+main .short-showcase-card{display:grid;grid-template-columns:minmax(180px,300px) minmax(0,1fr)}
+@media(max-width:760px){main .short-showcase-card{grid-template-columns:1fr}}
+/* 2 inline code spacing in prose: no padded gaps inside parentheses */
+main p code,main li code{padding:.02em .18em;margin:0 .05em;letter-spacing:0}
+/* 3 footer: no tall empty tail */
+.site-footer,footer{padding-bottom:28px}
+.footer-inner{padding-bottom:0}
+/* 4 back-to-top: smaller, softer overlap */
+.back-to-top{width:40px;height:40px;opacity:.88}
+@media(max-width:760px){.back-to-top{width:38px;height:38px;right:10px}}
+/* 5 diagram scroll hint (no mask: masks render black on iOS) */
+@media(max-width:760px){
+ .diagram-scroll,.workflow-diagram-wrap{position:relative}
+}
+/* 6 About dark: prose card follows theme, links stay readable */
+[data-theme="dark"] .about-prose,[data-theme="dark"] main .prose-card{background:#40260f;color:#fff3da}
+[data-theme="dark"] .about-prose a,[data-theme="dark"] main .prose-card a{color:#9fd0ff}
+/* 7 mobile stats: 3 across, no orphan third row */
+@media(max-width:760px){
+ .stats-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+ .stats-strip .stat b,.stats-strip>div b{font-size:1.35rem}
+ .stats-strip .stat span,.stats-strip>div span{font-size:.78rem;line-height:1.25}
+}
+/* v22b preview iteration */
+@media(max-width:760px){
+ .stats-strip>div:last-child:nth-child(odd){grid-column:auto}
+ .stats-strip>div:last-child{flex-direction:column;align-items:flex-start}
+}

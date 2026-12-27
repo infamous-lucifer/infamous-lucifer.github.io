@@ -1307,3 +1307,22 @@ button.diag-card {
 [data-theme="dark"] .diag-bar-track{background:#5a3a1a}
 [data-theme="dark"] .diag-bar-fill{background:var(--yellow)}
 .diag-progress{background:#e8d5b5}
+
+/* v21 dark contrast: no dark-blue text/links/labels on dark */
+[data-theme="dark"] #diag-app a,[data-theme="dark"] .diag-card a,
+[data-theme="dark"] .diag-resource-card a{color:#9fd0ff}
+[data-theme="dark"] .diag-track-label,[data-theme="dark"] .diag-pillar-label,
+[data-theme="dark"] .diag-meta,[data-theme="dark"] .diag-kicker,
+[data-theme="dark"] .diag-card small{color:#e8cfa3}
+[data-theme="dark"] .diag-blind-btn{color:#9fd0ff;border-color:#9fd0ff!important}
+[data-theme="dark"] .diag-opt{color:#fff3da}
+[data-theme="dark"] .diag-progress{background:#5a3a1a}
+[data-theme="dark"] .diag-progress-bar{background:var(--yellow)}
+
+/* v22: track meta labels/links dark contrast (no-class spans in JS markup) */
+[data-theme="dark"] .diag-card-meta span,[data-theme="dark"] .diag-card-meta a,
+[data-theme="dark"] .diag-card .diag-card-meta{color:#9fd0ff}
+[data-theme="dark"] .diag-card a{color:#9fd0ff}
+[data-theme="dark"] .diag-card-foot span,[data-theme="dark"] .diag-card-foot a{color:#9fd0ff}
+.diag-flag-btn,button[class*=flag]{color:#7a4a21}
+[data-theme="dark"] .diag-flag-btn,[data-theme="dark"] button[class*=flag]{color:#e8cfa3}

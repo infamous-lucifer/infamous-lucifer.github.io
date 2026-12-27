@@ -111,7 +111,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261227v20-{{ cssHash }}">
+  <link rel="stylesheet" href="/css/style.css?v=20261227v22-{{ cssHash }}">
   <script>
     (function() {
       const saved = localStorage.getItem('theme');
@@ -235,6 +235,12 @@
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08});
 els.forEach(function(e){io.observe(e)});})();
+</script>
+<script>
+/* v21: Resume PDF always new tab (download attr removed in templates;
+   this catches any template the patch missed) */
+document.querySelectorAll('a[href*="Resume"][href$=".pdf"],a[href*="resume"][href$=".pdf"]').forEach(function(a){
+  a.removeAttribute('download');a.target='_blank';a.rel='noopener noreferrer';});
 </script>
 </body>
 </html>

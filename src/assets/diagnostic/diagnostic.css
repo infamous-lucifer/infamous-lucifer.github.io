@@ -1,3 +1,20 @@
+/* Diagnostic app — concept remake v6. Engine/questions untouched.
+   Screens: cream ground, white soft cards, Fredoka headings,
+   blue/yellow/red states, dashed I-don't-know. */
+#diag-app{font-family:var(--body)}
+#diag-app h2,#diag-app h3,.diag-card-title,.diag-stem{font-family:var(--display);color:var(--brown)}
+.diag-card,.diag-quiz-shell,.diag-shared-card,.diag-quickstart,.diag-resource-card,.diag-review-item{
+  background:#fff;border:0!important;border-radius:28px;box-shadow:var(--soft)}
+.diag-opt{border:0!important;border-radius:20px;background:var(--cream);font-weight:700;
+  box-shadow:0 4px 14px rgba(51,25,10,.08);transition:transform .15s}
+.diag-opt:hover{transform:translateY(-2px)}
+.diag-blind-btn{border:2px dashed var(--blue)!important;border-radius:999px;background:#fff;color:var(--blue-deep);font-weight:900}
+.diag-kpi{background:var(--yellow);border-radius:24px;box-shadow:var(--soft-sm)}
+.diag-kpi-val{font-family:var(--display);color:var(--brown)}
+.diag-progress-bar{background:var(--blue);border-radius:999px}
+[data-theme="dark"] .diag-card,[data-theme="dark"] .diag-quiz-shell,[data-theme="dark"] .diag-shared-card,
+[data-theme="dark"] .diag-quickstart,[data-theme="dark"] .diag-resource-card{background:#40260f}
+[data-theme="dark"] #diag-app h2,[data-theme="dark"] #diag-app h3,[data-theme="dark"] .diag-stem{color:var(--yellow)}
 /* Scoped styles for /diagnostic/ reusing portfolio design tokens */
 
 :root {
@@ -10,8 +27,8 @@
   --diag-blind: #92400e;
   --diag-blind-soft: rgba(217, 119, 6, 0.13);
   --diag-blind-bar: #d97706;
-  --diag-radius: 12px;
-  --diag-radius-sm: 8px;
+  --diag-radius: 28px;
+  --diag-radius-sm: 16px;
 }
 
 [data-theme="dark"] {
@@ -89,7 +106,7 @@ body.diag-focus-shared #diag-app {
   padding: 1.15rem 1.35rem;
   margin-bottom: 1.25rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   box-shadow: var(--glass-shadow);
 }
@@ -205,7 +222,7 @@ body.diag-focus-shared #diag-app {
   gap: 0.95rem;
   padding: 1.45rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   box-shadow: var(--glass-shadow);
   color: var(--text);
@@ -343,7 +360,7 @@ button.diag-card {
   gap: 0.25rem;
   padding: 0.28rem;
   border-radius: 10px;
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface-alt);
   max-width: 100%;
   flex-wrap: wrap;
@@ -387,7 +404,7 @@ button.diag-card {
   min-height: 44px;
   padding: 0.45rem 0.95rem;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   color: var(--muted);
   font-family: var(--sans);
@@ -439,7 +456,7 @@ button.diag-card {
   min-height: 76px;
   padding: 0.9rem 1rem;
   border-radius: 10px;
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   color: var(--text);
   font-family: var(--sans);
@@ -483,7 +500,7 @@ button.diag-card {
   margin: 0 auto;
   padding: 1.75rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   box-shadow: var(--glass-shadow);
   min-width: 0;
@@ -520,7 +537,7 @@ button.diag-card {
   margin-bottom: 1.5rem;
   border-radius: 999px;
   background: var(--surface-alt);
-  border: 1px solid var(--border);
+  border: 0;
   overflow: hidden;
 }
 
@@ -589,7 +606,7 @@ button.diag-card {
   min-height: 52px;
   padding: 0.9rem 1rem;
   border-radius: 10px;
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--bg);
   color: var(--text);
   font-family: var(--sans);
@@ -616,7 +633,7 @@ button.diag-card {
   width: 28px;
   height: 28px;
   border-radius: 6px;
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   color: var(--muted);
   font-size: 0.78rem;
@@ -712,7 +729,7 @@ button.diag-card {
   margin: 0.2rem 0 1.25rem;
   padding: 1rem 1.15rem;
   border-radius: 10px;
-  border: 1px solid var(--border);
+  border: 0;
   border-left: 4px solid var(--accent);
   background: var(--surface-alt);
   font-size: 0.92rem;
@@ -800,7 +817,7 @@ button.diag-card {
   gap: 0.25rem;
   padding: 1.1rem 1.2rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   box-shadow: var(--glass-shadow);
   min-width: 0;
@@ -833,7 +850,7 @@ button.diag-card {
   padding: 1.35rem 1.45rem;
   margin-bottom: 1.5rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   box-shadow: var(--glass-shadow);
 }
@@ -881,7 +898,7 @@ button.diag-card {
   height: 14px;
   border-radius: 999px;
   background: var(--surface-alt);
-  border: 1px solid var(--border);
+  border: 0;
   overflow: visible;
 }
 
@@ -916,7 +933,7 @@ button.diag-card {
   margin-bottom: 1.5rem;
   padding: 1.15rem 1.3rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   box-shadow: var(--glass-shadow);
 }
@@ -953,7 +970,7 @@ button.diag-card {
   min-height: 44px;
   padding: 0.55rem 0.85rem;
   border-radius: var(--diag-radius-sm);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface-alt);
   color: var(--text);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -995,7 +1012,7 @@ button.diag-card {
   margin-bottom: 2.25rem;
   padding: 1.35rem 1.45rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface-alt);
 }
 
@@ -1024,7 +1041,7 @@ button.diag-card {
   gap: 0.55rem;
   padding: 1.05rem 1.15rem;
   border-radius: 10px;
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   min-width: 0;
   overflow-wrap: anywhere;
@@ -1067,7 +1084,7 @@ button.diag-card {
 .diag-review-item {
   padding: 1.15rem 1.3rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   border-left: 4px solid var(--border);
   background: var(--surface);
   font-size: 0.92rem;
@@ -1118,7 +1135,7 @@ button.diag-card {
   margin: 0 auto;
   padding: 1.85rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   box-shadow: var(--glass-shadow);
 }
@@ -1128,7 +1145,7 @@ button.diag-card {
 .diag-error {
   padding: 1.25rem 1.4rem;
   border-radius: var(--diag-radius);
-  border: 1px solid var(--border);
+  border: 0;
   background: var(--surface);
   font-size: 0.94rem;
   color: var(--muted);
@@ -1231,7 +1248,7 @@ button.diag-card {
   padding: 0.08em 0.34em;
   border-radius: 5px;
   background: var(--surface-alt);
-  border: 1px solid var(--border);
+  border: 0;
   color: inherit;
   word-break: break-word;
 }

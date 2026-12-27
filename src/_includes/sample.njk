@@ -2,10 +2,10 @@
 layout: base.njk
 ---
 <article class="sample-article">
-  <div class="container narrow">
-    <a href="/writing/#samples" class="back-link">&larr; All Writing Samples</a>
 
     <header class="article-header">
+      <div class="container">
+      <a href="/writing/#samples" class="back-link">&larr; All Writing Samples</a>
       <div class="pill-row">
         <span class="pill accent">{{ niche }}</span>
         <span class="pill">{{ format or 'Long-Form SEO Guide' }}</span>
@@ -43,7 +43,9 @@ layout: base.njk
         </div>
         {% endif %}
       </aside>
+      </div>
     </header>
+    <div class="container narrow">
 
     {% set bodyHtml = content | stripH1 | addHeadingIds | lazyArticleImages %}
     {% set tocItems = bodyHtml | extractToc %}

@@ -110,9 +110,8 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v={{ cssHash }}">
-  <link rel="stylesheet" href="/css/redesign.css?v=20261227v5">
   <script>
     (function() {
       const saved = localStorage.getItem('theme');
@@ -122,11 +121,11 @@
     })();
   </script>
 </head>
-<body class="page-{{ page.url | replace('/', '-') }}">
+<body class="page--{{ page.url | replace("/", "-") }}">
   <a href="#main-content" class="skip-link">Skip to content</a>
 
   <header class="site-header">
-    <div class="container nav-inner">
+    <div class="nav-inner">
       <a href="/" class="brand">Akshat Singh</a>
       <div class="nav-controls">
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode" aria-pressed="false">◐</button>
@@ -153,7 +152,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="footer-inner">
       <p class="footer-brand"><span class="footer-name">Akshat Singh</span><span class="footer-sub">SEO Content, GEO &amp; AI Workflows</span></p>
       <div class="footer-links">
         <a href="/writing/">Writing</a>
@@ -231,5 +230,11 @@
       }
     })();
   </script>
+<script>
+(function(){var els=document.querySelectorAll('.rd3-reveal,.sample-card,.work-card,.skill-card,.video-card');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08});
+els.forEach(function(e){io.observe(e)});})();
+</script>
 </body>
 </html>

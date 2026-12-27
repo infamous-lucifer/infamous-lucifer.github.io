@@ -2,10 +2,10 @@
 layout: base.njk
 ---
 <article class="sample-article work-article">
-  <div class="container narrow">
-    <a href="/writing/#live-work" class="back-link">&larr; All Published Client Work</a>
 
     <header class="article-header">
+      <div class="container">
+      <a href="/writing/#live-work" class="back-link">&larr; All Published Client Work</a>
       <div class="pill-row">
         <span class="pill accent">{{ format }}</span>
         <span class="pill">{{ client }}</span>
@@ -69,7 +69,9 @@ layout: base.njk
           </div>
         </div>
       </aside>
+      </div>
     </header>
+    <div class="container narrow">
 
     <div class="prose">
       {{ content | stripH1 | safe }}

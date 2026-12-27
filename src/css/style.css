@@ -1408,3 +1408,38 @@ html[data-theme="dark"] .rd3 .rd3-result-card a{background:var(--blue);color:#ff
   .site-footer{padding-bottom:96px}
   .cta-row .btn{min-height:52px}
 }
+
+/* ===== v16: remaining iPhone defects =====
+   1) Home hero darker-blue art panel still sliced right side both
+      modes: concept art image has its own dark background rectangle;
+      radial mask edge stayed visible on iPhone. Remove art entirely
+      on mobile - flat saturated field, no edge, copy unobstructed.
+   2) Writing/Skills filters black band, labels invisible both modes:
+      swipe-row mask + iOS button text-fill. Drop mask, pin explicit
+      bg/text pairs + -webkit-text-fill-color at high specificity. */
+@media(max-width:760px){
+  .rd3-hero-art,.rd3-hero-art.is-active{display:none!important;opacity:0!important}
+  .filter-bar{background:transparent;-webkit-mask-image:none;mask-image:none}
+}
+main .filter-bar{background:transparent}
+main .filter-bar .filter-btn{-webkit-appearance:none;appearance:none;
+  background:#fff;color:#33190a;-webkit-text-fill-color:#33190a;opacity:1}
+main .filter-bar .filter-btn.active,
+main .filter-bar .filter-btn[aria-pressed="true"]{
+  background:var(--blue);color:#fff;-webkit-text-fill-color:#fff}
+main .filter-bar .filter-btn:hover{background:var(--yellow);color:#33190a;
+  -webkit-text-fill-color:#33190a}
+main .filter-bar .search-input{background:#fff;color:#2b1a0c;
+  -webkit-text-fill-color:#2b1a0c;opacity:1}
+main .filter-bar .search-input::placeholder{color:#7a5a40;opacity:1}
+html[data-theme="dark"] main .filter-bar .filter-btn{
+  background:#4a2d12;color:#fff3da;-webkit-text-fill-color:#fff3da}
+html[data-theme="dark"] main .filter-bar .filter-btn.active,
+html[data-theme="dark"] main .filter-bar .filter-btn[aria-pressed="true"]{
+  background:var(--blue);color:#fff;-webkit-text-fill-color:#fff}
+html[data-theme="dark"] main .filter-bar .filter-btn:hover{
+  background:var(--yellow);color:#33190a;-webkit-text-fill-color:#33190a}
+html[data-theme="dark"] main .filter-bar .search-input{
+  background:#40260f;color:#fff3da;-webkit-text-fill-color:#fff3da}
+html[data-theme="dark"] main .filter-bar .search-input::placeholder{
+  color:#d8b98f;opacity:1}

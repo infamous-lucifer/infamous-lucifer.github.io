@@ -1286,3 +1286,17 @@ button.diag-card {
   .diag-pill-bar::-webkit-scrollbar{display:none}
   .diag-pill-btn{flex:0 0 auto;white-space:nowrap;min-height:44px}
 }
+
+/* v16 dark: unfinished-session (resume) card was cream accent-soft
+   bg with dark-flipped near-white var(--text). Pin dark pair.
+   Audit same pattern: topic tag / flag hover / selected+hover
+   options also used cream accent-soft in dark. */
+[data-theme="dark"] .diag-resume{background:#40260f;border-color:var(--yellow);color:#fff3da}
+[data-theme="dark"] .diag-resume-copy{color:#fff3da}
+[data-theme="dark"] .diag-resume-copy span{color:#d8b98f}
+[data-theme="dark"] .diag-resume-copy strong,
+[data-theme="dark"] .diag-resume h2,[data-theme="dark"] .diag-resume h3{color:var(--yellow)}
+[data-theme="dark"] .diag-topic-tag{background:#4a2d12;color:#ffe9bd}
+[data-theme="dark"] .diag-flag-link:hover{background:#4a2d12;color:#ffe9bd}
+[data-theme="dark"] .diag-opt:hover:not(:disabled),
+[data-theme="dark"] .diag-opt.selected{background:#5a3a1a;color:#fff3da}

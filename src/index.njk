@@ -205,8 +205,8 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
       <div class="rd3-lever-result" id="rd-lever-result" aria-live="polite"></div>
     </div>
     <div class="rd3-lever-machine">
-      <div class="rd3-lever-track" aria-hidden="true">
-        <div class="rd3-lever-arm" id="rd-lever-arm"><span class="rd3-lever-knob">PULL</span></div>
+      <div class="rd3-lever-track" id="rd-lever-track">
+        <div class="rd3-lever-arm" id="rd-lever-arm"><span class="rd3-lever-knob" id="rd-lever-knob" role="button" tabindex="0" aria-label="Drag down to pull the lever">PULL</span></div>
       </div>
       <div class="rd3-lever-base" aria-hidden="true"></div>
       <button class="btn rd3-btn-cream rd3-lever-btn" type="button" id="rd-lever">Pull it</button>
@@ -332,7 +332,7 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
   var leverBtn=document.getElementById("rd-lever"), arm=document.getElementById("rd-lever-arm"),
       slotText=document.getElementById("rd-slot-text"), result=document.getElementById("rd-lever-result"),
       lastPick=-1, pulling=false;
-  leverBtn.addEventListener("click",function(){
+  function pullLever(){
     if(pulling)return; pulling=true; leverBtn.disabled=true; result.innerHTML="";
     var idx; do{idx=Math.floor(Math.random()*picks.length);}while(idx===lastPick);
     lastPick=idx;
@@ -350,6 +350,46 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
       if(ticks>=14||delay>420){land();return;}
       setTimeout(tick,delay);
     })();
+  }
+  leverBtn.addEventListener("click",pullLever);
+  /* Draggable knob: pointer drag down past threshold triggers same spin. */
+  var knob=document.getElementById("rd-lever-knob"), track=document.getElementById("rd-lever-track"),
+      drag=null;
+  function setArm(angle){
+    arm.style.transition="none";
+    arm.style.transform="rotate("+angle+"deg)";
+    knob.style.transform="translateX(-50%) rotate("+(-angle)+"deg)";
+  }
+  function releaseArm(){
+    arm.style.transition="transform .45s cubic-bezier(.3,.7,.3,1)";
+    knob.style.transition="transform .45s cubic-bezier(.3,.7,.3,1)";
+    arm.style.transform=""; knob.style.transform="";
+    setTimeout(function(){arm.style.transition="";knob.style.transition="";},480);
+  }
+  knob.addEventListener("pointerdown",function(e){
+    if(pulling)return;
+    drag={y:e.clientY,id:e.pointerId,fired:false};
+    knob.setPointerCapture(e.pointerId);
+    knob.classList.add("is-grabbing");
+    e.preventDefault();
+  });
+  knob.addEventListener("pointermove",function(e){
+    if(!drag||e.pointerId!==drag.id)return;
+    var dy=Math.max(0,e.clientY-drag.y);
+    var angle=-16+Math.min(dy/150,1)*58;
+    setArm(angle);
+    if(dy>=95&&!drag.fired){drag.fired=true;releaseArm();pullLever();}
+    e.preventDefault();
+  });
+  function endDrag(e){
+    if(!drag||e.pointerId!==drag.id)return;
+    if(!drag.fired)releaseArm();
+    drag=null; knob.classList.remove("is-grabbing");
+  }
+  knob.addEventListener("pointerup",endDrag);
+  knob.addEventListener("pointercancel",endDrag);
+  knob.addEventListener("keydown",function(e){
+    if(e.key==="Enter"||e.key===" "||e.key==="ArrowDown"){e.preventDefault();pullLever();}
   });
 
   /* ---------- Scroll reveal + funnel auto-run ---------- */

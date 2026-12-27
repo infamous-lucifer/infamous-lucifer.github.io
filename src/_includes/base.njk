@@ -112,7 +112,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v={{ cssHash }}">
-  <link rel="stylesheet" href="/css/redesign.css">
+  <link rel="stylesheet" href="/css/redesign.css?v=20261227v5">
   <script>
     (function() {
       const saved = localStorage.getItem('theme');
@@ -122,7 +122,7 @@
     })();
   </script>
 </head>
-<body>
+<body class="page-{{ page.url | replace('/', '-') }}">
   <a href="#main-content" class="skip-link">Skip to content</a>
 
   <header class="site-header">
@@ -154,7 +154,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong>Akshat Singh</strong> | SEO Content, GEO &amp; AI Workflows.</p>
+      <p class="footer-brand"><span class="footer-name">Akshat Singh</span><span class="footer-sub">SEO Content, GEO &amp; AI Workflows</span></p>
       <div class="footer-links">
         <a href="/writing/">Writing</a>
         <a href="/systems/">Systems</a>

@@ -50,3 +50,26 @@
 .diag-actions button,.diag-quickstart-actions button,.diag-resume-actions button{
   border:0!important;background:#f0442e!important;box-shadow:0 10px 28px rgba(51,25,10,.2)}
 .diag-error{border:0!important}
+
+/* v4.1 diagnostic button contrast audit — 2026-12-27.
+   Every pair sets background AND color; share/toggle/disabled covered. */
+.diag-opt{color:#33190a!important}
+.diag-opt:hover{color:#33190a!important}
+.diag-blind-btn{color:#33190a!important}
+.diag-blind-btn:hover,.diag-blind-btn.selected,.diag-blind-btn[aria-pressed="true"]{
+  background:#ffc21c!important;color:#33190a!important}
+.diag-mode-btn,.diag-pill-btn,.diag-set-btn,.diag-mode-toggle button{color:#3d1e08!important}
+.diag-mode-toggle button{background:#fffdf7!important;border-radius:999px!important;
+  padding:10px 20px!important;font-weight:800!important;cursor:pointer}
+.diag-mode-btn.active,.diag-pill-btn.active,.diag-set-btn.active,.diag-mode-toggle button.active,
+.diag-mode-btn[aria-pressed="true"],.diag-pill-btn[aria-pressed="true"],
+.diag-mode-toggle button[aria-pressed="true"]{background:#0173e8!important;color:#fff!important}
+.diag-actions button,.diag-quickstart-actions button,.diag-resume-actions button,
+.diag-share-row .btn,.diag-quiz-foot .btn{
+  background:#d93420!important;color:#fff!important;border:0!important;border-radius:999px!important;
+  font-family:"Fredoka",sans-serif!important;font-weight:600!important;padding:13px 26px!important;cursor:pointer}
+.diag-actions .btn:not(.primary),.diag-share-row .btn:not(.primary),
+.diag-quiz-foot .btn:not(.primary),.diag-quickstart-actions .btn:not(.primary){
+  background:#fffdf7!important;color:#3d1e08!important;box-shadow:0 10px 28px rgba(51,25,10,.14)}
+#diag-app .btn:disabled,.diag-blind-btn:disabled{
+  background:#ead9c2!important;color:#6b4a33!important;opacity:1!important}

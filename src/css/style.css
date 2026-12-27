@@ -1074,3 +1074,135 @@ main .sample-card,main .video-card,main .skill-card{display:flex;flex-direction:
 main .video-card .video-body{flex:1;display:flex;flex-direction:column}
 main .video-card .video-body .card-meta,main .sample-card>.card-meta{margin-top:auto;padding-top:18px}
 .diag-callout{align-self:start}
+
+/* ===== v14: responsive system (320-1920, phones/Android/iPad/laptop) =====
+   Audit: nav clipped 768 + squeezed 1024; rail overlaid 768-1280;
+   fixed grid minima clipped 320; tap targets <44px; tables squeezed
+   with no scroll affordance; clamp minima oversized at 320; cols-3
+   single-wide at 768; article h1 jumped at 760/761. Fluid first,
+   breakpoints only where layout structure changes. */
+/* Fluid container + type (no discontinuity at any width) */
+.container,.footer-inner{padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}
+.rd3-wrap{padding-left:clamp(16px,4vw,44px);padding-right:clamp(16px,4vw,44px)}
+.hero h1{font-size:clamp(34px,3.2vw + 20px,80px)}
+.article-header h1{font-size:clamp(30px,4vw + 16px,76px)}
+.section-head h2,.section>h2{font-size:clamp(30px,3vw + 18px,68px)}
+.rd3-title{font-size:clamp(38px,5vw + 18px,104px)}
+.rd3-hero-copy h1{font-size:clamp(52px,10.8vw,158px)}
+.prose h2{font-size:clamp(26px,2.4vw + 16px,44px)}
+.footer-name{font-size:clamp(44px,8vw,128px)}
+img,video,svg,iframe{max-width:100%}
+.rd3-slot{min-width:min(420px,100%)}
+.install-bar code{overflow-wrap:anywhere}
+/* Grids: minima can never exceed the container (320px safe) */
+.cols-2{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
+.sample-grid,.work-grid,.video-grid,.make-grid,.skill-grid,.creative-grid,.short-grid{
+  grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.sample-grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))}
+.brief-grid{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+.work-metrics-grid{grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr))}
+.rd3-funnel{grid-template-columns:minmax(min(280px,100%),520px) 1fr}
+.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,32px)}
+.diagram-box{overflow-x:auto}
+/* Tap targets >=44px everywhere interactive */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px}
+.filter-btn,.card-meta-btn,.preview-btn,.lightbox-close,.copy-email-btn,
+a.pill,button.pill,.faq-item summary,.toc-box summary,
+[class*="preset"] button,button[class*="preset"],.rd3-lever-preset{
+  min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.faq-item summary,.toc-box summary{display:flex}
+.footer-links a,.back-link{display:inline-flex;align-items:center;min-height:44px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px}
+.theme-btn,.nav-toggle{width:44px;height:44px;flex:0 0 auto}
+.search-input{min-height:48px}
+.rd3-rail-arrow{width:44px;height:44px}
+/* Tables: scrollable with affordance + sticky first column */
+.audit-table-wrap{position:relative;overflow-x:auto;-webkit-overflow-scrolling:touch;
+  background:linear-gradient(to right,#fff 30%,rgba(255,255,255,0)),
+             linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0,
+             radial-gradient(farthest-side at 0 50%,rgba(51,25,10,.22),transparent),
+             radial-gradient(farthest-side at 100% 50%,rgba(51,25,10,.22),transparent) 100% 0;
+  background-repeat:no-repeat;background-size:44px 100%,44px 100%,16px 100%,16px 100%;
+  background-attachment:local,local,scroll,scroll}
+.audit-table{min-width:600px}
+.audit-table th:first-child,.audit-table td:first-child{position:sticky;left:0;z-index:1;
+  box-shadow:6px 0 12px rgba(51,25,10,.10)}
+.audit-table td:first-child{background:#fff}
+.audit-table tr:nth-child(even) td:first-child{background:#fff3da}
+.prose table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.prose th,.prose td{min-width:120px}
+[data-theme="dark"] .audit-table td:first-child{background:#40260f}
+[data-theme="dark"] .audit-table tr:nth-child(even) td:first-child{background:#4a2d12}
+/* Nav: hamburger to 1100 (768 clip + 1024 squeeze), shrink 1101-1280 */
+@media(max-width:1280px){
+  .nav-links a{padding:8px 12px;font-size:.95rem}
+  .nav-inner{gap:10px}
+}
+@media(max-width:1100px){
+  .nav-toggle{display:flex}
+  .nav-controls{margin-left:auto}
+  .nav-links{display:none;position:absolute;top:76px;right:16px;left:16px;width:auto;
+    flex-direction:column;align-items:stretch;border-radius:28px;padding:14px}
+  .nav-links.open{display:flex}
+  .nav-links a{text-align:center;justify-content:center;padding:12px;white-space:normal;min-height:48px}
+  .cols-3{grid-template-columns:repeat(2,1fr)}
+  .rd3-steps,.rd3-videos{grid-template-columns:repeat(2,1fr)}
+  .rd3-step:nth-child(even){transform:rotate(1.4deg)}
+}
+/* Rail: no side overlay below 1280; bottom row, 48px thumbs */
+@media(max-width:1279px){
+  .rd3-rail{flex-direction:row;top:auto;bottom:20px;right:50%;transform:translateX(50%)}
+  .rd3-rail-arrow{transform:rotate(-90deg)}
+  .rd3-rail-thumb{width:48px;height:48px}
+  .rd3-hero-wrap{padding-bottom:104px}
+}
+/* Tablet portrait / large phone landscape */
+@media(max-width:820px){
+  .rd3-grid-2,.rd3-funnel,.rd3-lever-wrap{grid-template-columns:1fr}
+  .rd3-tips{grid-template-columns:1fr}
+  .rd3-badge{width:96px;height:96px;font-size:.92rem;top:88px;right:16px}
+  .page-badge{width:92px;height:92px;font-size:.82rem;top:16px}
+  .hero{padding-top:clamp(56px,8vh,72px)}
+  .stats-strip{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .about-intro{flex-direction:column;align-items:flex-start}
+}
+/* Phones incl. Android 344/360/393/412/430 */
+@media(max-width:640px){
+  .cols-3{grid-template-columns:1fr}
+  .rd3-steps,.rd3-videos{grid-template-columns:1fr}
+  .rd3-hero-copy h1{font-size:clamp(46px,15.5vw,84px)}
+  .rd3-title{font-size:clamp(36px,11vw,58px)}
+  .rd3-skills .rd3-skills-num{font-size:clamp(120px,38vw,230px)}
+  .rd3-funnel-num{font-size:clamp(64px,20vw,120px)}
+  .rd3-badge{width:84px;height:84px;font-size:.82rem;top:80px;right:12px}
+  .page-badge{width:80px;height:80px;font-size:.75rem;padding:12px}
+  .sample-card,.skill-card,.brief-card,.diagram-box,.toc-box,.seo-preview{padding:20px}
+  .work-card-body{padding:20px 20px 6px}.work-card-footer{padding:0 20px 20px}
+  .video-body,.creative-teaser-body,.flagship-video-body,.short-showcase-body{padding:20px}
+  .rd3-card,.rd3-step{padding:22px}
+  .diag-callout{padding:24px}
+  .audit-table{min-width:520px}
+  .audit-table th,.audit-table td{padding:10px 12px}
+  .search-input{width:100%}
+  .headshot{width:150px;height:150px}
+  .rd3-lever-track{height:260px}
+  pre{font-size:.85rem;padding:16px}
+  .cta-row .btn{flex:1 1 auto}
+}
+/* Smallest phones 320 */
+@media(max-width:380px){
+  body{font-size:16.5px}
+  .brand{font-size:.98rem;padding:8px 14px}
+  .nav-inner{padding-left:12px;padding-right:12px;gap:8px}
+  .container,.footer-inner,.rd3-wrap{padding-left:16px;padding-right:16px}
+  .stats-strip{grid-template-columns:1fr 1fr;padding:20px 16px}
+  .stat-num{font-size:26px}
+  .rd3-quiz button{padding:14px}
+  .rd3-key{width:32px;height:32px}
+  .footer-name{font-size:clamp(40px,13vw,56px)}
+}
+/* Large screens: keep measure, don't stretch type past caps */
+@media(min-width:1600px){
+  :root{--wrap:1360px}
+  .rd3-wrap{max-width:1360px}
+}

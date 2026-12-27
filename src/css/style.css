@@ -934,3 +934,124 @@ main .video-card:last-child,main .creative-teaser-card:last-child,
 main .diagram-box:last-child,main .brief-card:last-child,
 main .work-metric-card:last-child,main .toc-box:last-child,
 main .seo-preview:last-child{margin-bottom:0}
+
+/* ===== v12: grid-gap specificity + dark-mode contrast ===== */
+/* 1) Doubled row gaps: v11 reset `.sample-grid>*` is (0,1,0), the stacked
+   margin `main .sample-card` is (0,1,1) and won inside grids, so row gap
+   = grid gap + card margin (~105px vs ~52px column gap). Reset at higher
+   specificity for every grid container x card type pairing. Stacked
+   full-width cards (outside grids) keep their v11 margin. */
+main .sample-grid>.sample-card,main .sample-grid>.work-card,main .sample-grid>.video-card,
+main .sample-grid>.skill-card,main .sample-grid>.short-showcase-card,
+main .sample-grid>.flagship-video-card,main .sample-grid>.creative-teaser-card,
+main .sample-grid>.make-card-wide,main .sample-grid>.diagram-box,main .sample-grid>.brief-card,
+main .work-grid>.sample-card,main .work-grid>.work-card,main .work-grid>.video-card,
+main .video-grid>.sample-card,main .video-grid>.video-card,main .video-grid>.work-card,
+main .video-grid>.short-showcase-card,main .video-grid>.flagship-video-card,
+main .make-grid>.sample-card,main .make-grid>.make-card-wide,main .make-grid>.video-card,
+main .make-grid>.skill-card,main .make-grid>.diagram-box,
+main .skill-grid>.sample-card,main .skill-grid>.skill-card,
+main .cols-2>.sample-card,main .cols-2>.work-card,main .cols-2>.video-card,
+main .cols-2>.skill-card,main .cols-2>.diagram-box,main .cols-2>.brief-card,
+main .cols-2>.toc-box,main .cols-2>.seo-preview,
+main .short-grid>.short-showcase-card,main .short-grid>.sample-card,main .short-grid>.video-card,
+main .creative-grid>.creative-teaser-card,main .creative-grid>.sample-card,
+main .creative-grid>.video-card,main .creative-grid>.short-showcase-card,
+main .work-metrics-grid>.work-metric-card,main .brief-grid>.brief-card,
+main .metrics-grid>.work-metric-card,main .metrics-grid>.brief-card,
+main .sample-grid>*,main .work-grid>*,main .video-grid>*,main .make-grid>*,
+main .skill-grid>*,main .cols-2>*,main .short-grid>*,main .creative-grid>*,
+main .work-metrics-grid>*,main .brief-grid>*,main .metrics-grid>*{margin-bottom:0}
+
+/* 2) Dark mode audit. Saturated hero/field colours stay; only dark-brown
+   surfaces get cream text, light-blue links, dark header. */
+/* Header strip was light tan (cream frost) in dark */
+[data-theme="dark"] .site-header{background:color-mix(in srgb,#241207 86%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+[data-theme="dark"] .nav-links,[data-theme="dark"] .theme-btn,[data-theme="dark"] .nav-toggle{
+  background:rgba(64,38,15,.96);color:#fff3da}
+[data-theme="dark"] .nav-links a{color:#fff3da}
+[data-theme="dark"] .nav-links a:hover{background:var(--yellow);color:var(--brown)}
+[data-theme="dark"] .nav-links a[aria-current="page"]{background:var(--blue);color:#fff}
+[data-theme="dark"] .nav-links a:last-child{background:var(--yellow);color:var(--brown)}
+[data-theme="dark"] .nav-links a:last-child:hover{background:var(--red-deep);color:#fff}
+[data-theme="dark"] .nav-toggle-bar{background:#fff3da}
+/* Every card type dark (v5 only covered sample/work/brief/toc/seo/empty) */
+[data-theme="dark"] .skill-card,[data-theme="dark"] .video-card,
+[data-theme="dark"] .flagship-video-card,[data-theme="dark"] .short-showcase-card,
+[data-theme="dark"] .creative-teaser-card,[data-theme="dark"] .work-metric-card,
+[data-theme="dark"] .diagram-box,[data-theme="dark"] .make-card-wide,
+[data-theme="dark"] .audit-table-wrap,[data-theme="dark"] .prose table{
+  background:#40260f;color:#fff3da}
+[data-theme="dark"] .workflow-shot-wrap,[data-theme="dark"] .zoomable-img-wrap,
+[data-theme="dark"] .zoomable-svg-frame{background:#2e1a0a}
+/* Card H3 titles were near-black brown on dark brown: cream everywhere.
+   Excludes cream homepage cards (.rd3-card/.rd3-step/.rd3-video keep brown)
+   and yellow/red/blue fields whose headings already inherit correctly. */
+[data-theme="dark"] main .sample-card h3,[data-theme="dark"] main .work-card h3,
+[data-theme="dark"] main .video-card h3,[data-theme="dark"] main .video-body h3,
+[data-theme="dark"] main .skill-card h3,[data-theme="dark"] main .brief-card h3,
+[data-theme="dark"] main .flagship-video-card h3,[data-theme="dark"] main .short-showcase-card h3,
+[data-theme="dark"] main .creative-teaser-card h3,[data-theme="dark"] main .make-card-wide h3,
+[data-theme="dark"] main .diagram-box h3,[data-theme="dark"] main .toc-box h3,
+[data-theme="dark"] main .seo-preview h3,[data-theme="dark"] main .work-metric-card h3,
+[data-theme="dark"] main .sample-card h2,[data-theme="dark"] main .work-card h2,
+[data-theme="dark"] main .skill-card h2,[data-theme="dark"] main .video-card h2,
+[data-theme="dark"] .faq-item summary,[data-theme="dark"] .toc-box summary,
+[data-theme="dark"] .sample-card h3 a,[data-theme="dark"] .work-card h3 a{color:#fff6e8}
+[data-theme="dark"] .sample-card h3 a:hover,[data-theme="dark"] .work-card h3 a:hover{color:var(--yellow)}
+/* Section/prose headings on dark fields */
+[data-theme="dark"] .section-head h2,[data-theme="dark"] .section>h2,
+[data-theme="dark"] .prose h2{color:var(--yellow)}
+[data-theme="dark"] .prose h3,[data-theme="dark"] .prose h4{color:#ffd98a}
+[data-theme="dark"] .section-desc,[data-theme="dark"] .prose{color:#fff3da}
+/* Links: blue-deep on dark brown was low contrast -> light blue + yellow underline.
+   Scoped to dark surfaces; hero/field links keep their field pairs below. */
+[data-theme="dark"] main .sample-card a,[data-theme="dark"] main .work-card a,
+[data-theme="dark"] main .video-card a,[data-theme="dark"] main .skill-card a,
+[data-theme="dark"] main .brief-card a,[data-theme="dark"] main .flagship-video-card a,
+[data-theme="dark"] main .short-showcase-card a,[data-theme="dark"] main .creative-teaser-card a,
+[data-theme="dark"] main .make-card-wide a,[data-theme="dark"] main .toc-box a,
+[data-theme="dark"] main .seo-preview a,[data-theme="dark"] .prose a,
+[data-theme="dark"] .faq-item a,[data-theme="dark"] .card-meta a{
+  color:#8ec5ff;text-decoration:underline;text-decoration-color:var(--yellow);
+  text-decoration-thickness:2px;text-underline-offset:3px}
+[data-theme="dark"] main .sample-card a:hover,[data-theme="dark"] main .work-card a:hover,
+[data-theme="dark"] .prose a:hover{color:var(--yellow)}
+/* Card title links stay cream (not link-blue), buttons keep button pairs */
+[data-theme="dark"] main .sample-card h3 a,[data-theme="dark"] main .work-card h3 a{
+  color:#fff6e8;text-decoration:none}
+[data-theme="dark"] main .sample-card a.btn,[data-theme="dark"] main .work-card a.btn,
+[data-theme="dark"] main .video-card a.btn,[data-theme="dark"] main .skill-card a.btn,
+[data-theme="dark"] .diag-callout a.btn{text-decoration:none}
+[data-theme="dark"] .card-meta{color:#d8b98f}
+[data-theme="dark"] .card-meta>span{background:#4a2d12;color:#fff3da}
+[data-theme="dark"] .card-meta-btn,[data-theme="dark"] .preview-btn{
+  background:var(--yellow);color:var(--brown)}
+[data-theme="dark"] .brief-label,[data-theme="dark"] .serp-title{color:#8ec5ff}
+[data-theme="dark"] .work-metric-val{color:#ff8a6b}
+[data-theme="dark"] .copy-status{color:#8ec5ff}
+/* Tables / code / misc dark surfaces */
+[data-theme="dark"] .audit-table td,[data-theme="dark"] .prose td{color:#fff3da}
+[data-theme="dark"] .audit-table tr:nth-child(even) td,
+[data-theme="dark"] .prose tr:nth-child(even) td{background:#4a2d12}
+[data-theme="dark"] .ok-cell{color:#86efac}
+[data-theme="dark"] :not(pre)>code{background:#4a2d12;color:#ffd98a}
+[data-theme="dark"] a>code{background:#4a2d12;color:#8ec5ff}
+[data-theme="dark"] a:hover>code{background:var(--yellow);color:var(--brown)}
+[data-theme="dark"] .prose blockquote{background:#4a2d12;color:#fff3da}
+[data-theme="dark"] .lightbox-shell{background:#40260f;color:#fff3da}
+[data-theme="dark"] .lightbox-bar{color:#fff6e8}
+[data-theme="dark"] .search-input::placeholder{color:#d8b98f}
+[data-theme="dark"] .empty-state h2,[data-theme="dark"] .empty-state h3{color:#fff6e8}
+/* Hero prose card: keep readable paper card in dark too (field unchanged),
+   but pin its text/links so dark link rules above don't wash it out */
+[data-theme="dark"] .hero .prose,[data-theme="dark"] .hero .about-prose{
+  background:var(--paper);color:var(--ink)}
+[data-theme="dark"] .hero .prose h2,[data-theme="dark"] .hero .about-prose h2{color:var(--brown)}
+[data-theme="dark"] .hero .prose a,[data-theme="dark"] .hero .about-prose a{
+  color:var(--blue-deep);text-decoration-color:var(--yellow-deep)}
+/* Homepage cream cards keep brown headings in dark (readable as-is) */
+[data-theme="dark"] .rd3-card h3,[data-theme="dark"] .rd3-step h3,
+[data-theme="dark"] .rd3-video h3{color:var(--rd-brown)}
+[data-theme="dark"] .rd3-cream a{color:var(--blue-deep)}

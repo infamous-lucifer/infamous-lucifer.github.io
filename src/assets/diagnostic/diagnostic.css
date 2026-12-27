@@ -1261,3 +1261,16 @@ button.diag-card {
     transition: none;
   }
 }
+
+/* v12 dark: links light blue + yellow underline on dark cards;
+   option/blind buttons readable; headings already yellow in dark */
+[data-theme="dark"] #diag-app a{color:#8ec5ff;text-decoration:underline;
+  text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:3px}
+[data-theme="dark"] #diag-app a:hover{color:var(--yellow)}
+[data-theme="dark"] #diag-app a.btn{text-decoration:none}
+[data-theme="dark"] .diag-card-title,[data-theme="dark"] .diag-review-item{color:#fff3da}
+[data-theme="dark"] .diag-review-item{background:#40260f}
+[data-theme="dark"] .diag-opt{background:#4a2d12;color:#fff3da}
+[data-theme="dark"] .diag-blind-btn{background:#40260f;color:#8ec5ff;border-color:#8ec5ff!important}
+[data-theme="dark"] .diag-kpi{background:var(--yellow);color:var(--brown)}
+[data-theme="dark"] .diag-kpi-val{color:var(--brown)}

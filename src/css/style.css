@@ -1055,3 +1055,22 @@ main .work-metrics-grid>*,main .brief-grid>*,main .metrics-grid>*{margin-bottom:
 [data-theme="dark"] .rd3-card h3,[data-theme="dark"] .rd3-step h3,
 [data-theme="dark"] .rd3-video h3{color:var(--rd-brown)}
 [data-theme="dark"] .rd3-cream a{color:var(--blue-deep)}
+
+/* ===== v13: homepage dark specificity + equal visual grid gaps ===== */
+html[data-theme="dark"] body .site-header{background:#241207;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+html[data-theme="dark"] .rd3 .rd3-work .work-card,
+html[data-theme="dark"] .rd3 .rd3-work .sample-card{background:#40260f;color:#fff3da}
+html[data-theme="dark"] .rd3 .rd3-work .work-card h3,
+html[data-theme="dark"] .rd3 .rd3-work .work-card h3 a,
+html[data-theme="dark"] .rd3 .rd3-work .sample-card h3 a{color:#fff6e8;text-decoration:none}
+html[data-theme="dark"] .rd3 .rd3-work .work-card h3 a:hover{color:var(--yellow)}
+html[data-theme="dark"] .rd3 .rd3-work .work-card p{color:#fff3da}
+html[data-theme="dark"] .rd3 .rd3-work .work-card .card-meta a,
+html[data-theme="dark"] .rd3 .rd3-work .sample-card .card-meta a{color:#8ec5ff;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:3px}
+html[data-theme="dark"] .rd3 .rd3-work .work-card .card-meta a:hover{color:var(--yellow)}
+main .sample-grid,main .work-grid,main .video-grid,main .make-grid,main .skill-grid,main .cols-2,main .short-grid,main .creative-grid{align-items:stretch;gap:clamp(24px,3.5vw,40px)}
+main .sample-grid>*,main .work-grid>*,main .video-grid>*,main .make-grid>*,main .skill-grid>*,main .cols-2>*,main .short-grid>*,main .creative-grid>*{margin-bottom:0}
+main .sample-card,main .video-card,main .skill-card{display:flex;flex-direction:column}
+main .video-card .video-body{flex:1;display:flex;flex-direction:column}
+main .video-card .video-body .card-meta,main .sample-card>.card-meta{margin-top:auto;padding-top:18px}
+.diag-callout{align-self:start}

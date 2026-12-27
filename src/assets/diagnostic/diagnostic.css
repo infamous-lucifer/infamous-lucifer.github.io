@@ -1300,3 +1300,10 @@ button.diag-card {
 [data-theme="dark"] .diag-flag-link:hover{background:#4a2d12;color:#ffe9bd}
 [data-theme="dark"] .diag-opt:hover:not(:disabled),
 [data-theme="dark"] .diag-opt.selected{background:#5a3a1a;color:#fff3da}
+
+/* v20: progress track visible in dark */
+[data-theme="dark"] .diag-progress{background:#5a3a1a}
+[data-theme="dark"] .diag-progress-bar{background:var(--yellow)}
+[data-theme="dark"] .diag-bar-track{background:#5a3a1a}
+[data-theme="dark"] .diag-bar-fill{background:var(--yellow)}
+.diag-progress{background:#e8d5b5}

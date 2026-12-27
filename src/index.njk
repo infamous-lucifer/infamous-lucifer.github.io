@@ -335,14 +335,25 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
   var leverBtn=document.getElementById("rd-lever"), arm=document.getElementById("rd-lever-arm"),
       slotText=document.getElementById("rd-slot-text"), result=document.getElementById("rd-lever-result"),
       lastPick=-1, pulling=false;
+  function showPick(idx){
+    slotText.textContent=picks[idx][0];
+    result.innerHTML='<div class="rd3-result-card"><p>'+picks[idx][1]+'</p><a href="'+picks[idx][2]+'">Go &rarr;</a></div>';
+  }
+  /* v23: restore last lever result after reload/navigation */
+  try{
+    var savedPick=parseInt(localStorage.getItem("rd-lever-pick"),10);
+    if(savedPick>=0&&savedPick<picks.length){
+      lastPick=savedPick;showPick(savedPick);leverBtn.textContent="Pull again";
+    }
+  }catch(e){}
   function pullLever(){
     if(pulling)return; pulling=true; leverBtn.disabled=true; result.innerHTML="";
     var idx; do{idx=Math.floor(Math.random()*picks.length);}while(idx===lastPick);
     lastPick=idx;
     animatePull(window.__leverT||0);
     function land(){
-      slotText.textContent=picks[idx][0];
-      result.innerHTML='<div class="rd3-result-card"><p>'+picks[idx][1]+'</p><a href="'+picks[idx][2]+'">Go &rarr;</a></div>';
+      showPick(idx);
+      try{localStorage.setItem("rd-lever-pick",String(idx));}catch(e){}
       pulling=false; leverBtn.disabled=false; leverBtn.textContent="Pull again";
     }
     if(reduce){land();return;}

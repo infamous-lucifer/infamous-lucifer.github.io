@@ -26,3 +26,27 @@
   box-shadow:0 5px 0 rgba(59,36,22,.9)}
 .diag-error{background:#ffe3dc!important;border:2px solid #e8452c!important;border-radius:20px!important;padding:20px!important}
 @media(max-width:720px){.diag-card,.diag-quiz-shell{padding:20px!important}}
+
+/* Type fix v2: diagnostic.css uses var(--serif)/var(--sans) — remap + force inherit on controls */
+:root{--serif:"Fredoka","Nunito Sans",system-ui,sans-serif;--sans:"Nunito Sans",system-ui,-apple-system,sans-serif}
+#diag-app,#diag-app p,#diag-app li,#diag-app td{font-family:var(--sans)}
+#diag-app h1,#diag-app h2,#diag-app h3,#diag-app button{font-family:var(--serif)}
+#diag-app button,#diag-app input,#diag-app select,#diag-app textarea{font:inherit}
+#diag-app code,#diag-app pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+
+/* v3 softening: borderless, soft shadows, concept colours (engine untouched) */
+.diag-card,.diag-quiz-shell,.diag-resource-card,.diag-review-item,.diag-resume{
+  border:0!important;background:#fff6e9!important;box-shadow:0 18px 44px rgba(51,25,10,.16)!important}
+.diag-opt{border:0!important;box-shadow:0 10px 28px rgba(51,25,10,.14)}
+.diag-opt:hover{background:#ffc21c!important}
+.diag-opt-key{background:#0173e8!important}
+.diag-blind-btn{border:0!important;box-shadow:0 10px 28px rgba(51,25,10,.14)}
+.diag-mode-btn,.diag-pill-btn,.diag-set-btn{border:0!important;box-shadow:0 10px 28px rgba(51,25,10,.12)}
+.diag-mode-btn.active,.diag-pill-btn.active,.diag-set-btn.active,
+.diag-mode-btn[aria-pressed="true"],.diag-pill-btn[aria-pressed="true"]{background:#0173e8!important;color:#fff!important}
+.diag-bar-fill{background:#f0442e!important}
+.diag-kpi{background:#ffc21c!important;border:0!important;box-shadow:0 10px 28px rgba(51,25,10,.14)}
+.diag-explain{border-left:6px solid #0173e8!important}
+.diag-actions button,.diag-quickstart-actions button,.diag-resume-actions button{
+  border:0!important;background:#f0442e!important;box-shadow:0 10px 28px rgba(51,25,10,.2)}
+.diag-error{border:0!important}

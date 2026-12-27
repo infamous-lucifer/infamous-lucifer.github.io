@@ -1,0 +1,28 @@
+/* Diagnostic restyle layer — 2026-12-27. Load after diagnostic.css. Engine untouched. */
+#diag-app{font-family:"Nunito Sans",system-ui,sans-serif;color:#2b1a10}
+.diag-card,.diag-quiz-shell,.diag-resource-card,.diag-review-item,.diag-resume{
+  background:#fffdf7!important;border:2px solid #3b2416!important;border-radius:28px!important;
+  box-shadow:0 10px 0 rgba(59,36,22,.12),0 24px 48px rgba(59,36,22,.14)!important;padding:28px!important}
+.diag-card-title{font-family:"Fredoka",sans-serif!important;font-size:1.5rem!important;color:#3b2416!important}
+.diag-opt{display:block;width:100%;text-align:left;background:#fff!important;border:2px solid #3b2416!important;
+  border-radius:18px!important;padding:16px 20px!important;margin:10px 0!important;font-weight:700!important;cursor:pointer}
+.diag-opt:hover{background:#ffc61a!important}
+.diag-opt-key{background:#2f7fe0!important;color:#fff!important;border-radius:999px!important;padding:2px 11px!important;font-weight:800}
+.diag-blind-btn{background:#fff6e5!important;border:2px dashed #3b2416!important;border-radius:999px!important;
+  padding:12px 24px!important;font-weight:800!important;cursor:pointer}
+.diag-blind-btn:hover{background:#ffc61a!important}
+.diag-mode-btn,.diag-pill-btn,.diag-set-btn{border:2px solid #3b2416!important;border-radius:999px!important;
+  background:#fffdf7!important;padding:10px 20px!important;font-weight:800!important;cursor:pointer}
+.diag-mode-btn.active,.diag-pill-btn.active,.diag-set-btn.active,
+.diag-mode-btn[aria-pressed="true"],.diag-pill-btn[aria-pressed="true"]{background:#2f7fe0!important;color:#fff!important}
+.diag-progress,.diag-progress-bar,.diag-bar-track{background:#ead9c2!important;border-radius:999px!important;height:14px!important;overflow:hidden}
+.diag-bar-fill{background:#e8452c!important;border-radius:999px!important}
+.diag-kpi{background:#ffc61a!important;border:2px solid #3b2416!important;border-radius:24px!important;padding:20px!important}
+.diag-kpi-val{font-family:"Fredoka",sans-serif!important;font-size:2.4rem!important;color:#3b2416!important}
+.diag-explain{background:#fff6e5!important;border-left:6px solid #2f7fe0!important;border-radius:16px!important;padding:18px 22px!important}
+.diag-actions button,.diag-quickstart-actions button,.diag-resume-actions button{
+  border:2px solid #3b2416!important;border-radius:999px!important;background:#e8452c!important;color:#fff!important;
+  font-family:"Fredoka",sans-serif!important;font-weight:600!important;padding:13px 26px!important;cursor:pointer;
+  box-shadow:0 5px 0 rgba(59,36,22,.9)}
+.diag-error{background:#ffe3dc!important;border:2px solid #e8452c!important;border-radius:20px!important;padding:20px!important}
+@media(max-width:720px){.diag-card,.diag-quiz-shell{padding:20px!important}}

@@ -7,27 +7,102 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
 ---
 <section class="hero">
   <div class="container">
-    <span class="eyebrow">Akshat Singh &bull; SEO Content Writer &amp; Side-Project Builder</span>
-    <h1>SEO Writing, Research Tools &amp; Automated Workflows.</h1>
-    <p class="hero-sub">
-      I write articles that show up in Google and AI answers, build small tools that automate repetitive research, and make explainer videos with code. Over 150 published pages across business, software, legal, healthcare, and home services, backed by <a href="/skills/">24 open-source AI skills</a>.
-    </p>
-    <div class="cta-row">
-      <a href="/assets/Akshat-Singh-SEO-Content-Writer-Resume.pdf" class="btn primary" download>Download Resume (PDF)</a>
+    <div class="rd-hero blue" id="rd-hero">
+      <div class="rd-badge">1,600<br>questions</div>
+      <span class="eyebrow">Akshat Singh &bull; SEO content writer &bull; Mohali</span>
+      <h1 id="rd-hero-title">Know your gaps.</h1>
+      <p class="hero-sub" id="rd-hero-sub">I built a diagnostic that checks what you actually know about SEO and content writing. Twenty questions to start. It shows you where you are solid and where you are guessing.</p>
+      <div class="cta-row">
+        <a class="btn primary" id="rd-hero-cta" href="/diagnostic/">Take the diagnostic &nearr;</a>
+        <a class="btn" href="/assets/Akshat-Singh-SEO-Content-Writer-Resume.pdf" download>Resume (PDF)</a>
+      </div>
+      <div class="rd-switch" role="group" aria-label="Explore">
+        <button type="button" data-state="0" aria-pressed="true">The diagnostic</button>
+        <button type="button" data-state="1" aria-pressed="false">IntentScout</button>
+        <button type="button" data-state="2" aria-pressed="false">Videos</button>
+      </div>
+      <img class="rd-hero-img" id="rd-hero-img" src="/images/concept/concept-0.webp" alt="" loading="eager">
     </div>
-
+    <div class="rd-marquee" aria-hidden="true">150+ live pages &#10022; 75+ brands &#10022; WebSpero since Jan 2025 &#10022; Mohali, India &#10022; 1,600 diagnostic questions &#10022; 24 free SEO &amp; GEO skills &#10022;</div>
     <div class="stats-strip">
-      <div>
-        <span class="stat-num">150+</span>
-        <span class="stat-label">Live published pages shipped</span>
+      <div><span class="stat-num">150+</span><span class="stat-label">Live published pages</span></div>
+      <div><span class="stat-num">75+</span><span class="stat-label">Brands and domains</span></div>
+      <div><span class="stat-num">1,600</span><span class="stat-label">Diagnostic questions</span></div>
+      <div><span class="stat-num">24</span><span class="stat-label">Free SEO &amp; GEO skills</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Most people have never tested what they know.</h2>
+    <p class="hero-sub">They have read the blogs. They have used the tools. Then a real situation lands on their desk and they find out what they actually know. I built this diagnostic for that moment.</p>
+    <div class="rd-grid" style="margin-top:32px">
+      <div class="rd-card rd-quiz">
+        <h3>Try one question</h3>
+        <p><strong>Sessions are flat but orders are up. What do you check first?</strong></p>
+        <button type="button" data-answer="wrong">A. Rewrite every title tag on the site</button>
+        <button type="button" data-answer="right">B. Which pages and channels drive orders, and what changed in conversion</button>
+        <button type="button" data-answer="wrong">C. Buy more backlinks to push traffic up</button>
+        <button type="button" data-answer="skip">? I don&rsquo;t know</button>
+        <p class="rd-feedback" id="rd-quiz-feedback" aria-live="polite"></p>
       </div>
-      <div>
-        <span class="stat-num">75+</span>
-        <span class="stat-label">Client brands &amp; domains served</span>
+      <div class="rd-card yellow">
+        <h3>Who it helps</h3>
+        <p><strong>01</strong> You doubt your own knowledge and want an honest answer.</p>
+        <p><strong>02</strong> You are preparing for interviews and want your weak areas first.</p>
+        <p><strong>03</strong> You manage a team and want a quick read on where someone stands.</p>
+        <p><strong>04</strong> You are hiring for an SEO or content role and want a screening step before the call.</p>
+        <div class="cta-row"><a class="btn primary" href="/diagnostic/">Take the 20 questions &nearr;</a></div>
       </div>
-      <div>
-        <span class="stat-num">{{ collections.work.length + collections.samples.length }}</span>
-        <span class="stat-label">Curated showcases &amp; samples</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="rd-card blue">
+      <h2>100 pages enter. 1 citation leaves.</h2>
+      <p class="hero-sub">Ask an AI one question and it splits your question into hidden sub-questions, scores pages by meaning, then narrows the field down to the source it cites.</p>
+      <div class="rd-funnel-num" id="rd-funnel-num">100</div>
+      <p id="rd-funnel-label"><strong>Candidate pages, all hoping to be cited.</strong></p>
+      <div class="cta-row"><button class="btn primary" type="button" id="rd-funnel-btn">Run the funnel</button>
+      <a class="btn" href="https://youtu.be/xPORt7JYxGk" target="_blank" rel="noopener noreferrer">Watch it explained &nearr;</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>People ask in public. Catch the ask.</h2>
+    <p class="hero-sub">Every day, someone posts asking which tool to buy or who to hire. I wanted to catch those moments without scrolling all day, so I built IntentScout. Here is exactly what it does.</p>
+    <div class="rd-steps" style="margin-top:30px">
+      <div class="rd-step"><div class="rd-big">4h</div><h3>It checks</h3><p>Every 4 hours it looks through new posts on Hacker News and Reddit in my niche.</p></div>
+      <div class="rd-step"><div class="rd-big">&times;1</div><h3>It dedupes</h3><p>Anything it has already seen gets skipped, so no post gets scored twice.</p></div>
+      <div class="rd-step"><div class="rd-big">7+</div><h3>It scores</h3><p>Up to 15 new posts go to Gemini at once. Each one gets a score for how close that person is to buying.</p></div>
+      <div class="rd-step"><div class="rd-big">AM</div><h3>It digests</h3><p>Anything scoring 7 or higher lands in a dashboard. One email each morning brings me the best ones with a suggested reply.</p></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn primary" href="https://github.com/infamous-lucifer/intent-scout" target="_blank" rel="noopener noreferrer">Read the code &nearr;</a>
+      <a class="btn" href="/systems/">See my systems &nearr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="rd-grid">
+      <div class="rd-card red">
+        <h2>Hard ideas, under a minute.</h2>
+        <p>I make short videos about things I want to understand properly. So far that has meant AI search, prompt caching and one game engine trick. The next one could be about anything.</p>
+        <div class="cta-row"><a class="btn" href="/creative/">Watch the videos &nearr;</a>
+        <a class="btn" href="https://www.youtube.com/@infamous.akshat" target="_blank" rel="noopener noreferrer">YouTube &nearr;</a></div>
+      </div>
+      <div class="rd-card">
+        <div class="rd-big">24</div>
+        <h2>SEO &amp; GEO skills, ready to use.</h2>
+        <p>Free skills for AI agents, built from the work I do every day. Take them, use them, tell me what breaks.</p>
+        <div class="cta-row"><a class="btn primary" href="/skills/">Get the skills &nearr;</a></div>
       </div>
     </div>
   </div>
@@ -36,36 +111,24 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
 <section class="section">
   <div class="container">
     <div class="section-head">
-
-<h2>Published Agency &amp; Client Work</h2>
-      <a href="/writing/#live-work">View all {{ collections.work.length }} live pages &rarr;</a>
+      <h2>Published work</h2>
+      <a href="/writing/#live-work">View all live pages &rarr;</a>
     </div>
-
     <div class="sample-grid cols-2">
       {% for item in collections.work %}
       {% if loop.index <= 2 %}
       <article class="sample-card work-card">
-        <div>
-          <a href="{{ item.url }}" class="work-card-thumb" aria-label="Read breakdown of {{ item.data.title }}">
-            <div class="work-thumb-top">
-              <span class="work-thumb-domain">{{ item.data.liveDomain }}</span>
-              <span class="work-thumb-badge">{{ item.data.highlightStat }}</span>
-            </div>
-            <div class="work-thumb-headline">{{ item.data.cardHeadline }}</div>
-          </a>
-          <div class="work-card-body">
-            <div class="pill-row">
-              <span class="pill accent">{{ item.data.format }}</span>
-              <span class="pill">{{ item.data.client }}</span>
-            </div>
-            <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
-            <p>{{ item.data.description }}</p>
+        <a href="{{ item.url }}" class="work-card-thumb" aria-label="Read breakdown of {{ item.data.title }}">
+          <div class="work-thumb-top">
+            <span class="work-thumb-domain">{{ item.data.liveDomain }}</span>
+            <span class="work-thumb-badge">{{ item.data.highlightStat }}</span>
           </div>
-        </div>
-        <div class="card-meta work-card-footer">
-          <a href="{{ item.url }}">Read Breakdown &rarr;</a>
-          <a href="{{ item.data.liveUrl }}" target="_blank" rel="noopener noreferrer">Live Page &nearr;</a>
-        </div>
+          <div class="work-thumb-headline">{{ item.data.cardHeadline }}</div>
+        </a>
+        <div class="pill-row"><span class="pill accent">{{ item.data.format }}</span><span class="pill">{{ item.data.client }}</span></div>
+        <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
+        <p>{{ item.data.description }}</p>
+        <div class="card-meta"><a href="{{ item.url }}">Read breakdown &rarr;</a></div>
       </article>
       {% endif %}
       {% endfor %}
@@ -73,203 +136,63 @@ imageAlt: Akshat Singh, SEO content writer (150+ live pages across 75+ brands)
   </div>
 </section>
 
-<section class="section section-tight">
+<section class="section">
   <div class="container">
-    <div class="section-head">
-      <h2>Featured Writing Samples</h2>
-      <a href="/writing/#samples">View all {{ collections.samples.length }} samples &rarr;</a>
-    </div>
-
-    <div class="sample-grid cols-2">
-      {% set shownSamples = 0 %}
-      {% for sample in collections.samples %}
-        {% if sample.data.featured and shownSamples < 2 %}
-        {% set shownSamples = shownSamples + 1 %}
-        <article class="sample-card">
-          <div>
-            <div class="pill-row">
-              <span class="pill accent">{{ sample.data.niche }}</span>
-              <span class="pill">{{ sample.data.format or 'SEO Guide' }}</span>
-            </div>
-            <h3><a href="{{ sample.url }}">{{ sample.data.title }}</a></h3>
-            <p>{{ sample.data.description }}</p>
-          </div>
-          <div class="card-meta">
-            <span>{{ sample.data.clientSector }}</span>
-            <span>{{ sample.data.wordCount | formatWords }}</span>
-          </div>
-        </article>
-        {% endif %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section section-tight" id="featured-systems">
-  <div class="container">
-    <div class="section-head">
-      <h2>Featured Systems &amp; Builds</h2>
-      <a href="/systems/">Explore all systems &rarr;</a>
-    </div>
-
-    <div class="make-grid">
-      <article class="sample-card video-card">
-        <div class="workflow-shot-wrap dark-frame" data-preview-src="/images/projects/intent-scout-dashboard.jpg" data-preview-title="IntentScout: Live Dashboard" data-preview-theme="dark">
-          <img src="/images/projects/intent-scout-dashboard.jpg" alt="IntentScout dashboard showing scored community posts from potential buyers" width="2000" height="1123" loading="lazy" decoding="async" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/projects/intent-scout-dashboard.jpg" data-preview-title="IntentScout: Live Dashboard" data-preview-theme="dark" aria-label="Full screen preview of IntentScout dashboard">Full Screen</button>
-        </div>
-        <div class="video-body">
-          <div>
-            <div class="pill-row">
-              <span class="pill accent">Live Tool</span>
-              <span class="pill">Cloudflare Workers</span>
-            </div>
-            <h3><a href="/systems/#projects">IntentScout: Finds Potential Buyers Automatically</a></h3>
-            <p>Checks online communities every 4 hours, uses AI to spot people actively looking for help, saves the results in D1, and emails a morning digest with suggested replies.</p>
-          </div>
-          <div class="card-meta">
-            <a href="https://github.com/infamous-lucifer/intent-scout" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
-            <a href="https://intent-scout.bikshat062.workers.dev" target="_blank" rel="noopener noreferrer">Live Dashboard &nearr;</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="sample-card video-card">
-        <div class="workflow-shot-wrap" data-preview-src="/images/workflows/make-editorial-qa-pipeline.png" data-preview-title="Make.com Workflow 05: Two-Step AI Writing &amp; Editing Review">
-          <img src="/images/workflows/make-editorial-qa-pipeline.png" alt="Diagram of a Make.com workflow that drafts an article and checks it for quality" width="1600" height="762" loading="lazy" decoding="async" class="workflow-shot">
-          <button type="button" class="preview-btn" data-preview-src="/images/workflows/make-editorial-qa-pipeline.png" data-preview-title="Make.com Workflow 05: Two-Step AI Writing &amp; Editing Review" aria-label="Full screen preview of Make.com writing and quality-check workflow">Full Screen</button>
-        </div>
-        <div class="video-body">
-          <div>
-            <div class="pill-row">
-              <span class="pill accent">No-Code Workflows</span>
-              <span class="pill">5 Make.com Workflows</span>
-            </div>
-            <h3><a href="/systems/#make-automation">No-Code SEO &amp; Writing Automations</a></h3>
-            <p>Five working Make.com workflows that handle repetitive agency tasks: writing article briefs, auditing live pages, comparing competitors, sorting sales leads, and reviewing drafts for quality.</p>
-          </div>
-          <div class="card-meta">
-            <a href="/systems/#make-automation">See All 5 Workflows &rarr;</a>
-            <span>Google Workspace + Gemini</span>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section section-tight" id="featured-creative">
-  <div class="container">
-    <div class="section-head">
-      <h2>Creative &amp; Video Lab</h2>
-      <a href="/creative/">Explore all 6 videos &rarr;</a>
-    </div>
-
-    <article class="sample-card creative-teaser-card">
-      <a href="/creative/" class="creative-teaser-thumb" aria-label="Watch How AI Search Picks ONE Source to Cite in the Creative Lab">
-        <img src="/assets/videos/how-ai-search-cites-cover.jpg" alt="Cover image for the video How AI Search Picks ONE Source to Cite" width="1280" height="720" loading="lazy" decoding="async">
-      </a>
-      <div class="creative-teaser-body">
-        <div>
-          <div class="pill-row">
-            <span class="pill accent">Code-Built Video</span>
-            <span class="pill">4 Landscape + 2 Vertical</span>
-          </div>
-          <h3><a href="/creative/">How AI Search Picks One Source &amp; 5 More Code-Built Videos</a></h3>
-          <p>Six short explainer videos created completely with code (no manual timeline editing). Includes 3D visuals, smooth animations, product walkthroughs, and two vertical Shorts with voiceover.</p>
-        </div>
-        <div class="card-meta">
-          <a href="/creative/">Watch All 6 Videos &rarr;</a>
-          <span>Widescreen &amp; Vertical &bull; Audio-Balanced</span>
-        </div>
+    <div class="rd-card yellow" style="text-align:center">
+      <h2>Can&rsquo;t decide where to start?</h2>
+      <p class="hero-sub" style="margin:0 auto">Pull the lever. It picks for you.</p>
+      <div class="cta-row" style="justify-content:center">
+        <button class="btn primary rd-lever" type="button" id="rd-lever">Pull it</button>
       </div>
-    </article>
-  </div>
-</section>
-
-<section class="section section-tight" id="diagnostic-tool">
-  <div class="container">
-    <div class="section-head">
-      <h2>Skill Diagnostic</h2>
-      <a href="/diagnostic/">Open diagnostic &rarr;</a>
-    </div>
-    <article class="sample-card">
-      <div>
-        <div class="pill-row">
-          <span class="pill accent">Interactive Tool</span>
-          <span class="pill">1,600 Questions</span>
-        </div>
-        <h3><a href="/diagnostic/">SEO &amp; Content Writing Skill Diagnostic</a></h3>
-        <p>Test real-world judgment across 12 focused pillars, from technical SEO and AI search visibility to B2B writing, PR outreach, e-commerce copy, and ghostwriting. Mark &ldquo;I Don&rsquo;t Know&rdquo; to separate blind spots from wrong beliefs, then share a link to your scorecard.</p>
-      </div>
-      <div class="card-meta">
-        <span>2 Tracks &bull; 12 Pillars &bull; Instant Explanations</span>
-        <a href="/diagnostic/">Start a 20-Question Set &rarr;</a>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section class="section section-tight" id="stack">
-  <div class="container">
-    <div class="section-head">
-      <h2>Tools &amp; Workflow Stack</h2>
-      <a href="/skills/">Browse 24 AI Skills &rarr;</a>
-    </div>
-    <p class="section-desc">
-      The tools I use every day to run automated research, check websites for search problems, and publish finished work.
-    </p>
-
-    <div class="sample-grid">
-      <article class="sample-card">
-        <div>
-          <div class="pill-row">
-            <span class="pill accent">Automation</span>
-          </div>
-          <h3>AI Tools &amp; Automation</h3>
-          <ul class="stack-list">
-            <li>24 open-source AI instruction files (<code>SKILL.md</code>, MIT license)</li>
-            <li>Cloudflare Workers, D1 database &amp; scheduled cron runs</li>
-            <li>Make.com workflows with routing rules and automatic error checks</li>
-            <li>Claude with custom instruction files and connected data tools</li>
-            <li>Google Apps Script to move data from Sheets straight into Docs</li>
-            <li>Gemini for AI writing, Resend for email alerts &amp; Imagen for visuals</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="sample-card">
-        <div>
-          <div class="pill-row">
-            <span class="pill accent">Search &amp; Data</span>
-          </div>
-          <h3>Technical SEO &amp; Analytics</h3>
-          <ul class="stack-list">
-            <li>Checking how brands show up in ChatGPT, Perplexity, Gemini, and Google AI Overviews</li>
-            <li>Checking website permission files (<code>robots.txt</code>) for search and AI bots</li>
-            <li>Site crawls, loading speed checks, and Google rich-result tests (Screaming Frog, PageSpeed)</li>
-            <li>Google Analytics (GA4) and Looker Studio reports filtered for missing or broken data</li>
-            <li>Semrush, Google Search Console, and source-checked draft reviews</li>
-            <li>Behind-the-scenes page labels (<code>JSON-LD</code>), duplicate-topic checks &amp; internal links</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="sample-card">
-        <div>
-          <div class="pill-row">
-            <span class="pill accent">Delivery</span>
-          </div>
-          <h3>Publishing &amp; Creative</h3>
-          <ul class="stack-list">
-            <li>WordPress publishing and clean, easy-to-read webpage code (HTML)</li>
-            <li>Three-step editing reviews and automated checks for broken links or typos</li>
-            <li>Browser inspection tools to test and fix live web workflows</li>
-            <li>Custom diagrams, Word documents (<code>.docx</code>) &amp; spreadsheets (<code>.xlsx</code>)</li>
-            <li>Code-built explainer videos with 3D scenes, animations, and voiceover (Three.js, Manim, FFmpeg)</li>
-          </ul>
-        </div>
-      </article>
+      <p id="rd-lever-result" aria-live="polite" style="font-weight:800;font-size:1.15rem"></p>
     </div>
   </div>
 </section>
+
+<script>
+(function(){
+  var states=[
+    {cls:'blue',title:'Know your gaps.',sub:'I built a diagnostic that checks what you actually know about SEO and content writing. Twenty questions to start. It shows you where you are solid and where you are guessing.',cta:'Take the diagnostic \u2197',href:'/diagnostic/',img:'/images/concept/concept-0.webp'},
+    {cls:'yellow',title:'Catch the ask.',sub:'IntentScout watches Hacker News and Reddit every 4 hours, scores who is close to buying, and emails me the best ones each morning.',cta:'See how it works \u2197',href:'/systems/',img:'/images/concept/concept-1.webp'},
+    {cls:'red',title:'Hard ideas, under a minute.',sub:'Short videos about things I want to understand properly. So far that has meant AI search, prompt caching and one game engine trick. The next one could be about anything.',cta:'Watch the videos \u2197',href:'/creative/',img:'/images/concept/concept-2.webp'}
+  ];
+  var hero=document.getElementById('rd-hero');
+  document.querySelectorAll('.rd-switch button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var s=states[Number(b.dataset.state)];
+      hero.className='rd-hero '+s.cls;
+      document.getElementById('rd-hero-title').textContent=s.title;
+      document.getElementById('rd-hero-sub').textContent=s.sub;
+      var c=document.getElementById('rd-hero-cta');c.textContent=s.cta;c.href=s.href;
+      document.getElementById('rd-hero-img').src=s.img;
+      document.querySelectorAll('.rd-switch button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+    });
+  });
+  var fb=document.getElementById('rd-quiz-feedback');
+  document.querySelectorAll('.rd-quiz button').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(b.dataset.answer==='right')fb.textContent='Right. Orders moved, so look at conversion and channel mix before touching anything else.';
+      else if(b.dataset.answer==='skip')fb.textContent='Good, that is what the option is for. The full diagnostic shows you which areas need work.';
+      else fb.textContent='Not first. Orders are up while sessions are flat, so something changed in conversion. Check that first.';
+    });
+  });
+  var funnelBtn=document.getElementById('rd-funnel-btn'),num=document.getElementById('rd-funnel-num'),lab=document.getElementById('rd-funnel-label');
+  funnelBtn.addEventListener('click',function(){
+    var steps=[[100,'Candidate pages, all hoping to be cited.'],[40,'After the hidden sub-questions fan out.'],[12,'After scoring by meaning, not keywords.'],[1,'One page gets cited. The other 99 get read and dropped.']],i=0;
+    funnelBtn.disabled=true;
+    var t=setInterval(function(){i++;if(i>=steps.length){clearInterval(t);funnelBtn.disabled=false;funnelBtn.textContent='Run it again';return;}
+      num.textContent=steps[i][0];lab.innerHTML='<strong>'+steps[i][1]+'</strong>';},650);
+  });
+  var picks=[
+    ['Take the diagnostic. Twenty questions, honest answer.','/diagnostic/'],
+    ['See how IntentScout catches buying intent.','/systems/'],
+    ['Watch how AI search picks one source to cite.','/creative/'],
+    ['Grab the 24 free SEO and GEO skills.','/skills/'],
+    ['Read the published work. 150+ pages across 75+ brands.','/writing/']
+  ];
+  document.getElementById('rd-lever').addEventListener('click',function(){
+    var p=picks[Math.floor(Math.random()*picks.length)];
+    document.getElementById('rd-lever-result').innerHTML=p[0]+' <a href="'+p[1]+'">Go &rarr;</a>';
+  });
+})();
+</script>

@@ -111,7 +111,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261227v23-{{ cssHash }}">
+  <link rel="stylesheet" href="/css/style.css?v=20261227v24-{{ cssHash }}">
   <script>
     (function() {
       const saved = localStorage.getItem('theme');
@@ -235,20 +235,6 @@
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08});
 els.forEach(function(e){io.observe(e)});})();
-</script>
-<script>
-/* v23: Resume PDF always new tab. target=_blank alone is ignored by
-   some in-app browsers (same-tab on iPhone), so intercept plain clicks
-   and window.open; fall back to same-tab only if the popup is blocked,
-   so the PDF still opens either way. Modifier/middle clicks untouched. */
-document.querySelectorAll('a[href*="Resume"][href$=".pdf"],a[href*="resume"][href$=".pdf"]').forEach(function(a){
-  a.removeAttribute('download');a.target='_blank';a.rel='noopener noreferrer';
-  a.addEventListener('click',function(e){
-    if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
-    e.preventDefault();
-    var win=window.open(a.href,'_blank','noopener,noreferrer');
-    if(!win){window.location.href=a.href;}
-  });});
 </script>
 </body>
 </html>
